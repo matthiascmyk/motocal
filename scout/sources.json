@@ -131,6 +131,42 @@
       "active": true
     },
     {
+      "id": "vintage-bike-oc",
+      "kind": "organizer",
+      "url": "https://vintagebikeoc.com/events/",
+      "label": "Vintage Bike OC monthly meets",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "bay-area-throttle-fest",
+      "kind": "organizer",
+      "url": "https://bayareathrottlefest.com/",
+      "label": "Bay Area Throttle Fest",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "fasterfxr",
+      "kind": "organizer",
+      "url": "https://fasterfxr.com/",
+      "label": "FasterFXR (V-Twin Takeover)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "west-coast-thunder",
+      "kind": "organizer",
+      "url": "https://www.westcoastthunder.com/",
+      "label": "West Coast Thunder Memorial Day ride",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
       "id": "q-chopper-runs",
       "kind": "search",
       "query": "chopper run California {month} {year}",
@@ -276,6 +312,7 @@
     "chopperchrash",
     "shewolfmotoco",
     "scottystopnik",
-    "norcal_choppershow"
+    "norcal_choppershow",
+    "bayareathrottlefest"
   ]
 }

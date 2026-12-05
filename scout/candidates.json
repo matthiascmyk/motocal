@@ -2,26 +2,6 @@
   "note": "Events seen but not yet confirmed. Hidden from the site. Each needs the organizer's own post, or two independent sources (all aggregators together count as one).",
   "candidates": [
     {
-      "id": "vintage-bike-oc-2026-12-13",
-      "title": "Vintage Bike OC December Meet",
-      "type": "bike-night",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "city": "Huntington Beach",
-      "region": "greater-la",
-      "venue": "Castaneda's Mexican Food",
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "LightningCustoms California",
-          "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
-          "seen": "2026-12-05",
-          "details": "Monthly vintage bike meet at Castaneda's Mexican Food, 19071 Brookhurst St. Organizer and time not shown."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "modesto-swap-pancake-breakfast-2027-02-13",
       "title": "Swap Meet & Pancake Breakfast",
       "type": "swap-meet",
@@ -29,77 +9,37 @@
       "end": "2027-02-13",
       "city": "Modesto",
       "region": "central-valley",
-      "venue": null,
-      "organizer": null,
+      "venue": "Mitchell's Modesto Harley-Davidson",
+      "organizer": "Mitchell's Modesto Harley-Davidson",
       "sightings": [
         {
           "source": "LightningCustoms California",
           "url": "https://www.lightningcustoms.com/events/swap-meet-pancake-breakfast/",
           "seen": "2026-12-05",
-          "details": "Saturday 8 am to noon. Year inferred from the listing order; host not shown."
+          "details": "Saturday 8 am to noon, 500 N Carpenter Rd. Free pancake breakfast; seller spaces $20. Hosted by a Harley dealer. Organizer's event page returned an error on 2026-12-05."
         }
       ],
       "firstSeen": "2026-12-05"
     },
     {
-      "id": "bay-area-throttle-fest-2027-05-01",
-      "title": "Bay Area Throttle Fest",
-      "type": "rally",
-      "start": "2027-05-01",
-      "end": "2027-05-01",
-      "city": "San Jose",
+      "id": "north-bay-bike-night",
+      "title": "North Bay Bike Night",
+      "type": "bike-night",
+      "start": null,
+      "end": null,
+      "city": "Novato",
       "region": "bay-area",
-      "venue": "Lake Cunningham Park",
+      "venue": "Maya Palenque Restaurant",
       "organizer": null,
+      "firstSeen": "2026-12-05",
       "sightings": [
         {
-          "source": "LightningCustoms California",
-          "url": "https://www.lightningcustoms.com/events/bay-area-throttle-fest/",
+          "source": "American Collectors Insurance events",
+          "url": "https://event.americancollectors.com/events/north-bay-bike-night",
           "seen": "2026-12-05",
-          "details": "$10 at the door. Year inferred from the listing order. Type is a guess."
+          "details": "Weekly on Wednesdays, 5:30 to 8:30 pm, at 349 Enfrente Rd. Listing dated January 2025; host not named; season unknown."
         }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "vtwin-takeover-2027-05-15",
-      "title": "V-Twin Takeover",
-      "type": "ride-in-show",
-      "start": "2027-05-15",
-      "end": "2027-05-15",
-      "city": "Stockton",
-      "region": "central-valley",
-      "venue": "San Joaquin County Fairgrounds",
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "LightningCustoms California",
-          "url": "https://www.lightningcustoms.com/events/vtwin-takeover/",
-          "seen": "2026-12-05",
-          "details": "10 am to 4 pm. Year inferred from the listing order. Type is a guess."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "west-coast-thunder-2027-05-31",
-      "title": "West Coast Thunder Memorial Day Ride",
-      "type": "run",
-      "start": "2027-05-31",
-      "end": "2027-05-31",
-      "city": "Riverside",
-      "region": "inland-desert",
-      "venue": "Indiana Ave",
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "LightningCustoms California",
-          "url": "https://www.lightningcustoms.com/events/west-coast-thunder/",
-          "seen": "2026-12-05",
-          "details": "25th annual Memorial Day ride. Year inferred from the listing order."
-        }
-      ],
-      "firstSeen": "2026-12-05"
+      ]
     }
   ]
 }
