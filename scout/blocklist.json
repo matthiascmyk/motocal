@@ -1,0 +1,5 @@
+{
+  "note": "Never list these. removedEvents: ids taken down after a removal request (from /api/status). names: organizers, clubs or accounts to skip.",
+  "removedEvents": [],
+  "names": ["moto-tokers"]
+}

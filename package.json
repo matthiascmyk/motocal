@@ -1,0 +1,14 @@
+{
+  "name": "motocal",
+  "private": true,
+  "type": "module",
+  "description": "Moto Cal: California chopper and grassroots motorcycle calendar",
+  "scripts": {
+    "dev": "wrangler dev",
+    "check": "node scripts/validate.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}

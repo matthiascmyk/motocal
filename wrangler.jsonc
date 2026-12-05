@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Moto Cal: the Worker serves ./public and handles /api, /e/<id> pages and /feed.ics.
+  // Every push to main redeploys (Cloudflare Workers Builds).
+  "name": "motocal",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-20",
+  "routes": [
+    { "pattern": "motocal.co", "custom_domain": true },
+    { "pattern": "www.motocal.co", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/e/*", "/feed.ics", "/sitemap.xml"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "motocal",
+      "database_id": "016930c1-f011-47c0-817e-4314dc20b67d",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Daily at 3:17 am Pacific-ish (11:17 UTC): forget submitter emails a year after their event.
+  "triggers": { "crons": ["17 11 * * *"] },
+  "observability": { "enabled": true }
+}

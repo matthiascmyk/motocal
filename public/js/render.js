@@ -1,0 +1,251 @@
+// Pure helpers shared by the browser and the Worker (no DOM, no window).
+// The Worker imports this file to render /e/<id> pages; the site imports it as a module.
+
+export const TZ = "America/Los_Angeles";
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const MON = MONTHS.map((m) => m.slice(0, 3));
+const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+export function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+}
+
+// ---------- dates (all event dates are Pacific calendar dates, "YYYY-MM-DD") ----------
+export function todayPacific(now = new Date()) {
+  const p = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(now);
+  const g = (t) => p.find((x) => x.type === t).value;
+  return `${g("year")}-${g("month")}-${g("day")}`;
+}
+export function parseISO(iso) { const [y, m, d] = iso.split("-").map(Number); return { y, m, d }; }
+export function toISO(y, m, d) { const dt = new Date(Date.UTC(y, m - 1, d)); return dt.toISOString().slice(0, 10); }
+export function addDays(iso, n) { const { y, m, d } = parseISO(iso); return toISO(y, m, d + n); }
+export function dow(iso) { const { y, m, d } = parseISO(iso); return new Date(Date.UTC(y, m - 1, d)).getUTCDay(); }
+export function daysBetween(a, b) { const A = parseISO(a), B = parseISO(b); return Math.round((Date.UTC(B.y, B.m - 1, B.d) - Date.UTC(A.y, A.m - 1, A.d)) / 864e5); }
+export function monthLabel(ym) { const [y, m] = ym.split("-").map(Number); return `${MONTHS[m - 1]} ${y}`; }
+export function monthName(m) { return MONTHS[m - 1]; }
+export function shortDate(iso) { const { m, d } = parseISO(iso); return `${MON[m - 1]} ${d}`; }
+export function dayName(iso, short) { const n = DAYS[dow(iso)]; return short ? n.slice(0, 3) : n; }
+export function longDate(iso) { const { y, m, d } = parseISO(iso); return `${DAYS[dow(iso)]}, ${MONTHS[m - 1]} ${d}, ${y}`; }
+
+export function fmtTime(t) {
+  if (!t) return "";
+  const [h, mi] = t.split(":").map(Number);
+  const ap = h < 12 ? "am" : "pm";
+  const hh = h % 12 === 0 ? 12 : h % 12;
+  if (h === 12 && mi === 0) return "noon";
+  return mi ? `${hh}:${String(mi).padStart(2, "0")} ${ap}` : `${hh} ${ap}`;
+}
+
+export function dateRangeText(ev) {
+  if (!ev.end || ev.end === ev.start) return longDate(ev.start);
+  const a = parseISO(ev.start), b = parseISO(ev.end);
+  const dA = DAYS[dow(ev.start)].slice(0, 3), dB = DAYS[dow(ev.end)].slice(0, 3);
+  if (a.y === b.y && a.m === b.m) return `${dA}–${dB}, ${MONTHS[a.m - 1]} ${a.d}–${b.d}, ${a.y}`;
+  if (a.y === b.y) return `${dA}, ${MON[a.m - 1]} ${a.d} – ${dB}, ${MON[b.m - 1]} ${b.d}, ${a.y}`;
+  return `${shortDate(ev.start)}, ${a.y} – ${shortDate(ev.end)}, ${b.y}`;
+}
+export function timeText(ev) {
+  if (ev.startTime && ev.endTime) return `${fmtTime(ev.startTime)} – ${fmtTime(ev.endTime)}`;
+  if (ev.startTime) return `From ${fmtTime(ev.startTime)}`;
+  return "Time TBA";
+}
+export function shortWhen(ev) { // for lists: "Sun Dec 6, 8 am"
+  const day = `${dayName(ev.start, true)} ${shortDate(ev.start)}`;
+  const span = ev.end && ev.end !== ev.start ? `–${shortDate(ev.end)}` : "";
+  return ev.startTime ? `${day}${span}, ${fmtTime(ev.startTime)}` : `${day}${span}`;
+}
+
+// ---------- lookups ----------
+export function index(meta) {
+  if (meta._idx) return meta._idx;
+  const types = Object.fromEntries(meta.types.map((t) => [t.id, t]));
+  const regions = Object.fromEntries(meta.regions.map((r) => [r.id, r]));
+  const tags = Object.fromEntries(meta.tags.map((t) => [t.id, t]));
+  const families = Object.fromEntries(meta.families.map((f) => [f.id, f]));
+  Object.defineProperty(meta, "_idx", { value: { types, regions, tags, families }, enumerable: false });
+  return meta._idx;
+}
+export function familyOf(ev, meta) { const t = index(meta).types[ev.type]; return t ? t.family : "shows"; }
+export function typeLabel(ev, meta) { const t = index(meta).types[ev.type]; return t ? t.label : ev.type; }
+export function typeShort(ev, meta) { const t = index(meta).types[ev.type]; return t ? t.short : ev.type; }
+export function regionLabel(id, meta) { const r = index(meta).regions[id]; return r ? r.label : ""; }
+export function tagLabel(id, meta) { const t = index(meta).tags[id]; return t ? t.label : id; }
+export function isPast(ev, today) { return (ev.end || ev.start) < today; }
+
+export function statusNote(ev, today) {
+  switch (ev.status) {
+    case "expected": return { cls: "expected", label: "Expected", text: ev.statusNote || "This happens every year, but the date isn't announced yet." };
+    case "cancelled": return { cls: "cancelled", label: "Cancelled", text: ev.statusNote || "The organizer called this one off." };
+    case "postponed": return { cls: "postponed", label: "Postponed", text: ev.statusNote || "Moved to a date that isn't announced yet." };
+    case "changed": {
+      if (ev.changedAt && today && daysBetween(ev.changedAt, today) > 3) return null;
+      return { cls: "changed", label: "Changed", text: ev.statusNote || "Details changed recently. Check the new date, time or place." };
+    }
+    default: return null;
+  }
+}
+
+// ---------- links ----------
+export function igUrl(handle) { return handle ? `https://www.instagram.com/${encodeURIComponent(handle.replace(/^@/, ""))}/` : null; }
+export function mapsUrl(ev) {
+  const q = [ev.venue, ev.address || ev.city, ev.address ? "" : "CA"].filter(Boolean).join(", ");
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+}
+export function safeUrl(u) {
+  try { const x = new URL(u); return x.protocol === "https:" || x.protocol === "http:" ? x.href : null; } catch { return null; }
+}
+function compact(iso) { return iso.replace(/-/g, ""); }
+export function gcalUrl(ev, siteUrl) {
+  let dates;
+  if (ev.startTime) {
+    const endDay = ev.end || ev.start;
+    const endT = ev.endTime || (ev.end && ev.end !== ev.start ? "23:00" : addHours(ev.startTime, 3));
+    dates = `${compact(ev.start)}T${ev.startTime.replace(":", "")}00/${compact(endDay)}T${endT.replace(":", "")}00`;
+  } else {
+    dates = `${compact(ev.start)}/${compact(addDays(ev.end || ev.start, 1))}`;
+  }
+  const details = [ev.summary, `${siteUrl}/e/${ev.id}`].filter(Boolean).join("\n\n");
+  const loc = [ev.venue, ev.address || ev.city].filter(Boolean).join(", ");
+  const p = new URLSearchParams({ action: "TEMPLATE", text: ev.title, dates, ctz: TZ, details, location: loc });
+  return `https://calendar.google.com/calendar/render?${p}`;
+}
+function addHours(t, h) { const [H, M] = t.split(":").map(Number); const n = Math.min(23, H + h); return `${String(n).padStart(2, "0")}:${String(M).padStart(2, "0")}`; }
+export function igShortcode(u) {
+  const m = /instagram\.com\/(?:[A-Za-z0-9_.]+\/)?(p|reel)\/([A-Za-z0-9_-]{5,40})/.exec(u || "");
+  return m ? { kind: m[1], code: m[2] } : null;
+}
+
+// ---------- the event detail block (dialog on the calendar, and the /e/<id> page) ----------
+export function eventDetailHTML(ev, meta, opt = {}) {
+  const site = opt.siteUrl || "https://motocal.co";
+  const today = opt.today || todayPacific();
+  const fam = familyOf(ev, meta);
+  const st = statusNote(ev, today);
+  const past = isPast(ev, today);
+  const H = opt.page ? "h1" : "h2";
+  const where = [ev.venue, ev.address || ev.city].filter(Boolean);
+  if (ev.address && ev.city && !ev.address.includes(ev.city)) where.push(ev.city);
+  const facts = [];
+  const fact = (k, v) => { if (v) facts.push(`<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`); };
+  if (ev.meetup) fact("Meetup", esc(ev.meetup));
+  if (ev.destination) fact("Destination", esc(ev.destination));
+  fact("Admission", ev.admission ? esc(ev.admission) : ev.free ? "Free" : "");
+  if (ev.fees) fact("Fees", esc(ev.fees));
+  if (ev.organizer || ev.organizerInstagram) {
+    const ig = ev.organizerInstagram ? ` <a href="${esc(igUrl(ev.organizerInstagram))}" rel="noopener" target="_blank">@${esc(ev.organizerInstagram.replace(/^@/, ""))}</a>` : "";
+    fact("Organizer", `${esc(ev.organizer || "")}${ig}`);
+  }
+  const web = safeUrl(ev.website);
+  if (web) fact("Website", `<a href="${esc(web)}" rel="noopener" target="_blank">${esc(new URL(web).hostname.replace(/^www\./, ""))}</a>`);
+  const tix = safeUrl(ev.ticketUrl);
+  if (tix) fact("Tickets", `<a href="${esc(tix)}" rel="noopener" target="_blank">Buy tickets</a>`);
+  if (ev.ageLimit) fact("Ages", esc(ev.ageLimit));
+  if (ev.rainPlan) fact("Weather", esc(ev.rainPlan));
+  if (ev.camping) fact("Camping", esc(ev.camping));
+  if (ev.region) fact("Region", esc(regionLabel(ev.region, meta)));
+  if (ev.tags && ev.tags.length) fact("Tags", ev.tags.map((t) => `<span class="tag">${esc(tagLabel(t, meta))}</span>`).join(" "));
+  if (ev.credit) fact("Submitted by", `<a href="${esc(igUrl(ev.credit))}" rel="noopener" target="_blank">@${esc(ev.credit.replace(/^@/, ""))}</a>`);
+
+  const flyer = flyerHTML(ev);
+  const sources = (ev.sources || []).map((s) => {
+    const u = safeUrl(s.url);
+    return `<li>${u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(s.label || u)}</a>` : esc(s.label || "")}</li>`;
+  }).join("");
+
+  return `<article class="event fam-${fam}${ev.grassroots ? " gr" : ""} st-${esc(ev.status || "confirmed")}${past ? " past" : ""}" data-id="${esc(ev.id)}">
+  <p class="kind"><span class="swatch" aria-hidden="true"></span>${esc(typeLabel(ev, meta))}${ev.grassroots ? `<span class="gr-mark">Grassroots</span>` : ""}</p>
+  <${H} class="title">${esc(ev.title)}</${H}>
+  <p class="when"><span>${esc(dateRangeText(ev))}</span><span>${esc(timeText(ev))}</span></p>
+  ${ev.timeNote ? `<p class="note">${esc(ev.timeNote)}</p>` : ""}
+  ${where.length ? `<p class="where">${esc(where.join(", "))}</p>` : ""}
+  ${st ? `<p class="status ${st.cls}"><strong>${esc(st.label)}.</strong> ${esc(st.text)}</p>` : ""}
+  ${past ? `<p class="status past-note">This one already happened.</p>` : ""}
+  <div class="actions">
+    <a class="btn" href="${esc(mapsUrl(ev))}" rel="noopener" target="_blank">Directions</a>
+    ${ev.status === "expected" || ev.status === "cancelled" ? "" : `<a class="btn" href="${esc(gcalUrl(ev, site))}" rel="noopener" target="_blank">Google Calendar</a>
+    <a class="btn" href="/e/${esc(ev.id)}.ics">Apple / Outlook</a>`}
+    <button class="btn" type="button" data-act="share" data-url="${esc(`${site}/e/${ev.id}`)}" data-title="${esc(ev.title)}">Share</button>
+    <button class="btn save" type="button" data-act="save" data-id="${esc(ev.id)}" aria-pressed="false">Save</button>
+  </div>
+  ${flyer}
+  ${ev.summary ? `<p class="summary">${esc(ev.summary)}</p>` : ""}
+  ${facts.length ? `<dl class="facts">${facts.join("")}</dl>` : ""}
+  <p class="verified">Checked ${esc(shortDate(ev.lastVerified || ev.start))}, ${esc(String(parseISO(ev.lastVerified || ev.start).y))}${ev.verifiedVia ? `, from ${esc(lowerFirst(ev.verifiedVia))}` : ""}.</p>
+  ${sources ? `<details class="sources"><summary>Sources</summary><ul>${sources}</ul></details>` : ""}
+  <details class="report">
+    <summary>Report a problem or ask for removal</summary>
+    <form class="report-form" data-id="${esc(ev.id)}">
+      <fieldset>
+        <legend>What's wrong?</legend>
+        <label><input type="radio" name="kind" value="wrong" checked> Wrong date, time or place</label>
+        <label><input type="radio" name="kind" value="cancelled"> It's cancelled or moved</label>
+        <label><input type="radio" name="kind" value="remove"> I'm the organizer and want it taken down</label>
+        <label><input type="radio" name="kind" value="other"> Something else</label>
+      </fieldset>
+      <label class="field">Details <textarea name="message" rows="3" maxlength="1000" placeholder="What should it say? A link helps."></textarea></label>
+      <label class="field">Email or Instagram, if you want a reply <input name="contact" maxlength="200" autocomplete="email"></label>
+      <button class="btn primary" type="submit">Send report</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </details>
+  <p class="disclaimer">${esc(meta.site.disclaimer)}</p>
+</article>`;
+}
+
+function lowerFirst(s) { return s ? s.charAt(0).toLowerCase() + s.slice(1) : s; }
+
+export function flyerHTML(ev) {
+  const sc = igShortcode(ev.instagramPost);
+  if (sc) {
+    return `<figure class="flyer ig"><iframe src="https://www.instagram.com/${sc.kind}/${esc(sc.code)}/embed/" loading="lazy" title="Flyer on Instagram" allowtransparency="true"></iframe><figcaption>Flyer posted on Instagram${ev.organizerInstagram ? ` by @${esc(ev.organizerInstagram.replace(/^@/, ""))}` : ""}.</figcaption></figure>`;
+  }
+  const img = safeUrl(ev.flyer);
+  if (img) {
+    const from = safeUrl(ev.flyerSource) || safeUrl(ev.website);
+    return `<figure class="flyer"><img src="${esc(img)}" alt="Flyer for ${esc(ev.title)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>Flyer by ${esc(ev.organizer || "the organizer")}${from ? `, from <a href="${esc(from)}" rel="noopener" target="_blank">${esc(new URL(from).hostname.replace(/^www\./, ""))}</a>` : ""}.</figcaption></figure>`;
+  }
+  return "";
+}
+
+// ---------- filters (shared by the calendar, the map and the .ics feed) ----------
+export function readFilters(params) {
+  const list = (k) => (params.get(k) || "").split(",").map((s) => s.trim()).filter(Boolean);
+  return {
+    types: list("type"), regions: list("region"), tags: list("tags"),
+    free: params.get("free") === "1", gr: params.get("gr") === "1", saved: params.get("saved") === "1",
+    q: (params.get("q") || "").trim().slice(0, 80),
+  };
+}
+export function filtersToParams(f, params) {
+  const set = (k, v) => { if (v) params.set(k, v); else params.delete(k); };
+  set("type", f.types.join(",")); set("region", f.regions.join(",")); set("tags", f.tags.join(","));
+  set("free", f.free ? "1" : ""); set("gr", f.gr ? "1" : ""); set("saved", f.saved ? "1" : ""); set("q", f.q);
+  return params;
+}
+export function fold(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+export function matches(ev, f, meta, savedSet) {
+  if (f.types.length && !f.types.includes(ev.type)) return false;
+  if (f.regions.length && !f.regions.includes(ev.region)) return false;
+  if (f.tags.length && !f.tags.every((t) => (ev.tags || []).includes(t))) return false;
+  if (f.free && !(ev.free || (ev.tags || []).includes("free"))) return false;
+  if (f.gr && !ev.grassroots) return false;
+  if (f.saved && !(savedSet && savedSet.has(ev.id))) return false;
+  if (f.q) {
+    const hay = fold([ev.title, ev.city, ev.venue, ev.organizer, ev.organizerInstagram, ev.summary, typeLabel(ev, meta), regionLabel(ev.region, meta), ...(ev.tags || []).map((t) => tagLabel(t, meta))].join(" "));
+    if (!fold(f.q).split(/\s+/).every((w) => hay.includes(w))) return false;
+  }
+  return true;
+}
+export function filterSummary(f, meta) {
+  const bits = [];
+  if (f.types.length) bits.push(f.types.map((t) => (index(meta).types[t] || {}).label || t).join(", "));
+  if (f.regions.length) bits.push(f.regions.map((r) => regionLabel(r, meta)).join(", "));
+  if (f.tags.length) bits.push(f.tags.map((t) => tagLabel(t, meta)).join(", "));
+  if (f.free) bits.push("free");
+  if (f.gr) bits.push("grassroots");
+  if (f.q) bits.push(`"${f.q}"`);
+  return bits.join("; ");
+}
+export function sortEvents(a, b) {
+  return a.start.localeCompare(b.start) || (a.startTime || "99").localeCompare(b.startTime || "99") || a.title.localeCompare(b.title);
+}

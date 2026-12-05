@@ -1,0 +1,75 @@
+{
+  "site": {
+    "name": "Moto Cal",
+    "url": "https://motocal.co",
+    "instagram": "motocal69",
+    "tipJarUrl": null,
+    "gameUrl": "https://totse.co/#ride",
+    "disclaimer": "Details change. Check the organizer's page before you ride out."
+  },
+  "families": [
+    { "id": "shows", "label": "Shows" },
+    { "id": "swaps", "label": "Swaps" },
+    { "id": "rides", "label": "Rides" },
+    { "id": "hangouts", "label": "Hangouts" },
+    { "id": "parties", "label": "Parties" },
+    { "id": "spectate", "label": "Spectate" }
+  ],
+  "types": [
+    { "id": "major-show", "label": "Major show", "short": "Show", "family": "shows", "about": "Large ticketed custom show, invited builders" },
+    { "id": "ride-in-show", "label": "Ride-in show", "short": "Ride-in", "family": "shows", "about": "Small or free show judged on whatever rolls in" },
+    { "id": "swap-meet", "label": "Swap meet", "short": "Swap", "family": "swaps", "about": "Parts, bikes and gear for sale" },
+    { "id": "run", "label": "Shakedown / run", "short": "Run", "family": "rides", "about": "Group ride with a start and a destination" },
+    { "id": "charity-run", "label": "Charity / poker run", "short": "Charity run", "family": "rides", "about": "Fundraiser ride with stops, toy runs" },
+    { "id": "campout", "label": "Campout", "short": "Campout", "family": "rides", "about": "Overnight or multi-day camping trip" },
+    { "id": "bike-night", "label": "Hangout / bike night", "short": "Bike night", "family": "hangouts", "about": "Recurring meetup at a bar, shop or spot" },
+    { "id": "shop-party", "label": "Shop party", "short": "Shop party", "family": "parties", "about": "Shop anniversary, open house, garage sale, launch, community workshop" },
+    { "id": "club-party", "label": "Club party", "short": "Club party", "family": "parties", "about": "Publicly promoted club anniversary or open house" },
+    { "id": "rally", "label": "Rally / festival", "short": "Rally", "family": "parties", "about": "Multi-day, big crowd, vendors, music" },
+    { "id": "race", "label": "Race / spectate", "short": "Race", "family": "spectate", "about": "Hooligan, flat track and vintage racing" },
+    { "id": "art", "label": "Art / film / zine", "short": "Art", "family": "spectate", "about": "Gallery show, screening, book or zine launch" }
+  ],
+  "regions": [
+    { "id": "north-coast", "label": "North Coast" },
+    { "id": "far-north", "label": "Far North" },
+    { "id": "bay-area", "label": "Bay Area" },
+    { "id": "sacramento", "label": "Sacramento & Gold Country" },
+    { "id": "central-valley", "label": "Central Valley" },
+    { "id": "central-coast", "label": "Central Coast" },
+    { "id": "greater-la", "label": "LA, Ventura & Orange County" },
+    { "id": "inland-desert", "label": "Inland Empire & Desert" },
+    { "id": "san-diego", "label": "San Diego" },
+    { "id": "out-of-state", "label": "Over the line (NV, AZ, OR)" },
+    { "id": "baja", "label": "Baja" }
+  ],
+  "tags": [
+    { "id": "free", "label": "Free" },
+    { "id": "all-ages", "label": "All ages" },
+    { "id": "21-plus", "label": "21+" },
+    { "id": "ride-in", "label": "Ride-in" },
+    { "id": "camping", "label": "Camping" },
+    { "id": "live-music", "label": "Live music" },
+    { "id": "food", "label": "Food" },
+    { "id": "vendors", "label": "Vendors" },
+    { "id": "swap-area", "label": "Swap area" },
+    { "id": "bike-show", "label": "Bike show" },
+    { "id": "raffle", "label": "Raffle" },
+    { "id": "women-femme", "label": "Women & femme focused" },
+    { "id": "beginner-friendly", "label": "Beginner friendly" },
+    { "id": "vintage-only", "label": "Vintage only" },
+    { "id": "pre-1984", "label": "Pre-1984" },
+    { "id": "kickstart-only", "label": "Kickstart only" },
+    { "id": "harley", "label": "Harley" },
+    { "id": "sportster", "label": "Sportster" },
+    { "id": "triumph", "label": "Triumph" },
+    { "id": "japanese", "label": "Japanese" },
+    { "id": "rain-or-shine", "label": "Rain or shine" }
+  ],
+  "statuses": [
+    { "id": "confirmed", "label": "Confirmed", "about": "On the organizer's own page, or on two independent sources" },
+    { "id": "changed", "label": "Changed", "about": "Details changed in the last 72 hours" },
+    { "id": "postponed", "label": "Postponed", "about": "Moved to a date not yet announced" },
+    { "id": "cancelled", "label": "Cancelled", "about": "Called off by the organizer" },
+    { "id": "expected", "label": "Expected", "about": "An annual event whose new date isn't announced yet" }
+  ]
+}

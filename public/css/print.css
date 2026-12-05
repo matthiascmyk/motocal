@@ -1,0 +1,52 @@
+/* Poster and QR card sheets. On screen they sit on the dark page as paper; in print they're the whole page. */
+.sheet-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 18px; }
+.paper {
+  background: #fffdf7; color: #111; margin: 0 auto 40px; box-shadow: 0 14px 40px -18px rgba(0,0,0,.8);
+  font-family: var(--sans); font-variant-numeric: tabular-nums;
+}
+
+/* ---------- month poster: US Letter, landscape ---------- */
+.poster { width: 11in; min-height: 8.5in; padding: 0.4in 0.45in; display: grid; grid-template-rows: auto 1fr auto; gap: 0.12in; }
+.p-head { display: flex; align-items: flex-end; gap: 14px; border-bottom: 3px solid #111; padding-bottom: 6px; }
+.p-head img { width: 0.62in; height: auto; }
+.p-head .p-brand { font-family: var(--display); font-weight: 900; font-size: 30pt; line-height: 0.9; margin: 0; }
+.p-head .p-month { font-family: var(--display); font-weight: 900; font-size: 44pt; line-height: 0.85; margin: 0 0 0 auto; }
+.p-head .p-sub { margin: 0; font-size: 10pt; font-stretch: 85%; max-width: 2.6in; }
+.p-dow, .p-grid { display: grid; grid-template-columns: repeat(7, 1fr); }
+.p-dow span { font-size: 8.5pt; font-weight: 800; font-stretch: 85%; padding: 2px 4px; }
+.p-grid { border-top: 1.5px solid #111; border-left: 1.5px solid #111; }
+.p-day { border-right: 1.5px solid #111; border-bottom: 1.5px solid #111; min-height: 1.02in; padding: 3px 4px; overflow: hidden; }
+.p-day.out { background: repeating-linear-gradient(135deg, #fff 0 5px, #e9e6de 5px 6px); }
+.p-n { font-weight: 900; font-stretch: 80%; font-size: 12pt; display: block; line-height: 1; margin-bottom: 2px; }
+.p-ev { margin: 0 0 2px; font-size: 7.3pt; line-height: 1.18; font-stretch: 88%; }
+.p-ev b { font-weight: 800; }
+.p-ev.gr b { background: #111; color: #fff; padding: 0 2px; }
+.p-ev.ex { font-style: italic; color: #444; }
+.p-foot { display: flex; align-items: center; gap: 16px; border-top: 3px solid #111; padding-top: 6px; }
+.p-foot .p-qr { width: 0.8in; height: 0.8in; flex: none; }
+.p-foot .p-qr svg { width: 100%; height: 100%; display: block; }
+.p-foot p { margin: 0; font-size: 9.5pt; }
+.p-foot .p-big { font-family: var(--display); font-weight: 900; font-size: 18pt; line-height: 1; }
+.p-key { margin-left: auto !important; text-align: right; font-size: 8pt !important; max-width: 3.2in; }
+.p-key b { background: #111; color: #fff; padding: 0 3px; }
+
+/* ---------- QR cards: 10 business cards on Letter ---------- */
+.cards { width: 8.5in; min-height: 11in; padding: 0.5in 0.75in; display: grid; grid-template-columns: repeat(2, 3.5in); grid-auto-rows: 2in; justify-content: center; align-content: start; }
+.qr-card { border: 1px dashed #999; padding: 0.16in 0.18in; display: grid; grid-template-columns: 1fr 1.05in; gap: 0.12in; align-items: center; overflow: hidden; }
+.qc-brand { font-family: var(--display); font-weight: 900; font-size: 19pt; margin: 0 0 4px; display: flex; align-items: center; gap: 6px; line-height: 1; }
+.qc-brand img { width: 0.2in; height: auto; }
+.qc-pitch { margin: 0 0 6px; font-size: 9pt; line-height: 1.25; font-weight: 600; }
+.qc-url { margin: 0; font-size: 8pt; }
+.qc-code svg { width: 1.05in; height: 1.05in; display: block; }
+
+@media screen and (max-width: 1180px) {
+  .poster-wrap, .cards-wrap { overflow-x: auto; padding-bottom: 10px; }
+}
+@media print {
+  @page { margin: 0; }
+  body { background: #fff !important; }
+  .wrap { max-width: none; padding: 0; }
+  .page-head, .sheet-tools, .masthead, .site-foot, .skip { display: none !important; }
+  .paper { box-shadow: none; margin: 0; }
+  .qr-card { border-color: #bbb; }
+}

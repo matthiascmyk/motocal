@@ -1,0 +1,35 @@
+{
+  "note": "Places the scout reads. kind: organizer (the event's own site), instagram (read only through the API cache, never by fetching instagram.com), aggregator (finds events, never confirms them alone), search (a web-search query). addedBy: seed, scout or matthias. The scout adds new ones; Matthias prunes weekly from scout/review.md.",
+  "sources": [
+    { "id": "socal-cycle-swap", "kind": "organizer", "url": "https://www.socalcycleswapmeet.com/event-dates/", "label": "So-Cal Cycle Swap Meet dates", "addedBy": "seed", "active": true },
+    { "id": "norcal-swap", "kind": "organizer", "url": "http://www.norcalcycleandcarswap.com/", "label": "NorCal Cycle & Car Swap", "addedBy": "seed", "active": true },
+    { "id": "biltwell-pl", "kind": "organizer", "url": "https://www.biltwellinc.com/pages/parts-labor-about", "label": "Biltwell Parts & Labor", "addedBy": "seed", "active": true },
+    { "id": "chopperfest", "kind": "organizer", "url": "https://chopperfest.com/pages/event-ventura", "label": "David Mann Chopper Fest", "addedBy": "seed", "active": true },
+    { "id": "born-free", "kind": "organizer", "url": "https://www.bornfreeshow.com/", "label": "Born-Free", "addedBy": "seed", "active": true },
+    { "id": "paradise-road-show", "kind": "organizer", "url": "https://www.paradiseroadshow.com", "label": "Paradise Road Show", "addedBy": "seed", "active": true },
+    { "id": "hollister", "kind": "organizer", "url": "https://files.hollister.ca.gov/community/independence_motorcycle_rally/independence_rally.php", "label": "Hollister Independence Rally", "addedBy": "seed", "active": true },
+    { "id": "aft", "kind": "organizer", "url": "https://www.americanflattrack.com/", "label": "American Flat Track (California rounds only)", "addedBy": "seed", "active": true },
+    { "id": "quail", "kind": "organizer", "url": "https://peninsula.com/en/signature-events/events/motorcycle", "label": "The Quail MotoFest", "addedBy": "seed", "active": true },
+    { "id": "delmar-events", "kind": "organizer", "url": "https://www.delmarfairgrounds.com/events", "label": "Del Mar Fairgrounds events", "addedBy": "seed", "active": true },
+    { "id": "ventura-fair-events", "kind": "organizer", "url": "https://venturacountyfair.org/", "label": "Ventura County Fairgrounds events", "addedBy": "seed", "active": true },
+    { "id": "lightning-ca", "kind": "aggregator", "url": "https://www.lightningcustoms.com/state/california", "label": "LightningCustoms California", "addedBy": "seed", "active": true },
+    { "id": "americanrider", "kind": "aggregator", "url": "https://americanrider.com/events/", "label": "American Rider events", "addedBy": "seed", "active": true },
+    { "id": "cyclefish-ca", "kind": "aggregator", "url": "https://www.cyclefish.com/events/state/CA/", "label": "Cyclefish California", "addedBy": "seed", "active": true },
+    { "id": "q-chopper-runs", "kind": "search", "query": "chopper run California {month} {year}", "addedBy": "seed", "active": true },
+    { "id": "q-swap-meets", "kind": "search", "query": "motorcycle swap meet California {month} {year}", "addedBy": "seed", "active": true },
+    { "id": "q-toy-runs", "kind": "search", "query": "motorcycle toy run California {year}", "addedBy": "seed", "active": true },
+    { "id": "q-bike-night-bay", "kind": "search", "query": "bike night motorcycle Bay Area {month} {year}", "addedBy": "seed", "active": true },
+    { "id": "q-bike-night-la", "kind": "search", "query": "bike night motorcycle Los Angeles {month} {year}", "addedBy": "seed", "active": true },
+    { "id": "q-ride-in-show", "kind": "search", "query": "ride-in bike show California {month} {year}", "addedBy": "seed", "active": true },
+    { "id": "q-hooligan", "kind": "search", "query": "hooligan flat track race California {year}", "addedBy": "seed", "active": true },
+    { "id": "q-chopcult", "kind": "search", "query": "site:chopcult.com California run {year}", "addedBy": "seed", "active": true }
+  ],
+  "instagram": [
+    "greasyreaper", "goblinwizardcycles", "bornfreeshow", "throttle_addiction", "hd.sportsters.rule", "thehouseofchoppers",
+    "mcshopts", "feulingparts", "hooligan_racing", "thelowlifepodcast", "chopper_trash", "lowbrowcustoms", "partyatthepenshow",
+    "evolutioncycles618", "chopperfest", "choppersmagazine", "eastbayratsmotorcycleclub", "chopcult", "thedeathdealer",
+    "hamcfrisco", "biltwell_peoples_champ", "hellsangels_mc", "chemicalcandycustoms", "sinners.mc.original", "_krispy.co_",
+    "bornfreecycles", "rideshowtv", "deadbeatcustoms", "the101run", "biltwell", "thetonmag", "cyclesourcemagazine",
+    "oldironpartsco", "thefactionmoto", "nevadacountytoyrun"
+  ]
+}

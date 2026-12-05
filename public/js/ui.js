@@ -1,0 +1,126 @@
+// Browser-side chrome shared by every page: theme toggle, the chopper, saves, share, reports.
+const SAVED_KEY = "motocal.saved";
+
+export function $(sel, root = document) { return root.querySelector(sel); }
+export function $$(sel, root = document) { return [...root.querySelectorAll(sel)]; }
+
+let metaPromise;
+export function getMeta() {
+  metaPromise ||= fetch("/data/meta.json").then((r) => r.json());
+  return metaPromise;
+}
+
+export async function getEvents() {
+  try {
+    const r = await fetch("/api/events", { headers: { accept: "application/json" } });
+    if (!r.ok) throw new Error(r.status);
+    return await r.json();
+  } catch {
+    const r = await fetch("/data/events.json");
+    return await r.json();
+  }
+}
+
+// ---------- theme ----------
+function setTheme(t) {
+  document.documentElement.setAttribute("data-theme", t);
+  try { localStorage.setItem("motocal.theme", t); } catch {}
+  const b = $(".theme-toggle");
+  if (b) b.setAttribute("aria-label", t === "dark" ? "Switch to the light theme" : "Switch to the dark theme");
+  document.dispatchEvent(new CustomEvent("themechange", { detail: t }));
+}
+export function theme() { return document.documentElement.getAttribute("data-theme") || "dark"; }
+
+// ---------- saves (on this device only) ----------
+export function savedSet() {
+  try { return new Set(JSON.parse(localStorage.getItem(SAVED_KEY) || "[]")); } catch { return new Set(); }
+}
+function writeSaved(set) { try { localStorage.setItem(SAVED_KEY, JSON.stringify([...set])); } catch {} }
+export function toggleSaved(id) {
+  const s = savedSet();
+  if (s.has(id)) s.delete(id); else s.add(id);
+  writeSaved(s);
+  document.dispatchEvent(new CustomEvent("savedchange"));
+  return s.has(id);
+}
+
+// ---------- toast ----------
+let toastTimer;
+export function toast(msg) {
+  let t = $(".toast");
+  if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.append(t); }
+  t.textContent = msg; t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 2400);
+}
+
+// ---------- event actions: share, save, report ----------
+export function bindEventActions(root) {
+  const saved = savedSet();
+  for (const b of $$('[data-act="save"]', root)) {
+    b.setAttribute("aria-pressed", saved.has(b.dataset.id) ? "true" : "false");
+    b.textContent = saved.has(b.dataset.id) ? "Saved" : "Save";
+  }
+  root.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-act]");
+    if (!b || !root.contains(b)) return;
+    if (b.dataset.act === "save") {
+      const on = toggleSaved(b.dataset.id);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.textContent = on ? "Saved" : "Save";
+      toast(on ? "Saved on this device" : "Removed from your saves");
+    }
+    if (b.dataset.act === "share") {
+      const url = b.dataset.url, title = b.dataset.title;
+      if (navigator.share) {
+        try { await navigator.share({ title, url }); return; } catch (err) { if (err && err.name === "AbortError") return; }
+      }
+      try { await navigator.clipboard.writeText(url); toast("Link copied"); }
+      catch { window.prompt("Copy this link:", url); }
+    }
+  });
+  for (const form of $$(".report-form", root)) {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const msg = $(".form-msg", form);
+      const btn = $('button[type="submit"]', form);
+      const fd = new FormData(form);
+      const body = { eventId: form.dataset.id, kind: fd.get("kind"), message: fd.get("message") || "", contact: fd.get("contact") || "" };
+      btn.disabled = true; msg.className = "form-msg"; msg.textContent = "Sending...";
+      try {
+        const r = await fetch("/api/report", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+        const j = await r.json();
+        if (!j.ok) throw new Error(j.error || "That didn't go through.");
+        msg.textContent = j.hidden ? "Done. The listing is hidden while we confirm with you." : "Thanks. We'll check it against the organizer's page.";
+        form.reset();
+      } catch (err) {
+        msg.className = "form-msg err"; msg.textContent = err.message || "That didn't go through. Try again.";
+      } finally { btn.disabled = false; }
+    });
+  }
+}
+
+// ---------- page chrome ----------
+export function initChrome() {
+  const toggle = $(".theme-toggle");
+  if (toggle) {
+    toggle.setAttribute("aria-label", theme() === "dark" ? "Switch to the light theme" : "Switch to the dark theme");
+    toggle.addEventListener("click", () => setTheme(theme() === "dark" ? "light" : "dark"));
+  }
+  // The chopper rolls off before the game opens (unless motion is reduced or it's a new-tab click).
+  const chopper = $(".chopper");
+  if (chopper) {
+    chopper.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      e.preventDefault();
+      chopper.classList.add("ride-off");
+      setTimeout(() => { location.href = chopper.href; }, 650);
+    });
+    addEventListener("pageshow", () => chopper.classList.remove("ride-off"));
+  }
+  getMeta().then((meta) => {
+    const tip = $(".site-foot .tip");
+    if (tip && meta.site.tipJarUrl) { tip.hidden = false; $("a", tip).href = meta.site.tipJarUrl; }
+  }).catch(() => {});
+}

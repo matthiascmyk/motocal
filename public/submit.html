@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Submit an event | Moto Cal</title>
+<meta name="description" content="Put your run, swap meet, ride-in show, bike night or shop party on the Moto Cal calendar.">
+<link rel="canonical" href="https://motocal.co/submit">
+<meta name="theme-color" content="#1a1816">
+<meta property="og:site_name" content="Moto Cal">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Submit an event">
+<meta property="og:description" content="Put your run, swap meet, ride-in show, bike night or shop party on the Moto Cal calendar.">
+<meta property="og:url" content="https://motocal.co/submit">
+<meta property="og:image" content="https://motocal.co/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/grenze-gotisch-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js/theme-init.js?v=20261205e"></script>
+<link rel="stylesheet" href="/css/site.css?v=20261205e">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-in">
+    <a class="brand" href="/" aria-label="Moto Cal, home">
+      <img class="logo" src="/img/logo-160.png" width="56" height="80" alt="">
+      <span class="wordmark">Moto Cal</span>
+    </a>
+    <p class="tagline">California chopper and grassroots runs, swaps and shows</p>
+    <nav class="nav" aria-label="Site">
+      <a href="/" data-nav="calendar">Calendar</a>
+      <a href="/?view=map" data-nav="map">Map</a>
+      <a href="/submit" data-nav="submit" aria-current="page">Submit an event</a>
+      <a href="/about" data-nav="about">About</a>
+    </nav>
+    <div class="mast-tools">
+      <button class="theme-toggle" type="button" aria-label="Switch to the light theme" title="Light or dark">
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+      <a class="chopper" href="https://totse.co/#ride" title="Outlaw Chopper: take it for a ride" aria-label="Play Outlaw Chopper on totse.co">
+        <span class="sprite" aria-hidden="true"></span>
+      </a>
+    </div>
+  </div>
+  <div class="halftone" aria-hidden="true"></div>
+</header>
+<main id="main" class="wrap">
+  <div class="page-head">
+    <h1>Put it up</h1>
+    <p>Runs, swaps, ride-in shows, bike nights, shop parties, campouts. If it's public and it's on two wheels, send it. Every submission gets checked against the flyer or the organizer's page before it goes up.</p>
+  </div>
+  <form class="form" id="submit-form" novalidate>
+    <input type="hidden" name="t">
+    <div class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></div>
+
+    <fieldset>
+      <legend>The event</legend>
+      <label class="f full"><span class="req">Name of the event</span><input name="title" required maxlength="120" autocomplete="off"></label>
+      <label class="f"><span class="req">Type</span><select name="type" id="type" required><option value="">Pick one</option></select></label>
+      <label class="f">Organizer<input name="organizer" maxlength="120" placeholder="Shop, club or crew"></label>
+      <label class="f">Organizer's Instagram<input name="organizerInstagram" maxlength="40" placeholder="@handle" autocapitalize="off" spellcheck="false"></label>
+      <label class="f">Website or event page<input name="website" type="url" maxlength="500" placeholder="https://"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>When</legend>
+      <label class="f"><span class="req">Date</span><input name="start" id="start" type="date" required></label>
+      <label class="f">Last day <small>(multi-day events)</small><input name="end" id="end" type="date"></label>
+      <label class="f">Starts<small>Kickstands-up time for runs</small><input name="startTime" type="time"></label>
+      <label class="f">Ends<input name="endTime" type="time"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Where</legend>
+      <label class="f"><span class="req">Town</span><input name="city" required maxlength="60" autocomplete="address-level2"></label>
+      <label class="f">Region<select name="region" id="region"><option value="">Pick one</option></select></label>
+      <label class="f">Venue or spot<input name="venue" maxlength="120"></label>
+      <label class="f">Street address<small>Only if the organizer published it</small><input name="address" maxlength="200"></label>
+      <div class="full" id="ride-fields" hidden>
+        <div class="sub-grid">
+          <label class="f">Meetup point<input name="meetup" maxlength="160"></label>
+          <label class="f">Destination<input name="destination" maxlength="160"></label>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Details</legend>
+      <label class="f">Admission<input name="admission" maxlength="120" placeholder="$10, free, donation, see flyer"></label>
+      <div class="f ticks"><label><input type="checkbox" name="free"> It's free</label></div>
+      <label class="f">Tickets link<input name="ticketUrl" type="url" maxlength="500" placeholder="https://"></label>
+      <label class="f">Flyer link<small>An Instagram post or an image link</small><input name="flyerUrl" type="url" maxlength="500" placeholder="https://"></label>
+      <label class="f full">What to expect<small>One or two sentences. We may rewrite it.</small><textarea name="description" rows="3" maxlength="600"></textarea></label>
+      <div class="full"><p class="hint">Tags</p><div class="checks" id="tag-checks"></div></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>You</legend>
+      <label class="f"><span class="req">Your email</span><small>Only used to ask about this event. Deleted a year after it.</small><input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+      <label class="f"><span class="req">Your Instagram</span><small>So we can check you're real</small><input name="instagram" required maxlength="40" placeholder="@handle" autocapitalize="off" spellcheck="false"></label>
+      <div class="full ticks">
+        <label><input type="checkbox" name="isOrganizer"> I'm the organizer, or I help run it</label>
+        <label><input type="checkbox" name="flyerPermission"> I made the flyer, or the organizer says it's fine to post</label>
+        <label><input type="checkbox" name="credit"> Credit my Instagram on the listing</label>
+      </div>
+      <label class="f full">Anything else we should know?<input name="note" maxlength="300"></label>
+    </fieldset>
+
+    <div class="send">
+      <button class="btn primary" id="send" type="submit">Send it in</button>
+      <p class="form-msg" id="send-msg" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+  <div class="done-box" id="done" hidden>
+    <h2>Got it</h2>
+    <p id="done-text"></p>
+    <p><button class="btn" type="button" id="another">Send another</button> <a class="btn" href="/">Back to the calendar</a></p>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="foot-in">
+    <p class="foot-warn">Details change. Check the organizer's page before you ride out.</p>
+    <p>Moto Cal isn't affiliated with any event listed here. Ride at your own risk.</p>
+    <ul class="foot-links">
+      <li><a href="/archive">Past events</a></li>
+      <li><a href="/poster">Printable poster</a></li>
+      <li><a href="/qr">QR cards for your shop</a></li>
+      <li><a href="/about#feeds">Calendar feeds</a></li>
+      <li><a href="https://www.instagram.com/motocal69/" rel="noopener" target="_blank">Instagram</a></li>
+      <li class="tip" hidden><a href="#" rel="noopener" target="_blank">Tip jar</a></li>
+    </ul>
+  </div>
+</footer>
+<script type="module" src="/js/submit.js?v=20261205e"></script>
+</body>
+</html>
