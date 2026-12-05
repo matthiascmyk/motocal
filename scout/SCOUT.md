@@ -53,7 +53,7 @@ On each re-check set `lastVerified` to today and `verifiedVia` to where you look
 
 ### 4b. Instagram cache
 
-If `scout/instagram/latest.json` exists (it lives on the `ig-cache` branch: `git fetch origin ig-cache && git show origin/ig-cache:latest.json`), read every post from the last 30 days. Posts are recent captions, permalinks and image links from the watchlist accounts. Read flyer images when the caption doesn't give the date, time and place. A post by the organizer itself confirms its event.
+Read the Instagram cache (it lives on the `ig-cache` branch, refreshed daily at about 2:20 am: `git fetch origin ig-cache && git show FETCH_HEAD:latest.json`), read every post from the last 30 days. Posts are recent captions, permalinks and image links from the watchlist accounts. Read flyer images when the caption doesn't give the date, time and place. A post by the organizer itself confirms its event.
 
 ### 4c. Sources in rotation
 
