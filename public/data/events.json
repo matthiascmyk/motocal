@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:35:59.516Z",
+  "updated": "2026-12-05T23:45:59.020Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1445,10 +1445,10 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "$15 for spectators",
+      "admission": "$15 for spectators. Bring a new toy for the Teknikolor Kustom Collision toy drive and save $10.",
       "free": false,
       "organizer": "NorCal Cycle & Car Swap",
-      "organizerInstagram": null,
+      "organizerInstagram": "thecycleswap",
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
@@ -1465,10 +1465,15 @@
           "url": "http://www.norcalcycleandcarswap.com/",
           "label": "NorCal Cycle & Car Swap website",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgcswp5hncx/",
+          "label": "The Cycle Swap on Instagram: toy-drive discount",
+          "kind": "instagram"
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website and Instagram"
     },
     {
       "id": "ubnc-toy-run-2026-12-06",
@@ -1505,7 +1510,7 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "The 2026 date isn't announced. The 2025 run was on the first Sunday of December.",
+      "statusNote": "No 2026 announcement found as of Dec 5. The 2025 run was on the first Sunday of December, so check with the organizer before you ride.",
       "grassroots": true,
       "sources": [
         {
@@ -1529,9 +1534,9 @@
       ],
       "start": "2026-12-12",
       "end": "2026-12-12",
-      "startTime": "10:00",
+      "startTime": "12:00",
       "endTime": "18:00",
-      "timeNote": "Riders gather in Nevada City; the procession rolls out at noon.",
+      "timeNote": "Riders gather at the Rood Center; kickstands up at noon, rain or shine. No rider registration. Toy drop-off at the fairgrounds Friday Dec 11, 9 am to 5 pm, and Saturday 9 am to noon.",
       "venue": "Eric Rood Administrative Center (start)",
       "address": "950 Maidu Ave, Nevada City, CA",
       "city": "Nevada City",
@@ -1545,11 +1550,11 @@
       "free": true,
       "organizer": "Nevada County Toy Run",
       "organizerInstagram": "nevadacountytoyrun",
-      "website": null,
+      "website": "https://nevadacountytoyrun.com/events/toy-run/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
-      "summary": "Thousands of bikes parade through Nevada City and Grass Valley to the fairgrounds, delivering toys and holiday dinners to local families.",
+      "instagramPost": "https://www.instagram.com/p/DgeTjSySheJ/",
+      "summary": "The 35th Nevada County Toy Run: thousands of bikes parade through Nevada City and Grass Valley to the fairgrounds, delivering toys and holiday dinners to local families.",
       "ageLimit": null,
       "rainPlan": "Rain or shine",
       "camping": null,
@@ -1557,6 +1562,11 @@
       "statusNote": null,
       "grassroots": true,
       "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgeTjSySheJ/",
+          "label": "Nevada County Toy Run on Instagram (Dec 3)",
+          "kind": "instagram"
+        },
         {
           "url": "https://www.audacy.com/eagle969/events/nevada-county-toy-run-2026",
           "label": "Organizer's 2026 listing (Eagle 96.9 calendar)",
@@ -1566,10 +1576,15 @@
           "url": "https://www.meetup.com/th-TH/capital-city-motorcycle-club-rides-and-events/events/312378892",
           "label": "Capital City MC ride listing (second Saturday every year)",
           "kind": "community"
+        },
+        {
+          "url": "https://nevadacountytoyrun.com/events/toy-run/",
+          "label": "Nevada County Toy Run: ride details and route",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer-written 2026 listing on a radio station calendar"
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "bakersfield-toy-run-2026-12-13",
@@ -1673,103 +1688,6 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
-      "id": "norcal-cycle-car-swap-2027-01-03",
-      "series": "norcal-cycle-car-swap",
-      "title": "NorCal Cycle & Car Swap",
-      "type": "swap-meet",
-      "tags": [
-        "swap-area",
-        "vendors"
-      ],
-      "start": "2027-01-03",
-      "end": "2027-01-03",
-      "startTime": "08:00",
-      "endTime": "14:00",
-      "timeNote": "Spectator gate opens at 8 am; vendors set up from 7 am.",
-      "venue": "West Wind Sacramento 6 Drive-in",
-      "address": "9616 Oates Dr, Sacramento, CA",
-      "city": "Sacramento",
-      "region": "sacramento",
-      "lat": 38.5816,
-      "lng": -121.4944,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": "$15 for spectators",
-      "free": false,
-      "organizer": "NorCal Cycle & Car Swap",
-      "organizerInstagram": null,
-      "website": "http://www.norcalcycleandcarswap.com/",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "Sacramento's monthly parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't posted yet. The swap usually runs on the first Sunday of the month.",
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://carsandcoffeeevents.com/event/norcal-cycle-car-swap/2026-10-04/",
-          "label": "2026 monthly schedule listing",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from the 2026 schedule"
-    },
-    {
-      "id": "paradise-road-show-2027-01-08",
-      "series": "paradise-road-show",
-      "title": "Paradise Road Show",
-      "type": "major-show",
-      "tags": [
-        "pre-1984",
-        "vendors",
-        "live-music"
-      ],
-      "start": "2027-01-08",
-      "end": "2027-01-09",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": null,
-      "venue": "Ace Hotel & Swim Club",
-      "address": "701 E Palm Canyon Dr, Palm Springs, CA 92264",
-      "city": "Palm Springs",
-      "region": "inland-desert",
-      "lat": 33.8303,
-      "lng": -116.5453,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Paradise Road Show",
-      "organizerInstagram": null,
-      "website": "https://www.paradiseroadshow.com",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "A weekend takeover of the Ace in Palm Springs for 1984-and-older cars and motorcycles, with vendors, tattoos and parties.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't announced. The 2026 show ran Friday–Saturday, Jan 9–10.",
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://acehotel.com/going-on/welcome-paradise-road-show-friday-01-09-saturday-01-10/",
-          "label": "Ace Hotel Palm Springs events (2026)",
-          "kind": "venue"
-        }
-      ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from the 2026 show"
-    },
-    {
       "id": "biltwell-parts-labor-2027-01-09",
       "series": "biltwell-parts-labor",
       "title": "Biltwell Parts & Labor Custom Motorcycle Expo",
@@ -1783,9 +1701,9 @@
       "start": "2027-01-09",
       "end": "2027-01-09",
       "startTime": "10:00",
-      "endTime": null,
-      "timeNote": "Early-bird ticket holders get in at 9:30 am.",
-      "venue": "Del Mar Fairgrounds",
+      "endTime": "17:00",
+      "timeNote": "Early-bird ticket holders get in at 9:30 am. Show bikes roll in by 8 am; awards at 3 pm.",
+      "venue": "Del Mar Fairgrounds, Exhibit Hall",
       "address": "2260 Jimmy Durante Blvd, Del Mar, CA 92014",
       "city": "Del Mar",
       "region": "san-diego",
@@ -1794,7 +1712,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "$10 at the door (cash only) or $15 early-bird online; kids 10 and under and active-duty military free; parking extra",
+      "admission": "$15 early-bird online or $10 at the door (cash only); kids 10 and under and active-duty military free; parking $16 in advance or $20 on the day",
       "free": false,
       "organizer": "Biltwell",
       "organizerInstagram": "biltwell",
@@ -1814,10 +1732,128 @@
           "url": "https://www.biltwellinc.com/products/2027-parts-labor-early-bird-admission",
           "label": "Biltwell: 2027 Parts & Labor tickets",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.delmarfairgrounds.com/events/2027/biltwell-parts--labor-custom-motorcycle-expo",
+          "label": "Del Mar Fairgrounds event page",
+          "kind": "venue"
+        },
+        {
+          "url": "https://www.instagram.com/p/Df9_58JT9yd/",
+          "label": "Parts & Labor on Instagram: bike entry and awards",
+          "kind": "instagram"
         }
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's ticket page"
+    },
+    {
+      "id": "frisco-choppers-bike-show-2027-01-17",
+      "series": "frisco-choppers-bike-show",
+      "title": "Frisco Choppers Bike Show",
+      "type": "ride-in-show",
+      "tags": [
+        "bike-show",
+        "harley"
+      ],
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "timeNote": "The organizer's website lists 10 am to 4 pm at the Carousel Ballroom, but part of that page still shows last year's date, so check the venue before you go.",
+      "venue": "Carousel Ballroom",
+      "address": "10 South Van Ness Ave, San Francisco, CA",
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$25; bike entry $50 with one admission included (20 spots per class)",
+      "free": false,
+      "organizer": "Frisco Choppers",
+      "organizerInstagram": "friscochoppersofficial",
+      "website": "https://www.friscochoppers.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DgLV1otysKH/",
+      "summary": "The fourth annual bike show from Frisco Choppers, the San Francisco Harley shop open since 1975, with judged classes from Knuckleheads and Panheads to FXRs, Dynas and baggers.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgLV1otysKH/",
+          "label": "Frisco Choppers on Instagram: registration open",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.friscochoppers.com/",
+          "label": "Frisco Choppers website",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram and website"
+    },
+    {
+      "id": "paradise-road-show-2027-01-23",
+      "series": "paradise-road-show",
+      "title": "Paradise Road Show",
+      "type": "major-show",
+      "tags": [
+        "pre-1984",
+        "bike-show",
+        "vendors",
+        "all-ages"
+      ],
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Hours aren't posted yet. The Saguaro hotel hosts the pre- and after-parties.",
+      "venue": "Palm Springs Surf Club",
+      "address": null,
+      "city": "Palm Springs",
+      "region": "inland-desert",
+      "lat": 33.83,
+      "lng": -116.545,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Ticketed; prices are on the ticket page. No pre-registration for show bikes and cars.",
+      "free": false,
+      "organizer": "Paradise Road Show",
+      "organizerInstagram": "paradiseroadshow",
+      "website": "https://www.paradiseroadshow.com",
+      "ticketUrl": "https://buytickets.at/paradiseroadshow/2417862",
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DgiQGI1lWw0/",
+      "summary": "The 11th Paradise Road Show moves to the Palm Springs Surf Club for one day: a lineup of 1984-and-older choppers and cars, vintage vendors and a heated pool. Show bikes just need a ticket.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgiQGI1lWw0/",
+          "label": "Paradise Road Show on Instagram (Dec 4)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.paradiseroadshow.com/tickets",
+          "label": "Paradise Road Show: tickets",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "socal-cycle-swap-2027-01-31",
@@ -1875,13 +1911,14 @@
       "type": "major-show",
       "tags": [
         "bike-show",
-        "vendors"
+        "vendors",
+        "swap-area"
       ],
       "start": "2027-02-06",
       "end": "2027-02-07",
       "startTime": "10:00",
       "endTime": "17:00",
-      "timeNote": "Saturday 10 am–5 pm, Sunday 10 am–4 pm. Friday is vendor load-in and bike drop-off only.",
+      "timeNote": "Saturday 10 am–5 pm, Sunday 10 am–4 pm. Friday is vendor load-in and bike drop-off only. The swap meet moves into the parking lot this year.",
       "venue": "Ventura County Fairgrounds",
       "address": "10 E Harbor Blvd, Ventura, CA",
       "city": "Ventura",
@@ -1911,6 +1948,11 @@
           "url": "https://chopperfest.com/pages/event-ventura",
           "label": "Chopper Fest: Ventura event page",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/Df2pWDaPr4B/",
+          "label": "Choppers Magazine on Instagram: swap meet moves to the parking lot",
+          "kind": "instagram"
         }
       ],
       "lastVerified": "2026-12-05",
@@ -2223,8 +2265,8 @@
       "end": "2027-06-27",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
-      "venue": "Oak Canyon Ranch",
+      "timeNote": "Riding a bike onto the grounds takes a Grass Pass wristband, sold online in drops. Hours aren't posted yet.",
+      "venue": "Oak Canyon Park",
       "address": "5305 Santiago Canyon Rd, Silverado, CA 92676",
       "city": "Silverado",
       "region": "greater-la",
@@ -2233,30 +2275,40 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "Pay at the gate, cash recommended; kids under 12 and active or retired military with ID free",
       "free": false,
       "organizer": "Born-Free",
       "organizerInstagram": "bornfreeshow",
       "website": "https://www.bornfreeshow.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgV2mWxy4DU/",
       "summary": "California's biggest chopper show: invited builders' bikes, a swap meet and a weekend of old motorcycles in Santiago Canyon.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't announced. The show is usually the last full weekend of June.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgV2mWxy4DU/",
+          "label": "Born-Free on Instagram: Born-Free 18 dates",
+          "kind": "instagram"
+        },
         {
           "url": "https://www.bornfreeshow.com/",
           "label": "Born-Free website",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.bornfreeshow.com/california-born-free-motorcycle-show/admissions-california",
+          "label": "Born-Free: admissions",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from past years"
+      "verifiedVia": "Organizer's Instagram and website"
     },
     {
       "id": "lost-coast-rally-2027-06-26",
@@ -2497,6 +2549,53 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "norcal-chopper-show-2027-09-17",
+      "series": "norcal-chopper-show",
+      "title": "NorCal Chopper Show",
+      "type": "ride-in-show",
+      "tags": [
+        "bike-show"
+      ],
+      "start": "2027-09-17",
+      "end": "2027-09-18",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Venue, hours, tickets and bike entry aren't posted yet. The 2026 show was at Olde Lockeford Winery in Lockeford.",
+      "venue": null,
+      "address": null,
+      "city": "Lockeford",
+      "region": "central-valley",
+      "lat": 38.163,
+      "lng": -121.15,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "NorCal Chopper Show (41LIVE!)",
+      "organizerInstagram": "norcal_choppershow",
+      "website": "https://sites.google.com/view/norcalchoppershow/about",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Northern California's chopper show, started in 2023. The organizer has set the 2027 dates; venue, tickets and bike entry details are still to come.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sites.google.com/view/norcalchoppershow/about",
+          "label": "NorCal Chopper Show website",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "socal-cycle-swap-2027-09-26",

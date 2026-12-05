@@ -122,6 +122,15 @@
       "active": true
     },
     {
+      "id": "frisco-choppers",
+      "kind": "organizer",
+      "url": "https://www.friscochoppers.com/",
+      "label": "Frisco Choppers (bike show)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
       "id": "q-chopper-runs",
       "kind": "search",
       "query": "chopper run California {month} {year}",
@@ -266,6 +275,7 @@
     "chicken_fried_choppers",
     "chopperchrash",
     "shewolfmotoco",
-    "scottystopnik"
+    "scottystopnik",
+    "norcal_choppershow"
   ]
 }
