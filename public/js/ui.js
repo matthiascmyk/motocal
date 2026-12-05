@@ -56,6 +56,11 @@ export function toast(msg) {
 
 // ---------- event actions: share, save, report ----------
 export function bindEventActions(root) {
+  // A flyer hosted on the organizer's site can disappear; hide the frame instead of a broken image.
+  for (const img of $$(".flyer img", root)) {
+    const hide = () => { const f = img.closest(".flyer"); if (f) f.hidden = true; };
+    if (img.complete && img.naturalWidth === 0) hide(); else img.addEventListener("error", hide, { once: true });
+  }
   const saved = savedSet();
   for (const b of $$('[data-act="save"]', root)) {
     b.setAttribute("aria-pressed", saved.has(b.dataset.id) ? "true" : "false");
