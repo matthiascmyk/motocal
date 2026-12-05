@@ -3,7 +3,7 @@
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
 
-export const ASSET_V = "20261205f"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261205g"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "Moto Cal: California chopper and grassroots motorcycle calendar";
@@ -78,7 +78,7 @@ export function footer() {
       <li><a href="/qr">QR cards for your shop</a></li>
       <li><a href="/about#feeds">Calendar feeds</a></li>
       <li><a href="https://www.instagram.com/motocal69/" rel="noopener" target="_blank">Instagram</a></li>
-      <li class="tip" hidden><a href="#" rel="noopener" target="_blank">Tip jar</a></li>
+      <li class="tip" hidden><a href="#" rel="noopener" target="_blank"><img src="/img/tipjar.png" alt="" width="26" height="32"> Tip jar</a></li>
     </ul>
   </div>
 </footer>`;

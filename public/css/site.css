@@ -477,6 +477,8 @@ dialog.sheet::backdrop { background: rgba(10, 9, 8, .62); }
 .foot-in { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
 .foot-warn { font-family: var(--display); font-weight: 900; font-size: 1.55rem; color: var(--ink); margin: 0 0 4px; line-height: 1.15; }
 .site-foot p { margin: 0 0 10px; }
+.foot-links .tip a { display: inline-flex; align-items: center; gap: 6px; }
+.foot-links .tip img { width: 26px; height: auto; }
 .foot-links { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-weight: 600; font-stretch: 92%; }
 
 .toast {
