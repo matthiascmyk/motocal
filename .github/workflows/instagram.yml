@@ -1,0 +1,33 @@
+# Daily before the scout (3:42 am Pacific): refresh the Instagram watchlist cache on the ig-cache branch.
+# Needs two repository secrets: IG_ACCESS_TOKEN and IG_USER_ID (the @motocal69 Instagram account id).
+name: Instagram watchlist
+on:
+  schedule:
+    - cron: "20 10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read the watchlist
+        run: node scripts/ig-sync.mjs /tmp/ig
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - name: Replace the ig-cache branch
+        run: |
+          [ -f /tmp/ig/latest.json ] || exit 0
+          cd /tmp/ig
+          git init -q -b ig-cache
+          git add latest.json
+          git -c user.name="motocal-bot" -c user.email="bot@motocal.co" commit -q -m "Instagram cache $(date -u +%F)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ig-cache
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
