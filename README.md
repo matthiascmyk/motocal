@@ -44,4 +44,4 @@ The little chopper in the header is the bike from Outlaw Chopper, the game on to
 
 ## Credits
 
-Fonts: Grenze Gotisch and Archivo (SIL Open Font License). Map: Leaflet, map data from OpenStreetMap contributors, tiles from CARTO. QR codes: qrcode-generator (MIT).
+Fonts: Grenze Gotisch and Archivo (SIL Open Font License). Map: Leaflet, with map data and tiles from OpenStreetMap contributors. QR codes: qrcode-generator (MIT).

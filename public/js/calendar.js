@@ -352,12 +352,11 @@ function loadLeaflet() {
   return leafletReady;
 }
 function setTiles() {
-  const L = window.L;
-  if (tiles) tiles.remove();
-  const style = document.documentElement.getAttribute("data-theme") === "light" ? "light_all" : "dark_all";
-  tiles = L.tileLayer(`https://{s}.basemaps.cartocdn.com/${style}/{z}/{x}/{y}{r}.png`, {
-    maxZoom: 18, subdomains: "abcd",
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  // OpenStreetMap's own tiles (no key needed). The dark theme inverts them in CSS.
+  if (tiles) return;
+  tiles = window.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
   }).addTo(map);
 }
 async function renderMap() {

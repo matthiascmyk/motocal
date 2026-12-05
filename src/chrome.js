@@ -3,7 +3,7 @@
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
 
-export const ASSET_V = "20261205e"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261205f"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "Moto Cal: California chopper and grassroots motorcycle calendar";
