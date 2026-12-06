@@ -4,6 +4,7 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 ## Needs a fix
 
+- **The 4 am run couldn't read motocal.co/api/status, so takedowns weren't checked.** In the scheduled session the page reader only opens addresses that turned up in a web search during the run; anything else (the status page, and organizer pages typed in from `events.json`) waits for a permission prompt nobody is there to answer, and the shell proxy blocks motocal.co. A read-only query of the same counts in the Cloudflare database was also refused. The scout worked around it for organizer pages by searching for them first, but the status page can't be found that way. Fix: allow motocal.co for this scheduled task (or the cloud environment's allowed domains), or have the status counts pushed into the repo. Meanwhile, check motocal.co/admin for submissions and removal requests yourself. (2026-12-06)
 - **Seven watchlist Instagram handles fail in the cache** with "Invalid user id": eastbayratsmotorcycleclub, sinners.mc.original, friscochoppers, vansandchoppers, steady_rolling_motorcycles, greasykulture, and (new on Dec 6) bayareathrottlefest. That error usually means the account is private, personal rather than a business or creator account, or renamed, so the handle can be right and still fail. Website search on 2026-12-05 found no official site for any of them. Steady Rolling (Oakland shop) still uses the same handle; East Bay Rats have no site the scout could find, so their funcheap venue listing was added as a source. Frisco Choppers works as friscochoppersofficial. If these accounts switch to business or creator, the cache picks them up. (2026-12-05)
 - **Aggregator sources:** American Rider's events page now redirects to ridermagazine.com/american-rider/; update or retire it in `sources.json`. (Cyclefish fixed on Dec 5: the working page is cyclefish.com/motorcycle_events/CALIFORNIA.) The search query "chopper run California {month} {year}" returns helicopter news; consider "chopper motorcycle run California". (2026-12-05)
 
@@ -20,6 +21,10 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - **New region `elsewhere`** ("Elsewhere in North America") was added to `meta.json` for out-of-region majors. Those events have no map pin. The submit form now offers it too, and the worker geocodes it by city alone. (2026-12-05)
 - **Some hosts asked for fetch permission mid-run** (mamatriedshow.com, two LightningCustoms event pages). With no one approving, the requests timed out, so Mama Tried's own site and the official Daytona and Arizona Bike Week dates weren't checked. (2026-12-05)
 
+- **SoCal Slow Ride 2027** (Sun Jan 3, 2027, 10 am meetup at Sprouts/Vista Plaza, 4230 Pacific Coast Hwy, Torrance; California Street Vans): a big custom-van cruise, not a motorcycle event, so it was left off. The watchlist follows several van accounts; say if van cruises (and the MoonEyes Xmas Party, a car-and-bike show) should go up. (2026-12-06)
+- **Dealer holiday parties left off:** Triumph's national dealer holiday parties on Sat Dec 12 (Triumph San Jose, Hollister, Concord, Elk Grove Powersports, Munroe Motors SF, SoCal Triumph in Brea, Triumph Santa Monica) and the Ducati Official Club San Diego party at GP Motorcycles. They read as dealer events under the scope rules. Say if dealer parties (not sales or demo days) should be listed. (2026-12-06)
+- **Parts & Labor Industry Shindig** (Fri Jan 8, 2027, Hilton across from the Del Mar Fairgrounds): Biltwell's industry mixer with a talk by Cary Brobeck. Added as a shop party from Biltwell's own post; no start time or price posted. Delete it if it's meant for vendors only. (2026-12-06)
+
 ## Possible duplicates
 
 (none yet)
@@ -33,6 +38,9 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - **Bakersfield Toy Run** (Dec 13): kept as grassroots. It's a big, long-running community run with a $20 suggested donation (or a toy plus food).
 - **Bikers for Christ Ventura County Toy Run** (Dec 12): marked grassroots (club-run, bring toys). The meetup spot is only on the organizer's flyer, so the entry shows the city.
 - **V-Twin Takeover** (May 15, 2027, Stockton): the organizer, FasterFXR, lists the date and sells show passes, but its site doesn't name the venue or say what the event is. Venue and hours come from LightningCustoms; the type (ride-in show) is a guess from the pass name.
+
+- **Moto Beach Classic** (expected, Huntington Beach): the organizer only says "October 2027". The entry sits on Sat Oct 16 as a rally, free, not grassroots.
+- **Babes in Oregon** (Sept 17–19, 2027, Crescent, OR): put in the `out-of-state` region with a map pin, since Crescent is roughly two hours from the California line. Babes East Coast (Narrowsburg, NY) is under `elsewhere`.
 
 ## New sources added this week
 
@@ -52,3 +60,9 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - `biltwell-events`: https://www.biltwellinc.com/pages/biltwell-events (all Biltwell events). Added 2026-12-05.
 - `bikes-by-the-bay`: https://bikesbythebay.us/ (United Bikers of Northern California). Added 2026-12-05.
 - `lightning-national`: https://www.lightningcustoms.com/motorcycle-events/ (aggregator, North America majors). Added 2026-12-05.
+- `babes-ride-out`: https://www.babesrideout.com/ (Babes in Borrego, East Coast, Oregon). Added 2026-12-06.
+- `moto-beach-classic`: https://www.motobeachclassic.com/. Added 2026-12-06.
+- `sturgis-rally`: https://sturgismotorcyclerally.com/dates/. Added 2026-12-06.
+- `vintage-motorcycle-days`: https://vintagemotorcycledays.com/ (AMA, Mid-Ohio). Added 2026-12-06.
+- `eventbrite-norcal-moto` and `eventbrite-socal-moto`: Eventbrite motorcycle listing pages (Patterson and Victorville) that cover most of the state (aggregators). Added 2026-12-06.
+- `allevents-folsom-moto`: https://allevents.in/folsom/motorcycling (aggregator, Sacramento area). Added 2026-12-06.

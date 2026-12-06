@@ -342,26 +342,6 @@
       "firstSeen": "2026-12-05"
     },
     {
-      "id": "babes-ride-out-2027",
-      "title": "Babes Ride Out (California)",
-      "type": "campout",
-      "start": null,
-      "end": null,
-      "city": "Borrego Springs",
-      "region": "san-diego",
-      "venue": null,
-      "organizer": "Babes Ride Out",
-      "sightings": [
-        {
-          "source": "RevZilla / Babes Ride Out",
-          "url": "https://www.revzilla.com/babes-ride-out",
-          "seen": "2026-12-05",
-          "details": "2026: Borrego Springs Apr 24-26 (13th year) and Babes in the Dirt, Johnson Valley, Nov 6-8. 2027 dates not announced."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "cycle-gear-seaside-bike-night",
       "title": "Cycle Gear Seaside Bike Night",
       "type": "bike-night",
@@ -398,6 +378,12 @@
           "url": "https://www.instagram.com/p/DfZdbOzTshF/",
           "seen": "2026-12-05",
           "details": "Winning flyer for Idle Hands 2; OCR reads \"JULY 1\" (rest cut off), \"-10PM\", 100 Technology Drive, Hooksett, NH. The Lowlife Podcast says July 2027."
+        },
+        {
+          "source": "HappeningNext listing (2026 show)",
+          "url": "https://happeningnext.com/event/idle-hands-chopper-show-eid3a0dg1r404",
+          "seen": "2026-12-06",
+          "details": "The first Idle Hands show ran Sat-Sun July 11-12, 2026 at Manchester Harley-Davidson, 100 Technology Drive, Hooksett, NH (presented by The Lowlife Podcast). The 2027 flyer uses the same address, so July 10-11, 2027 is likely but unconfirmed."
         }
       ],
       "note": "North America major; needs the exact July date.",
@@ -492,20 +478,6 @@
       "firstSeen": "2026-12-05"
     },
     {
-      "id": "sturgis-2027",
-      "title": "Sturgis Motorcycle Rally",
-      "type": "rally",
-      "start": null,
-      "end": null,
-      "city": "Sturgis, SD",
-      "region": "elsewhere",
-      "venue": null,
-      "organizer": "City of Sturgis",
-      "sightings": [],
-      "note": "Not seen in any source this run. Find the official 2027 dates (it runs in early August) and add it.",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "vjmc-poway-show-n-ride",
       "title": "VJMC Poway Show-N-Ride",
       "type": "bike-night",
@@ -524,6 +496,231 @@
         }
       ],
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "mma-toy-run-2026-12-06",
+      "title": "MMA Toy Run (music by DJ KevDog)",
+      "type": "charity-run",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "city": "Folsom",
+      "region": "sacramento",
+      "venue": "Harley-Davidson of Folsom",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "allevents Folsom",
+          "url": "https://allevents.in/folsom/mma-toy-run-with-music-by-dj-kevdog/200030784018828",
+          "seen": "2026-12-06",
+          "details": "Sun Dec 6 at Harley-Davidson of Folsom; listed time 10 pm looks like a time-zone error. Host not named."
+        }
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "biker-babes-workshop-2027-01-10",
+      "title": "Biker Babes Motorcycle Workshop for Women",
+      "type": "shop-party",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Signal Hill",
+      "region": "greater-la",
+      "venue": "Pacific Coast Cycles",
+      "organizer": "Pacific Coast Cycles",
+      "sightings": [
+        {
+          "source": "Eventbrite search listing",
+          "url": "https://www.eventbrite.com/e/biker-babes-motorcycle-workshop-for-women-learn-maintenance-ride-prep-tickets-2004136779056",
+          "seen": "2026-12-06",
+          "details": "Sun Jan 10, 11 am, Signal Hill, at Pacific Coast Cycles: maintenance and ride-prep workshop for women. The event page itself could not be opened this run; confirm it is a motorcycle shop and get the price."
+        }
+      ],
+      "note": "A community workshop at a shop fits the shop-party type. One open of the Eventbrite page (the organizer ticket page) would confirm it.",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "cmc-first-ride-of-the-year-2027",
+      "title": "CMC 1st Ride of the Year to San Diego",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "Buena Park",
+      "region": "greater-la",
+      "organizer": "California Motorcycle Community",
+      "sightings": [
+        {
+          "source": "CycleFish (2026 listing)",
+          "url": "https://ftp.cyclefish.com/motorcycle_event/94315/cmc-6th-annual-1st-ride-of-the-year-to-san-diego",
+          "seen": "2026-12-06",
+          "details": "6th annual ran Sat Jan 31, 2026: meet 8 am at a Buena Park Jack in the Box, stops in Irvine and San Clemente, lunch at Phils BBQ in San Diego. Facebook-only organizer. Watch for the 7th annual (likely late January 2027)."
+        }
+      ],
+      "venue": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "west-coast-classic-miller-built-2027",
+      "title": "West Coast Classic bike show (Miller Built Cycles)",
+      "type": "ride-in-show",
+      "start": null,
+      "end": null,
+      "city": "Cameron Park",
+      "region": "sacramento",
+      "venue": "Miller Built Cycles",
+      "organizer": "Miller Built Cycles",
+      "sightings": [
+        {
+          "source": "Instagram cache (thecycleswap, millerbuilt_cycles_inc, norcal_choppershow)",
+          "url": "https://www.instagram.com/p/DfpO2OYuHkW/",
+          "seen": "2026-12-06",
+          "details": "Shop bike show with yard games, Sat Nov 14, 2026 at Miller Built Cycles; the shop calls it the 2026 West Coast Classic. Grassroots. Watch for a 2027 date (likely November)."
+        }
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "cva-poker-run-2027",
+      "title": "CVA Poker Run",
+      "type": "charity-run",
+      "start": null,
+      "end": null,
+      "city": "Sacramento",
+      "region": "sacramento",
+      "organizer": "CVA (via Capital City Motorcycle Club meetup)",
+      "sightings": [
+        {
+          "source": "Meetup: Capital City Motorcycle Club",
+          "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/314116825/",
+          "seen": "2026-12-06",
+          "details": "CVA's annual poker run, Sat June 13, 2026, starting and ending at Elk Grove Power Sports; $25 single, $35 two-up. Watch for 2027."
+        }
+      ],
+      "venue": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "big-bike-weekend-poker-run-2027",
+      "title": "Big Bike Weekend Poker Run",
+      "type": "charity-run",
+      "start": null,
+      "end": null,
+      "city": "Redding",
+      "region": "far-north",
+      "organizer": "Big Bike Weekend",
+      "sightings": [
+        {
+          "source": "Zeffy organizer page",
+          "url": "https://www.zeffy.com/organizations/big-bike-weekend",
+          "seen": "2026-12-06",
+          "details": "2026 poker run Sat Oct 10, 9 am to 1 pm, 1268 Twin View Blvd, Redding. Site: bigbikeweekend.com (not read). Watch for 2027."
+        }
+      ],
+      "venue": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "quaid-hd-toy-run-2026",
+      "title": "Quaid Harley-Davidson Toy Run",
+      "type": "charity-run",
+      "start": null,
+      "end": null,
+      "city": "Loma Linda",
+      "region": "inland-desert",
+      "organizer": "Quaid Harley-Davidson",
+      "sightings": [
+        {
+          "source": "Loma Linda City News (2016 run)",
+          "url": "https://lomalinda.citynewsgroup.com/articles/9e6ff73a8a2a6dfaa516d47f293087f1",
+          "seen": "2026-12-06",
+          "details": "24th annual ran Sun Dec 18, 2016, $10 per bike plus a toy, ending at Loma Linda University Childrens Hospital. No 2026 sighting yet."
+        }
+      ],
+      "venue": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "one-moto-show-2027",
+      "title": "The One Motorcycle Show",
+      "type": "major-show",
+      "start": null,
+      "end": null,
+      "city": "Portland, OR",
+      "region": "elsewhere",
+      "organizer": "See See Motorcycles",
+      "sightings": [
+        {
+          "source": "Buffalo Chip custom show guide (2026)",
+          "url": "https://www.buffalochip.com/sturgis_rider_news/custom-show-guide-top-15-shows-to-attend-2026/",
+          "seen": "2026-12-06",
+          "details": "Listed among the top 15 North American custom shows; the guide puts it in May. Find the 2027 date on the organizer site."
+        }
+      ],
+      "note": "North America major.",
+      "venue": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "handbuilt-show-2027",
+      "title": "The Handbuilt Motorcycle Show",
+      "type": "major-show",
+      "start": null,
+      "end": null,
+      "city": "Austin, TX",
+      "region": "elsewhere",
+      "organizer": "Revival Cycles",
+      "sightings": [
+        {
+          "source": "Buffalo Chip custom show guide (2026)",
+          "url": "https://www.buffalochip.com/sturgis_rider_news/custom-show-guide-top-15-shows-to-attend-2026/",
+          "seen": "2026-12-06",
+          "details": "Top-15 custom show, usually in the spring (March per the guide). Find the 2027 date on the organizer site."
+        }
+      ],
+      "note": "North America major.",
+      "venue": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "party-at-the-pen-west-2027",
+      "title": "Party At The Pen West",
+      "type": "major-show",
+      "start": null,
+      "end": null,
+      "city": "Boise, ID",
+      "region": "elsewhere",
+      "organizer": "Party At The Pen",
+      "sightings": [
+        {
+          "source": "Buffalo Chip custom show guide (2026)",
+          "url": "https://www.buffalochip.com/sturgis_rider_news/custom-show-guide-top-15-shows-to-attend-2026/",
+          "seen": "2026-12-06",
+          "details": "PATP West runs at the Old Idaho State Penitentiary in Boise, usually in September (PATP West 2026 photos are in the Instagram cache). 2027 date not announced; PATP East is June 12-13, 2027."
+        }
+      ],
+      "note": "North America major; sister show of PATP East (already listed).",
+      "venue": null,
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "motoblot-2027",
+      "title": "Motoblot",
+      "type": "major-show",
+      "start": null,
+      "end": null,
+      "city": "Chicago, IL",
+      "region": "elsewhere",
+      "organizer": "Motoblot",
+      "sightings": [
+        {
+          "source": "Buffalo Chip custom show guide (2026)",
+          "url": "https://www.buffalochip.com/sturgis_rider_news/custom-show-guide-top-15-shows-to-attend-2026/",
+          "seen": "2026-12-06",
+          "details": "Top-15 custom show, usually in June. Find the 2027 date."
+        }
+      ],
+      "note": "North America major (check size before adding).",
+      "venue": null,
+      "firstSeen": "2026-12-06"
     }
   ]
 }

@@ -259,6 +259,69 @@
       "active": true
     },
     {
+      "id": "babes-ride-out",
+      "kind": "organizer",
+      "url": "https://www.babesrideout.com/",
+      "label": "Babes Ride Out (Borrego, East Coast and Oregon campouts)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "moto-beach-classic",
+      "kind": "organizer",
+      "url": "https://www.motobeachclassic.com/",
+      "label": "Moto Beach Classic (Huntington Beach, October)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "sturgis-rally",
+      "kind": "organizer",
+      "url": "https://sturgismotorcyclerally.com/dates/",
+      "label": "Sturgis Motorcycle Rally official dates",
+      "addedBy": "scout",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "vintage-motorcycle-days",
+      "kind": "organizer",
+      "url": "https://vintagemotorcycledays.com/",
+      "label": "AMA Vintage Motorcycle Days (Mid-Ohio, July)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "eventbrite-norcal-moto",
+      "kind": "aggregator",
+      "url": "https://www.eventbrite.ca/d/ca--patterson/motorcycle",
+      "label": "Eventbrite motorcycle listings around Patterson (covers much of NorCal and the Bay Area)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "eventbrite-socal-moto",
+      "kind": "aggregator",
+      "url": "https://www.eventbrite.ca/d/ca--victorville/motorcycle",
+      "label": "Eventbrite motorcycle listings around Victorville (covers much of SoCal)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "allevents-folsom-moto",
+      "kind": "aggregator",
+      "url": "https://allevents.in/folsom/motorcycling",
+      "label": "allevents Folsom motorcycling (Sacramento-area rides and toy runs)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
       "id": "q-chopper-runs",
       "kind": "search",
       "query": "motorcycle chopper run California {month} {year}",
