@@ -34,7 +34,7 @@ for (const handle of instagram) {
   } catch (err) {
     out.errors[handle] = String(err && err.message || err);
   }
-  await sleep(1200);
+  await sleep(4000);
 }
 // Reads the words on a flyer image so the scout gets dates, times and places that aren't in the caption.
 // The image is downloaded to a temp file, read, and deleted at once; nothing is kept but the text.
