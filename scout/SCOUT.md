@@ -40,6 +40,7 @@ Keep:
 - All 12 types in `meta.json`. One primary type per event, plus tags from the tag list only.
 - Racing only if it's hooligan, flat track or vintage.
 - ADV, dual-sport and sportbike meets are fine.
+- Every kind of bike is welcome, not just choppers and Harleys, and Matthias wants more of them (2026-12-06): sportbike and track-bike meets, ADV and dual-sport rallies, cafe racer and vintage rides, metric cruisers, scooter rallies, women's and LGBTQ+ rides, rider-rights rallies and rides (BAMR Coalition, ABATE, the Motorcycle Profiling Project). Treat them exactly like chopper events: same types, same flyer rules, same checks. When choosing what to spend page reads on, give these a fair share rather than filling the budget with chopper events first.
 
 Swap meets hosted by a dealer are fine (Matthias, 2026-12-05).
 Hells Angels MC and support-club events (toy runs, parties, runs) go up when they're publicly promoted (Matthias, 2026-12-05).

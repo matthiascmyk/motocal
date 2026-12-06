@@ -565,6 +565,63 @@
       "query": "motorcycle events Reno Tahoe {month} {year}",
       "addedBy": "seed",
       "active": true
+    },
+    {
+      "id": "motorcycle-profiling-project",
+      "kind": "organizer",
+      "url": "https://www.motorcycleprofilingproject.com/",
+      "label": "Motorcycle Profiling Project (rider-rights rallies and rides)",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "q-sportbike-meets",
+      "kind": "search",
+      "query": "sportbike meet ride California {month} {year}",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "q-adv-rallies",
+      "kind": "search",
+      "query": "adventure dual sport motorcycle rally California {month} {year}",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "q-cafe-vintage",
+      "kind": "search",
+      "query": "cafe racer vintage motorcycle ride meet California {month} {year}",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "q-scooter-rallies",
+      "kind": "search",
+      "query": "scooter rally California {month} {year}",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "q-rider-rights",
+      "kind": "search",
+      "query": "motorcycle rider rights rally ride Bay Area {month} {year}",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
+    },
+    {
+      "id": "q-womens-rides",
+      "kind": "search",
+      "query": "women motorcycle ride meetup California {month} {year}",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
     }
   ],
   "instagram": [
@@ -646,6 +703,7 @@
     "bayareathrottlefest",
     "millerbuilt_cycles_inc",
     "hangtownchoppers",
-    "2lanelife"
+    "2lanelife",
+    "bayareabike9t"
   ]
 }
