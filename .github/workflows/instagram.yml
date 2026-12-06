@@ -25,8 +25,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Install the flyer reader (OCR)
-        run: sudo apt-get install -y -qq tesseract-ocr > /dev/null
+      - name: Install the flyer reader (OCR, plus ImageMagick to clean up images first)
+        run: sudo apt-get install -y -qq tesseract-ocr imagemagick > /dev/null
       - name: Keep the last cache in case Instagram refuses today
         run: git fetch -q origin ig-cache && git show FETCH_HEAD:latest.json > /tmp/previous-cache.json || true
       - name: Read the watchlist (once a day only, so Meta doesn't flag the account)

@@ -60,6 +60,16 @@ function fixDates(T) {
     });
 }
 
+// A different date read cleanly. A cut-off day ("JULY 1" for "JULY 10") is a bad read, not a different date.
+function clearlyOtherDate(text, iso) {
+  const T = fixDates(text.toUpperCase());
+  const [, m, d] = iso.split("-").map(Number);
+  const reads = [...T.matchAll(new RegExp(`\\b(${MONTHS.join("|")})[A-Z]*\\.? ?(\\d{1,2})\\b`, "g"))];
+  const numeric = /\b\d{1,2}\/\d{1,2}\b/.test(T);
+  if (!reads.length) return numeric;
+  return reads.some(([, mon, day]) => !(MONTHS.indexOf(mon) === m - 1 && String(d).startsWith(day)));
+}
+
 const results = [];
 for (const e of events) {
   const f = e.flyer || e.instagramPost ? e : e.flyerPending || {};
@@ -86,7 +96,7 @@ for (const e of events) {
   else if (caption && dateOnFlyer(caption, e.start)) { verdict = "ok"; how += " (date in the post's caption)"; }
   else if (!text || text.length < 15) verdict = "unreadable";
   // Only call it a mismatch when the OCR clearly read some date; stylized lettering often comes out as noise.
-  else verdict = new RegExp(`\\b(${MONTHS.join("|")})[A-Z]*\\.? ?\\d{1,2}|\\b\\d{1,2}/\\d{1,2}\\b`).test(text.toUpperCase()) ? "mismatch" : "unreadable";
+  else verdict = clearlyOtherDate(text, e.start) ? "mismatch" : "unreadable";
   results.push({ id: e.id, start: e.start, end: e.end, status: e.status, held: !!e.flyerPending, how, verdict, flyerText: text ? text.slice(0, 600) : null });
 }
 mkdirSync(outDir, { recursive: true });

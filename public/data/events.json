@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:20:00.000Z",
+  "updated": "2026-12-07T00:35:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2818,7 +2818,7 @@
       "website": "https://www.nittygrittychoppercitytx.com",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df7aJMWBz2n/",
       "summary": "Three days of choppers in East Texas: bike show, dirt drags, bike games, live music, tattoos and camping at Salmon Lake Park.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2840,9 +2840,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df7aJMWBz2n/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "socal-cycle-swap-2027-03-28",
@@ -3837,7 +3836,7 @@
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
       "summary": "A Gold Country motorcycle show on Saturday, June 5, 2027, announced on the NorCal Cycle & Car Swap's 2027 schedule flyer. Place and hours to come.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3854,9 +3853,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's flyer, confirmed by Moto Cal",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "party-at-the-pen-east-2027-06-12",
