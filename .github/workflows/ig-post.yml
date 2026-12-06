@@ -1,0 +1,27 @@
+name: Instagram post
+# Manual only: publishes one image (already in public/social/) to @motocal69.
+on:
+  workflow_dispatch:
+    inputs:
+      image:
+        description: "File name in public/social/, e.g. this-week-2026-12-07.jpg"
+        required: true
+      caption:
+        description: "Post caption"
+        required: true
+permissions:
+  contents: read
+concurrency: ig-post
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/ig-post.mjs
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IMAGE_URL: https://motocal.co/social/${{ inputs.image }}
+          CAPTION: ${{ inputs.caption }}
