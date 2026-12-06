@@ -5,6 +5,13 @@ on:
   schedule:
     - cron: "20 10 * * *"
   workflow_dispatch:
+  # Refresh right away when the watchlist or the reader changes.
+  push:
+    branches: [main]
+    paths:
+      - scout/sources.json
+      - scripts/ig-sync.mjs
+      - .github/workflows/instagram.yml
 permissions:
   contents: write
 jobs:
