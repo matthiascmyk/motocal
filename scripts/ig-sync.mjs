@@ -3,7 +3,9 @@
 // The workflow stores it on the ig-cache branch as a single commit, replaced every day,
 // so no history of other accounts' captions builds up. Skips quietly until the secrets exist.
 import { readFileSync, writeFileSync, mkdirSync, unlinkSync } from "node:fs";
-import { execFileSync } from "node:child_process";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+const execFileAsync = (cmd, args, opts) => promisify(execFile)(cmd, args, opts).then((r) => r.stdout);
 
 const TOKEN = process.env.IG_ACCESS_TOKEN, IGID = process.env.IG_USER_ID;
 const outDir = process.argv[2] || "ig-out";
@@ -29,7 +31,6 @@ for (const handle of instagram) {
         .filter((m) => Date.parse(m.timestamp) >= since)
         .map((m) => ({ when: m.timestamp, url: m.permalink, kind: m.media_type, image: m.media_url || m.thumbnail_url || null, caption: m.caption || "" })),
     };
-    for (const post of out.accounts[handle].posts) post.flyerText = await ocr(post.image);
   } catch (err) {
     out.errors[handle] = String(err && err.message || err);
   }
@@ -44,11 +45,15 @@ async function ocr(url) {
     const r = await fetch(url);
     if (!r.ok) return null;
     writeFileSync(tmp, Buffer.from(await r.arrayBuffer()));
-    const text = execFileSync("tesseract", [tmp, "-", "--psm", "11"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"], timeout: 30000 });
+    const text = await execFileAsync("tesseract", [tmp, "-", "--psm", "11"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"], timeout: 30000 });
     return text.replace(/[ \t]+/g, " ").replace(/\n{2,}/g, "\n").trim().slice(0, 900) || null;
   } catch { return null; }
   finally { try { unlinkSync(tmp); } catch {} }
 }
+
+// OCR every image post, four at a time (the runner has four cores).
+const queue = Object.values(out.accounts).flatMap((a) => a.posts).filter((p) => p.image && p.kind !== "VIDEO");
+await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const p = queue.shift(); p.flyerText = await ocr(p.image); } }));
 
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/latest.json`, JSON.stringify(out, null, 1));
