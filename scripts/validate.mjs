@@ -37,6 +37,8 @@ for (const [i, e] of (data.events || []).entries()) {
   if (!DATE.test(e.lastVerified || "")) err("lastVerified must be YYYY-MM-DD");
   if (typeof e.grassroots !== "boolean") err("grassroots must be true or false");
   if (e.summary && e.summary.length > 400) err("summary over 400 characters");
+  if (e.status === "expected" && (e.flyer || e.instagramPost)) err("has an official flyer but is marked expected: an organizer's flyer announces the date, so read it and use its dates (status confirmed)");
+  if ((e.flyer || e.instagramPost) && !/^\d{4}-\d{2}-\d{2}$/.test(e.flyerVerified || "")) err("flyer attached without flyerVerified (YYYY-MM-DD): read the flyer and confirm the listing matches it before attaching");
 }
 if (errors.length) {
   console.error(`events.json failed ${errors.length} check(s):\n- ` + errors.slice(0, 60).join("\n- "));

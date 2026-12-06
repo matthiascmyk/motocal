@@ -56,6 +56,18 @@ const queue = Object.values(out.accounts).flatMap((a) => a.posts).filter((p) => 
 await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const p = queue.shift(); p.flyerText = await ocr(p.image); } }));
 
 mkdirSync(outDir, { recursive: true });
+// If Instagram refused every account (token expired, app blocked), keep the last good cache instead of wiping it.
+if (!Object.keys(out.accounts).length && process.env.PREVIOUS_CACHE) {
+  try {
+    const prev = JSON.parse(readFileSync(process.env.PREVIOUS_CACHE));
+    if (Object.keys(prev.accounts || {}).length) {
+      prev.stale = { since: prev.fetched, lastError: Object.values(out.errors)[0] || "no accounts read", at: out.fetched };
+      writeFileSync(`${outDir}/latest.json`, JSON.stringify(prev, null, 1));
+      console.log("Instagram refused every account; kept the previous cache. Error:", prev.stale.lastError);
+      process.exit(0);
+    }
+  } catch {}
+}
 writeFileSync(`${outDir}/latest.json`, JSON.stringify(out, null, 1));
 console.log(`read ${Object.keys(out.accounts).length} accounts, ${Object.keys(out.errors).length} errors`);
 for (const [h, e] of Object.entries(out.errors)) console.log(`  ${h}: ${e}`);

@@ -1452,7 +1452,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgXqX92BOp0/",
+      "instagramPost": null,
       "summary": "Sacramento's monthly parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. The organizer bills this one as the last swap of 2026.",
       "ageLimit": null,
       "rainPlan": null,
@@ -1473,7 +1473,10 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgXqX92BOp0/"
+      }
     },
     {
       "id": "ubnc-toy-run-2026-12-06",
@@ -1556,7 +1559,7 @@
       "organizerInstagram": null,
       "website": "https://bikersforchrist.org/event-6866165",
       "ticketUrl": null,
-      "flyer": "https://bikersforchrist.org/resources/Pictures/ventura-county-bfc-26th-toy-run.jpeg",
+      "flyer": null,
       "instagramPost": null,
       "summary": "The 26th annual toy run from the Ventura County chapter of Bikers for Christ, a motorcycle ministry. Riders bring new toys for children in El Rio.",
       "ageLimit": null,
@@ -1584,7 +1587,10 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website",
-      "flyerSource": "http://bikersforchrist.org/events"
+      "flyerPending": {
+        "flyer": "https://bikersforchrist.org/resources/Pictures/ventura-county-bfc-26th-toy-run.jpeg",
+        "flyerSource": "http://bikersforchrist.org/events"
+      }
     },
     {
       "id": "nevada-county-toy-run-2026-12-12",
@@ -1617,7 +1623,7 @@
       "website": "https://nevadacountytoyrun.com/events/toy-run/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgeTjSySheJ/",
+      "instagramPost": null,
       "summary": "The 35th Nevada County Toy Run: thousands of bikes parade through Nevada City and Grass Valley to the fairgrounds, delivering toys and holiday dinners to local families.",
       "ageLimit": null,
       "rainPlan": "Rain or shine",
@@ -1648,7 +1654,10 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgeTjSySheJ/"
+      }
     },
     {
       "id": "hells-angels-nomads-turlock-toy-run-2026-12-12",
@@ -1737,7 +1746,7 @@
       "organizerInstagram": null,
       "website": "https://bakersfieldtoyrun.org/",
       "ticketUrl": null,
-      "flyer": "https://bakersfieldtoyrun.org/wp-content/uploads/2026/11/2026_FlyerV4.jpg",
+      "flyer": null,
       "instagramPost": null,
       "summary": "The 43rd Bakersfield Toy Run: riders stage at Beach Park and parade to the Kern County Fairgrounds with toys and canned food for the Salvation Army. Coffee and donuts at staging; food and a beer booth at the fairgrounds.",
       "ageLimit": null,
@@ -1770,7 +1779,10 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website",
-      "flyerSource": "https://bakersfieldtoyrun.org/"
+      "flyerPending": {
+        "flyer": "https://bakersfieldtoyrun.org/wp-content/uploads/2026/11/2026_FlyerV4.jpg",
+        "flyerSource": "https://bakersfieldtoyrun.org/"
+      }
     },
     {
       "id": "tijuana-toy-run-2026-12-13",
@@ -2114,7 +2126,7 @@
       "website": "https://www.biltwellinc.com/pages/parts-labor-about",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgaVyIQA6Q1/",
+      "instagramPost": null,
       "summary": "Biltwell's Friday-night industry mixer on the eve of Parts & Labor, with a talk by Choppers Magazine editor Cary Brobeck.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2130,7 +2142,10 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgaVyIQA6Q1/"
+      }
     },
     {
       "id": "biltwell-parts-labor-2027-01-09",
@@ -2164,7 +2179,7 @@
       "website": "https://www.biltwellinc.com/pages/parts-labor-about",
       "ticketUrl": "https://www.biltwellinc.com/products/2027-parts-labor-early-bird-admission",
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df0G0dIkuoz/",
+      "instagramPost": null,
       "summary": "Biltwell's indoor expo: a show of hand-built bikes, industry vendors and the scratch-and-dent sale that started it all.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2200,7 +2215,10 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df0G0dIkuoz/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-01-10",
@@ -2282,7 +2300,7 @@
       "website": "https://www.friscochoppers.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgLV1otysKH/",
+      "instagramPost": null,
       "summary": "The fourth annual bike show from Frisco Choppers, the San Francisco Harley shop open since 1975, with judged classes from Knuckleheads and Panheads to FXRs, Dynas and baggers.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2303,7 +2321,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgLV1otysKH/"
+      }
     },
     {
       "id": "paradise-road-show-2027-01-23",
@@ -2337,7 +2358,7 @@
       "website": "https://www.paradiseroadshow.com",
       "ticketUrl": "https://buytickets.at/paradiseroadshow/2417862",
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgiQGI1lWw0/",
+      "instagramPost": null,
       "summary": "The 11th Paradise Road Show moves to the Palm Springs Surf Club for one day: a lineup of 1984-and-older choppers and cars, vintage vendors and a heated pool. Show bikes just need a ticket.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2358,7 +2379,10 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgiQGI1lWw0/"
+      }
     },
     {
       "id": "socal-cycle-swap-2027-01-31",
@@ -2542,7 +2566,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "instagramPost": null,
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2558,7 +2582,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-02-14",
@@ -3039,7 +3066,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "instagramPost": null,
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3055,60 +3082,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
-    },
-    {
-      "id": "biltwell-100-2027-04-10",
-      "series": "biltwell-100",
-      "title": "Biltwell 100",
-      "type": "race",
-      "tags": [
-        "camping"
-      ],
-      "start": "2027-04-10",
-      "end": "2027-04-11",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Two-day desert race with classes from one to four laps. Riders must be 18 or older. Dispersed camping on BLM land.",
-      "venue": "Football Field OHV area, off Hwy 395",
-      "address": null,
-      "city": "Ridgecrest",
-      "region": "inland-desert",
-      "lat": 35.623,
-      "lng": -117.671,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Biltwell",
-      "organizerInstagram": "biltwell",
-      "website": "https://www.biltwellinc.com/pages/biltwell-100",
-      "ticketUrl": null,
-      "flyer": "https://www.biltwellinc.com/cdn/shop/files/2027-Biltwell-100-Square-Flyer.jpg?v=1793637744",
-      "instagramPost": null,
-      "summary": "Biltwell's annual desert race in the Mojave foothills south of Ridgecrest, open to old bikes, new bikes and first-timers, with spectating and camping.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "expected",
-      "statusNote": "Biltwell says April 2027; the exact days aren't posted yet. The 2026 race ran April 11–12.",
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://www.biltwellinc.com/pages/biltwell-100",
-          "label": "Biltwell 100 page",
-          "kind": "organizer"
-        },
-        {
-          "url": "https://www.biltwellinc.com/pages/biltwell-events",
-          "label": "Biltwell events",
-          "kind": "organizer"
-        }
-      ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website",
-      "flyerSource": "https://www.biltwellinc.com/pages/biltwell-100"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-04-11",
@@ -3261,6 +3238,61 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "biltwell-100-2027-04-24",
+      "series": "biltwell-100",
+      "title": "Biltwell 100",
+      "type": "race",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-04-24",
+      "end": "2027-04-25",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Two-day desert race with classes from one to four laps. Riders must be 18 or older. Dispersed camping on BLM land.",
+      "venue": "Football Field OHV area, off Hwy 395",
+      "address": null,
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "lat": 35.623,
+      "lng": -117.671,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Biltwell",
+      "organizerInstagram": "biltwell",
+      "website": "https://www.biltwellinc.com/pages/biltwell-100",
+      "ticketUrl": null,
+      "flyer": "https://www.biltwellinc.com/cdn/shop/files/2027-Biltwell-100-Square-Flyer.jpg?v=1793637744",
+      "instagramPost": null,
+      "summary": "Biltwell's annual desert race in the Mojave foothills south of Ridgecrest, open to old bikes, new bikes and first-timers, with spectating and camping.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-100",
+          "label": "Biltwell 100 page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-events",
+          "label": "Biltwell events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "The organizer's own flyer (April 24–25, 2027, Ridgecrest)",
+      "flyerSource": "https://www.biltwellinc.com/pages/biltwell-100",
+      "flyerVerified": "2026-12-06",
+      "changedAt": null
     },
     {
       "id": "socal-cycle-swap-2027-04-25",
@@ -3794,7 +3826,7 @@
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "instagramPost": null,
       "summary": "A Gold Country motorcycle show on Saturday, June 5, 2027, announced on the NorCal Cycle & Car Swap's 2027 schedule flyer. Place and hours to come.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3841,7 +3873,7 @@
       "website": "https://partyatthepenshow.com",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df7oS4UqSad/",
+      "instagramPost": null,
       "summary": "A vintage and custom motorcycle show inside the old Ohio State Reformatory (the Shawshank prison), with a builder shootout where the bikes have to be ridden and kicked over.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3862,7 +3894,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df7oS4UqSad/"
+      }
     },
     {
       "id": "norcal-cycle-car-swap-2027-06-13",
@@ -3894,7 +3929,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "instagramPost": null,
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3910,7 +3945,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-06-13",
@@ -4041,7 +4079,7 @@
       "website": "https://www.bornfreeshow.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgV2mWxy4DU/",
+      "instagramPost": null,
       "summary": "California's biggest chopper show: invited builders' bikes, a swap meet and a weekend of old motorcycles in Santiago Canyon.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4067,7 +4105,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram and website"
+      "verifiedVia": "Organizer's Instagram and website",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgV2mWxy4DU/"
+      }
     },
     {
       "id": "lost-coast-rally-2027-06-26",
@@ -4443,7 +4484,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "instagramPost": null,
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4459,7 +4500,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
+      }
     },
     {
       "id": "sturgis-2027-08-06",
@@ -4983,7 +5027,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "instagramPost": null,
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4999,7 +5043,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-10-10",
@@ -5129,7 +5176,7 @@
       "website": "https://www.biltwellinc.com/pages/biltwell-150-landing-page",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DfScWf1gmJI/",
+      "instagramPost": null,
       "summary": "Biltwell's new, longer take on the Biltwell 100: a weekend off-road ride-race on Northern Nevada desert, about 90 minutes southeast of Reno.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5150,7 +5197,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website and Instagram"
+      "verifiedVia": "Organizer's website and Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DfScWf1gmJI/"
+      }
     },
     {
       "id": "socal-cycle-swap-2027-10-31",
@@ -5330,7 +5380,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "instagramPost": null,
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5346,7 +5396,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-12-12",

@@ -10,6 +10,8 @@ on:
     branches: [main]
     paths:
       - scout/sources.json
+      - public/data/events.json
+      - scripts/check-flyers.mjs
       - scripts/ig-sync.mjs
       - .github/workflows/instagram.yml
 permissions:
@@ -25,18 +27,24 @@ jobs:
           node-version: 22
       - name: Install the flyer reader (OCR)
         run: sudo apt-get install -y -qq tesseract-ocr > /dev/null
+      - name: Keep the last cache in case Instagram refuses today
+        run: git fetch -q origin ig-cache && git show FETCH_HEAD:latest.json > /tmp/previous-cache.json || true
       - name: Read the watchlist
         run: node scripts/ig-sync.mjs /tmp/ig
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           OCR: "1"
+          PREVIOUS_CACHE: /tmp/previous-cache.json
+      - name: Check every attached flyer against its listing
+        run: node scripts/check-flyers.mjs /tmp/ig
       - name: Replace the ig-cache branch
         run: |
-          [ -f /tmp/ig/latest.json ] || exit 0
+          [ -f /tmp/ig/latest.json ] || cp /tmp/previous-cache.json /tmp/ig/latest.json 2>/dev/null || true
+          ls /tmp/ig/*.json >/dev/null 2>&1 || exit 0
           cd /tmp/ig
           git init -q -b ig-cache
-          git add latest.json
+          git add *.json
           git -c user.name="motocal-bot" -c user.email="bot@motocal.co" commit -q -m "Instagram cache $(date -u +%F)"
           git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ig-cache
         env:
