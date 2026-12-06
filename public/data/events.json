@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:52:00.000Z",
+  "updated": "2026-12-06T23:58:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -5510,6 +5510,67 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Event flyer"
+    },
+    {
+      "id": "idle-hands-show-2027-07-10",
+      "series": "idle-hands-show",
+      "title": "Idle Hands Chopper Comp & Show 2",
+      "type": "major-show",
+      "tags": [
+        "bike-show",
+        "vendors"
+      ],
+      "start": "2027-07-10",
+      "end": "2027-07-10",
+      "startTime": "10:00",
+      "endTime": "22:00",
+      "timeNote": "10 am to 10 pm, per the show's flyers.",
+      "venue": "Manchester Harley-Davidson",
+      "address": "100 Technology Drive, Hooksett, NH 03106",
+      "city": "Hooksett, NH",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Idle Hands Show (The Lowlife Podcast)",
+      "organizerInstagram": "idlehandsshow",
+      "website": "https://linktr.ee/lowlifechopperpodcast",
+      "ticketUrl": null,
+      "flyer": null,
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DfZdbOzTshF/"
+      },
+      "instagramPost": null,
+      "summary": "The second Idle Hands show: a grassroots garage-built chopper competition hosted by The Lowlife Podcast. Builders debut their finished choppers at the show, where a panel of judges picks the winner.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": "Date and hours from the show's official 2027 flyer and its poster-contest posts (Nov 2026).",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DfZdbOzTshF/",
+          "label": "@idlehandsshow: the official Idle Hands 2 flyer (Nov 6, 2026)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfSf-pKGD8K/",
+          "label": "@idlehandsshow: IHS2 poster contest, July 10, 2027, 10 am to 10 pm",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://happeningnext.com/event/idle-hands-chopper-show-eid3a0dg1r404",
+          "label": "Event listing for the 2026 show (format and venue)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's Instagram"
     }
   ]
 }
