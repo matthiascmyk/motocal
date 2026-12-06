@@ -3,11 +3,11 @@
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
 
-export const ASSET_V = "20261206a"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261206b"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
-  const full = title ? `${title} | Moto Cal` : "Moto Cal: California chopper and grassroots motorcycle calendar";
-  const desc = description || "A month calendar of California chopper and grassroots motorcycle events: runs, swap meets, ride-in shows and the big ones.";
+  const full = title ? `${title} | Moto Cal` : "Moto Cal: the California motorcycle event calendar";
+  const desc = description || "A month calendar of California motorcycle events for every kind of bike: runs, swap meets, bike nights, rallies and shows, from parking-lot meetups to the big ones.";
   const url = `https://motocal.co${path}`;
   return `<!doctype html>
 <html lang="en" data-theme="dark">
@@ -50,7 +50,7 @@ export function masthead(active) {
       <img class="logo" src="/img/logo-160.png" width="56" height="80" alt="">
       <span class="wordmark">Moto Cal</span>
     </a>
-    <p class="tagline">California chopper and grassroots runs, swaps and shows</p>
+    <p class="tagline">California motorcycle runs, swaps, meets and shows</p>
     <nav class="nav" aria-label="Site">
       ${NAV.map(([id, href, label]) => `<a href="${href}" data-nav="${id}"${id === active ? ' aria-current="page"' : ""}>${label}</a>`).join("\n      ")}
     </nav>

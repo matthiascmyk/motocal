@@ -24,7 +24,7 @@ const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((d) => `<span>
 page({
   file: "index.html", path: "/", active: "calendar", bodyClass: "page-home",
   body: `<main id="main" class="wrap">
-  <h1 class="visually-hidden">Moto Cal: California chopper and grassroots motorcycle calendar</h1>
+  <h1 class="visually-hidden">Moto Cal: the California motorcycle event calendar</h1>
   <section class="weekend" aria-labelledby="weekend-h">
     <div class="flyer-sheet">
       <div class="flyer-head">
@@ -153,11 +153,11 @@ page({
 
 page({
   file: "about.html", path: "/about", active: "about", title: "About",
-  description: "How Moto Cal finds, checks and lists California chopper and grassroots motorcycle events.",
+  description: "How Moto Cal finds, checks and lists California motorcycle events.",
   body: `<main id="main" class="wrap">
   <div class="page-head">
     <h1>About</h1>
-    <p>Moto Cal is a month calendar of California chopper and grassroots motorcycle events: shakedown runs, swap meets, ride-in shows, bike nights, campouts, toy runs, and the big shows too.</p>
+    <p>Moto Cal is a month calendar of California motorcycle events for every kind of bike: choppers and baggers, sportbikes, ADV and dual-sport, cafe racers and vintage, scooters. Group rides, swap meets, ride-in shows, bike nights, campouts, toy runs, rider-rights rallies, and the big shows too.</p>
   </div>
   <div class="prose">
     <h2>Where it covers</h2>
@@ -202,7 +202,7 @@ page({
 
 page({
   file: "archive.html", path: "/archive", title: "Past events",
-  description: "Past California chopper and grassroots motorcycle events, by year.",
+  description: "Past California motorcycle events, by year.",
   body: `<main id="main" class="wrap">
   <div class="page-head">
     <h1>Past events</h1>
@@ -231,7 +231,7 @@ page({
     <div class="paper poster">
       <div class="p-head">
         <img src="/img/logo-160.png" alt="">
-        <div><p class="p-brand">Moto Cal</p><p class="p-sub">California chopper and grassroots runs, swaps and shows</p></div>
+        <div><p class="p-brand">Moto Cal</p><p class="p-sub">California motorcycle runs, swaps, meets and shows</p></div>
         <p class="p-month" id="p-month"></p>
       </div>
       <div><div class="p-dow">${DOW}</div><div class="p-grid" id="p-grid"></div></div>

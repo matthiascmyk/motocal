@@ -1,7 +1,7 @@
 {
   "name": "Moto Cal",
   "short_name": "Moto Cal",
-  "description": "California chopper and grassroots motorcycle calendar",
+  "description": "California motorcycle event calendar",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#1a1816",

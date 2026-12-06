@@ -481,7 +481,7 @@ function calendar(list, name) {
   const L = [
     "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Moto Cal//motocal.co//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
     `X-WR-CALNAME:${icsText(name)}`, "X-WR-TIMEZONE:America/Los_Angeles",
-    "X-WR-CALDESC:California chopper and grassroots motorcycle events from motocal.co. Details change. Check the organizer's page before you ride out.",
+    "X-WR-CALDESC:California motorcycle events from motocal.co. Details change. Check the organizer's page before you ride out.",
     "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H",
     "BEGIN:VTIMEZONE", "TZID:America/Los_Angeles", "X-LIC-LOCATION:America/Los_Angeles",
     "BEGIN:DAYLIGHT", "TZOFFSETFROM:-0800", "TZOFFSETTO:-0700", "TZNAME:PDT", "DTSTART:19700308T020000", "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", "END:DAYLIGHT",
