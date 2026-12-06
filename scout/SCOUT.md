@@ -4,8 +4,8 @@ You are the Moto Cal scout. You keep `public/data/events.json` accurate. Every p
 
 Two scheduled runs use this file:
 
-- **Daily run** (about 4 am Pacific): the full routine below. Budget: **25 page reads** (WebFetch) and **8 web searches**.
-- **Weekend morning check** (about 7 am Pacific, Saturday and Sunday): only step 4a for today and tomorrow, plus step 2. Budget: 8 page reads.
+- **Daily run** (about 4 am Pacific): the full routine below. Budget: **60 page reads** (WebFetch) and **20 web searches**. Reading the Instagram cache costs nothing; go through all of it first, every run.
+- **Weekend morning check** (about 7 am Pacific, Saturday and Sunday): only step 4a for today and tomorrow, plus step 2. Budget: 15 page reads.
 
 Stop reading pages when the budget is spent; finish the bookkeeping anyway.
 
@@ -56,11 +56,11 @@ On each re-check set `lastVerified` to today and `verifiedVia` to where you look
 
 ### 4b. Instagram cache
 
-Read the Instagram cache (it lives on the `ig-cache` branch, refreshed daily at about 2:20 am: `git fetch origin ig-cache && git show FETCH_HEAD:latest.json`), read every post from the last 30 days. Posts are recent captions, permalinks and image links from the watchlist accounts. Read flyer images when the caption doesn't give the date, time and place. A post by the organizer itself confirms its event.
+Read the Instagram cache (it lives on the `ig-cache` branch, refreshed daily at about 2:20 am: `git fetch origin ig-cache && git show FETCH_HEAD:latest.json`), read every post from the last 30 days. Posts are recent captions, permalinks and image links from the watchlist accounts. Most posts carry `flyerText`, the words read off the flyer image by OCR (messy, but dates, times, towns and addresses usually survive). Use the caption plus `flyerText` together. Any post announcing a dated event in scope is a lead: an organizer posting its own event confirms it outright. Don't skip a post because it's vague; if the date or place is missing, record it as a candidate with what you have. A post by the organizer itself confirms its event.
 
 ### 4c. Sources in rotation
 
-Read the next few sources in `sources.json` starting at `state.nextSource` (organizer and aggregator kinds), wrapping around, until about two thirds of the page budget is used. Then run the next 2 to 4 search queries starting at `state.nextSearch`, filling in `{month}` and `{year}` with this month and next month. Open only the most promising results.
+Read sources in `sources.json` starting at `state.nextSource` (organizer and aggregator kinds), wrapping around, until about half the page budget is used. Skip any source read in the last 20 hours. Spend the rest on promising search results and on organizer pages for candidates, to confirm them. Then run the next 12 to 20 search queries starting at `state.nextSearch`, filling in `{month}` and `{year}` with this month and next month. Open only the most promising results.
 
 ### 4d. Decide each event you found
 

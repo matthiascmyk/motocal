@@ -188,7 +188,7 @@
     {
       "id": "q-chopper-runs",
       "kind": "search",
-      "query": "chopper run California {month} {year}",
+      "query": "motorcycle chopper run California {month} {year}",
       "addedBy": "seed",
       "active": true
     },
@@ -202,57 +202,232 @@
     {
       "id": "q-toy-runs",
       "kind": "search",
-      "query": "motorcycle toy run California {year}",
+      "query": "motorcycle toy run California {month} {year}",
       "addedBy": "seed",
       "active": true
     },
     {
-      "id": "q-bike-night-bay",
+      "id": "q-poker-runs",
       "kind": "search",
-      "query": "bike night motorcycle Bay Area {month} {year}",
-      "addedBy": "seed",
-      "active": true
-    },
-    {
-      "id": "q-bike-night-la",
-      "kind": "search",
-      "query": "bike night motorcycle Los Angeles {month} {year}",
+      "query": "motorcycle poker run California {month} {year}",
       "addedBy": "seed",
       "active": true
     },
     {
       "id": "q-ride-in-show",
       "kind": "search",
-      "query": "ride-in bike show California {month} {year}",
+      "query": "motorcycle ride-in bike show California {month} {year}",
       "addedBy": "seed",
       "active": true
     },
     {
       "id": "q-hooligan",
       "kind": "search",
-      "query": "hooligan flat track race California {year}",
+      "query": "hooligan flat track motorcycle race California {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-vintage",
+      "kind": "search",
+      "query": "vintage motorcycle show OR swap California {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-campout",
+      "kind": "search",
+      "query": "motorcycle campout California {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-eventbrite",
+      "kind": "search",
+      "query": "eventbrite motorcycle California {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-allevents",
+      "kind": "search",
+      "query": "allevents motorcycle California {month}",
       "addedBy": "seed",
       "active": true
     },
     {
       "id": "q-chopcult",
       "kind": "search",
-      "query": "site:chopcult.com California run {year}",
+      "query": "chopcult California run {year}",
       "addedBy": "seed",
       "active": true
     },
     {
       "id": "q-frisco-choppers",
       "kind": "search",
-      "query": "Frisco Choppers San Francisco party OR run OR show {year}",
-      "addedBy": "matthias",
+      "query": "Frisco Choppers motorcycle show OR party {year}",
+      "addedBy": "seed",
       "active": true
     },
     {
-      "id": "q-bay-chopper-shops",
+      "id": "q-shop-party",
       "kind": "search",
-      "query": "Bay Area chopper shop party OR open house OR ride-in {month} {year}",
-      "addedBy": "matthias",
+      "query": "motorcycle shop open house OR anniversary party California {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-art",
+      "kind": "search",
+      "query": "motorcycle art show OR film screening California {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-baja",
+      "kind": "search",
+      "query": "motorcycle run Baja Ensenada OR Rosarito {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-bay",
+      "kind": "search",
+      "query": "motorcycle bike night Bay Area {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-bay",
+      "kind": "search",
+      "query": "motorcycle events Bay Area {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-sac",
+      "kind": "search",
+      "query": "motorcycle bike night Sacramento {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-sac",
+      "kind": "search",
+      "query": "motorcycle events Sacramento {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-la",
+      "kind": "search",
+      "query": "motorcycle bike night Los Angeles {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-la",
+      "kind": "search",
+      "query": "motorcycle events Los Angeles {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-oc",
+      "kind": "search",
+      "query": "motorcycle bike night Orange County {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-oc",
+      "kind": "search",
+      "query": "motorcycle events Orange County {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-sd",
+      "kind": "search",
+      "query": "motorcycle bike night San Diego {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-sd",
+      "kind": "search",
+      "query": "motorcycle events San Diego {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-ie",
+      "kind": "search",
+      "query": "motorcycle bike night Inland Empire {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-ie",
+      "kind": "search",
+      "query": "motorcycle events Inland Empire {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-cv",
+      "kind": "search",
+      "query": "motorcycle bike night Central Valley Fresno {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-cv",
+      "kind": "search",
+      "query": "motorcycle events Central Valley Fresno {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-cc",
+      "kind": "search",
+      "query": "motorcycle bike night Santa Cruz Monterey {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-cc",
+      "kind": "search",
+      "query": "motorcycle events Santa Cruz Monterey {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-north",
+      "kind": "search",
+      "query": "motorcycle bike night Humboldt Redding {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-north",
+      "kind": "search",
+      "query": "motorcycle events Humboldt Redding {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-bike-night-reno",
+      "kind": "search",
+      "query": "motorcycle bike night Reno Tahoe {month} {year}",
+      "addedBy": "seed",
+      "active": true
+    },
+    {
+      "id": "q-moto-events-reno",
+      "kind": "search",
+      "query": "motorcycle events Reno Tahoe {month} {year}",
+      "addedBy": "seed",
       "active": true
     }
   ],
