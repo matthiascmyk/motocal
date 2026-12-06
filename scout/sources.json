@@ -122,6 +122,16 @@
       "active": true
     },
     {
+      "id": "east-bay-rats",
+      "kind": "organizer",
+      "url": "http://www.eastbayrats.com/",
+      "label": "East Bay Rats MC",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-05",
+      "active": false,
+      "note": "Paused: https redirects back to http in a loop, so the page reader cannot load it. Re-enable if the site is fixed."
+    },
+    {
       "id": "east-bay-rats-funcheap",
       "kind": "aggregator",
       "url": "https://sf.funcheap.com/venue/east-bay-rats-mc/",
