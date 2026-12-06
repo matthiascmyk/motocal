@@ -195,26 +195,6 @@
       "note": "Dealer-hosted swap meets are in scope (Matthias, 2026-12-05). Needs the organizer page or a second independent source."
     },
     {
-      "id": "mayhem-motorcycle-rally-2027-04-21",
-      "title": "Mayhem Motorcycle Rally (Bullhead River Run)",
-      "type": "rally",
-      "start": "2027-04-21",
-      "end": "2027-04-25",
-      "city": "Bullhead City",
-      "region": "out-of-state",
-      "venue": null,
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "CycleFish",
-          "url": "https://www.cyclefish.com/motorcycle_event/100758/mayhem-motorcycle-rally-2027",
-          "seen": "2026-12-05",
-          "details": "7th year. Live music, bike show, poker runs, games, tattoo convention; rides to Oatman and along the river. Organizer site mayheminfo.com shows no content."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "fire-hogs-memorial-ride-2027-05-15",
       "title": "LA County Fire Hogs Memorial Ride",
       "type": "charity-run",
@@ -275,26 +255,6 @@
         }
       ],
       "note": "StateRide-only 2027 dates may be projected from past years.",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "cma-national-rally-2027-06-16",
-      "title": "CMA National Rally",
-      "type": "rally",
-      "start": "2027-06-16",
-      "end": "2027-06-20",
-      "city": "Angels Camp",
-      "region": "sacramento",
-      "venue": null,
-      "organizer": "Christian Motorcyclists Association",
-      "sightings": [
-        {
-          "source": "CycleFish",
-          "url": "https://www.cyclefish.com/motorcycle_event/100767/cma-national-rally-2027",
-          "seen": "2026-12-05",
-          "details": "June 16 to 20, 2465 Gun Club Rd, Angels Camp; worship services and Run for the Son updates. Organizer page (cmausa.org events) errored."
-        }
-      ],
       "firstSeen": "2026-12-05"
     },
     {

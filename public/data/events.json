@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:16:20.000Z",
+  "updated": "2026-12-06T01:16:48.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2811,6 +2811,55 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "mayhem-motorcycle-rally-2027-04-21",
+      "series": "mayhem-motorcycle-rally",
+      "title": "Mayhem Motorcycle Rally (Bullhead River Run)",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "bike-show",
+        "vendors"
+      ],
+      "start": "2027-04-21",
+      "end": "2027-04-25",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Bullhead City, AZ",
+      "region": "out-of-state",
+      "lat": 35.148,
+      "lng": -114.568,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Mayhem Motorcycle Rally",
+      "organizerInstagram": null,
+      "website": "http://mayheminfo.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A five-day spring rally across the river from Laughlin: live music, bike show, burnouts, poker runs and biker games, with rides to Oatman and along the Colorado River. Runs alongside the Ink Mayhem tattoo convention.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Event listings show April 21–25 for the rally's 7th year. The organizer's site was blank when checked, so the dates aren't confirmed.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/100758/mayhem-motorcycle-rally-2027",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listing"
+    },
+    {
       "id": "socal-cycle-swap-2027-04-25",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -3409,6 +3458,53 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "cma-national-rally-2027-06-16",
+      "series": "cma-national-rally",
+      "title": "CMA National Rally",
+      "type": "rally",
+      "tags": [
+        "all-ages"
+      ],
+      "start": "2027-06-16",
+      "end": "2027-06-20",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Angels Camp",
+      "region": "sacramento",
+      "lat": 38.068,
+      "lng": -120.54,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Christian Motorcyclists Association",
+      "organizerInstagram": null,
+      "website": "http://cmausa.org/Events/GetEventSubMenuPage?EventType=NL",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Christian Motorcyclists Association's national rally, with services morning and evening and updates on its Run for the Son fundraising.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Event listings put the Christian Motorcyclists Association's 2027 national rally in Angels Camp, June 16–20. CMA's own events page couldn't be read.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/100767/cma-national-rally-2027",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listing"
+    },
+    {
       "id": "born-free-2027-06-26",
       "series": "born-free",
       "title": "Born-Free Motorcycle Show",
@@ -3856,6 +3952,60 @@
       "verifiedVia": "Organizer's Instagram"
     },
     {
+      "id": "bikes-by-the-bay-2027-08-21",
+      "series": "bikes-by-the-bay",
+      "title": "Bikes by the Bay",
+      "type": "ride-in-show",
+      "tags": [
+        "bike-show",
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-08-21",
+      "end": "2027-08-21",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "timeNote": null,
+      "venue": "Halvorsen Park",
+      "address": "1201 Waterfront St, Eureka, CA",
+      "city": "Eureka",
+      "region": "north-coast",
+      "lat": 40.803,
+      "lng": -124.163,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$20 in 2026; kids under 12 free",
+      "free": false,
+      "organizer": "United Bikers of Northern California",
+      "organizerInstagram": null,
+      "website": "https://bikesbythebay.us/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Humboldt County's big summer bike show on the Eureka waterfront, run by United Bikers of Northern California, with live music, vendors and a beer garden.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 date isn't announced. The 2026 show was Saturday, Aug 15.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://bikesbythebay.us/",
+          "label": "Bikes by the Bay (UBNC)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://visithumboldt.com/bikes-by-the-bay/",
+          "label": "Visit Humboldt",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's website (2026 date)"
+    },
+    {
       "id": "socal-cycle-swap-2027-08-22",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -4000,6 +4150,54 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "street-vibrations-fall-rally-2027-09-23",
+      "series": "street-vibrations-fall-rally",
+      "title": "Street Vibrations Fall Rally",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-09-23",
+      "end": "2027-09-26",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Reno, NV",
+      "region": "out-of-state",
+      "lat": 39.53,
+      "lng": -119.814,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Street Vibrations",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Reno's big fall motorcycle rally, spread across downtown Reno, Sparks, Virginia City, Carson City and the Lake Tahoe loop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 dates aren't announced. The rally usually runs four days in the last week of September (Sept 25–28 in 2025).",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://travelnevada.com/event/street-vibrations-fall-rally/",
+          "label": "Travel Nevada (2025 dates)",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Pattern from past years"
     },
     {
       "id": "socal-cycle-swap-2027-09-26",
