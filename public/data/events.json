@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:55:52.000Z",
+  "updated": "2026-12-06T01:01:30.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1523,6 +1523,65 @@
       "verifiedVia": "Pattern from the 2025 run"
     },
     {
+      "id": "bfc-ventura-county-toy-run-2026-12-12",
+      "series": "bfc-ventura-county-toy-run",
+      "title": "Bikers for Christ Ventura County Toy Run",
+      "type": "charity-run",
+      "tags": [
+        "all-ages",
+        "free"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "The organizer lists 8:30 am in Ventura. The meetup spot is on the organizer's flyer.",
+      "venue": null,
+      "address": null,
+      "city": "Ventura",
+      "region": "greater-la",
+      "lat": 34.275,
+      "lng": -119.229,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Bring two new unwrapped toys for kids 5 to 12 (per event listings). The toys go to children in El Rio.",
+      "free": true,
+      "organizer": "Bikers for Christ M/M, Ventura County",
+      "organizerInstagram": null,
+      "website": "https://bikersforchrist.org/event-6866165",
+      "ticketUrl": null,
+      "flyer": "https://bikersforchrist.org/resources/Pictures/ventura-county-bfc-26th-toy-run.jpeg",
+      "instagramPost": null,
+      "summary": "The 26th annual toy run from the Ventura County chapter of Bikers for Christ, a motorcycle ministry. Riders bring new toys for children in El Rio.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://bikersforchrist.org/event-6866165",
+          "label": "Bikers for Christ event page",
+          "kind": "organizer"
+        },
+        {
+          "url": "http://bikersforchrist.org/events",
+          "label": "Bikers for Christ events calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/101681/bfc-ventura-county-26th-annual-toy-run",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "http://bikersforchrist.org/events"
+    },
+    {
       "id": "nevada-county-toy-run-2026-12-12",
       "series": "nevada-county-toy-run",
       "title": "Nevada County Toy Run",
@@ -1592,38 +1651,50 @@
       "title": "Bakersfield Toy Run",
       "type": "charity-run",
       "tags": [
-        "all-ages"
+        "all-ages",
+        "rain-or-shine",
+        "food"
       ],
       "start": "2026-12-13",
       "end": "2026-12-13",
-      "startTime": null,
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Start time not announced.",
+      "timeNote": "Staging 7 to 10 am at Beach Park and 21st Street; kickstands up at 10 am. Rain or shine. Street-legal bikes and helmets required for the run.",
       "venue": "Beach Park",
-      "address": "3400 21st St, Bakersfield, CA",
+      "address": "Beach Park & 21st Street, Bakersfield, CA",
       "city": "Bakersfield",
       "region": "central-valley",
       "lat": 35.3733,
       "lng": -119.0187,
       "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": "One new unwrapped toy plus canned food, or $20",
+      "meetup": "Beach Park & 21st Street, Bakersfield",
+      "destination": "Kern County Fairgrounds",
+      "admission": "One new unwrapped toy (ages 1 to 13) and two non-perishable food items, or a $20 suggested donation. Proceeds go to the Salvation Army.",
       "free": false,
-      "organizer": "Bakersfield Toy Run Inc.",
+      "organizer": "Bakersfield Toy Run",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bakersfieldtoyrun.org/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://bakersfieldtoyrun.org/wp-content/uploads/2026/11/2026_FlyerV4.jpg",
       "instagramPost": null,
-      "summary": "Kern County's big December toy run and canned-food drive, held for more than 40 years on the second Sunday of December.",
+      "summary": "The 43rd Bakersfield Toy Run: riders stage at Beach Park and parade to the Kern County Fairgrounds with toys and canned food for the Salvation Army. Coffee and donuts at staging; food and a beer booth at the fairgrounds.",
       "ageLimit": null,
-      "rainPlan": null,
+      "rainPlan": "Rain or shine",
       "camping": null,
-      "status": "expected",
-      "statusNote": "2026 details aren't announced. The run is held on the second Sunday of December.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": true,
       "sources": [
+        {
+          "url": "https://bakersfieldtoyrun.org/",
+          "label": "Bakersfield Toy Run website",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/101675/43rd-annual-bakersfield-toy-run",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
         {
           "url": "https://www.turnto23.com/news/in-your-neighborhood/bakersfield/bakersfield-toy-run-celebrates-42-years-of-giving-back-to-local-families",
           "label": "KERO 23ABC (2025)",
@@ -1636,7 +1707,8 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from past years"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://bakersfieldtoyrun.org/"
     },
     {
       "id": "vintage-bike-oc-2026-12-13",
