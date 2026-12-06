@@ -122,6 +122,15 @@
       "active": true
     },
     {
+      "id": "east-bay-rats-funcheap",
+      "kind": "aggregator",
+      "url": "https://sf.funcheap.com/venue/east-bay-rats-mc/",
+      "label": "East Bay Rats MC public events (funcheap venue listing)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
       "id": "frisco-choppers",
       "kind": "organizer",
       "url": "https://www.friscochoppers.com/",

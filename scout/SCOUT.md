@@ -37,6 +37,8 @@ Keep:
 - Racing only if it's hooligan, flat track or vintage.
 - ADV, dual-sport and sportbike meets are fine.
 
+Swap meets hosted by a dealer are fine (Matthias, 2026-12-05).
+
 Leave off: dealer demo days and sales events, track days, car shows with a bike class, bicycle events, online events, private parties, takeovers and sideshows, club events the club doesn't promote publicly, hate groups and racist organizations, resellers and scams, anything on `blocklist.json` `names` (that includes "moto-tokers"), and events with no verifiable organizer and no flyer.
 
 **Grassroots** (`grassroots: true`): hosted by a small shop, club or crew; free or under $20; no corporate title sponsor. Ride-ins and parking-lot shows are the classic case. Being promoted on Instagram alone doesn't make it grassroots. Big ticketed shows and city-run rallies are not grassroots. When unsure, set false and add it to `review.md`.
