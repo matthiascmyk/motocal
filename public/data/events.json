@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:16:48.000Z",
+  "updated": "2026-12-06T01:18:08.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2355,6 +2355,55 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
+      "id": "colorado-motorcycle-expo-2027-02-06",
+      "series": "colorado-motorcycle-expo",
+      "title": "Colorado Motorcycle Expo",
+      "type": "major-show",
+      "tags": [
+        "bike-show",
+        "vendors",
+        "swap-area"
+      ],
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Denver, CO",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Colorado Motorcycle Expo",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Denver's big winter indoor show: custom bike show, vendors and a swap area.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "LightningCustoms lists February 6–7, 2027. Not yet checked against the organizer's own site.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/co-motorcycle-expo/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
+    },
+    {
       "id": "david-mann-chopper-fest-2027-02-06",
       "series": "david-mann-chopper-fest",
       "title": "David Mann Chopper Fest",
@@ -2507,6 +2556,59 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "mama-tried-2027-02-20",
+      "series": "mama-tried",
+      "title": "Mama Tried Motorcycle Show",
+      "type": "major-show",
+      "tags": [
+        "bike-show",
+        "vendors"
+      ],
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Milwaukee, WI",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Mama Tried",
+      "organizerInstagram": "mamatriedshow",
+      "website": "https://mamatriedshow.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Milwaukee's winter custom and vintage motorcycle show, with a week of pre-parties and racing around it (the Harley-Davidson Museum races Thursday, Flat Out Friday ice-free flat track on Friday).",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/mama-tried-show/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgfYFPzEWDE/",
+          "label": "Chicken Fried Choppers on Instagram: Feb 20–21 and the week's schedule",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Two independent sources"
+    },
+    {
       "id": "socal-cycle-swap-2027-02-28",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -2554,6 +2656,54 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "daytona-bike-week-2027-03-05",
+      "series": "daytona-bike-week",
+      "title": "Daytona Bike Week",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-03-05",
+      "end": "2027-03-14",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Daytona Beach, FL",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Daytona Regional Chamber of Commerce",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The original spring rally: ten days of riding, concerts, races at Daytona International Speedway and Main Street crowds.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "LightningCustoms lists March 5–14, 2027. Not yet checked against the organizer's own site.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/daytona-bike-week/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
     },
     {
       "id": "nitty-gritty-chopper-city-2027-03-18",
@@ -2658,6 +2808,151 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "arizona-bike-week-2027-03-31",
+      "series": "arizona-bike-week",
+      "title": "Arizona Bike Week",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-03-31",
+      "end": "2027-04-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Scottsdale, AZ",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Arizona Bike Week",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Scottsdale's big spring rally with concerts, rides, vendors and bike shows.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "LightningCustoms lists a March 31 start; the closing day is assumed from past years. Not yet checked against the organizer's own site.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/az-bike-week/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
+    },
+    {
+      "id": "texas-vintage-motorcycle-fandango-2027-04-02",
+      "series": "texas-vintage-motorcycle-fandango",
+      "title": "Texas Vintage Motorcycle Fandango",
+      "type": "major-show",
+      "tags": [
+        "vintage-only",
+        "swap-area",
+        "bike-show"
+      ],
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Fredericksburg, TX",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Texas Vintage Motorcycle Fandango",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Hill Country weekend of vintage bikes: show, swap meet and vintage racing.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "LightningCustoms lists April 2–4, 2027. Not yet checked against the organizer's own site.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/texas-vintage-motorcycle-fandango/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
+    },
+    {
+      "id": "donnie-smith-bike-show-2027-04-03",
+      "series": "donnie-smith-bike-show",
+      "title": "Donnie Smith Bike Show",
+      "type": "major-show",
+      "tags": [
+        "bike-show",
+        "swap-area"
+      ],
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Saint Paul, MN",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Donnie Smith Bike Show",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Midwest's largest custom bike show and swap meet, named for builder Donnie Smith.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "LightningCustoms lists April 3–4, 2027. Not yet checked against the organizer's own site.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/donnie-smith-bike-show/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
     },
     {
       "id": "norcal-cycle-car-swap-2027-04-04",
@@ -2955,6 +3250,55 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Pattern from 2026"
+    },
+    {
+      "id": "vintage-torque-fest-2027-04-30",
+      "series": "vintage-torque-fest",
+      "title": "Vintage Torque Fest",
+      "type": "major-show",
+      "tags": [
+        "vintage-only",
+        "bike-show",
+        "live-music"
+      ],
+      "start": "2027-04-30",
+      "end": "2027-04-30",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Dubuque, IA",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Vintage Torque Fest",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A vintage motorcycle and hot rod festival on the Mississippi with shows, racing and music.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "LightningCustoms lists an April 30 start; the full run of days isn't listed. Not yet checked against the organizer's own site.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/vintage-torque-fest/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
     },
     {
       "id": "bay-area-throttle-fest-2027-05-01",
@@ -3657,6 +4001,55 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "vjmc-national-rally-2027-07-01",
+      "series": "vjmc-national-rally",
+      "title": "VJMC 50th Anniversary Rally",
+      "type": "rally",
+      "tags": [
+        "japanese",
+        "vintage-only",
+        "camping"
+      ],
+      "start": "2027-07-01",
+      "end": "2027-07-03",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Carrollton, KY",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Vintage Japanese Motorcycle Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Vintage Japanese Motorcycle Club's 50th-anniversary national rally.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "LightningCustoms lists July 1–3, 2027. Not yet checked against the organizer's own site.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/vjmc-rally/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
     },
     {
       "id": "hollister-independence-rally-2027-07-03",
