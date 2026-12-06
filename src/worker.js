@@ -274,7 +274,7 @@ async function submit(request, env) {
 async function geocode(city, region) {
   try {
     const country = region === "baja" ? "mx" : "us";
-    const q = region === "baja" ? `${city}, Baja California` : region === "out-of-state" ? city : `${city}, California`;
+    const q = region === "baja" ? `${city}, Baja California` : region === "out-of-state" || region === "elsewhere" ? city : `${city}, California`;
     const u = `https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=${country}&q=${encodeURIComponent(q)}`;
     const r = await fetch(u, { headers: { "user-agent": "MotoCal/1.0 (+https://motocal.co)", referer: SITE }, signal: AbortSignal.timeout(4000) });
     const [hit] = await r.json();

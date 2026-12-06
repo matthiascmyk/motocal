@@ -416,26 +416,6 @@
       "firstSeen": "2026-12-05"
     },
     {
-      "id": "motherlode-motorcycle-show-2027-06-05",
-      "title": "Motherlode Motorcycle Show",
-      "type": "ride-in-show",
-      "start": "2027-06-05",
-      "end": "2027-06-05",
-      "city": null,
-      "region": "sacramento",
-      "venue": null,
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "The Cycle Swap on Instagram (flyer text)",
-          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
-          "seen": "2026-12-05",
-          "details": "The NorCal swap's 2027 schedule flyer also lists \"Motherlode Motorcycle Show, June 5th\" (OCR read \"JUNE STH\"); the caption says to take note of it. No venue or host. Not on thecycleswap.com or norcalcycleandcarswap.com."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "cma-national-rally-2027-06-16",
       "title": "CMA National Rally",
       "type": "rally",

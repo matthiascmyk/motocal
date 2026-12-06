@@ -38,6 +38,9 @@ Keep:
 - ADV, dual-sport and sportbike meets are fine.
 
 Swap meets hosted by a dealer are fine (Matthias, 2026-12-05).
+Hells Angels MC and support-club events (toy runs, parties, runs) go up when they're publicly promoted (Matthias, 2026-12-05).
+Major events elsewhere in North America go up too: the big shows, rallies and destination campouts of the chopper and grassroots scene (Born-Free-sized or Mama Tried-sized, Sturgis, Daytona), not local bike nights or small swaps. Give them region `elsewhere` and no lat/lng (Matthias, 2026-12-05).
+The organizer's own events page counts even when the event isn't in California: when a company like Biltwell runs a whole calendar of events, read all of it (Matthias, 2026-12-05).
 
 Leave off: dealer demo days and sales events, track days, car shows with a bike class, bicycle events, online events, private parties, takeovers and sideshows, club events the club doesn't promote publicly, hate groups and racist organizations, resellers and scams, anything on `blocklist.json` `names` (that includes "moto-tokers"), and events with no verifiable organizer and no flyer.
 

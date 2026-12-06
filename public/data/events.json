@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:01:30.000Z",
+  "updated": "2026-12-06T01:10:27.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1841,7 +1841,7 @@
       "website": "https://www.biltwellinc.com/pages/parts-labor-about",
       "ticketUrl": "https://www.biltwellinc.com/products/2027-parts-labor-early-bird-admission",
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgLSne8T2GX/",
+      "instagramPost": "https://www.instagram.com/p/Df0G0dIkuoz/",
       "summary": "Biltwell's indoor expo: a show of hand-built bikes, industry vendors and the scratch-and-dent sale that started it all.",
       "ageLimit": null,
       "rainPlan": null,
@@ -1869,10 +1869,15 @@
           "url": "https://www.instagram.com/p/DgLSne8T2GX/",
           "label": "Parts & Labor on Instagram: 2027 expo announcement",
           "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/Df0G0dIkuoz/",
+          "label": "Biltwell on Instagram: Parts & Labor 2027 flyer",
+          "kind": "instagram"
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's ticket page"
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "vintage-bike-oc-2027-01-10",
@@ -2283,6 +2288,61 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
+      "id": "nitty-gritty-chopper-city-2027-03-18",
+      "series": "nitty-gritty-chopper-city",
+      "title": "Nitty Gritty Chopper City",
+      "type": "rally",
+      "tags": [
+        "camping",
+        "live-music",
+        "bike-show",
+        "vendors"
+      ],
+      "start": "2027-03-18",
+      "end": "2027-03-20",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Salmon Lake Park",
+      "address": null,
+      "city": "Grapeland, TX",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Nitty Gritty Chopper City",
+      "organizerInstagram": "nittygrittychoppercity",
+      "website": "https://www.nittygrittychoppercitytx.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Three days of choppers in East Texas: bike show, dirt drags, bike games, live music, tattoos and camping at Salmon Lake Park.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgiJgKDBNFE/",
+          "label": "Nitty Gritty Chopper City on Instagram (Dec 4)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.nittygrittychoppercitytx.com",
+          "label": "Nitty Gritty Chopper City website",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
+    },
+    {
       "id": "socal-cycle-swap-2027-03-28",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -2378,6 +2438,59 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram"
+    },
+    {
+      "id": "biltwell-100-2027-04-10",
+      "series": "biltwell-100",
+      "title": "Biltwell 100",
+      "type": "race",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Two-day desert race with classes from one to four laps. Riders must be 18 or older. Dispersed camping on BLM land.",
+      "venue": "Football Field OHV area, off Hwy 395",
+      "address": null,
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "lat": 35.623,
+      "lng": -117.671,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Biltwell",
+      "organizerInstagram": "biltwell",
+      "website": "https://www.biltwellinc.com/pages/biltwell-100",
+      "ticketUrl": null,
+      "flyer": "https://www.biltwellinc.com/cdn/shop/files/2027-Biltwell-100-Square-Flyer.jpg?v=1793637744",
+      "instagramPost": null,
+      "summary": "Biltwell's annual desert race in the Mojave foothills south of Ridgecrest, open to old bikes, new bikes and first-timers, with spectating and camping.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Biltwell says April 2027; the exact days aren't posted yet. The 2026 race ran April 11–12.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-100",
+          "label": "Biltwell 100 page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-events",
+          "label": "Biltwell events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.biltwellinc.com/pages/biltwell-100"
     },
     {
       "id": "vintage-bike-oc-2027-04-11",
@@ -2829,6 +2942,105 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "motherlode-motorcycle-show-2027-06-05",
+      "series": "motherlode-motorcycle-show",
+      "title": "Motherlode Motorcycle Show",
+      "type": "ride-in-show",
+      "tags": [
+        "bike-show"
+      ],
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Venue and hours aren't announced yet.",
+      "venue": null,
+      "address": null,
+      "city": "Gold Country (venue TBA)",
+      "region": "sacramento",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "summary": "A Gold Country motorcycle show on Saturday, June 5, 2027, announced on the NorCal Cycle & Car Swap's 2027 schedule flyer. Place and hours to come.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "label": "The Cycle Swap on Instagram: 2027 schedule flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's flyer, confirmed by Moto Cal"
+    },
+    {
+      "id": "party-at-the-pen-east-2027-06-12",
+      "series": "party-at-the-pen-east",
+      "title": "Party At The Pen East",
+      "type": "major-show",
+      "tags": [
+        "bike-show"
+      ],
+      "start": "2027-06-12",
+      "end": "2027-06-13",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Builder Shootout bikes ride the Friday pre-ride. Registration opens in December.",
+      "venue": "Ohio State Reformatory",
+      "address": null,
+      "city": "Mansfield, OH",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Party At The Pen",
+      "organizerInstagram": "partyatthepenshow",
+      "website": "https://partyatthepenshow.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df7oS4UqSad/",
+      "summary": "A vintage and custom motorcycle show inside the old Ohio State Reformatory (the Shawshank prison), with a builder shootout where the bikes have to be ridden and kicked over.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df48GtzBOfX/",
+          "label": "Party At The Pen on Instagram: 2027 dates",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/Df7oS4UqSad/",
+          "label": "Party At The Pen on Instagram: Builder Shootout flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "norcal-cycle-car-swap-2027-06-13",
@@ -3328,6 +3540,54 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "deadbeat-retreat-2027-08-20",
+      "series": "deadbeat-retreat",
+      "title": "Deadbeat Retreat",
+      "type": "campout",
+      "tags": [
+        "camping",
+        "live-music"
+      ],
+      "start": "2027-08-20",
+      "end": "2027-08-22",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Ticket info coming soon.",
+      "venue": "The Blackthorne",
+      "address": null,
+      "city": "East Durham, NY",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Deadbeat Customs",
+      "organizerInstagram": "deadbeatcustoms",
+      "website": "https://deadbeatcustoms.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Deadbeat Customs' weekend of motorcycles, music, camping and riding in the Catskills.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/Df-vYPXBf1h/",
+          "label": "Deadbeat Customs on Instagram: 2027 dates",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
+    },
+    {
       "id": "socal-cycle-swap-2027-08-22",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -3619,6 +3879,58 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "biltwell-150-2027-10-22",
+      "series": "biltwell-150",
+      "title": "Biltwell 150",
+      "type": "race",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-10-22",
+      "end": "2027-10-24",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Registration and riders' meetings downtown at the Pioneer Crossing Casino Convention Center; start and finish at Farmy's Off-Road Park. Laps and distances are still to be announced.",
+      "venue": "Farmy's Off-Road Park",
+      "address": null,
+      "city": "Yerington, NV",
+      "region": "out-of-state",
+      "lat": 38.986,
+      "lng": -119.163,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Biltwell",
+      "organizerInstagram": "biltwell",
+      "website": "https://www.biltwellinc.com/pages/biltwell-150-landing-page",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DfScWf1gmJI/",
+      "summary": "Biltwell's new, longer take on the Biltwell 100: a weekend off-road ride-race on Northern Nevada desert, about 90 minutes southeast of Reno.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-150-landing-page",
+          "label": "Biltwell 150 page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfScWf1gmJI/",
+          "label": "Biltwell on Instagram: Biltwell 150 flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's website and Instagram"
     },
     {
       "id": "socal-cycle-swap-2027-10-31",

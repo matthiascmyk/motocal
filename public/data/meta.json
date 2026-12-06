@@ -163,6 +163,10 @@
     {
       "id": "baja",
       "label": "Baja"
+    },
+    {
+      "id": "elsewhere",
+      "label": "Elsewhere in North America"
     }
   ],
   "tags": [
