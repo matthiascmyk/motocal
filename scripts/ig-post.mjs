@@ -15,7 +15,7 @@ async function call(path, params, method = "POST") {
 for (let i = 0; ; i++) {
   const r = await fetch(IMAGE_URL, { method: "HEAD" });
   if (r.ok && (r.headers.get("content-type") || "").includes("jpeg")) break;
-  if (i >= 20) throw new Error(`Image not reachable as a JPEG: ${IMAGE_URL} (${r.status})`);
+  if (i >= 40) throw new Error(`Image not reachable as a JPEG: ${IMAGE_URL} (${r.status})`);
   await sleep(15000);
 }
 const { id: container } = await call(`${IGID}/media`, { image_url: IMAGE_URL, caption: CAPTION });
