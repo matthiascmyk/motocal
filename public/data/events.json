@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:18:08.000Z",
+  "updated": "2026-12-06T11:57:09.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1472,8 +1472,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website and Instagram"
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "ubnc-toy-run-2026-12-06",
@@ -1510,7 +1510,7 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "No 2026 announcement found as of Dec 5. The 2025 run was on the first Sunday of December, so check with the organizer before you ride.",
+      "statusNote": "No 2026 announcement found as of Dec 6. The 2025 run was on the first Sunday of December, so check with the organizer before you ride.",
       "grassroots": true,
       "sources": [
         {
@@ -1577,7 +1577,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website",
       "flyerSource": "http://bikersforchrist.org/events"
     },
@@ -1642,7 +1642,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram"
     },
     {
@@ -1692,6 +1692,11 @@
           "url": "https://stateride.info/events/toy-run-for-turlock-salvation-army-modesto-ca-2026-12-12",
           "label": "StateRide listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://caringmagazine.org/motorcycle-club-members-rev-up-joy-for-turlock-families-at-annual-toy-run/",
+          "label": "Caring Magazine on the 2024 run (Salvation Army Turlock)",
+          "kind": "news"
         }
       ],
       "lastVerified": "2026-12-05",
@@ -1758,7 +1763,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://bakersfieldtoyrun.org/"
     },
@@ -1867,7 +1872,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -2078,6 +2083,51 @@
       "verifiedVia": "Event listings"
     },
     {
+      "id": "parts-labor-industry-shindig-2027-01-08",
+      "series": "parts-labor-industry-shindig",
+      "title": "Parts & Labor Industry Shindig",
+      "type": "shop-party",
+      "tags": [],
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday night after the expo's load-in. The organizer hasn't posted a start time.",
+      "venue": "Hilton across from the Del Mar Fairgrounds",
+      "address": null,
+      "city": "Del Mar",
+      "region": "san-diego",
+      "lat": 32.9595,
+      "lng": -117.2653,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Biltwell",
+      "organizerInstagram": "biltwell",
+      "website": "https://www.biltwellinc.com/pages/parts-labor-about",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DgaVyIQA6Q1/",
+      "summary": "Biltwell's Friday-night industry mixer on the eve of Parts & Labor, with a talk by Choppers Magazine editor Cary Brobeck.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgaVyIQA6Q1/",
+          "label": "Biltwell on Instagram: 2027 Parts & Labor Industry Shindig",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's Instagram"
+    },
+    {
       "id": "biltwell-parts-labor-2027-01-09",
       "series": "biltwell-parts-labor",
       "title": "Biltwell Parts & Labor Custom Motorcycle Expo",
@@ -2144,7 +2194,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram"
     },
     {
@@ -2194,7 +2244,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -2302,7 +2352,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram"
     },
     {
@@ -2552,7 +2602,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -2757,7 +2807,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram"
     },
     {
@@ -3102,7 +3152,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -3153,6 +3203,59 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Event listing"
+    },
+    {
+      "id": "babes-in-borrego-2027-04-23",
+      "series": "babes-in-borrego",
+      "title": "Babes in Borrego (Babes Ride Out)",
+      "type": "campout",
+      "tags": [
+        "camping",
+        "women-femme"
+      ],
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Borrego Springs",
+      "region": "san-diego",
+      "lat": 33.256,
+      "lng": -116.375,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Babes Ride Out",
+      "organizerInstagram": null,
+      "website": "https://www.babesrideout.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Babes Ride Out's spring desert campout in Borrego Springs: a weekend of riding, camping and hanging out for women who ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.babesrideout.com/",
+          "label": "Babes Ride Out: upcoming events",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.revzilla.com/babes-ride-out",
+          "label": "RevZilla on Babes Ride Out (2026 dates)",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "socal-cycle-swap-2027-04-25",
@@ -3218,7 +3321,7 @@
       "endTime": null,
       "timeNote": null,
       "venue": "Kings County Fairgrounds",
-      "address": null,
+      "address": "801 S 10th Ave, Hanford, CA 93232",
       "city": "Hanford",
       "region": "central-valley",
       "lat": 36.3275,
@@ -3226,7 +3329,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "$10; kids under 12 free (2026 prices)",
       "free": false,
       "organizer": null,
       "organizerInstagram": null,
@@ -3246,6 +3349,11 @@
           "url": "https://www.lightningcustoms.com/state/california",
           "label": "LightningCustoms California calendar (2026)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://vintagebmw.org/52nd-annual-hanford-antique-classic-motorcycle-show/",
+          "label": "Vintage BMW club listing (53rd swap)",
+          "kind": "community"
         }
       ],
       "lastVerified": "2026-12-05",
@@ -3401,7 +3509,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -3605,6 +3713,54 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "babes-ride-out-east-coast-2027-06-03",
+      "series": "babes-ride-out-east-coast",
+      "title": "Babes Ride Out East Coast",
+      "type": "campout",
+      "tags": [
+        "camping",
+        "women-femme"
+      ],
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Narrowsburg, NY",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Babes Ride Out",
+      "organizerInstagram": null,
+      "website": "https://www.babesrideout.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Babes Ride Out's East Coast campout in the Catskills: four days of riding and camping for women who ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.babesrideout.com/",
+          "label": "Babes Ride Out: upcoming events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "motherlode-motorcycle-show-2027-06-05",
       "series": "motherlode-motorcycle-show",
       "title": "Motherlode Motorcycle Show",
@@ -3798,7 +3954,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4146,7 +4302,61 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "ama-vintage-motorcycle-days-2027-07-23",
+      "series": "ama-vintage-motorcycle-days",
+      "title": "AMA Vintage Motorcycle Days",
+      "type": "rally",
+      "tags": [
+        "swap-area",
+        "vendors",
+        "bike-show"
+      ],
+      "start": "2027-07-23",
+      "end": "2027-07-25",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "The 2027 schedule isn't posted yet. Tickets go on sale to AMA members in January.",
+      "venue": "Mid-Ohio Sports Car Course",
+      "address": "7721 Steam Corners Rd, Lexington, OH 44904",
+      "city": "Lexington, OH",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "American Motorcyclist Association",
+      "organizerInstagram": null,
+      "website": "https://vintagemotorcycledays.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The AMA's vintage weekend at Mid-Ohio: an 80-acre swap meet, vintage road racing, motocross, trials and flat track, a bike show and seminars. Proceeds go to the AMA Motorcycle Hall of Fame.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://vintagemotorcycledays.com/",
+          "label": "Vintage Motorcycle Days website",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.roadracingworld.com/?p=279343",
+          "label": "Roadracing World: AMA announces 2027 dates",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4247,6 +4457,55 @@
       "verifiedVia": "Organizer's Instagram"
     },
     {
+      "id": "sturgis-2027-08-06",
+      "series": "sturgis",
+      "title": "Sturgis Motorcycle Rally",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors",
+        "camping"
+      ],
+      "start": "2027-08-06",
+      "end": "2027-08-15",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Sturgis, SD",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Sturgis Motorcycle Rally (City of Sturgis)",
+      "organizerInstagram": null,
+      "website": "https://sturgismotorcyclerally.com/dates/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 87th Sturgis rally: ten days of Black Hills riding, concerts, bike shows and campground parties in and around Sturgis, South Dakota.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sturgismotorcyclerally.com/dates/",
+          "label": "Sturgis Motorcycle Rally: official dates",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "vintage-bike-oc-2027-08-08",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -4293,7 +4552,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4494,7 +4753,55 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "babes-in-oregon-2027-09-17",
+      "series": "babes-in-oregon",
+      "title": "Babes in Oregon (Babes Ride Out)",
+      "type": "campout",
+      "tags": [
+        "camping",
+        "women-femme"
+      ],
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Crescent, OR",
+      "region": "out-of-state",
+      "lat": 43.462,
+      "lng": -121.696,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Babes Ride Out",
+      "organizerInstagram": null,
+      "website": "https://www.babesrideout.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Babes Ride Out's Oregon campout near Crescent, about two hours north of the California line: riding and camping for women who ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.babesrideout.com/",
+          "label": "Babes Ride Out: upcoming events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4736,7 +5043,56 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "moto-beach-classic-2027-10-16",
+      "series": "moto-beach-classic",
+      "title": "Moto Beach Classic",
+      "type": "rally",
+      "tags": [
+        "free",
+        "all-ages",
+        "vendors"
+      ],
+      "start": "2027-10-16",
+      "end": "2027-10-16",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Day and hours not announced yet.",
+      "venue": "Bolsa Chica State Beach",
+      "address": null,
+      "city": "Huntington Beach",
+      "region": "greater-la",
+      "lat": 33.66,
+      "lng": -117.999,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free to the public; limited VIP tickets",
+      "free": true,
+      "organizer": "Roland Sands Design and California State Beaches",
+      "organizerInstagram": null,
+      "website": "https://www.motobeachclassic.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Roland Sands Design's free festival on Bolsa Chica State Beach, mixing motorcycle racing on the sand, surfing, custom bikes, vendors and music.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "The organizer says October 2027 but hasn't posted the day. The 2026 edition was in mid-October, so this entry sits on Saturday, Oct 16.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.motobeachclassic.com/",
+          "label": "Moto Beach Classic website",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4887,7 +5243,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5034,7 +5390,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
     }
   ]
