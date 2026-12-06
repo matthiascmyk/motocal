@@ -5518,6 +5518,7 @@
       "type": "major-show",
       "tags": [
         "bike-show",
+        "free",
         "vendors"
       ],
       "start": "2027-07-10",
@@ -5534,8 +5535,8 @@
       "geo": null,
       "meetup": null,
       "destination": null,
-      "admission": null,
-      "free": false,
+      "admission": "Free (per Moto Cal, Dec 6, 2026)",
+      "free": true,
       "organizer": "Idle Hands Show (The Lowlife Podcast)",
       "organizerInstagram": "idlehandsshow",
       "website": "https://linktr.ee/lowlifechopperpodcast",
@@ -5551,7 +5552,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": "Date and hours from the show's official 2027 flyer and its poster-contest posts (Nov 2026).",
-      "grassroots": false,
+      "grassroots": true,
       "sources": [
         {
           "url": "https://www.instagram.com/p/DfZdbOzTshF/",
