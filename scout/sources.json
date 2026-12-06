@@ -116,10 +116,11 @@
     {
       "id": "cyclefish-ca",
       "kind": "aggregator",
-      "url": "https://www.cyclefish.com/events/state/CA/",
+      "url": "https://www.cyclefish.com/motorcycle_events/CALIFORNIA",
       "label": "Cyclefish California",
       "addedBy": "seed",
-      "active": true
+      "active": true,
+      "note": "URL fixed 2026-12-05 (the old /events/state/CA/ page errored). Two pages; page 2 runs through autumn."
     },
     {
       "id": "east-bay-rats",
@@ -181,6 +182,51 @@
       "kind": "organizer",
       "url": "https://www.westcoastthunder.com/",
       "label": "West Coast Thunder Memorial Day ride",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "bakersfield-toy-run",
+      "kind": "organizer",
+      "url": "https://bakersfieldtoyrun.org/",
+      "label": "Bakersfield Toy Run",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "bikers-for-christ",
+      "kind": "organizer",
+      "url": "http://bikersforchrist.org/events",
+      "label": "Bikers for Christ M/M events (California chapters: toy runs, rides)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "stateride-ca",
+      "kind": "aggregator",
+      "url": "https://stateride.info/motorcycle-events/california",
+      "label": "StateRide California (2 pages). Its 2027 dates for annual rides may be projected, so never treat it as confirmation.",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "d76riders-ca",
+      "kind": "aggregator",
+      "url": "https://d76riders.com/events/in/california",
+      "label": "D76 Riders California (first page covers about 9 days)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "rippin-toy-runs",
+      "kind": "aggregator",
+      "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+      "label": "Rippin toy-run list (seasonal: November and December)",
       "addedBy": "scout",
       "addedOn": "2026-12-05",
       "active": true
@@ -507,6 +553,9 @@
     "shewolfmotoco",
     "scottystopnik",
     "norcal_choppershow",
-    "bayareathrottlefest"
+    "bayareathrottlefest",
+    "millerbuilt_cycles_inc",
+    "hangtownchoppers",
+    "2lanelife"
   ]
 }

@@ -2,6 +2,310 @@
   "note": "Events seen but not yet confirmed. Hidden from the site. Each needs the organizer's own post, or two independent sources (all aggregators together count as one).",
   "candidates": [
     {
+      "id": "reno-toy-run-2026-12-06",
+      "title": "Reno Toy Run",
+      "type": "charity-run",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "city": "Reno",
+      "region": "out-of-state",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin toy-run list",
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "seen": "2026-12-05",
+          "details": "46th annual, Sunday Dec 6, Reno; time TBA. From the page summary only."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "slo-county-toy-run-2026-12-06",
+      "title": "SLO County Toy Run",
+      "type": "charity-run",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "city": "Avila Beach",
+      "region": "central-coast",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin toy-run list",
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "seen": "2026-12-05",
+          "details": "46th annual, Sunday Dec 6, Avila Beach; time TBA. From the page summary only."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "vfw-6747-toy-run-2026-12-06",
+      "title": "VFW 6747 Toy Run",
+      "type": "charity-run",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "city": "King City",
+      "region": "central-coast",
+      "venue": "San Lorenzo Park",
+      "organizer": "King City VFW Riders",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/101551/vfw-6747-toy-run",
+          "seen": "2026-12-05",
+          "details": "8 am at San Lorenzo Park, 1160 Broadway St; ride through King City to the VFW. One toy and two cans of food, or $20. Only other link is a Facebook event."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/vfw-6747-toy-run-king-city-ca-2026-12-06",
+          "seen": "2026-12-05",
+          "details": "Same details."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "4-horsemen-toy-drive-party-2026-12-12",
+      "title": "4 Horsemen Toy Drive Party",
+      "type": "club-party",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Richmond",
+      "region": "bay-area",
+      "venue": "4's Stable",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/102326/4-horsemen-toy-drive-party",
+          "seen": "2026-12-05",
+          "details": "8 to 11:45 pm, DJs. Three toys free entry, five toys entry and a drink, no toys $10. Only link is a Facebook group; host not named."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/4-horsemen-toy-drive-party-richmond-ca-2026-12-12",
+          "seen": "2026-12-05",
+          "details": "Same date."
+        }
+      ],
+      "note": "Venue name suggests a clubhouse; don't publish the address unless the club does.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "red-white-berdoo-toy-run-2026-12-12",
+      "title": "Red & White Toy Run (San Bernardino)",
+      "type": "charity-run",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "San Bernardino",
+      "region": "inland-desert",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin toy-run list",
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "seen": "2026-12-05",
+          "details": "\"Toy Run - Red & White Berdoo\", Saturday Dec 12, 11 am, San Bernardino. From the page summary only."
+        }
+      ],
+      "note": "Hells Angels-related; see review.md.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "turlock-salvation-army-toy-run-2026-12-12",
+      "title": "Toy Run for Turlock Salvation Army",
+      "type": "charity-run",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Modesto",
+      "region": "central-valley",
+      "venue": "Mitchell's Modesto Harley-Davidson",
+      "organizer": "Red & White Nomads",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/102332/toy-run-for-turlock-salvation-army",
+          "seen": "2026-12-05",
+          "details": "Meet 10 am at Mitchell's Modesto H-D, 500 N Carpenter Rd; pack ride leaves 11 am and ends at the Turlock Salvation Army. Bring an unwrapped toy. Host listed as Red & White Nomads. Dealer events page (mitchellsmodestohd.com/events) errored."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/toy-run-for-turlock-salvation-army-modesto-ca-2026-12-12",
+          "seen": "2026-12-05",
+          "details": "Same date and place."
+        }
+      ],
+      "note": "Host is a Hells Angels support club; see review.md.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "frank-rose-toy-run-2026-12-13",
+      "title": "Frank Rose Toy Run",
+      "type": "charity-run",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "city": "Cloverdale",
+      "region": "north-coast",
+      "venue": "Cloverdale Citrus Fair",
+      "organizer": "Cloverdale Lions Club",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/102351/frank-rose-toy-run",
+          "seen": "2026-12-05",
+          "details": "11:30 am at the Cloverdale Citrus Fair, 1 Citrus Fair Dr. New unwrapped toy plus $10; music, BBQ, raffle, bar. Host Cloverdale Lions Club. Only link is a Facebook event."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/frank-rose-toy-run-cloverdale-ca-2026-12-13",
+          "seen": "2026-12-05",
+          "details": "Same date."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "solo-angeles-toy-run-2026-12-13",
+      "title": "Solo Angeles MC Toy Run",
+      "type": "charity-run",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "venue": "El Cajon Harley-Davidson",
+      "organizer": "Solo Angeles MC",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/101588/solo-angeles-mc-41st-annual-toy-run",
+          "seen": "2026-12-05",
+          "details": "41st annual. 9 am at El Cajon Harley-Davidson, 621 El Cajon Blvd; toys go to children in Tijuana. Venue events page (elcajonhd.com/events) errored."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/solo-angeles-mc-41st-annual-toy-run-el-cajon-ca-2026-12-13",
+          "seen": "2026-12-05",
+          "details": "Same date, 9 am."
+        },
+        {
+          "source": "Rippin toy-run list",
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "seen": "2026-12-05",
+          "details": "Same date, 9 am."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "hb-santa-charity-ride-2026-12-24",
+      "title": "Huntington Beach Santa Charity Ride",
+      "type": "charity-run",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "city": "Huntington Beach",
+      "region": "greater-la",
+      "venue": "Huntington Beach Elks Lodge #1959",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/101678/2027-huntington-beach-santa-charity-ride",
+          "seen": "2026-12-05",
+          "details": "Thursday Dec 24, 7 am at the HB Elks Lodge, 7711 Talbert Ave. $20 with pin and breakfast; bring a toy or gift card for Orangewood Children's Home. Santa suits encouraged. Listing title says 2027. Organizer site hbsantaclausride.com refused the page reader (robots)."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/2027-huntington-beach-santa-charity-ride-huntington-beach-ca-2026-12-24",
+          "seen": "2026-12-05",
+          "details": "Same date, 7 am."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "new-year-good-vibes-ride-2027-01-01",
+      "title": "New Year Good Vibes Ride",
+      "type": "run",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "city": "Cameron Park",
+      "region": "sacramento",
+      "venue": "Miller Built Cycles",
+      "organizer": "Miller Built Cycles and 41live",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/102346/new-year-good-vibes-ride",
+          "seen": "2026-12-05",
+          "details": "Annual, free. 10:45 am at Miller Built Cycles, 3293 Saratoga Ln; about 60 miles of foothill roads ending at PJ's Roadhouse. Coffee and donuts. Only link is a Facebook event."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/new-year-good-vibes-ride-cameron-park-ca-2027-01-01",
+          "seen": "2026-12-05",
+          "details": "Same date, 10:45 am."
+        }
+      ],
+      "note": "Shop-hosted and free: likely grassroots. Instagram millerbuilt_cycles_inc added to the watchlist so the shop's own post can confirm it.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "ridn-free-polar-bear-ride-2027-01-01",
+      "title": "Rid'n Free MC Polar Bear Ride & Breakfast",
+      "type": "run",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "city": "Stockton",
+      "region": "central-valley",
+      "venue": "Eagles Hall",
+      "organizer": "Rid'n Free MC, Chapter A",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/96083/chapter-a-37th-rid-n-free-polar-bear-ride-breakfast-buffett",
+          "seen": "2026-12-05",
+          "details": "37th annual, New Year's Day, Eagles Hall, 1492 Bourbon St. No time or price. No organizer website."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/chapter-a-37th-rid-n-free-polar-bear-ride-breakfast-buffett-stockton-ca-2027-01-01",
+          "seen": "2026-12-05",
+          "details": "Same date and hall."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "halal-harleys-show-2027-01-10",
+      "title": "Halal Harleys Motorcycle Show",
+      "type": "ride-in-show",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "venue": "Masjid As Sabur",
+      "organizer": "Halal Motorcycle Club",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/101579/halal-harleys-january-motorcycle-show",
+          "seen": "2026-12-05",
+          "details": "1:30 to 5:30 pm, 4926 15th Ave. Cruise-in with halal food. Monthly (a February show is listed Feb 14). Its Eventbrite link now points to an unrelated event."
+        },
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/halal-harleys-january-motorcycle-show-sacramento-ca-2027-01-10",
+          "seen": "2026-12-05",
+          "details": "Same date, 1:30 pm."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "modesto-swap-pancake-breakfast-2027-02-13",
       "title": "Swap Meet & Pancake Breakfast",
       "type": "swap-meet",
@@ -17,10 +321,223 @@
           "url": "https://www.lightningcustoms.com/events/swap-meet-pancake-breakfast/",
           "seen": "2026-12-05",
           "details": "Saturday 8 am to noon, 500 N Carpenter Rd. Free pancake breakfast; seller spaces $20. Hosted by a Harley dealer. Organizer's event page returned an error on 2026-12-05."
+        },
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/102580/swap-meet-pancake-breakfast",
+          "seen": "2026-12-05",
+          "details": "Listed for Feb 13, 2027 in Modesto. The dealer's events page (mitchellsmodestohd.com/events) errored again."
         }
       ],
       "firstSeen": "2026-12-05",
       "note": "Dealer-hosted swap meets are in scope (Matthias, 2026-12-05). Needs the organizer page or a second independent source."
+    },
+    {
+      "id": "mayhem-motorcycle-rally-2027-04-21",
+      "title": "Mayhem Motorcycle Rally (Bullhead River Run)",
+      "type": "rally",
+      "start": "2027-04-21",
+      "end": "2027-04-25",
+      "city": "Bullhead City",
+      "region": "out-of-state",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/100758/mayhem-motorcycle-rally-2027",
+          "seen": "2026-12-05",
+          "details": "7th year. Live music, bike show, poker runs, games, tattoo convention; rides to Oatman and along the river. Organizer site mayheminfo.com shows no content."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "fire-hogs-memorial-ride-2027-05-15",
+      "title": "LA County Fire Hogs Memorial Ride",
+      "type": "charity-run",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "city": "Santa Clarita",
+      "region": "greater-la",
+      "venue": "Fire Station 126, Valencia",
+      "organizer": "LA County Fire Hogs M/C",
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/la-county-fire-hogs-m-c-11th-annual-memorial-ride-santa-clarita-ca-2027-05-15",
+          "seen": "2026-12-05",
+          "details": "11th annual; ceremony then ride through Soledad Canyon to lunch in Canyon Country, for the LA County Firefighters' Widows and Orphans Fund. No time or organizer site."
+        }
+      ],
+      "note": "StateRide-only 2027 dates may be projected from past years.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "banner-run-campout-2027-05-21",
+      "title": "Banner Run & Campout",
+      "type": "campout",
+      "start": "2027-05-21",
+      "end": "2027-05-23",
+      "city": "Julian",
+      "region": "san-diego",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/42nd-annual-banner-run-campout-julian-ca-2027-05-21",
+          "seen": "2026-12-05",
+          "details": "42nd annual, Friday May 21, Julian. No organizer, time or venue."
+        }
+      ],
+      "note": "StateRide-only 2027 dates may be projected from past years.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "varep-fresno-poker-run-2027-05-29",
+      "title": "VAREP Fresno Poker Run",
+      "type": "charity-run",
+      "start": "2027-05-29",
+      "end": "2027-05-29",
+      "city": "Fresno",
+      "region": "central-valley",
+      "venue": null,
+      "organizer": "VAREP Fresno",
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/varep-fresno-5th-annual-poker-run-fresno-ca-2027-05-29",
+          "seen": "2026-12-05",
+          "details": "5th annual, 9 am to 2 pm, starts on N Blackstone Ave, four stops; $35 ($30 early). Its ticket link is the 2026 Zeffy page (May 30, 2026), which errored."
+        }
+      ],
+      "note": "StateRide-only 2027 dates may be projected from past years.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "motherlode-motorcycle-show-2027-06-05",
+      "title": "Motherlode Motorcycle Show",
+      "type": "ride-in-show",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "city": null,
+      "region": "sacramento",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "The Cycle Swap on Instagram (flyer text)",
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "seen": "2026-12-05",
+          "details": "The NorCal swap's 2027 schedule flyer also lists \"Motherlode Motorcycle Show, June 5th\" (OCR read \"JUNE STH\"); the caption says to take note of it. No venue or host. Not on thecycleswap.com or norcalcycleandcarswap.com."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "cma-national-rally-2027-06-16",
+      "title": "CMA National Rally",
+      "type": "rally",
+      "start": "2027-06-16",
+      "end": "2027-06-20",
+      "city": "Angels Camp",
+      "region": "sacramento",
+      "venue": null,
+      "organizer": "Christian Motorcyclists Association",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/100767/cma-national-rally-2027",
+          "seen": "2026-12-05",
+          "details": "June 16 to 20, 2465 Gun Club Rd, Angels Camp; worship services and Run for the Son updates. Organizer page (cmausa.org events) errored."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "fallen-heroes-memorial-ride-2027-08-28",
+      "title": "Fallen Heroes Memorial Ride",
+      "type": "charity-run",
+      "start": "2027-08-28",
+      "end": "2027-08-28",
+      "city": "Calabasas",
+      "region": "greater-la",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/29th-annual-fallen-heroes-memorial-ride-calabasas-ca-2027-08-28",
+          "seen": "2026-12-05",
+          "details": "29th annual; leaves Hollywood, lunch and auction in Calabasas, for the LA Firemen's Relief Association. No time or organizer site."
+        }
+      ],
+      "note": "StateRide-only 2027 dates may be projected from past years.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "barcellano-memorial-poker-run-2027-09-11",
+      "title": "SGT John Barcellano Memorial Poker Run",
+      "type": "charity-run",
+      "start": "2027-09-11",
+      "end": "2027-09-11",
+      "city": "Trabuco Canyon",
+      "region": "greater-la",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/8th-annual-sgt-john-barcellano-memorial-poker-run-trabuco-canyon-ca-2027-09-11",
+          "seen": "2026-12-05",
+          "details": "8th annual; proceeds to veterans and Gold Star families. Links to the 7th-annual Eventbrite page."
+        }
+      ],
+      "note": "StateRide-only 2027 dates may be projected from past years.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "blue-star-ranch-poker-ride-2027-09-18",
+      "title": "Blue Star Ranch Motorcycle Poker Ride",
+      "type": "charity-run",
+      "start": "2027-09-18",
+      "end": "2027-09-18",
+      "city": "Canyon Country",
+      "region": "greater-la",
+      "venue": "Mint Canyon Moose Lodge",
+      "organizer": "Blue Star Ranch",
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/4th-annual-blue-star-ranch-motorcycle-poker-ride-canyon-country-ca-2027-09-18",
+          "seen": "2026-12-05",
+          "details": "4th annual; out at 10 am, about 70 miles via Angeles Forest, Acton and Agua Dulce; lunch, bike show and auction at the finish, for veterans' equine therapy. Organizer page bluestarranch.org/events-motorcycle-poker-ride/ errored."
+        }
+      ],
+      "note": "StateRide-only 2027 dates may be projected from past years.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "jersey-bike-run-show-2027-10-03",
+      "title": "Jersey Bike Run Motorcycle Show",
+      "type": "ride-in-show",
+      "start": "2027-10-03",
+      "end": "2027-10-03",
+      "city": "Pomona",
+      "region": "inland-desert",
+      "venue": "The Derby Room at Fairplex",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": "https://stateride.info/events/motorcycle-show-at-the-5th-annual-jersey-bike-run-pomona-ca-2027-10-03",
+          "seen": "2026-12-05",
+          "details": "5th annual, 11 am, 2201 N White Ave. Links to the 4th-annual CycleFish listing."
+        }
+      ],
+      "note": "StateRide-only 2027 dates may be projected from past years.",
+      "firstSeen": "2026-12-05"
     },
     {
       "id": "north-bay-bike-night",
@@ -39,8 +556,34 @@
           "url": "https://event.americancollectors.com/events/north-bay-bike-night",
           "seen": "2026-12-05",
           "details": "Weekly on Wednesdays, 5:30 to 8:30 pm, at 349 Enfrente Rd. Listing dated January 2025; host not named; season unknown."
+        },
+        {
+          "source": "Car Cruise Finder",
+          "url": "https://carcruisefinder.com/california-car-events/event/north-bay-bike-night/2026-05-06/",
+          "seen": "2026-12-05",
+          "details": "Listed for Wednesday May 6, 2026 (search result only); host still not named."
         }
       ]
+    },
+    {
+      "id": "vjmc-poway-show-n-ride",
+      "title": "VJMC Poway Show-N-Ride",
+      "type": "bike-night",
+      "start": null,
+      "end": null,
+      "city": "Poway",
+      "region": "san-diego",
+      "venue": "In-N-Out, Gregg Ct",
+      "organizer": "Vintage Japanese Motorcycle Club",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/95633/vjmc-poway-show-n-ride-december",
+          "seen": "2026-12-05",
+          "details": "Dec 5, 2026, 9 am to noon: free, non-judged display of 1990-and-older Japanese bikes, then a group ride. Recurrence and 2027 dates not stated; vjmc.org calendar doesn't list it."
+        }
+      ],
+      "firstSeen": "2026-12-05"
     }
   ]
 }

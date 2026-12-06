@@ -4,12 +4,18 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 ## Needs a fix
 
-- **The scout can't read motocal.co/api/status.** The page reader is refused by the site's robots.txt, and the shell's network proxy blocks motocal.co. So takedowns (`removed`) and waiting submissions can't be checked. Allow `/api/status` in robots.txt, or have a GitHub Action copy the status JSON into the repo or the `ig-cache` branch. (2026-12-05)
-- **Six watchlist Instagram handles fail in the cache** with "Invalid user id": eastbayratsmotorcycleclub, sinners.mc.original, friscochoppers, vansandchoppers, steady_rolling_motorcycles, greasykulture. That error usually means the account is private, personal rather than a business or creator account, or renamed, so the handle can be right and still fail. Website search on 2026-12-05 found no official site for any of them. Steady Rolling (Oakland shop) still uses the same handle; East Bay Rats have no site the scout could find, so their funcheap venue listing was added as a source. Frisco Choppers works as friscochoppersofficial. If these accounts switch to business or creator, the cache picks them up. (2026-12-05)
-- **Aggregator sources:** American Rider's events page now redirects to ridermagazine.com/american-rider/, and Cyclefish's California page returns an error. Update or retire them in `sources.json`. The search query "chopper run California {month} {year}" returns helicopter news; consider "chopper motorcycle run California". (2026-12-05)
+- **Seven watchlist Instagram handles fail in the cache** with "Invalid user id": eastbayratsmotorcycleclub, sinners.mc.original, friscochoppers, vansandchoppers, steady_rolling_motorcycles, greasykulture, and (new on Dec 6) bayareathrottlefest. That error usually means the account is private, personal rather than a business or creator account, or renamed, so the handle can be right and still fail. Website search on 2026-12-05 found no official site for any of them. Steady Rolling (Oakland shop) still uses the same handle; East Bay Rats have no site the scout could find, so their funcheap venue listing was added as a source. Frisco Choppers works as friscochoppersofficial. If these accounts switch to business or creator, the cache picks them up. (2026-12-05)
+- **Aggregator sources:** American Rider's events page now redirects to ridermagazine.com/american-rider/; update or retire it in `sources.json`. (Cyclefish fixed on Dec 5: the working page is cyclefish.com/motorcycle_events/CALIFORNIA.) The search query "chopper run California {month} {year}" returns helicopter news; consider "chopper motorcycle run California". (2026-12-05)
 
-- **The Instagram watchlist is thin on California grassroots events.** Of 468 recent posts, only a handful announce California events; most accounts are parts brands, magazines and out-of-state shows. More coverage will need California shop, club and crew handles (bike nights, ride-ins, shop parties). Add any you know to `sources.json` `instagram`. (2026-12-05)
-- **Flyer images can't be viewed** in the scout's session (the image download was refused), so flyers attached on 2026-12-05 were picked by caption. Check that the posts on the NorCal swap (Dec 6) and Parts & Labor entries show the flyer. (2026-12-05)
+- **The Instagram watchlist is thin on California grassroots events.** Of 601 posts in the Dec 6 cache, only a handful announce California events; most accounts are parts brands, magazines and out-of-state shows. More coverage will need California shop, club and crew handles (bike nights, ride-ins, shop parties). Add any you know to `sources.json` `instagram`. The scout added three handles seen in captions (millerbuilt_cycles_inc, hangtownchoppers, 2lanelife); if any is misspelled it will show up as an error in the cache. (2026-12-05)
+- **Flyer images can't be viewed** in the scout's session, but the cache's OCR text now helps: it confirms the NorCal swap Dec 6 post is that date's flyer. The Parts & Labor post is still picked by caption only. (2026-12-05)
+
+## Scope calls
+
+- **Hells Angels support-club toy runs.** Two December toy runs are hosted by Red & White clubs: the Toy Run for Turlock Salvation Army (Dec 12, from Mitchell's Modesto H-D, host Red & White Nomads) and a "Red & White Berdoo" toy run (Dec 12, San Bernardino). Both are held as candidates. Should runs hosted by Hells Angels or support clubs go on the calendar when they're publicly promoted? (2026-12-05)
+- **Thunder Road Trading Post** (Sat Dec 12, 2 to 6 pm, Thunder Road Cafe & Motorcycles, West Hollywood, free): the organizer's Eventbrite page confirms it, but it's a vintage and makers holiday market in the shop's parking lot rather than a motorcycle event, so it was left off. Say if you want these monthly parking-lot parties listed as shop parties. (2026-12-05)
+- **StateRide 2027 dates look projected.** StateRide lists many annual rides for 2027 with long write-ups but no organizer links, and some point to last year's ticket pages. Those are kept as candidates only and StateRide is marked as an aggregator. (2026-12-05)
+- **NorCal Cycle & Car Swap 2027 dates came from OCR** of the organizer's schedule flyer (instagram.com/p/Df2HvhnBGm9): Feb 7, Apr 4, Jun 13, Aug 1, Oct 3 and Dec 5 (the last read as "DECS"). All six are Sundays, which fits. The same flyer lists a "Motherlode Motorcycle Show, June 5th" (read as "JUNE STH") with no venue; it's a candidate. A glance at the flyer would settle both. (2026-12-05)
 
 ## Possible duplicates
 
@@ -21,6 +27,8 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - **NorCal Chopper Show** (Sept 17–18, 2027): listed as a ride-in show, not grassroots (promoter-run, ticketed). Venue for 2027 isn't posted; the entry is placed in Lockeford, where the 2026 show was.
 - **Vintage Bike OC meets** (second Sundays, Huntington Beach): marked grassroots. The organizer doesn't state a price; it's a two-hour meet at a taqueria, so it's very likely free.
 - **Bay Area Throttle Fest** (May 1, 2027, San Jose): listed as a rally, not grassroots ($10, nonprofit benefit, but around 60 vendors and a stunt show). Could be grassroots.
+- **Bakersfield Toy Run** (Dec 13): kept as grassroots. It's a big, long-running community run with a $20 suggested donation (or a toy plus food).
+- **Bikers for Christ Ventura County Toy Run** (Dec 12): marked grassroots (club-run, bring toys). The meetup spot is only on the organizer's flyer, so the entry shows the city.
 - **V-Twin Takeover** (May 15, 2027, Stockton): the organizer, FasterFXR, lists the date and sells show passes, but its site doesn't name the venue or say what the event is. Venue and hours come from LightningCustoms; the type (ride-in show) is a guess from the pass name.
 
 ## New sources added this week
@@ -32,3 +40,9 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - `fasterfxr`: https://fasterfxr.com/ (V-Twin Takeover). Added 2026-12-05.
 - `west-coast-thunder`: https://www.westcoastthunder.com/. Added 2026-12-05.
 - `east-bay-rats-funcheap`: https://sf.funcheap.com/venue/east-bay-rats-mc/ (aggregator; East Bay Rats public events, none listed right now). Added 2026-12-05.
+- `bakersfield-toy-run`: https://bakersfieldtoyrun.org/. Added 2026-12-05.
+- `bikers-for-christ`: http://bikersforchrist.org/events (motorcycle ministry; lists its California chapters' toy runs and rides). Added 2026-12-05.
+- `stateride-ca`: https://stateride.info/motorcycle-events/california (aggregator). Added 2026-12-05.
+- `d76riders-ca`: https://d76riders.com/events/in/california (aggregator). Added 2026-12-05.
+- `rippin-toy-runs`: https://rippin.app/motorcycle-meets/toy-runs/ (aggregator, seasonal). Added 2026-12-05.
+- Instagram `millerbuilt_cycles_inc` (Miller Built Cycles, Cameron Park: shop rides and bike shows), `hangtownchoppers`, `2lanelife` (LA garage party). Added 2026-12-05.
