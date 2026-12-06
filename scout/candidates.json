@@ -142,6 +142,26 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "kiwanis-toy-run-humboldt-2026-12-13",
+      "title": "Kiwanis Toy Run (Humboldt)",
+      "type": "charity-run",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "city": null,
+      "region": "north-coast",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "UBNC Humboldt calendar of events",
+          "url": "https://www.ubnchumboldt.com/calendar-of-events.html",
+          "seen": "2026-12-06",
+          "details": "Listed as \"Sunday 13 Kiwanis Toy Run\" in UBNC's December 2026 calendar; no time, place or organizer details. May have replaced the UBNC Toy Run (first Sunday of December in past years), or be a separate Kiwanis event."
+        }
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
       "id": "halal-harleys-show-2027-01-10",
       "title": "Halal Harleys Motorcycle Show",
       "type": "ride-in-show",

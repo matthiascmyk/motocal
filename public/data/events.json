@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:57:09.000Z",
+  "updated": "2026-12-06T14:41:11.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1501,7 +1501,7 @@
       "free": true,
       "organizer": "United Bikers of Northern California",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.ubnchumboldt.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -1510,17 +1510,22 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "No 2026 announcement found as of Dec 6. The 2025 run was on the first Sunday of December, so check with the organizer before you ride.",
+      "statusNote": "UBNC's own 2026 calendar doesn't list its toy run. It shows a U.B.N.C. Veterans ride on Dec 6 and a Kiwanis Toy Run on Dec 13, with no details for either. Check with UBNC before you ride.",
       "grassroots": true,
       "sources": [
+        {
+          "url": "https://www.ubnchumboldt.com/calendar-of-events.html",
+          "label": "UBNC Humboldt calendar of events (2026)",
+          "kind": "organizer"
+        },
         {
           "url": "https://kymkemp.com/2025/10/29/united-bikers-of-northern-california-announces-50th-annual-toy-run/",
           "label": "UBNC press release (2025)",
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from the 2025 run"
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "bfc-ventura-county-toy-run-2026-12-12",
