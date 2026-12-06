@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:45:00.000Z",
+  "updated": "2026-12-06T23:52:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -535,9 +535,9 @@
       "destination": null,
       "admission": null,
       "free": false,
-      "organizer": null,
-      "organizerInstagram": null,
-      "website": null,
+      "organizer": "The Cycle Swap (Mike \"Otto\" Deutsch)",
+      "organizerInstagram": "thecycleswap",
+      "website": "https://hanfordcycleswap.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -549,6 +549,11 @@
       "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://hanfordcycleswap.com/",
+          "label": "Hanford Cycle Swap website",
+          "kind": "organizer"
+        },
         {
           "url": "https://www.lightningcustoms.com/state/california",
           "label": "LightningCustoms California calendar",
@@ -3353,7 +3358,7 @@
       "end": "2027-05-01",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "2026 hours: Friday vendor and early-bird load-in from 11 am; Saturday general admission 8 am to 3 pm, bike show winners at 1 pm. 2027 hours not posted yet.",
       "venue": "Kings County Fairgrounds",
       "address": "801 S 10th Ave, Hanford, CA 93230",
       "city": "Hanford",
@@ -3363,24 +3368,29 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "$15 in 2026; kids under 12 free",
+      "admission": "2026 prices: $15 a day, kids under 12 free. Bike show entry $25 with one day's admission.",
       "free": false,
-      "organizer": null,
-      "organizerInstagram": null,
-      "website": null,
+      "organizer": "The Cycle Swap (Mike \"Otto\" Deutsch)",
+      "organizerInstagram": "thecycleswap",
+      "website": "https://hanfordcycleswap.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
       "summary": "The Hanford Cycle Swap, a two-day spring motorcycle swap meet and bike show at the Kings County Fairgrounds, now in its sixth decade. For 2027 it adds Friday-night flat track racing at Kings Speedway on the fairgrounds.",
       "ageLimit": null,
       "rainPlan": null,
-      "camping": null,
+      "camping": "Friday night only. 2026 prices, cash at the gate: $40 motorcycle camping (one night, two days' admission), $120 vehicle space, $150 truck and trailer, $160 RV with water and power.",
       "status": "confirmed",
       "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://hanfordcycleswap.com/",
+          "label": "Hanford Cycle Swap website (still shows 2026 info as of Dec 6, 2026)",
           "kind": "organizer"
         },
         {
@@ -5474,9 +5484,9 @@
       "destination": null,
       "admission": null,
       "free": false,
-      "organizer": null,
-      "organizerInstagram": null,
-      "website": null,
+      "organizer": "The Cycle Swap (Mike \"Otto\" Deutsch)",
+      "organizerInstagram": "thecycleswap",
+      "website": "https://hanfordcycleswap.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -5490,6 +5500,11 @@
       "sources": [
         {
           "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://hanfordcycleswap.com/",
+          "label": "Hanford Cycle Swap website (still shows 2026 info as of Dec 6, 2026)",
           "kind": "organizer"
         }
       ],

@@ -622,6 +622,15 @@
       "addedBy": "matthias",
       "addedOn": "2026-12-06",
       "active": true
+    },
+    {
+      "id": "hanford-cycle-swap",
+      "kind": "organizer",
+      "url": "https://hanfordcycleswap.com/",
+      "label": "Hanford Cycle Swap (dates, schedule, info pages)",
+      "addedBy": "matthias",
+      "addedOn": "2026-12-06",
+      "active": true
     }
   ],
   "instagram": [
