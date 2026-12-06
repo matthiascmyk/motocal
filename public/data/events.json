@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:10:27.000Z",
+  "updated": "2026-12-06T01:16:20.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1646,6 +1646,58 @@
       "verifiedVia": "Organizer's Instagram"
     },
     {
+      "id": "hells-angels-nomads-turlock-toy-run-2026-12-12",
+      "series": "hells-angels-nomads-toy-run",
+      "title": "Toy Run for Turlock Salvation Army",
+      "type": "charity-run",
+      "tags": [
+        "all-ages"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "Meet at 10 am; the pack ride leaves at 11 am.",
+      "venue": "Mitchell's Modesto Harley-Davidson",
+      "address": "500 N Carpenter Rd, Modesto, CA",
+      "city": "Modesto",
+      "region": "central-valley",
+      "lat": 37.639,
+      "lng": -120.997,
+      "geo": "city",
+      "meetup": "Mitchell's Modesto Harley-Davidson",
+      "destination": "Salvation Army, Turlock",
+      "admission": "Bring an unwrapped toy.",
+      "free": true,
+      "organizer": "Red & White Nomads",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Nomads' annual toy run from Modesto to the Turlock Salvation Army.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Event listings show Saturday, Dec 12, hosted by the Red & White Nomads. The scout couldn't reach the host or the dealership's calendar to confirm it.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102332/toy-run-for-turlock-salvation-army",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/toy-run-for-turlock-salvation-army-modesto-ca-2026-12-12",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
+    },
+    {
       "id": "bakersfield-toy-run-2026-12-13",
       "series": "bakersfield-toy-run",
       "title": "Bakersfield Toy Run",
@@ -1711,6 +1763,64 @@
       "flyerSource": "https://bakersfieldtoyrun.org/"
     },
     {
+      "id": "tijuana-toy-run-2026-12-13",
+      "series": "tijuana-toy-run",
+      "title": "Tijuana Toy Run (Solo Angeles MC)",
+      "type": "charity-run",
+      "tags": [
+        "free",
+        "all-ages"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "In 2025, US riders gathered at 9 am at El Cajon Harley-Davidson and joined the Tijuana riders; toys were handed out downtown until about 3 pm.",
+      "venue": "El Cajon Harley-Davidson (US meetup)",
+      "address": "621 El Cajon Blvd, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "El Cajon Harley-Davidson",
+      "destination": "Avenida Revolución and Calle 7, Tijuana",
+      "admission": "Free. Bring a new, unwrapped, non-violent toy.",
+      "free": true,
+      "organizer": "Solo Angeles MC",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Solo Angeles' annual toy run, held since 1985: a caravan of thousands of riders from El Cajon and Tijuana delivering toys to kids on Avenida Revolución.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Event listings put the 41st run on Sunday, Dec 13. The club posts details on Facebook only, so the scout hasn't confirmed it.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/101588/solo-angeles-mc-41st-annual-toy-run",
+          "label": "CycleFish listing (2026)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/solo-angeles-mc-41st-annual-toy-run-el-cajon-ca-2026-12-13",
+          "label": "StateRide listing (2026)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.sandiegored.com/en/news/thousands-of-riders-set-for-tijuanas-40th-annual-toy-run",
+          "label": "San Diego Red on the 2025 run",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings and 2025 news"
+    },
+    {
       "id": "vintage-bike-oc-2026-12-13",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -1761,6 +1871,59 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "hb-santa-charity-ride-2026-12-24",
+      "series": "hb-santa-charity-ride",
+      "title": "Huntington Beach Santa Charity Ride",
+      "type": "charity-run",
+      "tags": [
+        "all-ages",
+        "food"
+      ],
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "startTime": "07:00",
+      "endTime": null,
+      "timeNote": "Santa suits and holiday gear encouraged.",
+      "venue": "Huntington Beach Elks Lodge #1959",
+      "address": "7711 Talbert Ave, Huntington Beach, CA",
+      "city": "Huntington Beach",
+      "region": "greater-la",
+      "lat": 33.66,
+      "lng": -117.999,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$20 with ride pin and breakfast; bring an unwrapped toy or gift card for Orangewood Children's Home.",
+      "free": false,
+      "organizer": "Huntington Beach Santa Claus Ride",
+      "organizerInstagram": null,
+      "website": "http://hbsantaclausride.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Christmas Eve ride of motorcycle Santas from the Huntington Beach Elks Lodge, with breakfast, raising gifts for Orangewood Children's Home.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Event listings show Christmas Eve at 7 am. The organizer's site couldn't be read, so check before you ride.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/101678/2027-huntington-beach-santa-charity-ride",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/2027-huntington-beach-santa-charity-ride-huntington-beach-ca-2026-12-24",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
+    },
+    {
       "id": "socal-cycle-swap-2026-12-27",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -1808,6 +1971,111 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "new-year-good-vibes-ride-2027-01-01",
+      "series": "new-year-good-vibes-ride",
+      "title": "New Year Good Vibes Ride",
+      "type": "run",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "10:45",
+      "endTime": null,
+      "timeNote": "Coffee and donuts in the morning; about 60 miles of foothill roads with a photo stop, ending at PJ's Roadhouse.",
+      "venue": "Miller Built Cycles",
+      "address": "3293 Saratoga Ln, Cameron Park, CA",
+      "city": "Cameron Park",
+      "region": "sacramento",
+      "lat": 38.669,
+      "lng": -120.987,
+      "geo": "city",
+      "meetup": null,
+      "destination": "PJ's Roadhouse",
+      "admission": "Free",
+      "free": true,
+      "organizer": "Miller Built Cycles and 41live",
+      "organizerInstagram": "millerbuilt_cycles_inc",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Miller Built Cycles' annual New Year's Day ride through the El Dorado County foothills.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Event listings show New Year's Day; the shop posts details on Facebook, so the scout hasn't confirmed it.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102346/new-year-good-vibes-ride",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/new-year-good-vibes-ride-cameron-park-ca-2027-01-01",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
+    },
+    {
+      "id": "ridn-free-polar-bear-ride-2027-01-01",
+      "series": "ridn-free-polar-bear-ride",
+      "title": "Rid'n Free Polar Bear Ride & Breakfast",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Eagles Hall",
+      "address": "1492 Bourbon St, Stockton, CA",
+      "city": "Stockton",
+      "region": "central-valley",
+      "lat": 37.958,
+      "lng": -121.291,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Rid'n Free MC, Chapter A",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 37th New Year's Day polar bear ride from Rid'n Free MC, with a breakfast buffet at the Eagles Hall.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "Event listings show New Year's Day at the Stockton Eagles Hall. No time posted; the club has no website.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/96083/chapter-a-37th-rid-n-free-polar-bear-ride-breakfast-buffett",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/chapter-a-37th-rid-n-free-polar-bear-ride-breakfast-buffett-stockton-ca-2027-01-01",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Event listings"
     },
     {
       "id": "biltwell-parts-labor-2027-01-09",
