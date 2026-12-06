@@ -12,10 +12,13 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 ## Scope calls
 
-- **Hells Angels support-club toy runs.** Two December toy runs are hosted by Red & White clubs: the Toy Run for Turlock Salvation Army (Dec 12, from Mitchell's Modesto H-D, host Red & White Nomads) and a "Red & White Berdoo" toy run (Dec 12, San Bernardino). Both are held as candidates. Should runs hosted by Hells Angels or support clubs go on the calendar when they're publicly promoted? (2026-12-05)
 - **Thunder Road Trading Post** (Sat Dec 12, 2 to 6 pm, Thunder Road Cafe & Motorcycles, West Hollywood, free): the organizer's Eventbrite page confirms it, but it's a vintage and makers holiday market in the shop's parking lot rather than a motorcycle event, so it was left off. Say if you want these monthly parking-lot parties listed as shop parties. (2026-12-05)
 - **StateRide 2027 dates look projected.** StateRide lists many annual rides for 2027 with long write-ups but no organizer links, and some point to last year's ticket pages. Those are kept as candidates only and StateRide is marked as an aggregator. (2026-12-05)
-- **NorCal Cycle & Car Swap 2027 dates came from OCR** of the organizer's schedule flyer (instagram.com/p/Df2HvhnBGm9): Feb 7, Apr 4, Jun 13, Aug 1, Oct 3 and Dec 5 (the last read as "DECS"). All six are Sundays, which fits. The same flyer lists a "Motherlode Motorcycle Show, June 5th" (read as "JUNE STH") with no venue; it's a candidate. A glance at the flyer would settle both. (2026-12-05)
+- **NorCal Cycle & Car Swap 2027 dates came from OCR** of the organizer's schedule flyer (instagram.com/p/Df2HvhnBGm9): Feb 7, Apr 4, Jun 13, Aug 1, Oct 3 and Dec 5 (the last read as "DECS"). All six are Sundays, which fits. The Motherlode Motorcycle Show (June 5) is confirmed by Matthias and is live with the venue as "Gold Country (venue TBA)". Where is it held? Add the town and hours, or tell the scout. A glance at the flyer would settle the Dec 5 swap date. (2026-12-05)
+
+- **Expected entries from event listings.** To show more, the Dec 5 evening run turned long-running annual events that only appear on listing sites into `expected` entries with a status note saying so: Tijuana Toy Run (Solo Angeles), the Nomads' Turlock toy run, HB Santa ride, two New Year's Day rides, Biltwell 100, Mayhem Rally, CMA National Rally, Street Vibrations, Bikes by the Bay, and seven North America majors. They flip to `confirmed` when the organizer's page or a second source turns up. Say if you'd rather keep listing-only events hidden. (2026-12-05)
+- **New region `elsewhere`** ("Elsewhere in North America") was added to `meta.json` for out-of-region majors. Those events have no map pin. The submit form now offers it too, and the worker geocodes it by city alone. (2026-12-05)
+- **Some hosts asked for fetch permission mid-run** (mamatriedshow.com, two LightningCustoms event pages). With no one approving, the requests timed out, so Mama Tried's own site and the official Daytona and Arizona Bike Week dates weren't checked. (2026-12-05)
 
 ## Possible duplicates
 
@@ -46,3 +49,6 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - `d76riders-ca`: https://d76riders.com/events/in/california (aggregator). Added 2026-12-05.
 - `rippin-toy-runs`: https://rippin.app/motorcycle-meets/toy-runs/ (aggregator, seasonal). Added 2026-12-05.
 - Instagram `millerbuilt_cycles_inc` (Miller Built Cycles, Cameron Park: shop rides and bike shows), `hangtownchoppers`, `2lanelife` (LA garage party). Added 2026-12-05.
+- `biltwell-events`: https://www.biltwellinc.com/pages/biltwell-events (all Biltwell events). Added 2026-12-05.
+- `bikes-by-the-bay`: https://bikesbythebay.us/ (United Bikers of Northern California). Added 2026-12-05.
+- `lightning-national`: https://www.lightningcustoms.com/motorcycle-events/ (aggregator, North America majors). Added 2026-12-05.

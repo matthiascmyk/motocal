@@ -232,6 +232,33 @@
       "active": true
     },
     {
+      "id": "lightning-national",
+      "kind": "aggregator",
+      "url": "https://www.lightningcustoms.com/motorcycle-events/",
+      "label": "LightningCustoms national list (North America majors; only runs about five months ahead)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "bikes-by-the-bay",
+      "kind": "organizer",
+      "url": "https://bikesbythebay.us/",
+      "label": "United Bikers of Northern California: Bikes by the Bay (and the UBNC calendar)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
+      "id": "biltwell-events",
+      "kind": "organizer",
+      "url": "https://www.biltwellinc.com/pages/biltwell-events",
+      "label": "Biltwell events (Parts & Labor, Biltwell 100 and 150, Kernville Kampout, Northwest Motofest, Gypsy Run)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-05",
+      "active": true
+    },
+    {
       "id": "q-chopper-runs",
       "kind": "search",
       "query": "motorcycle chopper run California {month} {year}",

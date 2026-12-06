@@ -342,6 +342,89 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "babes-ride-out-2027",
+      "title": "Babes Ride Out (California)",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Borrego Springs",
+      "region": "san-diego",
+      "venue": null,
+      "organizer": "Babes Ride Out",
+      "sightings": [
+        {
+          "source": "RevZilla / Babes Ride Out",
+          "url": "https://www.revzilla.com/babes-ride-out",
+          "seen": "2026-12-05",
+          "details": "2026: Borrego Springs Apr 24-26 (13th year) and Babes in the Dirt, Johnson Valley, Nov 6-8. 2027 dates not announced."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "cycle-gear-seaside-bike-night",
+      "title": "Cycle Gear Seaside Bike Night",
+      "type": "bike-night",
+      "start": null,
+      "end": null,
+      "city": "Seaside",
+      "region": "central-coast",
+      "venue": "Cycle Gear, 2001 Fremont Blvd",
+      "organizer": "Cycle Gear Seaside",
+      "sightings": [
+        {
+          "source": "Monterey County Now",
+          "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
+          "seen": "2026-12-05",
+          "details": "Free bike night at 5 pm on the second Tuesday of each month in the store lot: hot dogs, snacks, giveaways, 40 to 100-plus riders. Article from mid-2026 (\"next on July 14\"); current schedule unconfirmed."
+        }
+      ],
+      "note": "Next would be Tue Dec 8, 2026. Needs the store or a second source to confirm it still runs.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "idle-hands-2-2027-07",
+      "title": "Idle Hands 2 Chopper Show",
+      "type": "major-show",
+      "start": null,
+      "end": null,
+      "city": "Hooksett, NH",
+      "region": "elsewhere",
+      "venue": "100 Technology Drive",
+      "organizer": "Idle Hands Show",
+      "sightings": [
+        {
+          "source": "Idle Hands on Instagram (flyer text)",
+          "url": "https://www.instagram.com/p/DfZdbOzTshF/",
+          "seen": "2026-12-05",
+          "details": "Winning flyer for Idle Hands 2; OCR reads \"JULY 1\" (rest cut off), \"-10PM\", 100 Technology Drive, Hooksett, NH. The Lowlife Podcast says July 2027."
+        }
+      ],
+      "note": "North America major; needs the exact July date.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kernville-kampout-2027",
+      "title": "Biltwell Kernville Kampout",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Kernville",
+      "region": "central-valley",
+      "venue": "Frandy Campground",
+      "organizer": "Biltwell",
+      "sightings": [
+        {
+          "source": "Biltwell",
+          "url": "https://www.biltwellinc.com/en-ph/pages/kernville-kampout",
+          "seen": "2026-12-05",
+          "details": "21+ campout every year at the end of summer: bike show, games, live music. The 2026 dates are only on the flyer image; no 2027 date yet."
+        }
+      ],
+      "note": "Add as expected once the usual weekend is known (read the 2026 flyer, or wait for the 2027 announcement).",
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "north-bay-bike-night",
       "title": "North Bay Bike Night",
       "type": "bike-night",
@@ -366,6 +449,61 @@
           "details": "Listed for Wednesday May 6, 2026 (search result only); host still not named."
         }
       ]
+    },
+    {
+      "id": "northwest-motofest-2027",
+      "title": "Northwest Motofest",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Port Angeles, WA",
+      "region": "elsewhere",
+      "venue": "Extreme Sports Park",
+      "organizer": "Biltwell",
+      "sightings": [
+        {
+          "source": "Biltwell",
+          "url": "https://www.biltwellinc.com/en-ph/pages/northwest-motofest",
+          "seen": "2026-12-05",
+          "details": "\"August 7th and 8th\" (Fri 7 to Sun 9); flyer file named 2027, but those weekdays fit 2026, and the FAQ says 2027 details are still being worked out."
+        }
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "sideways-saturdays-redwood-acres",
+      "title": "Sideways Saturdays Motorcycle Racing",
+      "type": "race",
+      "start": null,
+      "end": null,
+      "city": "Eureka",
+      "region": "north-coast",
+      "venue": "Redwood Acres Raceway",
+      "organizer": "International Riders Helping People",
+      "sightings": [
+        {
+          "source": "Lost Coast Outpost",
+          "url": "https://lostcoastoutpost.com/lowdown/events/sideways-saturdays-motorcycle-racing",
+          "seen": "2026-12-05",
+          "details": "Dirt-track motorcycle racing on a 1/8-mile oval, vintage bikes included; Saturday June 27 (2026), gates 2 pm, racing 4 pm, $7. First in Humboldt in 40 years. No 2027 date."
+        }
+      ],
+      "note": "Flat track, so in scope. Watch for 2027 dates.",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "sturgis-2027",
+      "title": "Sturgis Motorcycle Rally",
+      "type": "rally",
+      "start": null,
+      "end": null,
+      "city": "Sturgis, SD",
+      "region": "elsewhere",
+      "venue": null,
+      "organizer": "City of Sturgis",
+      "sightings": [],
+      "note": "Not seen in any source this run. Find the official 2027 dates (it runs in early August) and add it.",
+      "firstSeen": "2026-12-05"
     },
     {
       "id": "vjmc-poway-show-n-ride",
