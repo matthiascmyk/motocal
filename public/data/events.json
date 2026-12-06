@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:52:31.931Z",
+  "updated": "2026-12-06T00:55:52.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1865,8 +1865,8 @@
       "end": "2027-01-17",
       "startTime": "10:00",
       "endTime": "16:00",
-      "timeNote": "The organizer's website lists 10 am to 4 pm at the Carousel Ballroom, but part of that page still shows last year's date, so check the venue before you go.",
-      "venue": "Carousel Ballroom",
+      "timeNote": "10 am to 4 pm. The organizer's newest flyer names SVN West at 10 South Van Ness Ave.",
+      "venue": "SVN West",
       "address": "10 South Van Ness Ave, San Francisco, CA",
       "city": "San Francisco",
       "region": "bay-area",
@@ -1875,7 +1875,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "$25; bike entry $50 with one admission included (20 spots per class)",
+      "admission": "$25 at the door; bike entry $50 with one admission included (20 spots per class)",
       "free": false,
       "organizer": "Frisco Choppers",
       "organizerInstagram": "friscochoppersofficial",
@@ -1903,7 +1903,7 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram and website"
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "paradise-road-show-2027-01-23",
@@ -2064,6 +2064,54 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "norcal-cycle-car-swap-2027-02-07",
+      "series": "norcal-cycle-car-swap",
+      "title": "NorCal Cycle & Car Swap",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vendors"
+      ],
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "timeNote": "Hours and price are from the 2026 swaps; the 2027 schedule flyer lists dates only.",
+      "venue": "West Wind Sacramento 6 Drive-in",
+      "address": "9616 Oates Dr, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.5816,
+      "lng": -121.4944,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 for spectators (2026 price)",
+      "free": false,
+      "organizer": "NorCal Cycle & Car Swap",
+      "organizerInstagram": "thecycleswap",
+      "website": "http://www.norcalcycleandcarswap.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "label": "The Cycle Swap on Instagram: 2027 schedule flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
+    },
+    {
       "id": "vintage-bike-oc-2027-02-14",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -2210,6 +2258,54 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "norcal-cycle-car-swap-2027-04-04",
+      "series": "norcal-cycle-car-swap",
+      "title": "NorCal Cycle & Car Swap",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vendors"
+      ],
+      "start": "2027-04-04",
+      "end": "2027-04-04",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "timeNote": "Hours and price are from the 2026 swaps; the 2027 schedule flyer lists dates only.",
+      "venue": "West Wind Sacramento 6 Drive-in",
+      "address": "9616 Oates Dr, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.5816,
+      "lng": -121.4944,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 for spectators (2026 price)",
+      "free": false,
+      "organizer": "NorCal Cycle & Car Swap",
+      "organizerInstagram": "thecycleswap",
+      "website": "http://www.norcalcycleandcarswap.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "label": "The Cycle Swap on Instagram: 2027 schedule flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "vintage-bike-oc-2027-04-11",
@@ -2663,6 +2759,54 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "norcal-cycle-car-swap-2027-06-13",
+      "series": "norcal-cycle-car-swap",
+      "title": "NorCal Cycle & Car Swap",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vendors"
+      ],
+      "start": "2027-06-13",
+      "end": "2027-06-13",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "timeNote": "Hours and price are from the 2026 swaps; the 2027 schedule flyer lists dates only.",
+      "venue": "West Wind Sacramento 6 Drive-in",
+      "address": "9616 Oates Dr, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.5816,
+      "lng": -121.4944,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 for spectators (2026 price)",
+      "free": false,
+      "organizer": "NorCal Cycle & Car Swap",
+      "organizerInstagram": "thecycleswap",
+      "website": "http://www.norcalcycleandcarswap.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "label": "The Cycle Swap on Instagram: 2027 schedule flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
+    },
+    {
       "id": "vintage-bike-oc-2027-06-13",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -3014,6 +3158,54 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
+      "id": "norcal-cycle-car-swap-2027-08-01",
+      "series": "norcal-cycle-car-swap",
+      "title": "NorCal Cycle & Car Swap",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vendors"
+      ],
+      "start": "2027-08-01",
+      "end": "2027-08-01",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "timeNote": "Hours and price are from the 2026 swaps; the 2027 schedule flyer lists dates only.",
+      "venue": "West Wind Sacramento 6 Drive-in",
+      "address": "9616 Oates Dr, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.5816,
+      "lng": -121.4944,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 for spectators (2026 price)",
+      "free": false,
+      "organizer": "NorCal Cycle & Car Swap",
+      "organizerInstagram": "thecycleswap",
+      "website": "http://www.norcalcycleandcarswap.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "label": "The Cycle Swap on Instagram: 2027 schedule flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
+    },
+    {
       "id": "vintage-bike-oc-2027-08-08",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -3259,6 +3451,54 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
+      "id": "norcal-cycle-car-swap-2027-10-03",
+      "series": "norcal-cycle-car-swap",
+      "title": "NorCal Cycle & Car Swap",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vendors"
+      ],
+      "start": "2027-10-03",
+      "end": "2027-10-03",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "timeNote": "Hours and price are from the 2026 swaps; the 2027 schedule flyer lists dates only.",
+      "venue": "West Wind Sacramento 6 Drive-in",
+      "address": "9616 Oates Dr, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.5816,
+      "lng": -121.4944,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 for spectators (2026 price)",
+      "free": false,
+      "organizer": "NorCal Cycle & Car Swap",
+      "organizerInstagram": "thecycleswap",
+      "website": "http://www.norcalcycleandcarswap.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "label": "The Cycle Swap on Instagram: 2027 schedule flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
+    },
+    {
       "id": "vintage-bike-oc-2027-10-10",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -3455,6 +3695,54 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "norcal-cycle-car-swap-2027-12-05",
+      "series": "norcal-cycle-car-swap",
+      "title": "NorCal Cycle & Car Swap",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vendors"
+      ],
+      "start": "2027-12-05",
+      "end": "2027-12-05",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "timeNote": "Hours and price are from the 2026 swaps; the 2027 schedule flyer lists dates only.",
+      "venue": "West Wind Sacramento 6 Drive-in",
+      "address": "9616 Oates Dr, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.5816,
+      "lng": -121.4944,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 for spectators (2026 price)",
+      "free": false,
+      "organizer": "NorCal Cycle & Car Swap",
+      "organizerInstagram": "thecycleswap",
+      "website": "http://www.norcalcycleandcarswap.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
+      "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df2HvhnBGm9/",
+          "label": "The Cycle Swap on Instagram: 2027 schedule flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "vintage-bike-oc-2027-12-12",
