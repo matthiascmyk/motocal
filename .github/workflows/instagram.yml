@@ -37,8 +37,12 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           OCR: "1"
           PREVIOUS_CACHE: /tmp/previous-cache.json
+      - name: Use the last cache when Instagram wasn't read this run (push runs, or Instagram refused)
+        run: mkdir -p /tmp/ig && { [ -f /tmp/ig/latest.json ] || cp /tmp/previous-cache.json /tmp/ig/latest.json 2>/dev/null || true; }
       - name: Check every attached flyer against its listing
         run: node scripts/check-flyers.mjs /tmp/ig
+      - name: Find flyers for listings that have none
+        run: node scripts/find-flyers.mjs /tmp/ig
       - name: Replace the ig-cache branch
         run: |
           [ -f /tmp/ig/latest.json ] || cp /tmp/previous-cache.json /tmp/ig/latest.json 2>/dev/null || true

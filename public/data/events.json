@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:58:00.000Z",
+  "updated": "2026-12-07T00:20:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1457,7 +1457,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgXqX92BOp0/",
       "summary": "Sacramento's monthly parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. The organizer bills this one as the last swap of 2026.",
       "ageLimit": null,
       "rainPlan": null,
@@ -1479,9 +1479,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DgXqX92BOp0/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "ubnc-toy-run-2026-12-06",
@@ -1626,7 +1625,7 @@
       "website": "https://nevadacountytoyrun.com/events/toy-run/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgeTjSySheJ/",
       "summary": "The 35th Nevada County Toy Run: thousands of bikes parade through Nevada City and Grass Valley to the fairgrounds, delivering toys and holiday dinners to local families.",
       "ageLimit": null,
       "rainPlan": "Rain or shine",
@@ -1658,9 +1657,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DgeTjSySheJ/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "hells-angels-nomads-turlock-toy-run-2026-12-12",
@@ -2301,7 +2299,7 @@
       "website": "https://www.friscochoppers.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgLV1otysKH/",
       "summary": "The fourth annual bike show from Frisco Choppers, the San Francisco Harley shop open since 1975, with judged classes from Knuckleheads and Panheads to FXRs, Dynas and baggers.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2323,9 +2321,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DgLV1otysKH/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "paradise-road-show-2027-01-23",
@@ -2359,7 +2356,7 @@
       "website": "https://www.paradiseroadshow.com",
       "ticketUrl": "https://buytickets.at/paradiseroadshow/2417862",
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgiQGI1lWw0/",
       "summary": "The 11th Paradise Road Show moves to the Palm Springs Surf Club for one day: a lineup of 1984-and-older choppers and cars, vintage vendors and a heated pool. Show bikes just need a ticket.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2381,9 +2378,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DgiQGI1lWw0/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "socal-cycle-swap-2027-01-31",
@@ -2535,7 +2531,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DfUwJz6iTMM/"
+      }
     },
     {
       "id": "norcal-cycle-car-swap-2027-02-07",
@@ -2567,7 +2566,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2584,9 +2583,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "vintage-bike-oc-2027-02-14",
@@ -2841,7 +2839,10 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df7aJMWBz2n/"
+      }
     },
     {
       "id": "socal-cycle-swap-2027-03-28",
@@ -3067,7 +3068,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3084,9 +3085,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "vintage-bike-oc-2027-04-11",
@@ -3853,7 +3853,10 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's flyer, confirmed by Moto Cal"
+      "verifiedVia": "Organizer's flyer, confirmed by Moto Cal",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
+      }
     },
     {
       "id": "party-at-the-pen-east-2027-06-12",
@@ -3940,7 +3943,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3957,9 +3960,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "vintage-bike-oc-2027-06-13",
@@ -4090,7 +4092,7 @@
       "website": "https://www.bornfreeshow.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgV2mWxy4DU/",
       "summary": "California's biggest chopper show: invited builders' bikes, a swap meet and a weekend of old motorcycles in Santiago Canyon.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4117,9 +4119,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram and website",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DgV2mWxy4DU/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "lost-coast-rally-2027-06-26",
@@ -4495,7 +4496,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4512,9 +4513,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "sturgis-2027-08-06",
@@ -5038,7 +5038,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5055,9 +5055,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "vintage-bike-oc-2027-10-10",
@@ -5187,7 +5186,7 @@
       "website": "https://www.biltwellinc.com/pages/biltwell-150-landing-page",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DfScWf1gmJI/",
       "summary": "Biltwell's new, longer take on the Biltwell 100: a weekend off-road ride-race on Northern Nevada desert, about 90 minutes southeast of Reno.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5209,9 +5208,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website and Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DfScWf1gmJI/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "socal-cycle-swap-2027-10-31",
@@ -5391,7 +5389,7 @@
       "website": "http://www.norcalcycleandcarswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/",
       "summary": "Sacramento's parts swap on the West Wind drive-in lot: motorcycle and car parts, project bikes, tools and oddities. In 2027 it runs every other month.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5408,9 +5406,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df2HvhnBGm9/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "vintage-bike-oc-2027-12-12",
@@ -5571,7 +5568,8 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram"
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": null
     }
   ]
 }

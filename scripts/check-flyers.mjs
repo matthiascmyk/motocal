@@ -14,42 +14,77 @@ const { events } = JSON.parse(readFileSync(new URL("../public/data/events.json",
 const cachePath = `${outDir}/latest.json`;
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath)) : { accounts: {} };
 const igImage = {};
-for (const a of Object.values(cache.accounts || {})) for (const p of a.posts || []) if (p.url) igImage[p.url.replace(/\/$/, "")] = { image: p.image, text: p.flyerText };
+for (const [handle, a] of Object.entries(cache.accounts || {})) for (const p of a.posts || []) if (p.url) igImage[p.url.replace(/\/$/, "")] = { handle, image: p.image, text: p.flyerText, caption: p.caption || "" };
 
+// Stylized flyers often defeat a single OCR pass, so read each image several ways
+// (as is, enlarged and evened out, and inverted for light-on-dark lettering) and keep all the text.
 async function ocr(url) {
-  const tmp = `/tmp/fc-${Math.random().toString(36).slice(2)}.img`;
+  const tmp = `/tmp/fc-${Math.random().toString(36).slice(2)}`;
+  const files = [`${tmp}.img`, `${tmp}-a.png`, `${tmp}-b.png`];
   try {
     const r = await fetch(url, { headers: { "user-agent": "MotoCal flyer check (+https://motocal.co)" } });
     if (!r.ok) return null;
-    writeFileSync(tmp, Buffer.from(await r.arrayBuffer()));
-    const { stdout } = await run("tesseract", [tmp, "-", "--psm", "11"], { timeout: 60000 });
-    return stdout.replace(/\s+/g, " ").trim();
-  } catch { return null; } finally { try { unlinkSync(tmp); } catch {} }
+    writeFileSync(files[0], Buffer.from(await r.arrayBuffer()));
+    const texts = [];
+    const read = async (f, psm) => {
+      try { const { stdout } = await run("tesseract", [f, "-", "--psm", psm], { timeout: 60000 }); texts.push(stdout); } catch {}
+    };
+    await read(files[0], "11");
+    try {
+      await run("convert", [files[0] + "[0]", "-resize", "200%", "-colorspace", "Gray", "-normalize", "-sharpen", "0x1", files[1]], { timeout: 60000 });
+      await run("convert", [files[1], "-negate", files[2]], { timeout: 60000 });
+      await read(files[1], "11"); await read(files[1], "3"); await read(files[2], "11");
+    } catch {}
+    const text = texts.join(" ").replace(/\s+/g, " ").trim();
+    return text || null;
+  } catch { return null; } finally { for (const f of files) try { unlinkSync(f); } catch {} }
 }
 
 function dateOnFlyer(text, iso) {
-  const T = ` ${text.toUpperCase().replace(/[^A-Z0-9/.\- ]/g, " ")} `;
+  const T = fixDates(` ${text.toUpperCase().replace(/[^A-Z0-9/.\- ]/g, " ")} `);
   const [y, m, d] = iso.split("-").map(Number);
   const month = MONTHS[m - 1];
-  const named = T.includes(month) && new RegExp(`(^|[^0-9])0?${d}(ST|ND|RD|TH)?([^0-9]|$)`).test(T);
+  // The day has to sit right next to the month ("JULY 10", "10 JULY", "DEC. 5TH"), not anywhere on the flyer.
+  const named = new RegExp(`${month}[A-Z]*\\.?,? ?0?${d}(ST|ND|RD|TH)?([^0-9]|$)|(^|[^0-9])0?${d}(ST|ND|RD|TH)? (OF )?${month}`).test(T);
   const numeric = new RegExp(`(^|[^0-9])0?${m}[/.\\-]0?${d}([^0-9]|$)`).test(T);
   return named || numeric;
+}
+
+// OCR often swaps look-alike characters in dates ("0CT3", "DECS", "JUNE STH"); undo that next to month names.
+const LOOKALIKE = { O: "0", Q: "0", D: "0", I: "1", L: "1", Z: "2", S: "5", B: "8", G: "6", T: "7" };
+function fixDates(T) {
+  return T.replace(/\b0CT/g, "OCT").replace(/\b(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)([A-Z]*\.? ?)([0-9OQDILZSBGT]{1,2})(ST|ND|RD|TH)?(?=[^A-Z0-9]|$)/g,
+    (m, mon, mid, day, suf) => {
+      const ok = /[0-9]/.test(day) || suf || (mid === "" && /^[SOILBZ]$/.test(day));
+      return ok ? mon + mid + day.replace(/[A-Z]/g, (c) => LOOKALIKE[c] || c) + (suf || "") : m;
+    });
 }
 
 const results = [];
 for (const e of events) {
   const f = e.flyer || e.instagramPost ? e : e.flyerPending || {};
   if ((e.end || e.start) < today || !(f.flyer || f.instagramPost)) continue;
-  let text = null, how;
+  let text = null, how, caption = "";
   if (f.flyer) { text = await ocr(f.flyer); how = "site flyer"; }
   else {
     const hit = igImage[f.instagramPost.replace(/\/$/, "")];
     how = "instagram flyer";
-    text = hit ? hit.text || (hit.image ? await ocr(hit.image) : null) : null;
+    // Only the organizer's own caption can vouch for a flyer.
+    caption = hit && e.organizerInstagram && hit.handle.toLowerCase() === e.organizerInstagram.toLowerCase() ? hit.caption : "";
+    if (hit) {
+      text = hit.text || null;
+      // The cached OCR is a single quick pass; read the image properly when it didn't find the date.
+      if (hit.image && !(text && dateOnFlyer(text, e.start))) {
+        const more = await ocr(hit.image);
+        if (more) text = [text, more].filter(Boolean).join(" ");
+      }
+    }
   }
   let verdict;
-  if (!text || text.length < 15) verdict = "unreadable";
-  else if (dateOnFlyer(text, e.start)) verdict = "ok";
+  if (text && text.length >= 15 && dateOnFlyer(text, e.start)) verdict = "ok";
+  // The organizer's own post naming the date vouches for the flyer it carries.
+  else if (caption && dateOnFlyer(caption, e.start)) { verdict = "ok"; how += " (date in the post's caption)"; }
+  else if (!text || text.length < 15) verdict = "unreadable";
   // Only call it a mismatch when the OCR clearly read some date; stylized lettering often comes out as noise.
   else verdict = new RegExp(`\\b(${MONTHS.join("|")})[A-Z]*\\.? ?\\d{1,2}|\\b\\d{1,2}/\\d{1,2}\\b`).test(text.toUpperCase()) ? "mismatch" : "unreadable";
   results.push({ id: e.id, start: e.start, end: e.end, status: e.status, held: !!e.flyerPending, how, verdict, flyerText: text ? text.slice(0, 600) : null });
