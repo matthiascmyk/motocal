@@ -1559,7 +1559,7 @@
       "organizerInstagram": null,
       "website": "https://bikersforchrist.org/event-6866165",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://bikersforchrist.org/resources/Pictures/ventura-county-bfc-26th-toy-run.jpeg",
       "instagramPost": null,
       "summary": "The 26th annual toy run from the Ventura County chapter of Bikers for Christ, a motorcycle ministry. Riders bring new toys for children in El Rio.",
       "ageLimit": null,
@@ -1587,10 +1587,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://bikersforchrist.org/resources/Pictures/ventura-county-bfc-26th-toy-run.jpeg",
-        "flyerSource": "http://bikersforchrist.org/events"
-      }
+      "flyerSource": "http://bikersforchrist.org/events",
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "nevada-county-toy-run-2026-12-12",
@@ -1746,7 +1744,7 @@
       "organizerInstagram": null,
       "website": "https://bakersfieldtoyrun.org/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://bakersfieldtoyrun.org/wp-content/uploads/2026/11/2026_FlyerV4.jpg",
       "instagramPost": null,
       "summary": "The 43rd Bakersfield Toy Run: riders stage at Beach Park and parade to the Kern County Fairgrounds with toys and canned food for the Salvation Army. Coffee and donuts at staging; food and a beer booth at the fairgrounds.",
       "ageLimit": null,
@@ -1779,10 +1777,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://bakersfieldtoyrun.org/wp-content/uploads/2026/11/2026_FlyerV4.jpg",
-        "flyerSource": "https://bakersfieldtoyrun.org/"
-      }
+      "flyerSource": "https://bakersfieldtoyrun.org/",
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "tijuana-toy-run-2026-12-13",
