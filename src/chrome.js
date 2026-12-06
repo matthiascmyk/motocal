@@ -3,7 +3,7 @@
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
 
-export const ASSET_V = "20261205h"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261206a"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "Moto Cal: California chopper and grassroots motorcycle calendar";
@@ -17,7 +17,7 @@ export function head({ title, description, path = "/", image = "/img/og.png", no
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
-${noindex ? '<meta name="robots" content="noindex">\n' : ""}<meta name="theme-color" content="#1a1816">
+${noindex ? '<meta name="robots" content="noindex">\n' : ""}<meta name="theme-color" content="#0c0b09">
 <meta property="og:site_name" content="Moto Cal">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title || "Moto Cal")}">
