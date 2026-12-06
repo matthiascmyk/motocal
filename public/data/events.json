@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:41:11.000Z",
+  "updated": "2026-12-06T23:45:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -3345,8 +3345,9 @@
       "title": "Hanford Motorcycle Show & Swap Meet",
       "type": "swap-meet",
       "tags": [
-        "swap-area",
-        "bike-show"
+        "bike-show",
+        "camping",
+        "swap-area"
       ],
       "start": "2027-04-30",
       "end": "2027-05-01",
@@ -3354,7 +3355,7 @@
       "endTime": null,
       "timeNote": null,
       "venue": "Kings County Fairgrounds",
-      "address": "801 S 10th Ave, Hanford, CA 93232",
+      "address": "801 S 10th Ave, Hanford, CA 93230",
       "city": "Hanford",
       "region": "central-valley",
       "lat": 36.3275,
@@ -3362,7 +3363,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "$10; kids under 12 free (2026 prices)",
+      "admission": "$15 in 2026; kids under 12 free",
       "free": false,
       "organizer": null,
       "organizerInstagram": null,
@@ -3370,14 +3371,18 @@
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "A spring motorcycle swap meet and bike show at the Kings County Fairgrounds.",
+      "summary": "The Hanford Cycle Swap, a two-day spring motorcycle swap meet and bike show at the Kings County Fairgrounds, now in its sixth decade. For 2027 it adds Friday-night flat track racing at Kings Speedway on the fairgrounds.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't announced. The 2026 swap ran Friday–Saturday, May 1–2.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
+          "kind": "organizer"
+        },
         {
           "url": "https://www.lightningcustoms.com/state/california",
           "label": "LightningCustoms California calendar (2026)",
@@ -3389,8 +3394,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from 2026"
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Event flyer"
     },
     {
       "id": "vintage-torque-fest-2027-04-30",
@@ -5446,6 +5451,50 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "hanford-swap-flat-track-2027-04-30",
+      "series": "hanford-swap-flat-track",
+      "title": "Flat Track Racing at the Hanford Swap",
+      "type": "race",
+      "tags": [],
+      "start": "2027-04-30",
+      "end": "2027-04-30",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday night. Race classes to be announced.",
+      "venue": "Kings Speedway (Kings County Fairgrounds)",
+      "address": "801 S 10th Ave, Hanford, CA 93230",
+      "city": "Hanford",
+      "region": "central-valley",
+      "lat": 36.3275,
+      "lng": -119.6457,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Friday-night motorcycle flat track racing on Kings Speedway's 3/8-mile banked clay oval, during the Hanford Cycle Swap weekend.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Event flyer"
     }
   ]
 }

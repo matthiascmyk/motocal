@@ -68,3 +68,7 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - `vintage-motorcycle-days`: https://vintagemotorcycledays.com/ (AMA, Mid-Ohio). Added 2026-12-06.
 - `eventbrite-norcal-moto` and `eventbrite-socal-moto`: Eventbrite motorcycle listing pages (Patterson and Victorville) that cover most of the state (aggregators). Added 2026-12-06.
 - `allevents-folsom-moto`: https://allevents.in/folsom/motorcycling (aggregator, Sacramento area). Added 2026-12-06.
+
+## Flyers Matthias sent in
+
+- 2026-12-06: Flat Track Racing at the Hanford Swap (Apr 30, 2027, Kings Speedway) and the 2027 Hanford swap dates (Apr 30–May 1). Both listed as confirmed from his flyer, with no flyer image attached. When the organizer posts this flyer (Instagram or site), add that link as a source and attach the flyer after the usual check.
