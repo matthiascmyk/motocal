@@ -666,6 +666,60 @@
       "addedBy": "scout",
       "addedOn": "2026-12-07",
       "active": true
+    },
+    {
+      "id": "daytona-bike-week",
+      "name": "Daytona Bike Week (official dates and logo)",
+      "url": "https://www.daytonabeach.com/bike-week/",
+      "kind": "organizer",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "texas-fandango",
+      "name": "The Texas Fandango",
+      "url": "https://thetexasfandango.com/",
+      "kind": "organizer",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "colorado-motorcycle-expo",
+      "name": "Colorado Motorcycle Expo",
+      "url": "https://coloradomotorcycleexpo.com/",
+      "kind": "organizer",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "donnie-smith-bike-show",
+      "name": "Donnie Smith Bike Show",
+      "url": "https://donniesmithbikeshow.com/",
+      "kind": "organizer",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "motoblot",
+      "name": "Motoblot (Chicago)",
+      "url": "https://motoblot.com/",
+      "kind": "organizer",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "las-vegas-bikefest",
+      "name": "Las Vegas BikeFest",
+      "url": "https://www.lasvegasbikefest.com",
+      "kind": "organizer",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
     }
   ],
   "instagram": [
@@ -748,7 +802,8 @@
     "millerbuilt_cycles_inc",
     "hangtownchoppers",
     "2lanelife",
-    "bayareabike9t"
+    "bayareabike9t",
+    "babesrideout"
   ],
   "hashtags": [
     "motorcycleswapmeet",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:04:31.000Z",
+  "updated": "2026-12-07T17:13:40.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1535,6 +1535,151 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "cycle-gear-seaside-bike-night-2026-12-08",
+      "series": "cycle-gear-seaside-bike-night",
+      "title": "Cycle Gear Seaside Bike Night",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "Second Tuesday of every month. Crowds thin out in winter.",
+      "venue": "Cycle Gear Seaside",
+      "address": "2001 Fremont Blvd, Seaside, CA",
+      "city": "Seaside",
+      "region": "central-coast",
+      "lat": 36.611,
+      "lng": -121.851,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear Seaside",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Monthly bike night in the Cycle Gear lot in Seaside: hot dogs, snacks, giveaways and a mixed crowd of riders.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
+          "label": "Monterey County Now",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "News article"
+    },
+    {
+      "id": "high-sierra-rally-2026-12-10",
+      "series": "high-sierra-rally",
+      "title": "High Sierra Rally",
+      "type": "rally",
+      "tags": [],
+      "start": "2026-12-10",
+      "end": "2026-12-13",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "For intermediate to advanced riders on street-legal dual-sport or ADV bikes.",
+      "venue": "Alabama Hills",
+      "address": null,
+      "city": "Lone Pine",
+      "region": "inland-desert",
+      "lat": 36.606,
+      "lng": -118.063,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$325 per rider; hotels not included",
+      "free": false,
+      "organizer": "Breaking Away Adventures",
+      "organizerInstagram": null,
+      "website": "https://breakingawayadventures.squarespace.com/high-sierra-rally",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A dual-sport and ADV ride weekend in the Alabama Hills outside Lone Pine.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://breakingawayadventures.squarespace.com/high-sierra-rally",
+          "label": "Breaking Away Adventures: High Sierra Rally",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "4-horsemen-toy-drive-party-2026-12-12",
+      "series": "4-horsemen-toy-drive-party",
+      "title": "4 Horsemen Toy Drive Party",
+      "type": "club-party",
+      "tags": [
+        "21-plus"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "20:00",
+      "endTime": "23:45",
+      "timeNote": null,
+      "venue": "4's Stable",
+      "address": null,
+      "city": "Richmond",
+      "region": "bay-area",
+      "lat": 37.936,
+      "lng": -122.348,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Three toys gets you in free; five toys gets you in with a drink; $10 without toys",
+      "free": false,
+      "organizer": "4 Horsemen",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Saturday-night toy drive party in Richmond with DJs. Bring toys for free entry.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102326/4-horsemen-toy-drive-party",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/4-horsemen-toy-drive-party-richmond-ca-2026-12-12",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listings"
+    },
+    {
       "id": "bfc-ventura-county-toy-run-2026-12-12",
       "series": "bfc-ventura-county-toy-run",
       "title": "Bikers for Christ Ventura County Toy Run",
@@ -1593,6 +1738,51 @@
       "verifiedVia": "Organizer's flyer (read in today's flyer check)",
       "flyerSource": "http://bikersforchrist.org/events",
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "nevada-county-toy-run-folsom-ride-2026-12-12",
+      "series": "nevada-county-toy-run-folsom-ride",
+      "title": "Folsom Ride to the Nevada County Toy Run",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "09:30",
+      "endTime": "14:00",
+      "timeNote": "Meet at 9:30 am; the group rides up to the Nevada County Toy Run, which leaves the Rood Center at noon.",
+      "venue": "Gas station, 7620 Folsom-Auburn Rd",
+      "address": "7620 Folsom-Auburn Rd, Folsom, CA",
+      "city": "Folsom",
+      "region": "sacramento",
+      "lat": 38.678,
+      "lng": -121.176,
+      "geo": "city",
+      "meetup": "7620 Folsom-Auburn Rd, Folsom",
+      "destination": "Nevada County Toy Run, Nevada City",
+      "admission": "Bring an unwrapped gift",
+      "free": true,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A group ride from Folsom up to the Nevada County Toy Run. Any bike with a plate is welcome; bring an unwrapped gift.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://allevents.in/folsom/nevada-county-food-and-toy-run-any-bike-with-a-lic-plate/200031088528925",
+          "label": "allevents listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
     },
     {
       "id": "nevada-county-toy-run-2026-12-12",
@@ -1664,6 +1854,53 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "red-white-berdoo-toy-run-2026-12-12",
+      "series": "red-white-berdoo-toy-run",
+      "title": "Red & White Toy Run (San Bernardino)",
+      "type": "charity-run",
+      "tags": [
+        "all-ages"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "San Bernardino",
+      "region": "inland-desert",
+      "lat": 34.108,
+      "lng": -117.29,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Bring a new unwrapped toy",
+      "free": true,
+      "organizer": "Red & White (San Bernardino)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Red & White crew's December toy run in San Bernardino. Bring a new, unwrapped toy.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "label": "Rippin toy-run list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
     },
     {
       "id": "hells-angels-nomads-turlock-toy-run-2026-12-12",
@@ -1789,6 +2026,60 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "frank-rose-toy-run-2026-12-13",
+      "series": "frank-rose-toy-run",
+      "title": "Frank Rose Toy Run",
+      "type": "charity-run",
+      "tags": [
+        "live-music",
+        "food",
+        "raffle"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "11:30",
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Cloverdale Citrus Fair",
+      "address": "1 Citrus Fair Dr, Cloverdale, CA",
+      "city": "Cloverdale",
+      "region": "north-coast",
+      "lat": 38.805,
+      "lng": -123.017,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "A new unwrapped toy plus $10",
+      "free": false,
+      "organizer": "Cloverdale Lions Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cloverdale's toy run at the Citrus Fair grounds, with music, barbecue, a raffle and a bar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102351/frank-rose-toy-run",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/frank-rose-toy-run-cloverdale-ca-2026-12-13",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listings"
+    },
+    {
       "id": "tijuana-toy-run-2026-12-13",
       "series": "tijuana-toy-run",
       "title": "Tijuana Toy Run (Solo Angeles MC)",
@@ -1897,6 +2188,53 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "shriners-toy-run-2026-12-20",
+      "series": "shriners-toy-run",
+      "title": "Shriners Toy Run",
+      "type": "charity-run",
+      "tags": [
+        "all-ages"
+      ],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "09:30",
+      "endTime": null,
+      "timeNote": "Meet at 9 am at the Sunland Recreation Center; kickstands up at 9:30.",
+      "venue": "Sunland Recreation Center (start)",
+      "address": null,
+      "city": "Sunland",
+      "region": "greater-la",
+      "lat": 34.262,
+      "lng": -118.316,
+      "geo": "city",
+      "meetup": "Sunland Recreation Center",
+      "destination": "Shriners Auditorium, downtown Los Angeles",
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Sunday toy run from Sunland to the Shriners Auditorium in downtown Los Angeles.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://allevents.in/sunland/shriners-toy-run-2026/200031139881959",
+          "label": "allevents listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
       "id": "hb-santa-charity-ride-2026-12-24",
       "series": "hb-santa-charity-ride",
       "title": "Huntington Beach Santa Charity Ride",
@@ -2002,6 +2340,99 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "biggs-hog-new-years-day-ride-2027-01-01",
+      "series": "biggs-hog-new-years-day-ride",
+      "title": "Biggs H.O.G. New Year's Day Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Ride briefing at 9 am; about 34 miles to Richie's in Murrieta. Guests are welcome and sign a release.",
+      "venue": "Starbucks, 126 Knoll Rd (start)",
+      "address": "126 Knoll Rd, San Marcos, CA 92069",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "lat": 33.143,
+      "lng": -117.166,
+      "geo": "city",
+      "meetup": "Starbucks, 126 Knoll Rd, San Marcos",
+      "destination": "Richie's All American Diner, Murrieta",
+      "admission": null,
+      "free": true,
+      "organizer": "Biggs H.O.G. Chapter #0270",
+      "organizerInstagram": null,
+      "website": "https://0270.hogscan.com/node/1220",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Biggs H.O.G. chapter's traditional New Year's Day ride from San Marcos to breakfast in Murrieta.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://0270.hogscan.com/node/1220",
+          "label": "Biggs H.O.G. chapter ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "gilroy-burrito-run-2027-01-01",
+      "series": "gilroy-burrito-run",
+      "title": "Gilroy Burrito Run",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "ride-in"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Every New Year's Day from about 10 am.",
+      "venue": "Cielito Lindo",
+      "address": "7451 Monterey St, Gilroy, CA",
+      "city": "Gilroy",
+      "region": "bay-area",
+      "lat": 37.006,
+      "lng": -121.568,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A long-running New Year's Day ride-in at a Gilroy taqueria that draws riders from all over Northern California.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://happeningnext.com/event/gilroy-burrito-run-2026-eid3a0d7tfsgd",
+          "label": "HappeningNext listing (2026)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
     },
     {
       "id": "new-year-good-vibes-ride-2027-01-01",
@@ -2228,6 +2659,107 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "biker-babes-workshop-2027-01-10",
+      "series": "biker-babes-workshop",
+      "title": "Biker Babes Motorcycle Workshop for Women",
+      "type": "shop-party",
+      "tags": [
+        "women-femme",
+        "beginner-friendly"
+      ],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Pacific Coast Cycles",
+      "address": null,
+      "city": "Signal Hill",
+      "region": "greater-la",
+      "lat": 33.804,
+      "lng": -118.168,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Pacific Coast Cycles",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A hands-on maintenance and ride-prep workshop for women riders at Pacific Coast Cycles.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.eventbrite.com/e/biker-babes-motorcycle-workshop-for-women-learn-maintenance-ride-prep-tickets-2004136779056",
+          "label": "Eventbrite listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
+      "id": "halal-harleys-show-2027-01-10",
+      "series": "halal-harleys-show",
+      "title": "Halal Harleys Motorcycle Show",
+      "type": "ride-in-show",
+      "tags": [
+        "food",
+        "ride-in"
+      ],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "13:30",
+      "endTime": "17:30",
+      "timeNote": null,
+      "venue": "Masjid As Sabur",
+      "address": "4926 15th Ave, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.582,
+      "lng": -121.494,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Halal Motorcycle Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Sunday cruise-in and bike show with halal food.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/101579/halal-harleys-january-motorcycle-show",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/halal-harleys-january-motorcycle-show-sacramento-ca-2027-01-10",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listings"
+    },
+    {
       "id": "vintage-bike-oc-2027-01-10",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -2276,6 +2808,54 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-seaside-bike-night-2027-01-12",
+      "series": "cycle-gear-seaside-bike-night",
+      "title": "Cycle Gear Seaside Bike Night",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "Second Tuesday of every month. Crowds thin out in winter.",
+      "venue": "Cycle Gear Seaside",
+      "address": "2001 Fremont Blvd, Seaside, CA",
+      "city": "Seaside",
+      "region": "central-coast",
+      "lat": 36.611,
+      "lng": -121.851,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear Seaside",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Monthly bike night in the Cycle Gear lot in Seaside: hot dogs, snacks, giveaways and a mixed crowd of riders.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
+          "label": "Monterey County Now",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "News article"
     },
     {
       "id": "frisco-choppers-bike-show-2027-01-17",
@@ -2390,6 +2970,56 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "hi-desert-250-2027-01-30",
+      "series": "hi-desert-250",
+      "title": "Hi Desert 250 (dual-sport ride)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Sign-in the night before and each morning. ADV Pulse, citing the organizer's flyer, gives Jan 30-31; RiderPlanet lists Jan 29-30, so check the flyer.",
+      "venue": null,
+      "address": null,
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "lat": 35.623,
+      "lng": -117.671,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Dual Sport West",
+      "organizerInstagram": null,
+      "website": "http://www.dualsportwest.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Dual Sport West's long-running two-day ride on desert loops around Ridgecrest, for quiet, street-legal dual-sport bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.advpulse.com/?p=127941",
+          "label": "ADV Pulse: Hi Desert 250 2027",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.riderplanet-usa.com/atv/riding/motorcycle_03010/32nd_Annual_Hi_Desert_250.htm",
+          "label": "RiderPlanet listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "ADV Pulse article"
+    },
+    {
       "id": "socal-cycle-swap-2027-01-31",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -2450,11 +3080,11 @@
       ],
       "start": "2027-02-06",
       "end": "2027-02-07",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": null,
-      "venue": null,
-      "address": null,
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "timeNote": "Saturday 9 am to 7 pm, Sunday 9 am to 4 pm.",
+      "venue": "National Western Complex",
+      "address": "4655 Humboldt St, Denver, CO 80216",
       "city": "Denver, CO",
       "region": "elsewhere",
       "lat": null,
@@ -2462,11 +3092,11 @@
       "geo": null,
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "Saturday $30, Sunday $25, weekend $45; kids 12 and under free; $3 off for military and 65+",
       "free": false,
       "organizer": "Colorado Motorcycle Expo",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://coloradomotorcycleexpo.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -2474,18 +3104,23 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "LightningCustoms lists February 6–7, 2027. Not yet checked against the organizer's own site.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://www.lightningcustoms.com/events/co-motorcycle-expo/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://coloradomotorcycleexpo.com/",
+          "label": "Colorado Motorcycle Expo website",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "david-mann-chopper-fest-2027-02-06",
@@ -2592,6 +3227,156 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "cycle-gear-seaside-bike-night-2027-02-09",
+      "series": "cycle-gear-seaside-bike-night",
+      "title": "Cycle Gear Seaside Bike Night",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "Second Tuesday of every month. Crowds thin out in winter.",
+      "venue": "Cycle Gear Seaside",
+      "address": "2001 Fremont Blvd, Seaside, CA",
+      "city": "Seaside",
+      "region": "central-coast",
+      "lat": 36.611,
+      "lng": -121.851,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear Seaside",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Monthly bike night in the Cycle Gear lot in Seaside: hot dogs, snacks, giveaways and a mixed crowd of riders.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
+          "label": "Monterey County Now",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "News article"
+    },
+    {
+      "id": "modesto-swap-pancake-breakfast-2027-02-13",
+      "series": "modesto-swap-pancake-breakfast",
+      "title": "Swap Meet & Pancake Breakfast",
+      "type": "swap-meet",
+      "tags": [
+        "free",
+        "food",
+        "swap-area"
+      ],
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "timeNote": null,
+      "venue": "Mitchell's Modesto Harley-Davidson",
+      "address": "500 N Carpenter Rd, Modesto, CA",
+      "city": "Modesto",
+      "region": "central-valley",
+      "lat": 37.639,
+      "lng": -120.997,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free; seller spaces $20",
+      "free": true,
+      "organizer": "Mitchell's Modesto Harley-Davidson",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Saturday-morning parts swap in the dealer's lot with a free pancake breakfast.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/swap-meet-pancake-breakfast/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102580/swap-meet-pancake-breakfast",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listings"
+    },
+    {
+      "id": "halal-harleys-show-2027-02-14",
+      "series": "halal-harleys-show",
+      "title": "Halal Harleys Motorcycle Show",
+      "type": "ride-in-show",
+      "tags": [
+        "food",
+        "ride-in"
+      ],
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "startTime": "13:30",
+      "endTime": "17:30",
+      "timeNote": null,
+      "venue": "Masjid As Sabur",
+      "address": "4926 15th Ave, Sacramento, CA",
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.582,
+      "lng": -121.494,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Halal Motorcycle Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Sunday cruise-in and bike show with halal food.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/101579/halal-harleys-january-motorcycle-show",
+          "label": "CycleFish listing (lists the February show)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
     },
     {
       "id": "vintage-bike-oc-2027-02-14",
@@ -2774,26 +3559,86 @@
       "free": false,
       "organizer": "Daytona Regional Chamber of Commerce",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.daytonabeach.com/bike-week/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://assets.simpleviewinc.com/sv-daytonabeach/image/upload/c_fill,h_422,q_75,w_375/v1/clients/daytonabeach/2027_86th_BW_Logo_no_background_f8a569ce-0a00-41c6-9f83-e1045b4c9cdd.png",
       "instagramPost": null,
       "summary": "The original spring rally: ten days of riding, concerts, races at Daytona International Speedway and Main Street crowds.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "LightningCustoms lists March 5–14, 2027. Not yet checked against the organizer's own site.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://www.lightningcustoms.com/events/daytona-bike-week/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.daytonabeach.com/bike-week/",
+          "label": "Daytona Beach: 86th Bike Week, March 5-14, 2027",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.daytonabeach.com/event/daytona-beach-bike-week-2027/54626/",
+          "label": "Daytona Beach event page (presented by the Daytona Regional Chamber)",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Official Bike Week site",
+      "flyerSource": "https://www.daytonabeach.com/bike-week/",
+      "flyerVerified": "2026-12-07"
+    },
+    {
+      "id": "cycle-gear-seaside-bike-night-2027-03-09",
+      "series": "cycle-gear-seaside-bike-night",
+      "title": "Cycle Gear Seaside Bike Night",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "Second Tuesday of every month. Crowds thin out in winter.",
+      "venue": "Cycle Gear Seaside",
+      "address": "2001 Fremont Blvd, Seaside, CA",
+      "city": "Seaside",
+      "region": "central-coast",
+      "lat": 36.611,
+      "lng": -121.851,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear Seaside",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Monthly bike night in the Cycle Gear lot in Seaside: hot dogs, snacks, giveaways and a mixed crowd of riders.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
+          "label": "Monterey County Now",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "News article"
     },
     {
       "id": "nitty-gritty-chopper-city-2027-03-18",
@@ -2937,7 +3782,7 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "LightningCustoms lists a March 31 start; the closing day is assumed from past years. Not yet checked against the organizer's own site.",
+      "statusNote": "Ticket resellers list Arizona Bike Week at WestWorld of Scottsdale on April 8-12, 2027; one travel site projects April 14-18. The organizer's own site wasn't checked. The listing stays on March 31 to April 4 until the organizer confirms.",
       "grassroots": false,
       "sources": [
         {
@@ -2946,7 +3791,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Event listings"
     },
     {
@@ -2961,11 +3806,11 @@
       ],
       "start": "2027-04-02",
       "end": "2027-04-04",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": null,
-      "venue": null,
-      "address": null,
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "timeNote": "Friday 8 am to 5 pm, Saturday 8 am to 8 pm, Sunday 8 am to 3 pm.",
+      "venue": "Gillespie County Fairgrounds",
+      "address": "530 Fair Dr, Fredericksburg, TX 78624",
       "city": "Fredericksburg, TX",
       "region": "elsewhere",
       "lat": null,
@@ -2973,30 +3818,37 @@
       "geo": null,
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "$25 at the gate, $20 presale through Dec 31; military and veterans $10; kids 12 and under free",
       "free": false,
-      "organizer": "Texas Vintage Motorcycle Fandango",
+      "organizer": "Cherokee Chapter of the AMCA",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://thetexasfandango.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://img1.wsimg.com/isteam/ip/13184bc5-5db2-43f2-9a42-d2a479a99d91/poster_2027.jpg/:/rs=w:1240,cg:true,m",
       "instagramPost": null,
       "summary": "A Hill Country weekend of vintage bikes: show, swap meet and vintage racing.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "LightningCustoms lists April 2–4, 2027. Not yet checked against the organizer's own site.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://www.lightningcustoms.com/events/texas-vintage-motorcycle-fandango/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://thetexasfandango.com/",
+          "label": "The Texas Fandango website",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://thetexasfandango.com/",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "donnie-smith-bike-show-2027-04-03",
@@ -3009,11 +3861,11 @@
       ],
       "start": "2027-04-03",
       "end": "2027-04-04",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": null,
-      "venue": null,
-      "address": null,
+      "startTime": "09:00",
+      "endTime": "19:00",
+      "timeNote": "Saturday 9 am to 7 pm (happy hour 5 to 7), Sunday 10 am to 5 pm. 38th annual.",
+      "venue": "Saint Paul RiverCentre",
+      "address": "175 W Kellogg Blvd, Saint Paul, MN 55102",
       "city": "Saint Paul, MN",
       "region": "elsewhere",
       "lat": null,
@@ -3025,7 +3877,7 @@
       "free": false,
       "organizer": "Donnie Smith Bike Show",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://donniesmithbikeshow.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -3033,18 +3885,23 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "LightningCustoms lists April 3–4, 2027. Not yet checked against the organizer's own site.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://www.lightningcustoms.com/events/donnie-smith-bike-show/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://donniesmithbikeshow.com/",
+          "label": "Donnie Smith Bike Show website",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "norcal-cycle-car-swap-2027-04-04",
@@ -3160,7 +4017,7 @@
       "end": "2027-04-25",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "Seventh annual.",
       "venue": null,
       "address": null,
       "city": "Bullhead City, AZ",
@@ -3174,7 +4031,7 @@
       "free": false,
       "organizer": "Mayhem Motorcycle Rally",
       "organizerInstagram": null,
-      "website": "http://mayheminfo.com/",
+      "website": "https://mayheminfo.com/mayhem-motorcycle-rally",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -3182,17 +4039,22 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "Event listings show April 21–25 for the rally's 7th year. The organizer's site was blank when checked, so the dates aren't confirmed.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://www.cyclefish.com/motorcycle_event/100758/mayhem-motorcycle-rally-2027",
           "label": "CycleFish listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.lightningcustoms.com/events/mayhem-motorcycle-rally-bullhead-river-run/",
+          "label": "LightningCustoms listing (Apr 21-25, 2027)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Event listing"
     },
     {
@@ -3209,7 +4071,7 @@
       "startTime": null,
       "endTime": null,
       "timeNote": null,
-      "venue": null,
+      "venue": "Palm Canyon Resort",
       "address": null,
       "city": "Borrego Springs",
       "region": "san-diego",
@@ -3221,10 +4083,10 @@
       "admission": null,
       "free": false,
       "organizer": "Babes Ride Out",
-      "organizerInstagram": null,
-      "website": "https://www.babesrideout.com/",
+      "organizerInstagram": "babesrideout",
+      "website": "https://www.babesrideout.com/pages/babes-in-borrego",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.babesrideout.com/cdn/shop/files/borregoeventsdtlow2_1400x.jpg?v=1680809567",
       "instagramPost": null,
       "summary": "Babes Ride Out's spring desert campout in Borrego Springs: a weekend of riding, camping and hanging out for women who ride.",
       "ageLimit": null,
@@ -3243,10 +4105,17 @@
           "url": "https://www.revzilla.com/babes-ride-out",
           "label": "RevZilla on Babes Ride Out (2026 dates)",
           "kind": "community"
+        },
+        {
+          "url": "https://www.babesrideout.com/pages/babes-in-borrego",
+          "label": "Babes in Borrego event page (April 23-25, 2027)",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.babesrideout.com/pages/babes-in-borrego",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "biltwell-100-2027-04-24",
@@ -3475,12 +4344,12 @@
         "live-music"
       ],
       "start": "2027-04-30",
-      "end": "2027-04-30",
+      "end": "2027-05-01",
       "startTime": null,
       "endTime": null,
       "timeNote": null,
-      "venue": null,
-      "address": null,
+      "venue": "Dubuque County Fairgrounds",
+      "address": "14569 Old Highway Rd, Dubuque, IA 52002",
       "city": "Dubuque, IA",
       "region": "elsewhere",
       "lat": null,
@@ -3500,18 +4369,23 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "LightningCustoms lists an April 30 start; the full run of days isn't listed. Not yet checked against the organizer's own site.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://www.lightningcustoms.com/events/vintage-torque-fest/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://lightningcustoms.com/events/vintage-torque-fest",
+          "label": "LightningCustoms listing (Apr 30-May 1, 2027)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
     },
     {
       "id": "bay-area-throttle-fest-2027-05-01",
@@ -3564,7 +4438,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -3618,6 +4492,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "fire-hogs-memorial-ride-2027-05-15",
+      "series": "fire-hogs-memorial-ride",
+      "title": "LA County Fire Hogs Memorial Ride",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from StateRide's listing; the organizer hasn't posted 2027 details yet.",
+      "venue": "Fire Station 126, Valencia (start)",
+      "address": null,
+      "city": "Santa Clarita",
+      "region": "greater-la",
+      "lat": 34.392,
+      "lng": -118.542,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Lunch in Canyon Country",
+      "admission": null,
+      "free": false,
+      "organizer": "LA County Fire Hogs M/C",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Fire Hogs' 11th annual memorial ride: a ceremony, then a ride through Soledad Canyon to lunch, for the LA County Firefighters' Widows and Orphans Fund.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/la-county-fire-hogs-m-c-11th-annual-memorial-ride-santa-clarita-ca-2027-05-15",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
       "id": "quail-motofest-2027-05-15",
       "series": "quail-motofest",
       "title": "The Quail MotoFest",
@@ -3653,16 +4572,21 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "The MotoFest skipped 2026 and returns in May 2027. The exact date isn't announced.",
+      "statusNote": "The Quail MotoFest now runs every other year and returns in 2027 for its 16th edition (organizer announcement, Sept 2025). The exact date isn't announced.",
       "grassroots": false,
       "sources": [
         {
           "url": "https://www.cycleworld.com/the-wire/the-quail-motofest-adopts-biennial-format/",
           "label": "Organizer press release via Cycle World",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.motorcycle.com/bikes/news/the-quail-motofest-will-return-in-2027-44649925",
+          "label": "Motorcycle.com: the Quail MotoFest returns in 2027",
+          "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer press release"
     },
     {
@@ -3719,6 +4643,53 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "banner-run-campout-2027-05-21",
+      "series": "banner-run-campout",
+      "title": "Banner Run & Campout",
+      "type": "campout",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-05-21",
+      "end": "2027-05-21",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from StateRide's listing; the organizer hasn't posted 2027 details yet.",
+      "venue": null,
+      "address": null,
+      "city": "Julian",
+      "region": "san-diego",
+      "lat": 33.079,
+      "lng": -116.602,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 42nd annual Banner Run and campout in the hills around Julian.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/42nd-annual-banner-run-campout-julian-ca-2027-05-21",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
       "id": "socal-cycle-swap-2027-05-23",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -3768,6 +4739,51 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
+      "id": "varep-fresno-poker-run-2027-05-29",
+      "series": "varep-fresno-poker-run",
+      "title": "VAREP Fresno Poker Run",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-05-29",
+      "end": "2027-05-29",
+      "startTime": "09:00",
+      "endTime": "14:00",
+      "timeNote": "Date from StateRide's listing; the organizer hasn't posted 2027 details yet.",
+      "venue": "N Blackstone Ave (start)",
+      "address": null,
+      "city": "Fresno",
+      "region": "central-valley",
+      "lat": 36.738,
+      "lng": -119.787,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$35 ($30 early)",
+      "free": false,
+      "organizer": "VAREP Fresno",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "VAREP Fresno's fifth annual poker run: four stops starting from Blackstone Avenue.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/varep-fresno-5th-annual-poker-run-fresno-ca-2027-05-29",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
       "id": "west-coast-thunder-2027-05-31",
       "series": "west-coast-thunder",
       "title": "West Coast Thunder Memorial Day Ride",
@@ -3814,8 +4830,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website (25th anniversary ride, May 31, 2027)"
     },
     {
       "id": "babes-ride-out-east-coast-2027-06-03",
@@ -3843,8 +4859,8 @@
       "admission": null,
       "free": false,
       "organizer": "Babes Ride Out",
-      "organizerInstagram": null,
-      "website": "https://www.babesrideout.com/",
+      "organizerInstagram": "babesrideout",
+      "website": "https://www.babesrideout.com/pages/babes-ride-out-east-coast",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -3862,7 +4878,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -3913,6 +4929,62 @@
       "verifiedVia": "Organizer's flyer, confirmed by Moto Cal",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "motoblot-2027-06-11",
+      "series": "motoblot",
+      "title": "Motoblot",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "bike-show",
+        "vendors"
+      ],
+      "start": "2027-06-11",
+      "end": "2027-06-13",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Ramova Theater and Halsted St (35th to 37th)",
+      "address": "3520 S Halsted St, Chicago, IL 60609",
+      "city": "Chicago, IL",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Motoblot",
+      "organizerInstagram": null,
+      "website": "https://motoblot.com/",
+      "ticketUrl": "https://www.tixr.com/groups/motoblot/events/motoblot-14-214928",
+      "flyer": "https://www.motoblot.com/wp-content/uploads/2026/11/mb2027-opengraph.jpg",
+      "instagramPost": null,
+      "summary": "Chicago's three-day vintage motorcycle and music street festival in Bridgeport.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://motoblot.com/",
+          "label": "Motoblot website",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.lightningcustoms.com/events/motoblot/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://motoblot.com/",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "party-at-the-pen-east-2027-06-12",
@@ -4509,7 +5581,7 @@
       "organizerInstagram": null,
       "website": "https://vintagemotorcycledays.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://vintagemotorcycledays.com/wp-content/uploads/2026/10/Mobile-logo-VMD-2027.png",
       "instagramPost": null,
       "summary": "The AMA's vintage weekend at Mid-Ohio: an 80-acre swap meet, vintage road racing, motocross, trials and flat track, a bike show and seminars. Proceeds go to the AMA Motorcycle Hall of Fame.",
       "ageLimit": null,
@@ -4530,8 +5602,10 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://vintagemotorcycledays.com/",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "socal-cycle-swap-2027-07-25",
@@ -4678,8 +5752,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website (87th rally, Aug 6-15, 2027)"
     },
     {
       "id": "vintage-bike-oc-2027-08-08",
@@ -4761,7 +5835,7 @@
       "website": "https://deadbeatcustoms.com",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/reel/Df-vYPXBf1h/",
       "summary": "Deadbeat Customs' weekend of motorcycles, music, camping and riding in the Catskills.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4776,8 +5850,9 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "bikes-by-the-bay-2027-08-21",
@@ -4883,6 +5958,96 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
+      "id": "fallen-heroes-memorial-ride-2027-08-28",
+      "series": "fallen-heroes-memorial-ride",
+      "title": "Fallen Heroes Memorial Ride",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-08-28",
+      "end": "2027-08-28",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from StateRide's listing; the organizer hasn't posted 2027 details yet.",
+      "venue": null,
+      "address": null,
+      "city": "Calabasas",
+      "region": "greater-la",
+      "lat": 34.158,
+      "lng": -118.638,
+      "geo": "city",
+      "meetup": "Hollywood",
+      "destination": "Lunch and auction in Calabasas",
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 29th annual memorial ride from Hollywood to Calabasas for the LA Firemen's Relief Association.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/29th-annual-fallen-heroes-memorial-ride-calabasas-ca-2027-08-28",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
+      "id": "barcellano-memorial-poker-run-2027-09-11",
+      "series": "barcellano-memorial-poker-run",
+      "title": "SGT John Barcellano Memorial Poker Run",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-09-11",
+      "end": "2027-09-11",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from StateRide's listing; the organizer hasn't posted 2027 details yet.",
+      "venue": null,
+      "address": null,
+      "city": "Trabuco Canyon",
+      "region": "greater-la",
+      "lat": 33.662,
+      "lng": -117.59,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The eighth annual memorial poker run, with proceeds to veterans and Gold Star families.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/8th-annual-sgt-john-barcellano-memorial-poker-run-trabuco-canyon-ca-2027-09-11",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
       "id": "vintage-bike-oc-2027-09-12",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -4946,7 +6111,7 @@
       "startTime": null,
       "endTime": null,
       "timeNote": null,
-      "venue": null,
+      "venue": "Shelter Cove on Crescent Lake",
       "address": null,
       "city": "Crescent, OR",
       "region": "out-of-state",
@@ -4958,8 +6123,8 @@
       "admission": null,
       "free": false,
       "organizer": "Babes Ride Out",
-      "organizerInstagram": null,
-      "website": "https://www.babesrideout.com/",
+      "organizerInstagram": "babesrideout",
+      "website": "https://www.babesrideout.com/pages/babes-in-oregon",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -4977,7 +6142,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5026,6 +6191,54 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "blue-star-ranch-poker-ride-2027-09-18",
+      "series": "blue-star-ranch-poker-ride",
+      "title": "Blue Star Ranch Motorcycle Poker Ride",
+      "type": "charity-run",
+      "tags": [
+        "bike-show",
+        "food"
+      ],
+      "start": "2027-09-18",
+      "end": "2027-09-18",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Date from StateRide's listing; the organizer hasn't posted 2027 details yet. About 70 miles via Angeles Forest, Acton and Agua Dulce.",
+      "venue": "Mint Canyon Moose Lodge",
+      "address": null,
+      "city": "Canyon Country",
+      "region": "greater-la",
+      "lat": 34.424,
+      "lng": -118.472,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Blue Star Ranch",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A 70-mile poker ride through the Angeles Forest with lunch, a bike show and an auction at the finish, for equine therapy for veterans.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/4th-annual-blue-star-ranch-motorcycle-poker-ride-canyon-country-ca-2027-09-18",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
     },
     {
       "id": "street-vibrations-fall-rally-2027-09-23",
@@ -5123,6 +6336,110 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website (event dates page)"
+    },
+    {
+      "id": "las-vegas-bikefest-2027-09-30",
+      "series": "las-vegas-bikefest",
+      "title": "Las Vegas BikeFest",
+      "type": "rally",
+      "tags": [
+        "vendors",
+        "live-music"
+      ],
+      "start": "2027-09-30",
+      "end": "2027-10-03",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Las Vegas Events Center",
+      "address": "200 S 3rd St, Las Vegas, NV 89101",
+      "city": "Las Vegas, NV",
+      "region": "out-of-state",
+      "lat": 36.168,
+      "lng": -115.142,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Las Vegas BikeFest",
+      "organizerInstagram": null,
+      "website": "https://www.lasvegasbikefest.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Las Vegas's four-day fall motorcycle rally downtown, back after a long break.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lasvegasbikefest.com",
+          "label": "Las Vegas BikeFest website",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.lightningcustoms.com/lasvegasbikeweek.html",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://havtoroslfgvpxknzgnt.supabase.co/storage/v1/object/public/rally-images/f19cefd8-e3da-401f-827a-e3a60b686054/1780702736997-wy3gce.jpg",
+        "flyerSource": "https://www.lasvegasbikefest.com"
+      }
+    },
+    {
+      "id": "jersey-bike-run-show-2027-10-03",
+      "series": "jersey-bike-run-show",
+      "title": "Jersey Bike Run Motorcycle Show",
+      "type": "ride-in-show",
+      "tags": [
+        "bike-show"
+      ],
+      "start": "2027-10-03",
+      "end": "2027-10-03",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "Date from StateRide's listing; the organizer hasn't posted 2027 details yet.",
+      "venue": "The Derby Room at Fairplex",
+      "address": "2201 N White Ave, Pomona, CA",
+      "city": "Pomona",
+      "region": "inland-desert",
+      "lat": 34.055,
+      "lng": -117.75,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The motorcycle show at the fifth annual Jersey Bike Run at the Fairplex in Pomona.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/motorcycle-show-at-the-5th-annual-jersey-bike-run-pomona-ca-2027-10-03",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
     },
     {
       "id": "norcal-cycle-car-swap-2027-10-03",
