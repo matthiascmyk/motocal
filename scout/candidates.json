@@ -2,72 +2,6 @@
   "note": "Events seen but not yet confirmed. Hidden from the site. Each needs the organizer's own post, or two independent sources (all aggregators together count as one).",
   "candidates": [
     {
-      "id": "reno-toy-run-2026-12-06",
-      "title": "Reno Toy Run",
-      "type": "charity-run",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "city": "Reno",
-      "region": "out-of-state",
-      "venue": null,
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "Rippin toy-run list",
-          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
-          "seen": "2026-12-05",
-          "details": "46th annual, Sunday Dec 6, Reno; time TBA. From the page summary only."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "slo-county-toy-run-2026-12-06",
-      "title": "SLO County Toy Run",
-      "type": "charity-run",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "city": "Avila Beach",
-      "region": "central-coast",
-      "venue": null,
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "Rippin toy-run list",
-          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
-          "seen": "2026-12-05",
-          "details": "46th annual, Sunday Dec 6, Avila Beach; time TBA. From the page summary only."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "vfw-6747-toy-run-2026-12-06",
-      "title": "VFW 6747 Toy Run",
-      "type": "charity-run",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "city": "King City",
-      "region": "central-coast",
-      "venue": "San Lorenzo Park",
-      "organizer": "King City VFW Riders",
-      "sightings": [
-        {
-          "source": "CycleFish",
-          "url": "https://www.cyclefish.com/motorcycle_event/101551/vfw-6747-toy-run",
-          "seen": "2026-12-05",
-          "details": "8 am at San Lorenzo Park, 1160 Broadway St; ride through King City to the VFW. One toy and two cans of food, or $20. Only other link is a Facebook event."
-        },
-        {
-          "source": "StateRide",
-          "url": "https://stateride.info/events/vfw-6747-toy-run-king-city-ca-2026-12-06",
-          "seen": "2026-12-05",
-          "details": "Same details."
-        }
-      ],
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "4-horsemen-toy-drive-party-2026-12-12",
       "title": "4 Horsemen Toy Drive Party",
       "type": "club-party",
@@ -209,6 +143,12 @@
           "url": "https://www.cyclefish.com/motorcycle_event/102580/swap-meet-pancake-breakfast",
           "seen": "2026-12-05",
           "details": "Listed for Feb 13, 2027 in Modesto. The dealer's events page (mitchellsmodestohd.com/events) errored again."
+        },
+        {
+          "source": "LightningCustoms California",
+          "url": "https://www.lightningcustoms.com/state/california",
+          "details": "Still listed for Sat Feb 13, 2027, 8 am to noon. Detail page and dealer page not readable this run.",
+          "seen": "2026-12-07"
         }
       ],
       "firstSeen": "2026-12-05",
@@ -377,6 +317,12 @@
           "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
           "seen": "2026-12-05",
           "details": "Free bike night at 5 pm on the second Tuesday of each month in the store lot: hot dogs, snacks, giveaways, 40 to 100-plus riders. Article from mid-2026 (\"next on July 14\"); current schedule unconfirmed."
+        },
+        {
+          "source": "Monterey County Now (re-read)",
+          "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
+          "details": "Second Tuesday monthly, 5 pm, store lot at Fremont Blvd and Ord Grove Ave, free. Still the only source; article is mid-2026.",
+          "seen": "2026-12-07"
         }
       ],
       "note": "Next would be Tue Dec 8, 2026. Needs the store or a second source to confirm it still runs.",
@@ -425,6 +371,12 @@
           "url": "https://www.biltwellinc.com/en-ph/pages/kernville-kampout",
           "seen": "2026-12-05",
           "details": "21+ campout every year at the end of summer: bike show, games, live music. The 2026 dates are only on the flyer image; no 2027 date yet."
+        },
+        {
+          "source": "Biltwell (search result title)",
+          "url": "https://www.biltwellinc.com/pages/kernville-kampout",
+          "details": "The Kampout page is titled October 2-4 2026; the events page flyer is still the 2026 one (KK2026). No 2027 date yet.",
+          "seen": "2026-12-07"
         }
       ],
       "note": "Add as expected once the usual weekend is known (read the 2026 flyer, or wait for the 2027 announcement).",
@@ -472,6 +424,12 @@
           "url": "https://www.biltwellinc.com/en-ph/pages/northwest-motofest",
           "seen": "2026-12-05",
           "details": "\"August 7th and 8th\" (Fri 7 to Sun 9); flyer file named 2027, but those weekdays fit 2026, and the FAQ says 2027 details are still being worked out."
+        },
+        {
+          "source": "Biltwell events page",
+          "url": "https://www.biltwellinc.com/pages/biltwell-events",
+          "details": "The events page now links a 2027 flyer (https://www.biltwellinc.com/cdn/shop/files/2027-NWMF-FLYER-SQUARE.jpg). The scout can't read the image; the motofest page itself still shows the 2026 dates (Aug 7-9).",
+          "seen": "2026-12-07"
         }
       ],
       "firstSeen": "2026-12-05"
@@ -513,29 +471,15 @@
           "url": "https://www.cyclefish.com/motorcycle_event/95633/vjmc-poway-show-n-ride-december",
           "seen": "2026-12-05",
           "details": "Dec 5, 2026, 9 am to noon: free, non-judged display of 1990-and-older Japanese bikes, then a group ride. Recurrence and 2027 dates not stated; vjmc.org calendar doesn't list it."
+        },
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/95633",
+          "details": "The Dec 5, 2026 show (In-N-Out, 12890 Gregg Ct, Poway, 9 am, free) is past. No recurrence stated. Organizer: Vintage Japanese Motorcycle Club (vjmc.org/calendar, not readable this run).",
+          "seen": "2026-12-07"
         }
       ],
       "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "mma-toy-run-2026-12-06",
-      "title": "MMA Toy Run (music by DJ KevDog)",
-      "type": "charity-run",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "city": "Folsom",
-      "region": "sacramento",
-      "venue": "Harley-Davidson of Folsom",
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "allevents Folsom",
-          "url": "https://allevents.in/folsom/mma-toy-run-with-music-by-dj-kevdog/200030784018828",
-          "seen": "2026-12-06",
-          "details": "Sun Dec 6 at Harley-Davidson of Folsom; listed time 10 pm looks like a time-zone error. Host not named."
-        }
-      ],
-      "firstSeen": "2026-12-06"
     },
     {
       "id": "biker-babes-workshop-2027-01-10",
@@ -573,6 +517,12 @@
           "url": "https://ftp.cyclefish.com/motorcycle_event/94315/cmc-6th-annual-1st-ride-of-the-year-to-san-diego",
           "seen": "2026-12-06",
           "details": "6th annual ran Sat Jan 31, 2026: meet 8 am at a Buena Park Jack in the Box, stops in Irvine and San Clemente, lunch at Phils BBQ in San Diego. Facebook-only organizer. Watch for the 7th annual (likely late January 2027)."
+        },
+        {
+          "source": "CycleFish (2026 page)",
+          "url": "https://ftp.cyclefish.com/motorcycle_event/94315/cmc-6th-annual-1st-ride-of-the-year-to-san-diego",
+          "details": "2026 ride: Jan 31, meet 8 am Buena Park, stops Irvine and San Clemente, lunch at Phil's BBQ San Diego. No 7th-annual (2027) listing yet.",
+          "seen": "2026-12-07"
         }
       ],
       "venue": null,
@@ -633,6 +583,12 @@
           "url": "https://www.zeffy.com/organizations/big-bike-weekend",
           "seen": "2026-12-06",
           "details": "2026 poker run Sat Oct 10, 9 am to 1 pm, 1268 Twin View Blvd, Redding. Site: bigbikeweekend.com (not read). Watch for 2027."
+        },
+        {
+          "source": "Zeffy organizer page",
+          "url": "https://www.zeffy.com/organizations/big-bike-weekend",
+          "details": "Only the 2026 poker run (Oct 10) is listed; nothing for 2027 yet.",
+          "seen": "2026-12-07"
         }
       ],
       "venue": null,
@@ -741,6 +697,259 @@
       "note": "North America major (check size before adding).",
       "venue": null,
       "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "shriners-toy-run-2026-12-20",
+      "title": "Shriners Toy Run",
+      "type": "charity-run",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "city": "Sunland",
+      "region": "greater-la",
+      "venue": "Sunland Recreation Center (start)",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "allevents Sunland",
+          "url": "https://allevents.in/sunland/shriners-toy-run-2026/200031139881959",
+          "seen": "2026-12-07",
+          "details": "Sun Dec 20, 2026, 9 am meetup, kickstands 9:30, Sunland Rec Center to the Shriners Auditorium downtown LA. Host not named."
+        }
+      ],
+      "note": "Needs the organizer's page or a second source.",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "nevada-county-toy-run-folsom-group-2026-12-12",
+      "title": "Nevada County Food & Toy Run (Folsom group ride)",
+      "type": "charity-run",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Folsom",
+      "region": "sacramento",
+      "venue": "Gas station, 7620 Folsom-Auburn Rd",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "allevents Folsom",
+          "url": "https://allevents.in/folsom/nevada-county-food-and-toy-run-any-bike-with-a-lic-plate/200031088528925",
+          "seen": "2026-12-07",
+          "details": "Sat Dec 12, 9:30 am to 2 pm, any plated bike; looks like a Folsom feeder ride to the Nevada County Toy Run. Host not named."
+        }
+      ],
+      "note": "Probably a feeder ride for the Nevada County Toy Run rather than its own event.",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "gilroy-burrito-run-2027-01-01",
+      "title": "Gilroy Burrito Run",
+      "type": "ride-in-show",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "city": "Gilroy",
+      "region": "bay-area",
+      "venue": "Cielito Lindo, 7451 Monterey St",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "HappeningNext (2026 listing)",
+          "url": "https://happeningnext.com/event/gilroy-burrito-run-2026-eid3a0d7tfsgd",
+          "seen": "2026-12-07",
+          "details": "Annual New Year's Day motorcycle ride-in, 10 am, Cielito Lindo, Gilroy; riders from NorCal and beyond. No organizer named, no cost."
+        }
+      ],
+      "note": "Informal tradition with no named organizer; see review.md.",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "hi-desert-250-2027",
+      "title": "Hi Desert 250 (dual-sport ride)",
+      "type": "run",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "venue": null,
+      "organizer": "Dual Sport West",
+      "sightings": [
+        {
+          "source": "ADV Pulse",
+          "url": "https://www.advpulse.com/?p=127941",
+          "seen": "2026-12-07",
+          "details": "Hi Desert 250, Jan 30-31, 2027, Ridgecrest, start and finish at the college at the south end of town; links the organizer flyer dualsportwest.com/eventFlyers/27-HD.pdf (not readable this run)."
+        },
+        {
+          "source": "RiderPlanet",
+          "url": "https://www.riderplanet-usa.com/atv/riding/motorcycle_03010/32nd_Annual_Hi_Desert_250.htm",
+          "seen": "2026-12-07",
+          "details": "32nd annual, Jan 29-30 (no year), sign-in at the Rodeway-Heritage in Ridgecrest; street-legal quiet dual sports; links dualsportwest.com."
+        }
+      ],
+      "note": "Two sources disagree on the days (Jan 29-30 vs 30-31). Read the organizer flyer to settle it.",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "high-sierra-rally-2026-12-10",
+      "title": "High Sierra Rally (Breaking Away Adventures)",
+      "type": "rally",
+      "start": "2026-12-10",
+      "end": "2026-12-13",
+      "city": "Lone Pine",
+      "region": "inland-desert",
+      "venue": "Alabama Hills",
+      "organizer": "Breaking Away Adventures",
+      "sightings": [
+        {
+          "source": "Organizer page (stored copy)",
+          "url": "https://breakingawayadventures.squarespace.com/high-sierra-rally",
+          "seen": "2026-12-07",
+          "details": "Dec 10-13, 2026, Alabama Hills, Lone Pine; intermediate-advanced, dual-sport/ADV bikes; $325, hotels not included. Page says 3 days, 2 nights, which doesn't match four dates."
+        }
+      ],
+      "note": "Paid ride weekend from a tour company: scope call in review.md.",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "las-vegas-bikefest-2027",
+      "title": "Las Vegas BikeFest",
+      "type": "rally",
+      "start": "2027-09-30",
+      "end": "2027-10-03",
+      "city": "Las Vegas, NV",
+      "region": "out-of-state",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "LightningCustoms Nevada",
+          "url": "https://www.lightningcustoms.com/state/nevada",
+          "seen": "2026-12-07",
+          "details": "Sep 30 to Oct 3, 2027. No venue or organizer link in the listing."
+        }
+      ],
+      "note": "Las Vegas is within about an hour of the California line. Needs the organizer's site.",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "rides-of-march-2027",
+      "title": "Rides of March vintage scooter rally",
+      "type": "rally",
+      "start": null,
+      "end": null,
+      "city": "San Luis Obispo",
+      "region": "central-coast",
+      "venue": null,
+      "organizer": "PushStart Motor Scooter Club",
+      "sightings": [
+        {
+          "source": "New Times SLO (2015 and 2016 articles)",
+          "url": "https://www.newtimesslo.com/?p=36014",
+          "seen": "2026-12-07",
+          "details": "Annual vintage scooter rally in SLO County, late March (2015: Mar 27-29; 2016: Mar 26-27), hosted by the PushStart Motor Scooter Club; site was theridesofmarch.com. No sighting after 2016 yet."
+        }
+      ],
+      "note": "Find out if it still runs; if so, 2027 would likely be the last weekend of March.",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "hog-biggs-new-years-day-ride-2027",
+      "title": "Biggs H.O.G. New Year's Day Ride",
+      "type": "run",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "venue": "Starbucks, 126 Knoll Rd (start)",
+      "organizer": "Biggs H.O.G. Chapter #0270",
+      "sightings": [
+        {
+          "source": "Chapter site (2025 ride)",
+          "url": "https://0270.hogscan.com/node/1220",
+          "seen": "2026-12-07",
+          "details": "\"Traditional annual\" New Year's Day ride, 9 am from San Marcos to Richie's diner in Murrieta; open to guests. Only the 2025 ride is posted."
+        }
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "misfits-adv-rally-2027",
+      "title": "Misfits ADV Rally",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Hollister",
+      "region": "central-coast",
+      "venue": "Hollister Hills SVRA",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Moto Misadventures 2026 rally list",
+          "url": "https://payhip.com/motomisadventures/2026rallies",
+          "seen": "2026-12-07",
+          "details": "2026 edition Apr 16-19 at Hollister Hills SVRA, four-day ADV campout. Watch for 2027."
+        }
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "warped-to-the-future-2027",
+      "title": "Warped to the Future ADV rally",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Kernville",
+      "region": "central-valley",
+      "venue": "Frandy Campground",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Moto Misadventures 2026 rally list",
+          "url": "https://payhip.com/motomisadventures/2026rallies",
+          "seen": "2026-12-07",
+          "details": "2026 edition Apr 30-May 3 at Frandy Campground, Kernville, benefiting Stewards of the Sequoias. Watch for 2027."
+        }
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "bdr-big-bear-funraiser-2027",
+      "title": "Big Bear BDR Fun-Raiser Weekend",
+      "type": "rally",
+      "start": null,
+      "end": null,
+      "city": "Big Bear Lake",
+      "region": "inland-desert",
+      "venue": "Chateau Big Bear",
+      "organizer": "Backcountry Discovery Routes",
+      "sightings": [
+        {
+          "source": "Backcountry Discovery Routes",
+          "url": "https://ridebdr.com/news/2026fundraiser/",
+          "seen": "2026-12-07",
+          "details": "2026 edition May 14-17, ticketed ride weekend capped at 90 riders. Watch for 2027."
+        }
+      ],
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "death-valley-noobs-2027",
+      "title": "Death Valley Noobs ADV gathering",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Panamint Springs",
+      "region": "inland-desert",
+      "venue": "Panamint Springs Resort",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Moto Misadventures 2026 rally list",
+          "url": "https://payhip.com/motomisadventures/2026rallies",
+          "seen": "2026-12-07",
+          "details": "Late March (Mar 25-29, year unclear) at Panamint Springs. Watch for 2027."
+        }
+      ],
+      "firstSeen": "2026-12-07"
     }
   ]
 }

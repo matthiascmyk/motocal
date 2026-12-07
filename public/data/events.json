@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:05:00.000Z",
+  "updated": "2026-12-07T12:04:31.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1547,15 +1547,15 @@
       "end": "2026-12-12",
       "startTime": "08:30",
       "endTime": null,
-      "timeNote": "The organizer lists 8:30 am in Ventura. The meetup spot is on the organizer's flyer.",
+      "timeNote": "Meetup runs 8:30 to 9:30 am at 11107 Violeta St, Ventura, per the organizer's flyer. The kickstands-up time isn't on the flyer.",
       "venue": null,
-      "address": null,
+      "address": "11107 Violeta St, Ventura, CA 93004",
       "city": "Ventura",
       "region": "greater-la",
       "lat": 34.275,
       "lng": -119.229,
       "geo": "city",
-      "meetup": null,
+      "meetup": "11107 Violeta St, Ventura",
       "destination": null,
       "admission": "Bring two new unwrapped toys for kids 5 to 12 (per event listings). The toys go to children in El Rio.",
       "free": true,
@@ -1589,8 +1589,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's flyer (read in today's flyer check)",
       "flyerSource": "http://bikersforchrist.org/events",
       "flyerVerified": "2026-12-06"
     },
@@ -1653,9 +1653,14 @@
           "url": "https://nevadacountytoyrun.com/events/toy-run/",
           "label": "Nevada County Toy Run: ride details and route",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgnVyiilGtf/",
+          "label": "Nevada County Toy Run on Instagram (Dec 6: next Saturday, Dec 12)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -1778,8 +1783,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's flyer (read in today's flyer check)",
       "flyerSource": "https://bakersfieldtoyrun.org/",
       "flyerVerified": "2026-12-06"
     },
@@ -1968,7 +1973,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "$15 per person, free parking (per event listings)",
       "free": false,
       "organizer": "Topping Events",
       "organizerInstagram": null,
@@ -1988,6 +1993,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.lightningcustoms.com/events/socal-swap-meets",
+          "label": "LightningCustoms SoCal swap listing (hours and price)",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-05",
@@ -3343,6 +3353,55 @@
       "verifiedVia": "Organizer's website (event dates page)"
     },
     {
+      "id": "hanford-swap-flat-track-2027-04-30",
+      "series": "hanford-swap-flat-track",
+      "title": "Flat Track Racing at the Hanford Swap",
+      "type": "race",
+      "tags": [],
+      "start": "2027-04-30",
+      "end": "2027-04-30",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday night. Race classes to be announced.",
+      "venue": "Kings Speedway (Kings County Fairgrounds)",
+      "address": "801 S 10th Ave, Hanford, CA 93230",
+      "city": "Hanford",
+      "region": "central-valley",
+      "lat": 36.3275,
+      "lng": -119.6457,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "The Cycle Swap (Mike \"Otto\" Deutsch)",
+      "organizerInstagram": "thecycleswap",
+      "website": "https://hanfordcycleswap.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Friday-night motorcycle flat track racing on Kings Speedway's 3/8-mile banked clay oval, during the Hanford Cycle Swap weekend.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://hanfordcycleswap.com/",
+          "label": "Hanford Cycle Swap website (still shows 2026 info as of Dec 6, 2026)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Event flyer"
+    },
+    {
       "id": "hanford-motorcycle-swap-2027-04-30",
       "series": "hanford-motorcycle-swap",
       "title": "Hanford Motorcycle Show & Swap Meet",
@@ -4308,6 +4367,67 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Pattern from past years"
+    },
+    {
+      "id": "idle-hands-show-2027-07-10",
+      "series": "idle-hands-show",
+      "title": "Idle Hands Chopper Comp & Show 2",
+      "type": "major-show",
+      "tags": [
+        "bike-show",
+        "free",
+        "vendors"
+      ],
+      "start": "2027-07-10",
+      "end": "2027-07-10",
+      "startTime": "10:00",
+      "endTime": "22:00",
+      "timeNote": "10 am to 10 pm, per the show's flyers.",
+      "venue": "Manchester Harley-Davidson",
+      "address": "100 Technology Drive, Hooksett, NH 03106",
+      "city": "Hooksett, NH",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": "Free (per Moto Cal, Dec 6, 2026)",
+      "free": true,
+      "organizer": "Idle Hands Show (The Lowlife Podcast)",
+      "organizerInstagram": "idlehandsshow",
+      "website": "https://linktr.ee/lowlifechopperpodcast",
+      "ticketUrl": null,
+      "flyer": null,
+      "flyerPending": null,
+      "instagramPost": "https://www.instagram.com/p/DfZdbOzTshF/",
+      "summary": "The second Idle Hands show: a grassroots garage-built chopper competition hosted by The Lowlife Podcast. Builders debut their finished choppers at the show, where a panel of judges picks the winner.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": "Date and hours from the show's official 2027 flyer and its poster-contest posts (Nov 2026).",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DfZdbOzTshF/",
+          "label": "@idlehandsshow: the official Idle Hands 2 flyer (Nov 6, 2026)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfSf-pKGD8K/",
+          "label": "@idlehandsshow: IHS2 poster contest, July 10, 2027, 10 am to 10 pm",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://happeningnext.com/event/idle-hands-chopper-show-eid3a0dg1r404",
+          "label": "Event listing for the 2026 show (format and venue)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-06",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "vintage-bike-oc-2027-07-11",
@@ -5454,116 +5574,6 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's website"
-    },
-    {
-      "id": "hanford-swap-flat-track-2027-04-30",
-      "series": "hanford-swap-flat-track",
-      "title": "Flat Track Racing at the Hanford Swap",
-      "type": "race",
-      "tags": [],
-      "start": "2027-04-30",
-      "end": "2027-04-30",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Friday night. Race classes to be announced.",
-      "venue": "Kings Speedway (Kings County Fairgrounds)",
-      "address": "801 S 10th Ave, Hanford, CA 93230",
-      "city": "Hanford",
-      "region": "central-valley",
-      "lat": 36.3275,
-      "lng": -119.6457,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "The Cycle Swap (Mike \"Otto\" Deutsch)",
-      "organizerInstagram": "thecycleswap",
-      "website": "https://hanfordcycleswap.com/",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "Friday-night motorcycle flat track racing on Kings Speedway's 3/8-mile banked clay oval, during the Hanford Cycle Swap weekend.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": false,
-      "sources": [
-        {
-          "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
-          "kind": "organizer"
-        },
-        {
-          "url": "https://hanfordcycleswap.com/",
-          "label": "Hanford Cycle Swap website (still shows 2026 info as of Dec 6, 2026)",
-          "kind": "organizer"
-        }
-      ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Event flyer"
-    },
-    {
-      "id": "idle-hands-show-2027-07-10",
-      "series": "idle-hands-show",
-      "title": "Idle Hands Chopper Comp & Show 2",
-      "type": "major-show",
-      "tags": [
-        "bike-show",
-        "free",
-        "vendors"
-      ],
-      "start": "2027-07-10",
-      "end": "2027-07-10",
-      "startTime": "10:00",
-      "endTime": "22:00",
-      "timeNote": "10 am to 10 pm, per the show's flyers.",
-      "venue": "Manchester Harley-Davidson",
-      "address": "100 Technology Drive, Hooksett, NH 03106",
-      "city": "Hooksett, NH",
-      "region": "elsewhere",
-      "lat": null,
-      "lng": null,
-      "geo": null,
-      "meetup": null,
-      "destination": null,
-      "admission": "Free (per Moto Cal, Dec 6, 2026)",
-      "free": true,
-      "organizer": "Idle Hands Show (The Lowlife Podcast)",
-      "organizerInstagram": "idlehandsshow",
-      "website": "https://linktr.ee/lowlifechopperpodcast",
-      "ticketUrl": null,
-      "flyer": null,
-      "flyerPending": null,
-      "instagramPost": "https://www.instagram.com/p/DfZdbOzTshF/",
-      "summary": "The second Idle Hands show: a grassroots garage-built chopper competition hosted by The Lowlife Podcast. Builders debut their finished choppers at the show, where a panel of judges picks the winner.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": "Date and hours from the show's official 2027 flyer and its poster-contest posts (Nov 2026).",
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://www.instagram.com/p/DfZdbOzTshF/",
-          "label": "@idlehandsshow: the official Idle Hands 2 flyer (Nov 6, 2026)",
-          "kind": "instagram"
-        },
-        {
-          "url": "https://www.instagram.com/p/DfSf-pKGD8K/",
-          "label": "@idlehandsshow: IHS2 poster contest, July 10, 2027, 10 am to 10 pm",
-          "kind": "instagram"
-        },
-        {
-          "url": "https://happeningnext.com/event/idle-hands-chopper-show-eid3a0dg1r404",
-          "label": "Event listing for the 2026 show (format and venue)",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram",
-      "flyerVerified": "2026-12-06"
     }
   ]
 }

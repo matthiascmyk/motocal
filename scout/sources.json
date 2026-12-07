@@ -631,6 +631,41 @@
       "addedBy": "matthias",
       "addedOn": "2026-12-06",
       "active": true
+    },
+    {
+      "id": "dual-sport-west",
+      "kind": "organizer",
+      "name": "Dual Sport West (Hi Desert 250 and other SoCal dual-sport rides)",
+      "url": "http://www.dualsportwest.com/",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "advpulse-calendar",
+      "kind": "aggregator",
+      "name": "ADV Pulse ADV event calendar (California and Nevada rallies, dual-sport rides)",
+      "url": "https://www.advpulse.com/adv-calendar/",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "lightning-nevada",
+      "kind": "aggregator",
+      "name": "LightningCustoms Nevada (Reno, Tahoe, Laughlin, Las Vegas)",
+      "url": "https://www.lightningcustoms.com/state/nevada",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "q-dual-sport-rides",
+      "kind": "search",
+      "query": "dual sport ride OR ADV rally California {month} {year}",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
     }
   ],
   "instagram": [
