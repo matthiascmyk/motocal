@@ -167,6 +167,7 @@ export function eventDetailHTML(ev, meta, opt = {}) {
     <button class="btn" type="button" data-act="share" data-url="${esc(`${site}/e/${ev.id}`)}" data-title="${esc(ev.title)}">Share</button>
     ${ev.status === "cancelled" ? "" : `<button class="btn" type="button" data-act="story" data-id="${esc(ev.id)}" data-url="${esc(`${site}/e/${ev.id}`)}">Story card</button>`}
     <button class="btn save" type="button" data-act="save" data-id="${esc(ev.id)}" aria-pressed="false">Save</button>
+    <button class="btn admin-only" type="button" data-act="edit" data-id="${esc(ev.id)}">Edit</button>
   </div>
   ${flyer}
   ${ev.summary ? `<p class="summary">${esc(ev.summary)}</p>` : ""}

@@ -60,6 +60,7 @@ export default {
       if (p === "/api/submit" && request.method === "POST") return await submit(request, env);
       if (p === "/api/report" && request.method === "POST") return await report(request, env, url);
       if (p === "/api/status" && request.method === "GET") return await status(env);
+      if (p === "/api/edits" && request.method === "GET") return await publicEdits(env);
       if (p.startsWith("/api/admin/")) return await admin(request, env, url, p.slice("/api/admin/".length));
       if (p.startsWith("/api/")) return bad("Not found.", 404);
       if (p === "/feed.ics") return await feed(env, url);
@@ -98,19 +99,67 @@ async function loadEvents(env, url) {
   let events = base.events || [];
   let hidden = new Set();
   if (env.DB) {
-    const [subs, reps] = await env.DB.batch([
+    const [subs, reps, edits] = await env.DB.batch([
       env.DB.prepare("SELECT * FROM submissions WHERE state = 'approved' AND merged = 0 ORDER BY created_at DESC LIMIT 500"),
       env.DB.prepare("SELECT DISTINCT event_id FROM reports WHERE state IN ('remove', 'removed')"),
+      env.DB.prepare("SELECT * FROM edits"),
     ]);
     hidden = new Set(reps.results.map((r) => r.event_id));
     const replaced = new Set(events.flatMap((e) => e.replaces || []));
     events = events.concat(subs.results.map(submissionToEvent).filter((e) => e && !replaced.has(e.id)));
+    events = applyEdits(events, edits.results);
   }
   events = events.filter((e) => !hidden.has(e.id)).sort(sortEvents);
   const data = { updated: base.updated, timezone: TZ, count: events.length, events };
   cache = { at: Date.now(), data };
   return data;
 }
+
+// Matthias's edits win over the scout's events.json and over submissions, field by field.
+function applyEdits(events, rows) {
+  const byId = new Map(events.map((e) => [e.id, e]));
+  for (const r of rows) {
+    const data = parse(r.data, {});
+    const ev = byId.get(r.id);
+    if (r.deleted) { byId.delete(r.id); continue; }
+    if (ev) byId.set(r.id, { ...ev, ...data, editedByMatthias: Object.keys(data) });
+    else if (r.created && data.title && data.start) byId.set(r.id, { ...BLANK_EVENT, ...data, id: r.id, editedByMatthias: Object.keys(data) });
+  }
+  return [...byId.values()];
+}
+const BLANK_EVENT = {
+  series: null, tags: [], end: null, startTime: null, endTime: null, timeNote: null, venue: null, address: null, city: "",
+  region: null, lat: null, lng: null, meetup: null, destination: null, admission: null, free: false, organizer: null,
+  organizerInstagram: null, website: null, ticketUrl: null, flyer: null, instagramPost: null, summary: null, ageLimit: null,
+  rainPlan: null, camping: null, status: "confirmed", statusNote: null, grassroots: false, sources: [{ label: "Added by Moto Cal", kind: "organizer" }],
+};
+// What Matthias can set from the site, and how each field is cleaned.
+const EDIT_FIELDS = {
+  title: "text", type: "text", tags: "list", start: "date", end: "date", startTime: "time", endTime: "time", timeNote: "text",
+  venue: "text", address: "text", city: "text", region: "text", lat: "num", lng: "num", admission: "text", free: "bool",
+  organizer: "text", organizerInstagram: "handle", website: "url", ticketUrl: "url", flyer: "url", instagramPost: "url",
+  summary: "text", status: "text", statusNote: "text", grassroots: "bool", camping: "text", ageLimit: "text", rainPlan: "text",
+};
+function cleanEdit(input) {
+  const out = {};
+  for (const [k, kind] of Object.entries(EDIT_FIELDS)) {
+    if (!(k in input)) continue;
+    let v = input[k];
+    if (v === "" || v === undefined) v = null;
+    if (v === null) { out[k] = kind === "list" ? [] : kind === "bool" ? false : null; continue; }
+    if (kind === "text") v = String(v).trim().slice(0, 2000) || null;
+    else if (kind === "list") v = (Array.isArray(v) ? v : String(v).split(",")).map((x) => String(x).trim()).filter(Boolean).slice(0, 30);
+    else if (kind === "date") { if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) throw new Error(`${k} has to be a date like 2027-01-08.`); }
+    else if (kind === "time") { if (!/^\d{2}:\d{2}$/.test(v)) throw new Error(`${k} has to be a time like 18:00.`); }
+    else if (kind === "num") { v = Number(v); if (!Number.isFinite(v)) throw new Error(`${k} has to be a number.`); }
+    else if (kind === "bool") v = v === true || v === "true" || v === "on" || v === 1;
+    else if (kind === "handle") v = String(v).trim().replace(/^@/, "").replace(/^https?:\/\/(www\.)?instagram\.com\//, "").replace(/\/.*$/, "") || null;
+    else if (kind === "url") { v = String(v).trim(); if (!/^https:\/\//.test(v)) throw new Error(`${k} has to start with https://`); }
+    out[k] = v;
+  }
+  return out;
+}
+const slugify = (s) => String(s).toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
 
 function submissionToEvent(s) {
   const d = parse(s.dates, null);
@@ -279,7 +328,7 @@ async function submit(request, env) {
 // D1 Time Travel covers the last 30 days on top of that.
 async function backup(env) {
   if (!env.BACKUPS) return;
-  const tables = ["submissions", "submitters", "reports"];
+  const tables = ["submissions", "submitters", "reports", "edits"];
   const out = { at: new Date().toISOString(), tables: {} };
   for (const t of tables) out.tables[t] = (await env.DB.prepare(`SELECT * FROM ${t}`).all()).results;
   const key = `backup/${out.at.slice(0, 10)}`;
@@ -321,6 +370,13 @@ async function report(request, env, url) {
     .bind(crypto.randomUUID().replace(/-/g, "").slice(0, 16), new Date().toISOString(), eventId, `[${kind}] ${message}`.trim(), contact || null, kind === "remove" ? "remove" : "open", ip).run();
   if (kind === "remove") cache.at = 0;
   return json({ ok: true, hidden: kind === "remove" });
+}
+
+// Matthias's own edits, read-only, for the scout: it never overwrites a field he set.
+async function publicEdits(env) {
+  if (!env.DB) return json({ edits: [] });
+  const { results } = await env.DB.prepare("SELECT id, data, created, deleted, updated_at FROM edits ORDER BY updated_at DESC").all();
+  return json({ edits: results.map((r) => ({ id: r.id, created: !!r.created, deleted: !!r.deleted, updated: r.updated_at, fields: parse(r.data, {}) })) }, 200, { "cache-control": "no-store" });
 }
 
 async function status(env) {
@@ -367,6 +423,57 @@ async function admin(request, env, url, action) {
     });
   }
 
+  if (action === "event" && request.method === "POST") {
+    const body = await request.json().catch(() => null);
+    if (!body || typeof body !== "object") return bad("Send the event as JSON.");
+    const now = new Date().toISOString();
+    if (body.revert) { await env.DB.prepare("DELETE FROM edits WHERE id = ?").bind(String(body.id)).run(); cache.at = 0; return json({ ok: true, id: body.id }); }
+    if (body.delete) {
+      const { events: all } = await loadEvents(env, url);
+      if (!all.some((e) => e.id === String(body.id))) return bad("That event isn't on the calendar.", 404);
+      await env.DB.prepare("INSERT INTO edits (id, data, deleted, updated_at) VALUES (?, '{}', 1, ?) ON CONFLICT(id) DO UPDATE SET deleted = 1, updated_at = excluded.updated_at")
+        .bind(String(body.id), now).run();
+      cache.at = 0; return json({ ok: true, id: body.id, deleted: true });
+    }
+    let fields;
+    try { fields = cleanEdit(body.fields || {}); } catch (err) { return bad(err.message); }
+    const { events } = await loadEvents(env, url);
+    const meta = META;
+    if (fields.type && !meta.types.some((x) => x.id === fields.type)) return bad("Pick a type from the list.");
+    if (fields.region && !meta.regions.some((x) => x.id === fields.region)) return bad("Pick a region from the list.");
+    if (fields.status && !meta.statuses.some((x) => x.id === fields.status)) return bad("Pick a status from the list.");
+    let id = body.id ? String(body.id) : null;
+    const existing = id ? events.find((e) => e.id === id) : null;
+    if (id && !existing) {
+      const row = await env.DB.prepare("SELECT id FROM edits WHERE id = ?").bind(id).first();
+      if (!row) return bad("That event isn't on the calendar anymore.", 404);
+    }
+    if (!id) {
+      if (!fields.title || !fields.start || !fields.type || !fields.city) return bad("A new event needs a name, a start date, a type and a city.");
+      id = `${slugify(fields.title)}-${fields.start}`;
+      if (events.some((e) => e.id === id)) id = `${id}-${crypto.randomUUID().slice(0, 4)}`;
+    }
+    const merged = { ...(existing || {}), ...fields };
+    if (merged.end && merged.start && merged.end < merged.start) return bad("The end date is before the start date.");
+    if (!merged.end && merged.start) fields.end = merged.start;
+    // Matthias vouches for any flyer he puts on: it counts as checked.
+    if (("flyer" in fields && fields.flyer) || ("instagramPost" in fields && fields.instagramPost)) fields.flyerVerified = now.slice(0, 10);
+    // Find the spot on the map when the place changed and no coordinates were given.
+    if ((fields.city || fields.address) && !("lat" in fields) && merged.region) {
+      const g = await geocode(merged.address || merged.city, merged.region);
+      if (g.lat) Object.assign(fields, g);
+    }
+    const prev = await env.DB.prepare("SELECT data, created FROM edits WHERE id = ?").bind(id).first();
+    const data = { ...(prev ? parse(prev.data, {}) : {}), ...fields, lastVerified: now.slice(0, 10), verifiedVia: "Matthias" };
+    await env.DB.prepare("INSERT INTO edits (id, data, created, deleted, updated_at) VALUES (?, ?, ?, 0, ?) ON CONFLICT(id) DO UPDATE SET data = excluded.data, deleted = 0, updated_at = excluded.updated_at")
+      .bind(id, JSON.stringify(data), existing ? (prev ? prev.created : 0) : 1, now).run();
+    cache.at = 0;
+    return json({ ok: true, id });
+  }
+  if (action === "edits" && request.method === "GET") {
+    const { results } = await env.DB.prepare("SELECT * FROM edits ORDER BY updated_at DESC").all();
+    return json({ ok: true, edits: results.map((r) => ({ ...r, data: parse(r.data, {}) })) });
+  }
   if (action === "backups" && request.method === "GET") {
     if (!env.BACKUPS) return bad("No backup store bound.", 503);
     const { keys } = await env.BACKUPS.list({ prefix: "backup/" });

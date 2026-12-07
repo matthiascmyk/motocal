@@ -75,6 +75,11 @@ export function bindEventActions(root) {
       b.textContent = on ? "Saved" : "Save";
       toast(on ? "Saved on this device" : "Removed from your saves");
     }
+    if (b.dataset.act === "edit") {
+      const [{ openEditor }, events] = await Promise.all([import("./editor.js"), getEvents()]);
+      const ev = (events.events || events).find((x) => x.id === b.dataset.id);
+      if (ev) openEditor(ev); else toast("Couldn't find that event. Reload and try again.");
+    }
     if (b.dataset.act === "story") {
       b.disabled = true;
       try {
@@ -138,8 +143,11 @@ function initGate() {
     msg.textContent = !r ? "Couldn't reach the server. Try again." : r.status === 401 ? "Wrong passcode." :
       r.status === 503 ? "Admin is locked: set the ADMIN_PASSWORD secret on the motocal Worker in Cloudflare first." : `That didn't work (error ${r.status}).`;
   });
-  // Signed in this tab: a gold dot when submissions or reports are waiting.
+  // Signed in this tab: Edit buttons and the add button show, and a gold dot when submissions or reports are waiting.
   if (sessionStorage.getItem(ADMIN_KEY)) {
+    document.documentElement.classList.add("is-admin");
+    const add = $(".admin-add");
+    if (add) add.addEventListener("click", async () => (await import("./editor.js")).openEditor(null));
     fetch("/api/status").then((r) => r.json()).then((s) => {
       const n = (s.waiting || 0) + (s.openReports || 0);
       if (n > 0) { $(".tortoise-dot").hidden = false; btn.title = `Admin: ${n} waiting`; }

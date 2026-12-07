@@ -3,7 +3,7 @@
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
 
-export const ASSET_V = "20261206c"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261207a"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "Moto Cal: the California motorcycle event calendar";
@@ -82,6 +82,7 @@ export function footer() {
     </ul>
   </div>
 </footer>
+<button class="admin-add admin-only" type="button" aria-label="Add an event" title="Add an event">+</button>
 <button class="tortoise" type="button" aria-label="Admin" title="Admin">
   <svg viewBox="0 0 40 26" width="34" height="22" aria-hidden="true">
     <path d="M7 17c0-7 5.5-12 13-12s13 5 13 12z" fill="currentColor"/>

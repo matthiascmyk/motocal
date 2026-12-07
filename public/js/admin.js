@@ -88,6 +88,7 @@ async function load() {
     <tr><td>${esc(p.email)}</td><td>@${esc(p.instagram || "")}</td><td>${p.approved_count}</td><td><label><input type="checkbox" data-trust="${esc(p.email)}"${p.trusted ? " checked" : ""}> trusted</label></td></tr>`).join("")}</tbody></table>` : `<p>Nobody yet. Submitters become trusted after 3 approved events.</p>`;
 
   loadBackups();
+  loadEdits();
   $("#recent").innerHTML = q.recent.length ? `<ul>${q.recent.map((r) => `<li>${esc(r.state)}: ${esc(r.title)} <small>(${esc((r.reviewed_at || "").slice(0, 10))}${r.review_note ? `, ${esc(r.review_note)}` : ""})</small></li>`).join("")}</ul>` : "<p>Nothing yet.</p>";
 }
 
@@ -116,6 +117,21 @@ document.addEventListener("change", async (e) => {
   if (!c) return;
   try { await api("trust", { email: c.dataset.trust, trusted: c.checked }); toast(c.checked ? "Trusted." : "No longer trusted."); }
   catch (err) { if (err.message !== "auth") toast(err.message); }
+});
+
+async function loadEdits() {
+  try {
+    const { edits } = await api("edits");
+    $("#my-edits").innerHTML = edits.length ? `<ul>${edits.map((r) => `<li>${r.deleted ? "<s>" : ""}<a href="/e/${esc(r.id)}">${esc(r.data.title || r.id)}</a>${r.deleted ? "</s> (taken off)" : r.created ? " (added)" : ` (changed: ${esc(Object.keys(r.data).filter((k) => !["lastVerified", "verifiedVia", "flyerVerified"].includes(k)).join(", "))})`}
+      <button class="btn" type="button" data-edit-revert="${esc(r.id)}">${r.deleted ? "Bring it back" : r.created ? "Delete" : "Undo"}</button></li>`).join("")}</ul>` : "<p>None yet.</p>";
+  } catch (err) { if (err.message !== "auth") $("#my-edits").textContent = err.message; }
+}
+document.addEventListener("click", async (e) => {
+  if (e.target.closest("#add-event")) return (await import("./editor.js")).openEditor(null);
+  const b = e.target.closest("[data-edit-revert]");
+  if (!b) return;
+  const r = await fetch("/api/admin/event", { method: "POST", headers: { "content-type": "application/json", authorization: `Bearer ${sessionStorage.getItem(KEY) || ""}` }, body: JSON.stringify({ id: b.dataset.editRevert, revert: true }) });
+  if (r.ok) { toast("Done."); loadEdits(); } else toast("That didn't work.");
 });
 
 async function loadBackups() {

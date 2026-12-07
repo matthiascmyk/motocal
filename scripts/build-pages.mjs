@@ -277,6 +277,7 @@ page({
       <section><h2 class="display">Waiting (<span id="n-waiting">0</span>)</h2><div id="subs"></div></section>
       <section><h2 class="display">Reports and removals (<span id="n-reports">0</span>)</h2><div id="reports"></div></section>
       <section><h2 class="display">Submitters</h2><div id="people"></div></section>
+      <section><h2 class="display">Your edits</h2><p><button class="btn primary" type="button" id="add-event">Add an event</button></p><p>Events you added or changed on the site. Your changes win over the scout’s.</p><div id="my-edits"></div></section>
       <section><h2 class="display">Recently reviewed</h2><div id="recent"></div></section>
       <section><h2 class="display">Backups</h2><p>The database (submissions, submitters, reports) is copied every Sunday; the last 12 copies are kept.</p><div id="backups"></div><p><button class="btn" type="button" id="backup-now">Back up now</button></p></section>
       <section><h2 class="display">Scout</h2><p>The scout's sources and run log live in the GitHub repo: <code>scout/sources.json</code> and <code>scout/log/</code>.</p></section>

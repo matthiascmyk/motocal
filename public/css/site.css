@@ -579,3 +579,22 @@ dialog.gate { width: min(380px, calc(100vw - 24px)); }
 .gate input { font: inherit; padding: 10px 12px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); }
 .gate-msg { min-height: 1.4em; color: var(--ink-2); }
 @media print { .tortoise { display: none; } }
+
+/* ---------------------------------------------------------------- Matthias's editor */
+.admin-only { display: none !important; }
+html.is-admin .admin-only { display: inline-flex !important; }
+.admin-add { position: fixed; right: 56px; bottom: 12px; z-index: 40; width: 34px; height: 34px; align-items: center; justify-content: center;
+  border: 2px solid var(--accent); background: var(--bg); color: var(--accent-text); font: 900 24px/1 inherit; cursor: pointer; }
+dialog.editor { width: min(760px, calc(100vw - 16px)); max-height: calc(100dvh - 16px); overflow: auto; }
+.ed-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; margin: 14px 0; }
+.ed-grid .wide, .ed-grid .f:has(.wide) { grid-column: 1 / -1; }
+.ed-grid .f { display: grid; gap: 5px; min-width: 0; }
+.ed-grid .f > span, .ed-grid legend { font-size: .85rem; color: var(--ink-2); }
+.ed-grid input:not([type=checkbox]), .ed-grid select, .ed-grid textarea { font: inherit; padding: 9px 10px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); min-width: 0; width: 100%; }
+.ed-grid .chk { display: flex; align-items: center; gap: 8px; }
+.ed-grid fieldset { border: 1px solid var(--line); padding: 10px 12px; }
+.ed-tags { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.ed-msg { min-height: 1.4em; color: var(--accent-text); }
+.ed-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 560px) { .ed-grid { grid-template-columns: 1fr; } }
+@media print { .admin-add { display: none !important; } }
