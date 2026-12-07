@@ -221,6 +221,10 @@ h1, h2, h3 { line-height: 1.1; margin: 0 0 0.4em; }
 .pick-panel .panel-foot { display: flex; justify-content: space-between; border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; }
 .linkish { background: none; border: 0; color: var(--ink-2); text-decoration: underline; cursor: pointer; font: inherit; padding: 4px 0; }
 .linkish:hover { color: var(--accent-text); }
+.areas { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 20px; }
+.areas label { display: inline-flex; align-items: center; gap: 7px; min-height: 32px; cursor: pointer; user-select: none; font: 800 0.88rem var(--sans); font-stretch: 72%; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-2); }
+.areas input[type="checkbox"] { width: 17px; height: 17px; margin: 0; }
+.areas label:hover, .areas input:checked + span { color: var(--ink); }
 .filter-note { flex-basis: 100%; margin: 0; font-size: 0.9rem; color: var(--ink-2); }
 .filter-note a { font-weight: 600; }
 

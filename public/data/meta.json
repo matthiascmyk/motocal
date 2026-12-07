@@ -169,6 +169,78 @@
       "label": "Elsewhere in North America"
     }
   ],
+  "areas": [
+    {
+      "id": "bay",
+      "label": "Bay Area",
+      "about": "SF, the Peninsula, East Bay and South Bay (the bay-area region), plus Santa Cruz and Sonoma counties by town",
+      "regions": [
+        "bay-area"
+      ],
+      "cities": [
+        "Santa Rosa",
+        "Petaluma",
+        "Sonoma",
+        "Sebastopol",
+        "Healdsburg",
+        "Rohnert Park",
+        "Cotati",
+        "Windsor",
+        "Cloverdale",
+        "Guerneville",
+        "Monte Rio",
+        "Bodega",
+        "Bodega Bay",
+        "Jenner",
+        "Glen Ellen",
+        "Kenwood",
+        "Forestville",
+        "Occidental",
+        "Graton",
+        "Geyserville",
+        "Penngrove",
+        "Boyes Hot Springs",
+        "Fulton",
+        "Valley Ford",
+        "Cazadero",
+        "The Sea Ranch",
+        "Santa Cruz",
+        "Watsonville",
+        "Capitola",
+        "Scotts Valley",
+        "Aptos",
+        "Soquel",
+        "Felton",
+        "Ben Lomond",
+        "Boulder Creek",
+        "Brookdale",
+        "Davenport",
+        "Freedom",
+        "La Selva Beach",
+        "Live Oak",
+        "Corralitos",
+        "Rio del Mar",
+        "Zayante",
+        "Bonny Doon"
+      ]
+    },
+    {
+      "id": "la",
+      "label": "LA area",
+      "about": "LA, Ventura and Orange County",
+      "regions": [
+        "greater-la"
+      ]
+    },
+    {
+      "id": "sac",
+      "label": "Sacramento area",
+      "about": "Sacramento and Gold Country, the busiest region after LA",
+      "regions": [
+        "sacramento"
+      ]
+    }
+  ],
   "tags": [
     {
       "id": "free",

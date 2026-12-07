@@ -227,7 +227,9 @@ function buildFilters() {
   const tags = meta.tags.filter((t) => t.id !== "free").map((t) => `<label><input type="checkbox" name="tags" value="${t.id}"> ${esc(t.label)}</label>`).join("");
   const pick = (id, label, body) => `<details class="pick" id="pick-${id}"><summary>${label}</summary><div class="pick-panel" data-key="${id}">${body}
     <div class="panel-foot"><button type="button" class="linkish" data-clear="${id}">Clear</button><button type="button" class="linkish" data-close>Done</button></div></div></details>`;
+  const areas = (meta.areas || []).map((a) => `<label title="${esc(a.about || "")}"><input type="checkbox" name="area" value="${a.id}"><span>${esc(a.label)}</span></label>`).join("");
   $("#filters").innerHTML = `
+    ${areas ? `<div class="areas" role="group" aria-label="Quick areas">${areas}</div>` : ""}
     ${pick("type", "Type", typeGroups)}
     ${pick("region", "Region", regions)}
     ${pick("tags", "Tags", tags)}
@@ -247,12 +249,13 @@ function renderFilterState() {
     d.classList.toggle("on", vals.length > 0);
     $("summary", d).textContent = vals.length ? `${key === "type" ? "Type" : key === "region" ? "Region" : "Tags"} (${vals.length})` : key === "type" ? "Type" : key === "region" ? "Region" : "Tags";
   }
+  for (const c of $$('#filters .areas input')) c.checked = f.areas.includes(c.value);
   $("#f-free").setAttribute("aria-pressed", String(f.free));
   $("#f-gr").setAttribute("aria-pressed", String(f.gr));
   $("#f-saved").setAttribute("aria-pressed", String(f.saved));
   const q = $("#f-q");
   if (document.activeElement !== q) q.value = f.q;
-  const active = f.types.length || f.regions.length || f.tags.length || f.free || f.gr || f.saved || f.q;
+  const active = f.types.length || f.regions.length || f.areas.length || f.tags.length || f.free || f.gr || f.saved || f.q;
   const n = visible().filter((e) => e.start <= monthEnd() && (e.end || e.start) >= monthStart()).length;
   const feed = new URLSearchParams();
   filtersToParams({ ...f, saved: false }, feed);
@@ -287,7 +290,7 @@ function bindControls() {
   filters.addEventListener("change", (e) => {
     const c = e.target;
     if (c.type !== "checkbox") return;
-    const key = c.name === "type" ? "types" : c.name === "region" ? "regions" : "tags";
+    const key = c.name === "type" ? "types" : c.name === "region" ? "regions" : c.name === "area" ? "areas" : "tags";
     const set = new Set(S.f[key]);
     if (c.checked) set.add(c.value); else set.delete(c.value);
     S.f[key] = [...set];

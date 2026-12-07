@@ -213,21 +213,31 @@ export function flyerHTML(ev) {
 export function readFilters(params) {
   const list = (k) => (params.get(k) || "").split(",").map((s) => s.trim()).filter(Boolean);
   return {
-    types: list("type"), regions: list("region"), tags: list("tags"),
+    types: list("type"), regions: list("region"), areas: list("area"), tags: list("tags"),
     free: params.get("free") === "1", gr: params.get("gr") === "1", saved: params.get("saved") === "1",
     q: (params.get("q") || "").trim().slice(0, 80),
   };
 }
 export function filtersToParams(f, params) {
   const set = (k, v) => { if (v) params.set(k, v); else params.delete(k); };
-  set("type", f.types.join(",")); set("region", f.regions.join(",")); set("tags", f.tags.join(","));
+  set("type", f.types.join(",")); set("area", (f.areas || []).join(",")); set("region", f.regions.join(",")); set("tags", f.tags.join(","));
   set("free", f.free ? "1" : ""); set("gr", f.gr ? "1" : ""); set("saved", f.saved ? "1" : ""); set("q", f.q);
   return params;
 }
 export function fold(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+// Quick areas (meta.areas): a few regions plus extra towns, e.g. Bay Area = the bay-area region + Santa Cruz and Sonoma counties.
+export function inArea(ev, id, meta) {
+  const a = (meta.areas || []).find((x) => x.id === id);
+  if (!a) return false;
+  if ((a.regions || []).includes(ev.region)) return true;
+  const c = fold(ev.city).trim();
+  return (a.cities || []).some((x) => { const t = fold(x); return c === t || c === `${t}, ca`; });
+}
 export function matches(ev, f, meta, savedSet) {
   if (f.types.length && !f.types.includes(ev.type)) return false;
-  if (f.regions.length && !f.regions.includes(ev.region)) return false;
+  // areas and regions are one "where" filter: an event passes if it's in any checked area or region
+  const areas = f.areas || [];
+  if ((areas.length || f.regions.length) && !(f.regions.includes(ev.region) || areas.some((a) => inArea(ev, a, meta)))) return false;
   if (f.tags.length && !f.tags.every((t) => (ev.tags || []).includes(t))) return false;
   if (f.free && !(ev.free || (ev.tags || []).includes("free"))) return false;
   if (f.gr && !ev.grassroots) return false;
@@ -241,7 +251,8 @@ export function matches(ev, f, meta, savedSet) {
 export function filterSummary(f, meta) {
   const bits = [];
   if (f.types.length) bits.push(f.types.map((t) => (index(meta).types[t] || {}).label || t).join(", "));
-  if (f.regions.length) bits.push(f.regions.map((r) => regionLabel(r, meta)).join(", "));
+  const where = [...(f.areas || []).map((a) => ((meta.areas || []).find((x) => x.id === a) || {}).label || a), ...f.regions.map((r) => regionLabel(r, meta))];
+  if (where.length) bits.push(where.join(", "));
   if (f.tags.length) bits.push(f.tags.map((t) => tagLabel(t, meta)).join(", "));
   if (f.free) bits.push("free");
   if (f.gr) bits.push("grassroots");
