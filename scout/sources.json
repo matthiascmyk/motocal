@@ -1,5 +1,5 @@
 {
-  "note": "Places the scout reads. kind: organizer (the event's own site), instagram (read only through the API cache, never by fetching instagram.com), aggregator (finds events, never confirms them alone), search (a web-search query). addedBy: seed, scout or matthias. The scout adds new ones; Matthias prunes weekly from scout/review.md.",
+  "note": "Places the scout reads. kind: organizer (the event's own site), instagram (read only through the API cache, never by fetching instagram.com), aggregator (finds events, never confirms them alone), search (a web-search query). addedBy: seed, scout or matthias. The scout adds new ones; Matthias prunes weekly from scout/review.md. hashtags: Instagram hashtags read daily through the Hashtag Search API (Instagram allows 30 different hashtags per 7 days; keep this list at 20 or fewer).",
   "sources": [
     {
       "id": "socal-cycle-swap",
@@ -714,5 +714,19 @@
     "hangtownchoppers",
     "2lanelife",
     "bayareabike9t"
+  ],
+  "hashtags": [
+    "motorcycleswapmeet",
+    "swapmeet",
+    "bikenight",
+    "toyrun",
+    "choppershow",
+    "socalchoppers",
+    "norcalchoppers",
+    "bayareabikers",
+    "socalmoto",
+    "motorcycleevent",
+    "flattrack",
+    "hooliganracing"
   ]
 }

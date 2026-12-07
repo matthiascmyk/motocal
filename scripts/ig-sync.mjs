@@ -11,7 +11,7 @@ const TOKEN = process.env.IG_ACCESS_TOKEN, IGID = process.env.IG_USER_ID;
 const outDir = process.argv[2] || "ig-out";
 if (!TOKEN || !IGID) { console.log("No Instagram token yet (IG_ACCESS_TOKEN / IG_USER_ID secrets). Skipping."); process.exit(0); }
 
-const { instagram = [] } = JSON.parse(readFileSync(new URL("../scout/sources.json", import.meta.url)));
+const { instagram = [], hashtags = [] } = JSON.parse(readFileSync(new URL("../scout/sources.json", import.meta.url)));
 const since = Date.now() - 45 * 864e5;
 const out = { fetched: new Date().toISOString(), note: "Scout input only. Never copy captions onto the site.", accounts: {}, errors: {} };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -36,6 +36,32 @@ for (const handle of instagram) {
   }
   await sleep(4000);
 }
+// Hashtag search: the last 24 hours of public posts under each hashtag (Instagram's Hashtag Search API).
+// Instagram allows 30 different hashtags per rolling 7 days, so the list stays short and fixed.
+// These posts carry no account name, so to the scout they are leads only, never confirmation.
+out.hashtags = {};
+for (const tag of hashtags.slice(0, 20)) {
+  const api = (path, params) => fetch(`https://graph.facebook.com/v21.0/${path}?${new URLSearchParams({ ...params, access_token: TOKEN })}`).then((r) => r.json());
+  try {
+    const found = await api("ig_hashtag_search", { user_id: IGID, q: tag });
+    if (found.error) {
+      out.errors[`#${tag}`] = found.error.message;
+      // A permission problem won't fix itself mid-run; don't keep knocking (Meta flags that).
+      if ([10, 200, 190].includes(found.error.code) || /permission|access/i.test(found.error.message)) break;
+      continue;
+    }
+    const id = found.data && found.data[0] && found.data[0].id;
+    if (!id) continue;
+    await sleep(4000);
+    const media = await api(`${id}/recent_media`, { user_id: IGID, limit: "25", fields: "caption,timestamp,permalink,media_type,media_url" });
+    if (media.error) { out.errors[`#${tag}`] = media.error.message; continue; }
+    out.hashtags[tag] = (media.data || []).map((m) => ({ when: m.timestamp, url: m.permalink, kind: m.media_type, image: m.media_url || null, caption: m.caption || "" }));
+  } catch (err) {
+    out.errors[`#${tag}`] = String(err && err.message || err);
+  }
+  await sleep(4000);
+}
+
 // Reads the words on a flyer image so the scout gets dates, times and places that aren't in the caption.
 // The image is downloaded to a temp file, read, and deleted at once; nothing is kept but the text.
 async function ocr(url) {
@@ -52,7 +78,7 @@ async function ocr(url) {
 }
 
 // OCR every image post, four at a time (the runner has four cores).
-const queue = Object.values(out.accounts).flatMap((a) => a.posts).filter((p) => p.image && p.kind !== "VIDEO");
+const queue = [...Object.values(out.accounts).flatMap((a) => a.posts), ...Object.values(out.hashtags).flat()].filter((p) => p.image && p.kind !== "VIDEO");
 await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const p = queue.shift(); p.flyerText = await ocr(p.image); } }));
 
 mkdirSync(outDir, { recursive: true });

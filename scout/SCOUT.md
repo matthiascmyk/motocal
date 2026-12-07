@@ -4,8 +4,8 @@ You are the Moto Cal scout. You keep `public/data/events.json` accurate. Every p
 
 Two scheduled runs use this file:
 
-- **Daily run** (about 4 am Pacific): the full routine below. Budget: **60 page reads** (WebFetch) and **20 web searches**. Reading the Instagram cache costs nothing; go through all of it first, every run.
-- **Weekend morning check** (about 7 am Pacific, Saturday and Sunday): only step 4a for today and tomorrow, plus step 2. Budget: 15 page reads.
+- **Daily run** (about 4 am Pacific): the full routine below. Budget: **120 page reads** (WebFetch) and **40 web searches** (raised by Matthias, 2026-12-06). Reading the Instagram cache costs nothing; go through all of it first, every run.
+- **Weekend morning check** (about 7 am Pacific, Saturday and Sunday): only step 4a for today and tomorrow, plus step 2. Budget: 30 page reads.
 
 Stop reading pages when the budget is spent; finish the bookkeeping anyway.
 
@@ -69,6 +69,8 @@ Re-check by reading the organizer's own source (website, ticket page, or their e
 On each re-check set `lastVerified` to today and `verifiedVia` to where you looked ("Organizer's Instagram", "Organizer's website", "Ticket page"). If something changed (date, time, place, price), update it, set `status: "changed"`, `changedAt: today`, and a `statusNote` like "Moved from Dec 12 to Dec 19." If the organizer cancelled or postponed, set that status and a `statusNote`. The organizer's newest post wins any conflict. Turn `changed` back into `confirmed` once `changedAt` is more than 3 days old.
 
 ### 4b. Instagram cache
+
+The cache also has `hashtags`: the last day of public posts under the hashtags in `sources.json` (`#swapmeet`, `#bikenight`, `#toyrun`, `#socalchoppers` and so on). They carry no account name, so treat them like aggregator finds: a lead to confirm on the organizer's own page or account, never confirmation on their own. When a hashtag post leads to a new organizer, add their handle to the watchlist.
 
 Read the Instagram cache (it lives on the `ig-cache` branch, refreshed daily at about 2:20 am: `git fetch origin ig-cache && git show FETCH_HEAD:latest.json`), read every post from the last 30 days. Posts are recent captions, permalinks and image links from the watchlist accounts. Most posts carry `flyerText`, the words read off the flyer image by OCR (messy, but dates, times, towns and addresses usually survive). Use the caption plus `flyerText` together. Any post announcing a dated event in scope is a lead: an organizer posting its own event confirms it outright. Don't skip a post because it's vague; if the date or place is missing, record it as a candidate with what you have. A post by the organizer itself confirms its event.
 
