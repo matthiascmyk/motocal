@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:35:00.000Z",
+  "updated": "2026-12-07T00:45:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2125,7 +2125,7 @@
       "website": "https://www.biltwellinc.com/pages/parts-labor-about",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgaVyIQA6Q1/",
       "summary": "Biltwell's Friday-night industry mixer on the eve of Parts & Labor, with a talk by Choppers Magazine editor Cary Brobeck.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2142,9 +2142,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DgaVyIQA6Q1/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "biltwell-parts-labor-2027-01-09",
@@ -5537,10 +5536,8 @@
       "website": "https://linktr.ee/lowlifechopperpodcast",
       "ticketUrl": null,
       "flyer": null,
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DfZdbOzTshF/"
-      },
-      "instagramPost": null,
+      "flyerPending": null,
+      "instagramPost": "https://www.instagram.com/p/DfZdbOzTshF/",
       "summary": "The second Idle Hands show: a grassroots garage-built chopper competition hosted by The Lowlife Podcast. Builders debut their finished choppers at the show, where a panel of judges picks the winner.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5567,7 +5564,7 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
-      "flyerVerified": null
+      "flyerVerified": "2026-12-06"
     }
   ]
 }
