@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:17:00.000Z",
+  "updated": "2026-12-07T17:28:34.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2970,6 +2970,53 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "tags": [
+        "camping"
+      ],
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Folsom Lake",
+      "address": "9698 Greenback Ln, Folsom, CA",
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "BMW Club of Northern California",
+      "organizerInstagram": null,
+      "website": "https://bmwnorcal.wildapricot.org/event-6902390",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "lastVerified": "2026-12-07",
+      "id": "bmw-norcal-january-campout-2027-01-30",
+      "title": "BMW Club of NorCal January Campout",
+      "type": "campout",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "city": "Folsom",
+      "region": "sacramento",
+      "lat": 38.678,
+      "lng": -121.176,
+      "summary": "The BMW Club of Northern California's winter campout at Folsom Lake. Sign up on the club's events page.",
+      "sources": [
+        {
+          "url": "https://bmwnorcal.wildapricot.org/event-6902390",
+          "label": "BMW Club of NorCal: January Campout",
+          "kind": "organizer"
+        }
+      ],
+      "verifiedVia": "Organizer's website",
+      "series": "bmw-norcal-january-campout"
+    },
+    {
       "id": "hi-desert-250-2027-01-30",
       "series": "hi-desert-250",
       "title": "Hi Desert 250 (dual-sport ride)",
@@ -3482,6 +3529,53 @@
       "verifiedVia": "Two independent sources",
       "flyerVerified": "2026-12-06",
       "flyerPending": null
+    },
+    {
+      "tags": [
+        "camping"
+      ],
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Plaskett Creek Campground",
+      "address": "Plaskett Creek, Hwy 1, Big Sur, CA",
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "BMW Club of Northern California",
+      "organizerInstagram": null,
+      "website": "https://bmwnorcal.wildapricot.org/event-6880695",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "lastVerified": "2026-12-07",
+      "id": "bmw-norcal-february-campout-2027-02-26",
+      "title": "BMW Club of NorCal February Campout",
+      "type": "campout",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "city": "Big Sur",
+      "region": "central-coast",
+      "lat": 35.918,
+      "lng": -121.469,
+      "summary": "A weekend campout on the Big Sur coast at Plaskett Creek with the BMW Club of Northern California.",
+      "sources": [
+        {
+          "url": "https://bmwnorcal.wildapricot.org/event-6880695",
+          "label": "BMW Club of NorCal: February Campout",
+          "kind": "organizer"
+        }
+      ],
+      "verifiedVia": "Organizer's website",
+      "series": "bmw-norcal-february-campout"
     },
     {
       "id": "socal-cycle-swap-2027-02-28",
@@ -4743,6 +4837,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "tags": [],
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "In 2026: check-in 8:30 to 9:30 am at DB Steakhouse, stops in Copperopolis, Jamestown and Lathrop, finish at the Byron Roadhouse.",
+      "venue": "DB Steakhouse (start)",
+      "address": "2477 Discovery Bay Blvd, Discovery Bay, CA",
+      "geo": "city",
+      "meetup": null,
+      "destination": "Byron Roadhouse, Byron",
+      "admission": "2026: $45 per bike, $35 per passenger, $50 day-of",
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
+      "grassroots": false,
+      "lastVerified": "2026-12-07",
+      "id": "db-motorcycle-fun-run-2027-05-29",
+      "title": "DB Motorcycle Fun Run",
+      "type": "charity-run",
+      "start": "2027-05-29",
+      "city": "Discovery Bay",
+      "region": "bay-area",
+      "lat": 37.909,
+      "lng": -121.6,
+      "summary": "A Delta-to-foothills fun run from Discovery Bay with stops in Copperopolis, Jamestown and Lathrop, ending at the Byron Roadhouse.",
+      "sources": [
+        {
+          "url": "https://runsignup.com/TicketEvent/DBMotorcycleFunRun",
+          "label": "2026 registration page",
+          "kind": "organizer"
+        }
+      ],
+      "verifiedVia": "Organizer's 2026 page",
+      "end": "2027-05-29",
+      "series": "db-motorcycle-fun-run"
+    },
+    {
       "id": "varep-fresno-poker-run-2027-05-29",
       "series": "varep-fresno-poker-run",
       "title": "VAREP Fresno Poker Run",
@@ -4989,6 +5128,55 @@
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://motoblot.com/",
       "flyerVerified": "2026-12-07"
+    },
+    {
+      "tags": [
+        "free",
+        "camping",
+        "food"
+      ],
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "In 2026: Friday meet 5 pm at Santa Cruz Mountain Brewing, kickstands 6 pm to the Boardwalk; Saturday meet 10:30 am at 11th Hour Coffee, kickstands 11:30. Free camping both nights and a free Saturday barbecue.",
+      "venue": "Santa Cruz Mountain Brewing (Friday meetup)",
+      "address": null,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Vampires MC",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "expected",
+      "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
+      "grassroots": true,
+      "lastVerified": "2026-12-07",
+      "id": "vampires-mc-santa-cruz-rally-2027-06-11",
+      "title": "Vampires MC Santa Cruz Rally",
+      "type": "campout",
+      "start": "2027-06-11",
+      "end": "2027-06-12",
+      "city": "Santa Cruz",
+      "region": "central-coast",
+      "lat": 36.974,
+      "lng": -122.03,
+      "summary": "The Vampires MC's long-running free rally in Santa Cruz: group rides, free camping and a Saturday barbecue. All bikes and riders welcome.",
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/vampires-mc-32nd-annual-rally.566979/",
+          "label": "Bay Area Riders Forum: 32nd annual rally (2026)",
+          "kind": "community"
+        }
+      ],
+      "verifiedVia": "Club's 2026 post",
+      "series": "vampires-mc-santa-cruz-rally"
     },
     {
       "id": "party-at-the-pen-east-2027-06-12",
@@ -6752,6 +6940,51 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "tags": [],
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Riders go from Pier 15 in San Francisco to the Marin Rod and Gun Club to hand out toys, then on to the Papermill Creek Saloon, where the poker run ends.",
+      "venue": "Pier 15 (start)",
+      "address": null,
+      "geo": "city",
+      "meetup": "Pier 15, San Francisco",
+      "destination": "Papermill Creek Saloon, Forest Knolls",
+      "admission": "Bring an unwrapped toy",
+      "free": false,
+      "organizer": "Bret Hatt and Ricky Waters",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
+      "grassroots": true,
+      "lastVerified": "2026-12-07",
+      "id": "west-marin-toy-run-2027-11-21",
+      "title": "West Marin Toy Run",
+      "type": "charity-run",
+      "start": "2027-11-21",
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.801,
+      "lng": -122.398,
+      "summary": "A toy run and poker run for children of incarcerated parents, from Pier 15 in San Francisco out to West Marin, led for two decades by Bret Hatt and Ricky Waters.",
+      "sources": [
+        {
+          "url": "https://www.ptreyeslight.com/?p=43321",
+          "label": "Point Reyes Light",
+          "kind": "news"
+        }
+      ],
+      "verifiedVia": "News article",
+      "end": "2027-11-21",
+      "series": "west-marin-toy-run"
     },
     {
       "id": "socal-cycle-swap-2027-11-28",

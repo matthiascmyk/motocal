@@ -720,6 +720,58 @@
       "addedBy": "scout",
       "addedOn": "2026-12-07",
       "active": true
+    },
+    {
+      "id": "bmw-norcal-events",
+      "kind": "organizer",
+      "name": "BMW Club of Northern California events (campouts, rides)",
+      "url": "https://bmwnorcal.wildapricot.org/Events",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "sfmc-ride-calendar",
+      "kind": "organizer",
+      "name": "San Francisco Motorcycle Club ride calendar (season runs March to October; look for the 2027 page)",
+      "url": "https://www.sf-mc.org/ride-calendar-2026",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "barf-forum",
+      "kind": "community",
+      "name": "Bay Area Riders Forum (rallies, club runs, Doc Wong clinics)",
+      "url": "https://www.bayarearidersforum.com/forums/",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "doc-wong",
+      "kind": "organizer",
+      "name": "Doc Wong Street Riding Clinics (monthly free clinic and group ride, Belmont)",
+      "url": "https://www.meetup.com/docwong",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "q-bay-area-toy-runs",
+      "query": "motorcycle toy run {month} {year} Oakland OR \"San Jose\" OR Marin OR \"Santa Cruz\" OR Sonoma",
+      "kind": "search",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
+    },
+    {
+      "id": "q-bay-area-club-runs",
+      "query": "Bay Area motorcycle club run OR rally OR party {month} {year} bayarearidersforum OR funcheap",
+      "kind": "search",
+      "addedBy": "scout",
+      "addedOn": "2026-12-07",
+      "active": true
     }
   ],
   "instagram": [
