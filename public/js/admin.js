@@ -87,6 +87,7 @@ async function load() {
   $("#people").innerHTML = q.submitters.length ? `<table class="type-table"><thead><tr><th>Email</th><th>Instagram</th><th>Approved</th><th>Trusted</th></tr></thead><tbody>${q.submitters.map((p) => `
     <tr><td>${esc(p.email)}</td><td>@${esc(p.instagram || "")}</td><td>${p.approved_count}</td><td><label><input type="checkbox" data-trust="${esc(p.email)}"${p.trusted ? " checked" : ""}> trusted</label></td></tr>`).join("")}</tbody></table>` : `<p>Nobody yet. Submitters become trusted after 3 approved events.</p>`;
 
+  loadBackups();
   $("#recent").innerHTML = q.recent.length ? `<ul>${q.recent.map((r) => `<li>${esc(r.state)}: ${esc(r.title)} <small>(${esc((r.reviewed_at || "").slice(0, 10))}${r.review_note ? `, ${esc(r.review_note)}` : ""})</small></li>`).join("")}</ul>` : "<p>Nothing yet.</p>";
 }
 
@@ -115,6 +116,25 @@ document.addEventListener("change", async (e) => {
   if (!c) return;
   try { await api("trust", { email: c.dataset.trust, trusted: c.checked }); toast(c.checked ? "Trusted." : "No longer trusted."); }
   catch (err) { if (err.message !== "auth") toast(err.message); }
+});
+
+async function loadBackups() {
+  try {
+    const { backups } = await api("backups");
+    $("#backups").innerHTML = backups.length ? `<ul>${backups.slice().reverse().map((b) => `<li>${esc(b.name.slice(7))}: ${esc(Object.entries(b.rows || {}).map(([t, n]) => `${n} ${t}`).join(", "))} <button class="btn" type="button" data-backup="${esc(b.name)}">Download</button></li>`).join("")}</ul>` : "<p>No backups yet. The first one runs Sunday.</p>";
+  } catch (err) { if (err.message !== "auth") $("#backups").textContent = err.message; }
+}
+document.addEventListener("click", async (e) => {
+  const d = e.target.closest("[data-backup]");
+  if (d) {
+    const r = await fetch(`/api/admin/backup?name=${encodeURIComponent(d.dataset.backup)}`, { headers: { authorization: `Bearer ${sessionStorage.getItem(KEY) || ""}` } });
+    if (!r.ok) return toast("Couldn't download that backup.");
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(await r.blob()), download: `motocal-${d.dataset.backup.slice(7)}.json` });
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }
+  if (e.target.closest("#backup-now")) {
+    try { await api("backup-now", {}); toast("Backed up."); loadBackups(); } catch (err) { if (err.message !== "auth") toast(err.message); }
+  }
 });
 
 if (sessionStorage.getItem(KEY)) load(); else showLogin();

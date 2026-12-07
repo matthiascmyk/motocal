@@ -75,6 +75,17 @@ export function bindEventActions(root) {
       b.textContent = on ? "Saved" : "Save";
       toast(on ? "Saved on this device" : "Removed from your saves");
     }
+    if (b.dataset.act === "story") {
+      b.disabled = true;
+      try {
+        const [{ shareStory }, events, meta, { typeLabel }] = await Promise.all([import("./story.js"), getEvents(), getMeta(), import("./render.js")]);
+        const ev = (events.events || events).find((x) => x.id === b.dataset.id);
+        if (!ev) throw new Error("gone");
+        const how = await shareStory(ev, typeLabel(ev, meta), b.dataset.url);
+        if (how === "downloaded") toast("Story card saved. Post it from your photos.");
+      } catch { toast("Couldn't make the card. Try again."); }
+      finally { b.disabled = false; }
+    }
     if (b.dataset.act === "share") {
       const url = b.dataset.url, title = b.dataset.title;
       if (navigator.share) {
@@ -106,7 +117,38 @@ export function bindEventActions(root) {
 }
 
 // ---------- page chrome ----------
+// The tortoise in the corner: Matthias's way into the review queue. The passcode is checked by the
+// Worker and kept only in this tab (sessionStorage), same as the admin page.
+const ADMIN_KEY = "motocal.admin";
+function initGate() {
+  const btn = $(".tortoise"), dlg = $("dialog.gate");
+  if (!btn || !dlg) return;
+  const form = $("form", dlg), msg = $(".gate-msg", dlg), input = $("input", dlg);
+  btn.addEventListener("click", () => {
+    if (sessionStorage.getItem(ADMIN_KEY)) { location.href = "/admin"; return; }
+    msg.textContent = ""; dlg.showModal(); input.focus();
+  });
+  $("[data-close]", dlg).addEventListener("click", () => dlg.close());
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    msg.textContent = "Checking…";
+    const r = await fetch("/api/admin/queue", { headers: { authorization: `Bearer ${input.value}` } }).catch(() => null);
+    if (r && r.ok) { sessionStorage.setItem(ADMIN_KEY, input.value); location.href = "/admin"; return; }
+    input.value = "";
+    msg.textContent = !r ? "Couldn't reach the server. Try again." : r.status === 401 ? "Wrong passcode." :
+      r.status === 503 ? "Admin is locked: set the ADMIN_PASSWORD secret on the motocal Worker in Cloudflare first." : `That didn't work (error ${r.status}).`;
+  });
+  // Signed in this tab: a gold dot when submissions or reports are waiting.
+  if (sessionStorage.getItem(ADMIN_KEY)) {
+    fetch("/api/status").then((r) => r.json()).then((s) => {
+      const n = (s.waiting || 0) + (s.openReports || 0);
+      if (n > 0) { $(".tortoise-dot").hidden = false; btn.title = `Admin: ${n} waiting`; }
+    }).catch(() => {});
+  }
+}
+
 export function initChrome() {
+  initGate();
   const toggle = $(".theme-toggle");
   if (toggle) {
     toggle.setAttribute("aria-label", theme() === "dark" ? "Switch to the light theme" : "Switch to the dark theme");

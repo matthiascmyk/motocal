@@ -165,6 +165,7 @@ export function eventDetailHTML(ev, meta, opt = {}) {
     ${ev.status === "expected" || ev.status === "cancelled" ? "" : `<a class="btn" href="${esc(gcalUrl(ev, site))}" rel="noopener" target="_blank">Google Calendar</a>
     <a class="btn" href="/e/${esc(ev.id)}.ics">Apple / Outlook</a>`}
     <button class="btn" type="button" data-act="share" data-url="${esc(`${site}/e/${ev.id}`)}" data-title="${esc(ev.title)}">Share</button>
+    ${ev.status === "cancelled" ? "" : `<button class="btn" type="button" data-act="story" data-id="${esc(ev.id)}" data-url="${esc(`${site}/e/${ev.id}`)}">Story card</button>`}
     <button class="btn save" type="button" data-act="save" data-id="${esc(ev.id)}" aria-pressed="false">Save</button>
   </div>
   ${flyer}

@@ -567,3 +567,15 @@ dialog.sheet { border: 2px solid var(--accent); border-radius: 0; }
 .site-foot { border-top: 6px solid var(--accent); }
 .foot-warn { color: var(--accent-text); font-size: 2rem; }
 .foot-links { text-transform: uppercase; font-stretch: 75%; letter-spacing: 0.05em; font-weight: 800; }
+
+/* ---------------------------------------------------------------- admin tortoise */
+.tortoise { position: fixed; right: 12px; bottom: 10px; z-index: 40; padding: 4px; border: 0; background: none;
+  color: var(--accent-text); opacity: .38; cursor: pointer; line-height: 0; transition: opacity .15s; }
+.tortoise:hover, .tortoise:focus-visible { opacity: 1; }
+.tortoise-dot { position: absolute; top: 2px; right: 2px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2px var(--bg); }
+.tortoise:has(.tortoise-dot:not([hidden])) { opacity: .9; }
+dialog.gate { width: min(380px, calc(100vw - 24px)); }
+.gate .f { display: grid; gap: 6px; margin: 14px 0 6px; }
+.gate input { font: inherit; padding: 10px 12px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); }
+.gate-msg { min-height: 1.4em; color: var(--ink-2); }
+@media print { .tortoise { display: none; } }

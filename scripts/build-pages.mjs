@@ -278,6 +278,7 @@ page({
       <section><h2 class="display">Reports and removals (<span id="n-reports">0</span>)</h2><div id="reports"></div></section>
       <section><h2 class="display">Submitters</h2><div id="people"></div></section>
       <section><h2 class="display">Recently reviewed</h2><div id="recent"></div></section>
+      <section><h2 class="display">Backups</h2><p>The database (submissions, submitters, reports) is copied every Sunday; the last 12 copies are kept.</p><div id="backups"></div><p><button class="btn" type="button" id="backup-now">Back up now</button></p></section>
       <section><h2 class="display">Scout</h2><p>The scout's sources and run log live in the GitHub repo: <code>scout/sources.json</code> and <code>scout/log/</code>.</p></section>
     </div>
   </div>

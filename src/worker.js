@@ -3,9 +3,12 @@
 //   POST /api/submit     public event submissions -> D1 (wait for review unless trusted)
 //   POST /api/report     "report a problem" / removal requests
 //   GET  /api/status     queue counts and removed ids (read by the daily scout)
-//   *    /api/admin/...  review queue (needs the ADMIN_PASSWORD secret)
+//   *    /api/admin/...  review queue and backups (needs the ADMIN_PASSWORD secret)
+// Also: email alerts to Matthias for new submissions and reports (ALERTS binding + ALERT_EMAIL),
+// and a weekly database backup into the BACKUPS KV namespace (Sunday cron).
 //   GET  /e/<id>         shareable event page;  /e/<id>.ics  one-event calendar file
 //   GET  /feed.ics       subscribable calendar feed, same filters as the site
+import { EmailMessage } from "cloudflare:email";
 import META from "../public/data/meta.json";
 import {
   esc, todayPacific, addDays, daysBetween, readFilters, matches, filterSummary, sortEvents,
@@ -76,6 +79,7 @@ export default {
   // Daily: forget submitter emails 12 months after their event (privacy promise on the submit page).
   async scheduled(event, env, ctx) {
     if (!env.DB) return;
+    if (event.cron === BACKUP_CRON) return backup(env);
     const cutoff = addDays(todayPacific(), -365);
     const { results } = await env.DB.prepare("SELECT id, dates FROM submissions WHERE email != '[deleted]' AND created_at < ?").bind(cutoff + "T00:00:00Z").all();
     for (const r of results) {
@@ -268,7 +272,51 @@ async function submit(request, env) {
     await env.DB.prepare("UPDATE submitters SET approved_count = approved_count + 1 WHERE email = ?").bind(f.email).run();
     cache.at = 0;
   }
+  await notify(env, `${trusted ? "Auto-approved" : "New submission"}: ${f.title} (${f.start})`, [
+    trusted ? "A trusted submitter's event went live on its own:" : "An event is waiting for review at https://motocal.co/admin",
+    "",
+    `${f.title}`,
+    `${f.start}${f.end && f.end !== f.start ? ` to ${f.end}` : ""}${f.startTime ? `, ${f.startTime}` : ""}`,
+    [f.venue, f.city].filter(Boolean).join(", "),
+    f.website || f.ticketUrl || "",
+    "",
+    `From @${f.instagram}${f.isOrganizer ? " (says they're the organizer)" : ""}`,
+    f.note ? `Note: ${f.note}` : "",
+  ]);
   return json({ ok: true, state: trusted ? "approved" : "waiting", id: trusted ? `sub-${id}` : null });
+}
+
+// ---------------------------------------------------------------- email alerts
+// Sends to Matthias's verified address through Cloudflare Email Routing (free for verified addresses).
+// Quietly does nothing until the ALERTS binding and the ALERT_EMAIL variable exist.
+const word = (s) => (/^[\x20-\x7e]*$/.test(s) ? s : `=?UTF-8?B?${btoa(String.fromCharCode(...new TextEncoder().encode(s)))}?=`);
+async function notify(env, subject, lines) {
+  if (!env.ALERTS || !env.ALERT_EMAIL) return;
+  try {
+    const from = "alerts@motocal.co";
+    const body = lines.filter((l, i, a) => l !== "" || (i > 0 && a[i - 1] !== "")).join("\r\n");
+    const raw = [
+      `From: Moto Cal <${from}>`, `To: <${env.ALERT_EMAIL}>`, `Subject: ${word(subject.replace(/[\r\n]+/g, " ").slice(0, 140))}`,
+      `Date: ${new Date().toUTCString()}`, `Message-ID: <${crypto.randomUUID()}@motocal.co>`,
+      "MIME-Version: 1.0", 'Content-Type: text/plain; charset="utf-8"', "Content-Transfer-Encoding: 8bit", "", body, "",
+    ].join("\r\n");
+    await env.ALERTS.send(new EmailMessage(from, env.ALERT_EMAIL, raw));
+  } catch (err) { console.error("alert email failed", err && err.message); }
+}
+
+// ---------------------------------------------------------------- weekly backup
+// Every table, as JSON, into KV under backup/<date>. Keeps the newest 12 (about three months);
+// D1 Time Travel covers the last 30 days on top of that.
+const BACKUP_CRON = "41 12 * * 0";
+async function backup(env) {
+  if (!env.BACKUPS) return;
+  const tables = ["submissions", "submitters", "reports"];
+  const out = { at: new Date().toISOString(), tables: {} };
+  for (const t of tables) out.tables[t] = (await env.DB.prepare(`SELECT * FROM ${t}`).all()).results;
+  const key = `backup/${out.at.slice(0, 10)}`;
+  await env.BACKUPS.put(key, JSON.stringify(out), { metadata: Object.fromEntries(tables.map((t) => [t, out.tables[t].length])) });
+  const { keys } = await env.BACKUPS.list({ prefix: "backup/" });
+  for (const k of keys.map((k) => k.name).sort().slice(0, -12)) await env.BACKUPS.delete(k);
 }
 
 async function geocode(city, region) {
@@ -303,6 +351,13 @@ async function report(request, env, url) {
   await env.DB.prepare("INSERT INTO reports (id, created_at, event_id, message, contact, state, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?)")
     .bind(crypto.randomUUID().replace(/-/g, "").slice(0, 16), new Date().toISOString(), eventId, `[${kind}] ${message}`.trim(), contact || null, kind === "remove" ? "remove" : "open", ip).run();
   if (kind === "remove") cache.at = 0;
+  const ev = events.find((e) => e.id === eventId);
+  await notify(env, `${kind === "remove" ? "Removal request (hidden now)" : "Problem reported"}: ${ev.title}`, [
+    kind === "remove" ? "The listing is hidden until you confirm or restore it at https://motocal.co/admin" : "Review it at https://motocal.co/admin",
+    "",
+    `${ev.title} (${ev.start})`, `https://motocal.co/e/${eventId}`, "",
+    `Kind: ${kind}`, message ? `Message: ${message}` : "", contact ? `Contact: ${contact}` : "",
+  ]);
   return json({ ok: true, hidden: kind === "remove" });
 }
 
@@ -349,6 +404,21 @@ async function admin(request, env, url, action) {
       submitters: trusted.results,
     });
   }
+
+  if (action === "backups" && request.method === "GET") {
+    if (!env.BACKUPS) return bad("No backup store bound.", 503);
+    const { keys } = await env.BACKUPS.list({ prefix: "backup/" });
+    return json({ ok: true, backups: keys.map((k) => ({ name: k.name, rows: k.metadata })) });
+  }
+  if (action === "backup" && request.method === "GET") {
+    if (!env.BACKUPS) return bad("No backup store bound.", 503);
+    const name = url.searchParams.get("name") || "";
+    if (!/^backup\/\d{4}-\d{2}-\d{2}$/.test(name)) return bad("Which backup?");
+    const body = await env.BACKUPS.get(name);
+    if (!body) return bad("No such backup.", 404);
+    return new Response(body, { headers: { "content-type": "application/json", "content-disposition": `attachment; filename="motocal-${name.slice(7)}.json"`, "cache-control": "no-store" } });
+  }
+  if (action === "backup-now" && request.method === "POST") { await backup(env); return json({ ok: true }); }
 
   if (request.method !== "POST") return bad("Not found.", 404);
   let b;

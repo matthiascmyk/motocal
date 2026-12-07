@@ -3,7 +3,7 @@
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
 
-export const ASSET_V = "20261206b"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261206c"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "Moto Cal: the California motorcycle event calendar";
@@ -81,5 +81,23 @@ export function footer() {
       <li class="tip" hidden><a href="#" rel="noopener" target="_blank"><img src="/img/tipjar.png" alt="" width="26" height="32"> Tip jar</a></li>
     </ul>
   </div>
-</footer>`;
+</footer>
+<button class="tortoise" type="button" aria-label="Admin" title="Admin">
+  <svg viewBox="0 0 40 26" width="34" height="22" aria-hidden="true">
+    <path d="M7 17c0-7 5.5-12 13-12s13 5 13 12z" fill="currentColor"/>
+    <path d="M12 16.5l3-6.5h10l3 6.5M20 5v11.5" fill="none" stroke="var(--bg)" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M33 14c2.5-.6 4.5.3 5 2.2.2.9-.6 1.5-1.6 1.4L33 17z" fill="currentColor"/>
+    <circle cx="36.3" cy="15.5" r=".7" fill="var(--bg)"/>
+    <path d="M10 17v4.5h3.5V17M26.5 17v4.5H30V17M7.2 15.5L3 17.5l.4 1 4.2-.9z" fill="currentColor"/>
+  </svg>
+  <span class="tortoise-dot" hidden></span>
+</button>
+<dialog class="sheet gate" aria-labelledby="gate-h">
+  <form method="dialog" class="sheet-in">
+    <h2 id="gate-h" class="display">Admin</h2>
+    <label class="f full"><span>Passcode</span><input type="password" name="pass" autocomplete="current-password" required></label>
+    <p class="gate-msg" role="status"></p>
+    <p><button class="btn primary" type="submit">Open the review queue</button> <button class="btn" type="button" value="cancel" data-close>Cancel</button></p>
+  </form>
+</dialog>`;
 }
