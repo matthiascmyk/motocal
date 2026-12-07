@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:45:00.000Z",
+  "updated": "2026-12-07T00:55:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2177,7 +2177,7 @@
       "website": "https://www.biltwellinc.com/pages/parts-labor-about",
       "ticketUrl": "https://www.biltwellinc.com/products/2027-parts-labor-early-bird-admission",
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df0G0dIkuoz/",
       "summary": "Biltwell's indoor expo: a show of hand-built bikes, industry vendors and the scratch-and-dent sale that started it all.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2214,9 +2214,8 @@
       ],
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df0G0dIkuoz/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "vintage-bike-oc-2027-01-10",
@@ -2509,7 +2508,7 @@
       "website": "https://chopperfest.com/pages/event-ventura",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DfUwJz6iTMM/",
       "summary": "The West Coast's winter chopper show, held in honor of biker artist David Mann, now running two days at the Ventura County Fairgrounds.",
       "ageLimit": null,
       "rainPlan": null,
@@ -2531,9 +2530,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DfUwJz6iTMM/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "norcal-cycle-car-swap-2027-02-07",
@@ -2665,7 +2663,7 @@
       "website": "https://mamatriedshow.com",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DfdBoByHRCn/",
       "summary": "Milwaukee's winter custom and vintage motorcycle show, with a week of pre-parties and racing around it (the Harley-Davidson Museum races Thursday, Flat Out Friday ice-free flat track on Friday).",
       "ageLimit": null,
       "rainPlan": null,
@@ -2686,7 +2684,9 @@
         }
       ],
       "lastVerified": "2026-12-05",
-      "verifiedVia": "Two independent sources"
+      "verifiedVia": "Two independent sources",
+      "flyerVerified": "2026-12-06",
+      "flyerPending": null
     },
     {
       "id": "socal-cycle-swap-2027-02-28",
@@ -3884,7 +3884,7 @@
       "website": "https://partyatthepenshow.com",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df7oS4UqSad/",
       "summary": "A vintage and custom motorcycle show inside the old Ohio State Reformatory (the Shawshank prison), with a builder shootout where the bikes have to be ridden and kicked over.",
       "ageLimit": null,
       "rainPlan": null,
@@ -3906,9 +3906,8 @@
       ],
       "lastVerified": "2026-12-05",
       "verifiedVia": "Organizer's Instagram",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/Df7oS4UqSad/"
-      }
+      "flyerPending": null,
+      "flyerVerified": "2026-12-06"
     },
     {
       "id": "norcal-cycle-car-swap-2027-06-13",

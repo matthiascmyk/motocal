@@ -1,6 +1,6 @@
 // Looks through the Instagram cache for flyers that belong to listings with no flyer yet.
-// A post is a candidate when its flyer text or caption shows the event's start date and it
-// comes from the organizer's account or names the event. Writes <outDir>/flyer-suggestions.json;
+// A post is a candidate when it names the event (any official graphic counts, date or not),
+// or comes from the organizer's account and shows the event's start date. Writes <outDir>/flyer-suggestions.json;
 // the scout attaches the good ones as flyerPending (they show only after check-flyers passes them).
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 const outDir = process.argv[2] || "ig-out";
@@ -44,11 +44,15 @@ for (const e of events) {
   for (const p of posts) {
     const F = norm(p.flyerText), C = norm(p.caption);
     const onFlyer = hasDate(F, e.start), inCaption = hasDate(C, e.start);
-    if (!onFlyer && !inCaption) continue;
     const own = e.organizerInstagram && p.handle.toLowerCase() === e.organizerInstagram.toLowerCase();
     const named = key.filter((w) => F.includes(` ${w} `) || C.includes(` ${w} `));
-    if (!own && named.length < Math.min(2, key.length)) continue;
-    const score = (own ? 3 : 0) + (onFlyer ? 2 : 1) + named.length;
+    // A flier is a flier: an official graphic that names the event counts even without the date on it.
+    // Naming it means the event's distinctive words: from its own account at least two (or all, if fewer);
+    // from anyone else, all of them up to three, and never on one word alone.
+    const namesIt = own ? named.length >= Math.min(2, key.length) : key.length >= 2 && named.length >= Math.min(3, key.length);
+    if (!onFlyer && !inCaption && !namesIt) continue;
+    if (!own && !namesIt) continue;
+    const score = (own ? 3 : 0) + (onFlyer ? 2 : inCaption ? 1 : 0) + named.length;
     cands.push({ post: p.url, account: p.handle, when: p.when, dateOnFlyer: onFlyer, namedWords: named, score, caption: (p.caption || "").slice(0, 200) });
   }
   cands.sort((a, b) => b.score - a.score || b.when.localeCompare(a.when));
