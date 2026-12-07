@@ -11,6 +11,15 @@ const TOKEN = process.env.IG_ACCESS_TOKEN, IGID = process.env.IG_USER_ID;
 const outDir = process.argv[2] || "ig-out";
 if (!TOKEN || !IGID) { console.log("No Instagram token yet (IG_ACCESS_TOKEN / IG_USER_ID secrets). Skipping."); process.exit(0); }
 
+// Two schedule times run an hour apart as a backup, because GitHub sometimes skips a scheduled run.
+// Read Instagram at most once per 6 hours on a schedule, so the backup never doubles up on Meta.
+if (process.env.GITHUB_EVENT_NAME === "schedule" && process.env.PREVIOUS_CACHE) {
+  try {
+    const prev = JSON.parse(readFileSync(process.env.PREVIOUS_CACHE));
+    if (!prev.stale && Date.now() - Date.parse(prev.fetched) < 6 * 3600e3) { console.log(`Cache is fresh (read ${prev.fetched}); skipping this scheduled read.`); process.exit(0); }
+  } catch {}
+}
+
 const { instagram = [], hashtags = [] } = JSON.parse(readFileSync(new URL("../scout/sources.json", import.meta.url)));
 const since = Date.now() - 45 * 864e5;
 const out = { fetched: new Date().toISOString(), note: "Scout input only. Never copy captions onto the site.", accounts: {}, errors: {} };
@@ -62,6 +71,19 @@ for (const tag of hashtags.slice(0, 20)) {
   await sleep(4000);
 }
 
+// Posts that tag @motocal69 in the photo: people pointing us at their event. Instagram's /tags edge
+// lists media the account is tagged in (caption @mentions only arrive by webhook, so they aren't here).
+out.tagged = [];
+try {
+  const r = await fetch(`https://graph.facebook.com/v21.0/${IGID}/tags?${new URLSearchParams({ fields: "caption,timestamp,permalink,media_type,media_url,thumbnail_url,username", limit: "50", access_token: TOKEN })}`);
+  const j = await r.json();
+  if (j.error) out.errors["@tagged"] = j.error.message;
+  else out.tagged = (j.data || []).filter((m) => Date.parse(m.timestamp) >= since)
+    .map((m) => ({ when: m.timestamp, url: m.permalink, kind: m.media_type, image: m.media_url || m.thumbnail_url || null, caption: m.caption || "", account: m.username || null }));
+} catch (err) {
+  out.errors["@tagged"] = String(err && err.message || err);
+}
+
 // Reads the words on a flyer image so the scout gets dates, times and places that aren't in the caption.
 // The image is downloaded to a temp file, read, and deleted at once; nothing is kept but the text.
 async function ocr(url) {
@@ -78,7 +100,7 @@ async function ocr(url) {
 }
 
 // OCR every image post, four at a time (the runner has four cores).
-const queue = [...Object.values(out.accounts).flatMap((a) => a.posts), ...Object.values(out.hashtags).flat()].filter((p) => p.image && p.kind !== "VIDEO");
+const queue = [...Object.values(out.accounts).flatMap((a) => a.posts), ...Object.values(out.hashtags).flat(), ...out.tagged].filter((p) => p.image && p.kind !== "VIDEO");
 await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const p = queue.shift(); p.flyerText = await ocr(p.image); } }));
 
 mkdirSync(outDir, { recursive: true });
@@ -95,5 +117,5 @@ if (!Object.keys(out.accounts).length && process.env.PREVIOUS_CACHE) {
   } catch {}
 }
 writeFileSync(`${outDir}/latest.json`, JSON.stringify(out, null, 1));
-console.log(`read ${Object.keys(out.accounts).length} accounts, ${Object.keys(out.errors).length} errors`);
+console.log(`read ${Object.keys(out.accounts).length} accounts, ${Object.keys(out.hashtags).length} hashtags, ${out.tagged.length} tagged posts, ${Object.keys(out.errors).length} errors`);
 for (const [h, e] of Object.entries(out.errors)) console.log(`  ${h}: ${e}`);

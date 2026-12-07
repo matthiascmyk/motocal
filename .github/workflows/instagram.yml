@@ -1,8 +1,11 @@
 # Daily before the scout (3:42 am Pacific): refresh the Instagram watchlist cache on the ig-cache branch.
+# Two schedule times an hour apart: GitHub sometimes skips a scheduled run, and ig-sync.mjs skips
+# the second read when the first one already ran (at most one Instagram read per 6 hours).
 # Needs two repository secrets: IG_ACCESS_TOKEN and IG_USER_ID (the @motocal69 Instagram account id).
 name: Instagram watchlist
 on:
   schedule:
+    - cron: "20 9 * * *"
     - cron: "20 10 * * *"
   workflow_dispatch:
   # Refresh right away when the watchlist or the reader changes.
