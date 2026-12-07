@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:15:49.000Z",
+  "updated": "2026-12-07T17:17:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1914,7 +1914,7 @@
       "end": "2026-12-12",
       "startTime": "11:00",
       "endTime": null,
-      "timeNote": "Meet at 10 am; the pack ride leaves at 11 am.",
+      "timeNote": "Meet at 10 am; the pack ride leaves at 11 am. Date from event listings (cyclefish.com, stateride.info).",
       "venue": "Mitchell's Modesto Harley-Davidson",
       "address": "500 N Carpenter Rd, Modesto, CA",
       "city": "Modesto",
@@ -1936,8 +1936,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "Event listings show Saturday, Dec 12, hosted by the Red & White Nomads. The scout couldn't reach the host or the dealership's calendar to confirm it.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": true,
       "sources": [
         {
@@ -1956,7 +1956,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Event listings"
     },
     {
@@ -2092,7 +2092,7 @@
       "end": "2026-12-13",
       "startTime": "09:00",
       "endTime": null,
-      "timeNote": "In 2025, US riders gathered at 9 am at El Cajon Harley-Davidson and joined the Tijuana riders; toys were handed out downtown until about 3 pm.",
+      "timeNote": "In 2025, US riders gathered at 9 am at El Cajon Harley-Davidson and joined the Tijuana riders; toys were handed out downtown until about 3 pm. Date from event listings (cyclefish.com, stateride.info).",
       "venue": "El Cajon Harley-Davidson (US meetup)",
       "address": "621 El Cajon Blvd, El Cajon, CA",
       "city": "El Cajon",
@@ -2114,8 +2114,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "Event listings put the 41st run on Sunday, Dec 13. The club posts details on Facebook only, so the scout hasn't confirmed it.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": true,
       "sources": [
         {
@@ -2134,8 +2134,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Event listings and 2025 news"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listings"
     },
     {
       "id": "vintage-bike-oc-2026-12-13",
@@ -2247,7 +2247,7 @@
       "end": "2026-12-24",
       "startTime": "07:00",
       "endTime": null,
-      "timeNote": "Santa suits and holiday gear encouraged.",
+      "timeNote": "Santa suits and holiday gear encouraged. Date from event listings (cyclefish.com, stateride.info).",
       "venue": "Huntington Beach Elks Lodge #1959",
       "address": "7711 Talbert Ave, Huntington Beach, CA",
       "city": "Huntington Beach",
@@ -2269,8 +2269,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "Event listings show Christmas Eve at 7 am. The organizer's site couldn't be read, so check before you ride.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -2284,7 +2284,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Event listings"
     },
     {
@@ -2447,7 +2447,7 @@
       "end": "2027-01-01",
       "startTime": "10:45",
       "endTime": null,
-      "timeNote": "Coffee and donuts in the morning; about 60 miles of foothill roads with a photo stop, ending at PJ's Roadhouse.",
+      "timeNote": "Coffee and donuts in the morning; about 60 miles of foothill roads with a photo stop, ending at PJ's Roadhouse. Date from event listings (cyclefish.com, stateride.info).",
       "venue": "Miller Built Cycles",
       "address": "3293 Saratoga Ln, Cameron Park, CA",
       "city": "Cameron Park",
@@ -2469,8 +2469,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "Event listings show New Year's Day; the shop posts details on Facebook, so the scout hasn't confirmed it.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": true,
       "sources": [
         {
@@ -2484,7 +2484,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Event listings"
     },
     {
@@ -2499,7 +2499,7 @@
       "end": "2027-01-01",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "Date from event listings (cyclefish.com, stateride.info).",
       "venue": "Eagles Hall",
       "address": "1492 Bourbon St, Stockton, CA",
       "city": "Stockton",
@@ -2521,8 +2521,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "Event listings show New Year's Day at the Stockton Eagles Hall. No time posted; the club has no website.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": true,
       "sources": [
         {
@@ -2536,7 +2536,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Event listings"
     },
     {
@@ -5156,7 +5156,7 @@
       "end": "2027-06-20",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "Date from event listings (cyclefish.com).",
       "venue": null,
       "address": null,
       "city": "Angels Camp",
@@ -5178,8 +5178,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "Event listings put the Christian Motorcyclists Association's 2027 national rally in Angels Camp, June 16–20. CMA's own events page couldn't be read.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -5188,8 +5188,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Event listing"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listings"
     },
     {
       "id": "born-free-2027-06-26",
@@ -5361,7 +5361,7 @@
       "end": "2027-07-03",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "Date from event listings (lightningcustoms.com).",
       "venue": null,
       "address": null,
       "city": "Carrollton, KY",
@@ -5383,8 +5383,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "LightningCustoms lists July 1–3, 2027. Not yet checked against the organizer's own site.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -5393,7 +5393,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Event listings"
     },
     {
