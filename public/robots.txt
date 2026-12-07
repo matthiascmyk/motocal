@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /api/status
 Allow: /api/events
+Allow: /api/edits
 Disallow: /admin
 Disallow: /api/
 Sitemap: https://motocal.co/sitemap.xml
