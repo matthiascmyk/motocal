@@ -72,7 +72,7 @@ async function ocr(url) {
     if (!r.ok) return null;
     writeFileSync(tmp, Buffer.from(await r.arrayBuffer()));
     const text = await execFileAsync("tesseract", [tmp, "-", "--psm", "11"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"], timeout: 30000 });
-    return text.replace(/[ \t]+/g, " ").replace(/\n{2,}/g, "\n").trim().slice(0, 900) || null;
+    return text.replace(/[ \t]+/g, " ").replace(/\n{2,}/g, "\n").trim().slice(0, 1500) || null;
   } catch { return null; }
   finally { try { unlinkSync(tmp); } catch {} }
 }

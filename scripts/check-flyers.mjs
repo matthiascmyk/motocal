@@ -34,6 +34,15 @@ async function ocr(url) {
       await run("convert", [files[0] + "[0]", "-resize", "200%", "-colorspace", "Gray", "-normalize", "-sharpen", "0x1", files[1]], { timeout: 60000 });
       await run("convert", [files[1], "-negate", files[2]], { timeout: 60000 });
       await read(files[1], "11"); await read(files[1], "3"); await read(files[2], "11");
+      // Dates and times usually sit in a band at the top or bottom: read each half again, bigger.
+      for (const [i, g] of [["c", "North"], ["d", "South"]]) {
+        const f = `${tmp}-${i}.png`; files.push(f);
+        await run("convert", [files[0] + "[0]", "-gravity", g, "-crop", "100%x45%+0+0", "+repage", "-resize", "300%", "-colorspace", "Gray", "-normalize", f], { timeout: 60000 });
+        await read(f, "11");
+        const fi = `${tmp}-${i}i.png`; files.push(fi);
+        await run("convert", [f, "-negate", fi], { timeout: 60000 });
+        await read(fi, "11");
+      }
     } catch {}
     const text = texts.join(" ").replace(/\s+/g, " ").trim();
     return text || null;
@@ -97,7 +106,10 @@ for (const e of events) {
   else if (!text || text.length < 15) verdict = "unreadable";
   // Only call it a mismatch when the OCR clearly read some date; stylized lettering often comes out as noise.
   else verdict = clearlyOtherDate(text, e.start) ? "mismatch" : "unreadable";
-  results.push({ id: e.id, start: e.start, end: e.end, status: e.status, held: !!e.flyerPending, how, verdict, flyerText: text ? text.slice(0, 600) : null });
+  // Times the flyer shows, so the scout can fill in a listing that has none (the flyer is the source of truth).
+  const flyerTimes = [...new Set(((text || "").toUpperCase().match(/\b\d{1,2}(:\d\d)?\s*(AM|PM)?\s*[-–]\s*\d{1,2}(:\d\d)?\s*(AM|PM)\b|\b\d{1,2}(:\d\d)?\s*(AM|PM)\b/g) || []).map((s) => s.replace(/\s+/g, "")))].slice(0, 6);
+  const needsTime = !e.startTime && flyerTimes.length > 0;
+  results.push({ id: e.id, start: e.start, end: e.end, status: e.status, held: !!e.flyerPending, how, verdict, listedTime: e.startTime || null, flyerTimes, needsTime, flyerText: text ? text.slice(0, 2000) : null });
 }
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/flyer-check.json`, JSON.stringify({ checked: new Date().toISOString(), results }, null, 1));

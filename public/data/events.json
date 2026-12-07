@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:55:00.000Z",
+  "updated": "2026-12-07T03:05:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2106,10 +2106,10 @@
       "tags": [],
       "start": "2027-01-08",
       "end": "2027-01-08",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Friday night after the expo's load-in. The organizer hasn't posted a start time.",
-      "venue": "Hilton across from the Del Mar Fairgrounds",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "timeNote": "6 to 8 pm, Friday night after the expo's load-in.",
+      "venue": "Hilton San Diego/Del Mar, Garden Terrace",
       "address": null,
       "city": "Del Mar",
       "region": "san-diego",
@@ -2141,7 +2141,7 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's Instagram",
+      "verifiedVia": "Event flyer",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
     },
