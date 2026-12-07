@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:13:40.000Z",
+  "updated": "2026-12-07T17:15:49.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2184,7 +2184,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -2338,8 +2338,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
@@ -2806,7 +2806,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -3065,8 +3065,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "colorado-motorcycle-expo-2027-02-06",
@@ -3425,7 +3425,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -3529,8 +3529,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "daytona-bike-week-2027-03-05",
@@ -3743,8 +3743,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "arizona-bike-week-2027-03-31",
@@ -3879,7 +3879,7 @@
       "organizerInstagram": null,
       "website": "https://donniesmithbikeshow.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://donniesmithbikeshow.com/wp-content/uploads/2026/04/Donnie-Smith-Website-Header.jpg",
       "instagramPost": null,
       "summary": "The Midwest's largest custom bike show and swap meet, named for builder Donnie Smith.",
       "ageLimit": null,
@@ -3901,7 +3901,9 @@
         }
       ],
       "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://donniesmithbikeshow.com/",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "norcal-cycle-car-swap-2027-04-04",
@@ -4000,7 +4002,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4218,8 +4220,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "hanford-swap-flat-track-2027-04-30",
@@ -4488,7 +4490,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4618,7 +4620,7 @@
       "organizerInstagram": null,
       "website": "https://fasterfxr.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://fasterfxr.com/cdn/shop/files/rn-image_picker_lib_temp_078f2443-9478-4631-8371-32ba7fb58dd2.png?v=1791789799&width=1500",
       "instagramPost": null,
       "summary": "A one-day bike show put on by FasterFXR, a Sacramento Harley parts and service shop, at the Stockton fairgrounds.",
       "ageLimit": null,
@@ -4639,8 +4641,10 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://fasterfxr.com/",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "banner-run-campout-2027-05-21",
@@ -4735,8 +4739,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "varep-fresno-poker-run-2027-05-29",
@@ -5137,7 +5141,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5340,8 +5344,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "vjmc-national-rally-2027-07-01",
@@ -5548,7 +5552,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5653,8 +5657,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "norcal-cycle-car-swap-2027-08-01",
@@ -5736,7 +5740,7 @@
       "organizerInstagram": null,
       "website": "https://sturgismotorcyclerally.com/dates/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://sturgismotorcyclerally.com/wp-content/uploads/2026/06/Sturgis_Logo_BADGE_BLK_LG-1024x1024.png",
       "instagramPost": null,
       "summary": "The 87th Sturgis rally: ten days of Black Hills riding, concerts, bike shows and campground parties in and around Sturgis, South Dakota.",
       "ageLimit": null,
@@ -5753,7 +5757,9 @@
         }
       ],
       "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's website (87th rally, Aug 6-15, 2027)"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://sturgismotorcyclerally.com/",
+      "flyerVerified": "2026-12-07"
     },
     {
       "id": "vintage-bike-oc-2027-08-08",
@@ -5802,7 +5808,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5954,8 +5960,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "fallen-heroes-memorial-ride-2027-08-28",
@@ -6094,7 +6100,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6189,8 +6195,12 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website (Sept 17-18, 2027)",
+      "flyerPending": {
+        "flyer": "https://sites.google.com/sitesv-images-rt/APXyLQcyEgjO-kG1XMOBQA_SBvZBDGN915vRZK5UgBn2K3nXiHvYc6al9Tg647gt6WyfzN1NvK_9PeD79uLDQnejOHqSEeAwmvG-Fj5UVoYVNm3XGOnrSDG1O0Wa5Q4SErQEXVHsNalk6vkd5NdCHvLswpYM-GtyGQONOH-9KqukPPz5g83SwJpqklUH9ReoWmFDkhcGTpJgl2LLDaJvnrpcTuBtw2ZCSFt7rBQUz61q=w1280",
+        "flyerSource": "https://sites.google.com/view/norcalchoppershow/about"
+      }
     },
     {
       "id": "blue-star-ranch-poker-ride-2027-09-18",
@@ -6334,8 +6344,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "las-vegas-bikefest-2027-09-30",
@@ -6538,7 +6548,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6690,8 +6700,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "vintage-bike-oc-2027-11-14",
@@ -6740,7 +6750,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6789,8 +6799,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (event dates page)"
+      "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "norcal-cycle-car-swap-2027-12-05",
@@ -6889,7 +6899,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
     }
   ]

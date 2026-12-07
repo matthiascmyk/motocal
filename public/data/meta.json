@@ -259,7 +259,7 @@
     {
       "id": "confirmed",
       "label": "Confirmed",
-      "about": "On the organizer's own page, or on two independent sources"
+      "about": "Listed by the organizer or at least one other source"
     },
     {
       "id": "changed",
