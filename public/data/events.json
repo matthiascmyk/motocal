@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:28:34.000Z",
+  "updated": "2026-12-08T12:03:35.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1624,7 +1624,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -1676,8 +1676,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Event listings (StateRide)"
     },
     {
       "id": "bfc-ventura-county-toy-run-2026-12-12",
@@ -1732,10 +1732,15 @@
           "url": "https://www.cyclefish.com/motorcycle_event/101681/bfc-ventura-county-26th-annual-toy-run",
           "label": "CycleFish listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/bfc-ventura-county-26th-annual-toy-run-ventura-ca-2026-12-12",
+          "label": "StateRide listing",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's flyer (read in today's flyer check)",
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's flyer; event listings (StateRide)",
       "flyerSource": "http://bikersforchrist.org/events",
       "flyerVerified": "2026-12-06"
     },
@@ -1783,6 +1788,56 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Event listing"
+    },
+    {
+      "tags": [],
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Meet at the shop at 10 am, pre-ride meeting 10:15, kickstands up 10:30. Open to all riding levels; RSVP on the group's Meetup page.",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Philippe The Original, Los Angeles",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-08",
+      "id": "lifestyle-cycles-french-dip-ride-2026-12-12",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Group Ride: French Dip at Philippe's",
+      "type": "run",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "summary": "Lifestyle Cycles' riding group heads from the Anaheim shop to lunch at Philippe The Original, the downtown LA French dip landmark.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group",
+          "label": "Lifestyle Cycles Riding Group on Meetup (upcoming rides)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317305218/",
+          "label": "Ride RSVP page",
+          "kind": "organizer"
+        }
+      ],
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "nevada-county-toy-run-2026-12-12",
@@ -1848,10 +1903,15 @@
           "url": "https://www.instagram.com/p/DgnVyiilGtf/",
           "label": "Nevada County Toy Run on Instagram (Dec 6: next Saturday, Dec 12)",
           "kind": "instagram"
+        },
+        {
+          "url": "https://stateride.info/events/35th-annual-nevada-county-toy-run-nevada-city-ca-2026-12-12",
+          "label": "StateRide listing",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's Instagram",
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's Instagram; event listings (StateRide)",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
     },
@@ -1956,8 +2016,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Event listings (StateRide)"
     },
     {
       "id": "bakersfield-toy-run-2026-12-13",
@@ -2018,10 +2078,15 @@
           "url": "https://www.turnto23.com/news/local-news/36th-annual-bakersfield-toy-run-and-canned-food-drive",
           "label": "KERO 23ABC (Beach Park start)",
           "kind": "news"
+        },
+        {
+          "url": "https://stateride.info/events/43rd-annual-bakersfield-toy-run-bakersfield-ca-2026-12-13",
+          "label": "StateRide listing",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's flyer (read in today's flyer check)",
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's flyer; event listings (StateRide)",
       "flyerSource": "https://bakersfieldtoyrun.org/",
       "flyerVerified": "2026-12-06"
     },
@@ -2076,8 +2141,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Event listings (StateRide)"
     },
     {
       "id": "tijuana-toy-run-2026-12-13",
@@ -2134,8 +2199,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Event listings (StateRide)"
     },
     {
       "id": "vintage-bike-oc-2026-12-13",
@@ -2182,10 +2247,15 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/vintage-bike-oc-december-meet-huntington-beach-ca-2026-12-13",
+          "label": "StateRide listing",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Event listings (LightningCustoms, StateRide)"
     },
     {
       "id": "shriners-toy-run-2026-12-20",
@@ -2336,10 +2406,15 @@
           "url": "https://www.lightningcustoms.com/events/socal-swap-meets",
           "label": "LightningCustoms SoCal swap listing (hours and price)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/so-cal-motorcycle-swap-meet-long-beach-ca-2026-12-27",
+          "label": "StateRide listing",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Event listings (LightningCustoms, StateRide)"
     },
     {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
@@ -2538,6 +2613,110 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Event listings"
+    },
+    {
+      "tags": [
+        "food",
+        "live-music",
+        "raffle"
+      ],
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Five card stops out in the desert (past runs have stopped at Nipton, Searchlight and Railroad Pass). Food, music and raffles back at the dealership from noon. The listing doesn't give a start time or street address. Details from event listings.",
+      "venue": "Las Vegas Harley-Davidson (start and finish)",
+      "address": null,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$35 in advance, $40 on the day; extra hands $10 cash",
+      "free": false,
+      "organizer": "Las Vegas Harley-Davidson",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-08",
+      "id": "frosty-balls-poker-run-2027-01-02",
+      "series": "frosty-balls-poker-run",
+      "title": "Frosty Balls Poker Run",
+      "type": "charity-run",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "city": "Las Vegas, NV",
+      "region": "out-of-state",
+      "lat": 36.17,
+      "lng": -115.14,
+      "summary": "The 26th Frosty Balls Poker Run: a New Year poker run from Las Vegas Harley-Davidson through desert card stops, with $1,000, $500 and $250 pots for the best hands.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/26th-annual-frosty-balls-poker-run-las-vegas-nv-2027-01-02",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/101908/26th-annual-frosty-balls-poker-run",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "verifiedVia": "Event listing"
+    },
+    {
+      "tags": [],
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Kickstands up at 9 am. About 78 miles through Harbison Canyon and Lyons Valley, past the Otay reservoirs and along the Silver Strand to lunch at the Coronado Ferry Landing (lunch on your own). Details from event listings.",
+      "venue": "Indian Motorcycle of El Cajon (start)",
+      "address": "345 N Magnolia Ave, El Cajon, CA",
+      "geo": "city",
+      "meetup": "Indian Motorcycle of El Cajon, 345 N Magnolia Ave",
+      "destination": "Coronado Ferry Landing (lunch)",
+      "admission": null,
+      "free": false,
+      "organizer": "Indian Motorcycle Riders Group, San Diego chapter",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-08",
+      "id": "imrg-san-diego-new-year-ride-2027-01-02",
+      "series": "imrg-san-diego-group-ride",
+      "title": "Indian Motorcycle Riders Group Ride (All Bikes Welcome)",
+      "type": "run",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.797,
+      "lng": -116.962,
+      "summary": "The San Diego chapter of the Indian Motorcycle Riders Group rides a 78-mile backroad loop from El Cajon to lunch in Coronado. Any make of bike is welcome.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/indian-motorcycle-riders-group-ride-all-bikes-are-welcome-el-cajon-ca-2027-01-02",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102324/indian-motorcycle-riders-group-ride-all-bikes-are-welcome",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "verifiedVia": "Event listing"
     },
     {
       "id": "parts-labor-industry-shindig-2027-01-08",
@@ -3841,54 +4020,6 @@
       "verifiedVia": "Organizer's website"
     },
     {
-      "id": "arizona-bike-week-2027-03-31",
-      "series": "arizona-bike-week",
-      "title": "Arizona Bike Week",
-      "type": "rally",
-      "tags": [
-        "live-music",
-        "vendors"
-      ],
-      "start": "2027-03-31",
-      "end": "2027-04-04",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": null,
-      "venue": null,
-      "address": null,
-      "city": "Scottsdale, AZ",
-      "region": "elsewhere",
-      "lat": null,
-      "lng": null,
-      "geo": null,
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Arizona Bike Week",
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "Scottsdale's big spring rally with concerts, rides, vendors and bike shows.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "expected",
-      "statusNote": "Ticket resellers list Arizona Bike Week at WestWorld of Scottsdale on April 8-12, 2027; one travel site projects April 14-18. The organizer's own site wasn't checked. The listing stays on March 31 to April 4 until the organizer confirms.",
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://www.lightningcustoms.com/events/az-bike-week/",
-          "label": "LightningCustoms listing",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
-    },
-    {
       "id": "texas-vintage-motorcycle-fandango-2027-04-02",
       "series": "texas-vintage-motorcycle-fandango",
       "title": "Texas Vintage Motorcycle Fandango",
@@ -4050,6 +4181,109 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "arizona-bike-week-2027-04-07",
+      "series": "arizona-bike-week",
+      "title": "Arizona Bike Week",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-04-07",
+      "end": "2027-04-11",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "WestWorld of Scottsdale",
+      "address": "16601 N Pima Rd, Scottsdale, AZ 85260",
+      "city": "Scottsdale, AZ",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Arizona Bike Week",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Scottsdale's big spring rally with concerts, rides, vendors and bike shows.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 dates aren't announced: WestWorld's event page and Showsbee still show 2027 as TBD. The 2026 rally ran Wednesday to Sunday, April 8–12, and ticket resellers list April 8–12, 2027, so this entry sits on April 7–11.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/az-bike-week/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://community.scottsdaleaz.gov/scottsdaleaz_main/218607",
+          "label": "WestWorld of Scottsdale events (2026 dates)",
+          "kind": "venue"
+        },
+        {
+          "url": "https://www.showsbee.com/fairs/Arizona-Bike-Week.html",
+          "label": "Showsbee: Arizona Bike Week 2027 (TBD)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Venue calendar (2027 not posted)"
+    },
+    {
+      "tags": [],
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from the 2027 schedule AFT released Dec 4; race times and tickets aren't posted yet.",
+      "venue": "Ventura Raceway",
+      "address": "10 W Harbor Blvd, Ventura, CA",
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "American Flat Track",
+      "organizerInstagram": null,
+      "website": "https://www.americanflattrack.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-08",
+      "id": "aft-ventura-short-track-2027-04-10",
+      "series": "aft-ventura-short-track",
+      "title": "Ventura Short Track (American Flat Track)",
+      "type": "race",
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "city": "Ventura",
+      "region": "greater-la",
+      "lat": 34.2746,
+      "lng": -119.229,
+      "summary": "Pro flat track racing at Ventura Raceway, round five of the 2027 American Flat Track season.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/",
+          "label": "Cycle News: 2027 American Flat Track schedule (Dec 4, 2026)",
+          "kind": "news"
+        }
+      ],
+      "verifiedVia": "News story (AFT's 2027 schedule)"
+    },
+    {
       "id": "vintage-bike-oc-2027-04-11",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -4098,6 +4332,51 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "tags": [],
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from the 2027 schedule AFT released Dec 4; race times and tickets aren't posted yet.",
+      "venue": "Silver Dollar Speedway",
+      "address": "2357 Fair St, Chico, CA",
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "American Flat Track",
+      "organizerInstagram": null,
+      "website": "https://www.americanflattrack.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-08",
+      "id": "aft-silver-dollar-short-track-2027-04-17",
+      "series": "aft-silver-dollar-short-track",
+      "title": "Silver Dollar Short Track (American Flat Track)",
+      "type": "race",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "city": "Chico",
+      "region": "far-north",
+      "lat": 39.7285,
+      "lng": -121.8375,
+      "summary": "American Flat Track's Northern California round at Chico's Silver Dollar Speedway, a week after Ventura.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/",
+          "label": "Cycle News: 2027 American Flat Track schedule (Dec 4, 2026)",
+          "kind": "news"
+        }
+      ],
+      "verifiedVia": "News story (AFT's 2027 schedule)"
     },
     {
       "id": "mayhem-motorcycle-rally-2027-04-21",
@@ -4682,8 +4961,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer press release"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "vtwin-takeover-2027-05-15",
@@ -4860,7 +5139,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
       "grassroots": false,
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "id": "db-motorcycle-fun-run-2027-05-29",
       "title": "DB Motorcycle Fun Run",
       "type": "charity-run",
@@ -4877,7 +5156,7 @@
           "kind": "organizer"
         }
       ],
-      "verifiedVia": "Organizer's 2026 page",
+      "verifiedVia": "Searched for 2027 dates (not posted)",
       "end": "2027-05-29",
       "series": "db-motorcycle-fun-run"
     },
@@ -5157,7 +5436,7 @@
       "status": "expected",
       "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
       "grassroots": true,
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "id": "vampires-mc-santa-cruz-rally-2027-06-11",
       "title": "Vampires MC Santa Cruz Rally",
       "type": "campout",
@@ -5175,7 +5454,7 @@
           "kind": "community"
         }
       ],
-      "verifiedVia": "Club's 2026 post",
+      "verifiedVia": "Searched for 2027 dates (not posted)",
       "series": "vampires-mc-santa-cruz-rally"
     },
     {
@@ -5483,8 +5762,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from 2026"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "socal-cycle-swap-2027-06-27",
@@ -5620,17 +5899,22 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "2027 dates aren't announced. The rally runs over the July 4th weekend.",
+      "statusNote": "2027 dates aren't announced. After the 2026 rally the city said it would seek proposals for the 2027 rally and possibly a new promoter. The rally has run over the July 4th weekend.",
       "grassroots": false,
       "sources": [
         {
           "url": "https://files.hollister.ca.gov/community/independence_motorcycle_rally/independence_rally.php",
           "label": "City of Hollister rally page (2026)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://benitolink.com/2026-motorcycle-rally-attendance-dips-in-second-year/",
+          "label": "BenitoLink: 2026 rally attendance and 2027 plans",
+          "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from past years"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "City's rally page (2027 not posted)"
     },
     {
       "id": "idle-hands-show-2027-07-10",
@@ -6099,8 +6383,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's website (2026 date)"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "socal-cycle-swap-2027-08-22",
@@ -6194,6 +6478,56 @@
         }
       ],
       "lastVerified": "2026-12-07",
+      "verifiedVia": "Event listing"
+    },
+    {
+      "tags": [],
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Two surprise payouts are called at 9:30 before riders head out. Date from listings; the organizer hasn't posted 2027 details yet.",
+      "venue": "Indian Motorcycle El Cajon (start)",
+      "address": "345 N Magnolia Ave, El Cajon, CA",
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$20 for a poker hand and a lunch ticket",
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-08",
+      "id": "ride-with-heart-2027-09-11",
+      "series": "ride-with-heart",
+      "title": "Ride With Heart",
+      "type": "charity-run",
+      "start": "2027-09-11",
+      "end": "2027-09-11",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.797,
+      "lng": -116.962,
+      "summary": "The eighth Ride With Heart poker run raises money for the American Heart Association, starting from Indian Motorcycle El Cajon with prizes for the best and worst hands.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://stateride.info/events/8th-annual-ride-with-heart-el-cajon-ca-2027-09-11",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/96807/7th-annual-ride-with-heart",
+          "label": "CycleFish listing (2026 run)",
+          "kind": "aggregator"
+        }
+      ],
       "verifiedVia": "Event listing"
     },
     {
@@ -6448,7 +6782,7 @@
         "vendors"
       ],
       "start": "2027-09-23",
-      "end": "2027-09-26",
+      "end": "2027-09-25",
       "startTime": null,
       "endTime": null,
       "timeNote": null,
@@ -6465,7 +6799,7 @@
       "free": false,
       "organizer": "Street Vibrations",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://roadshowsreno.com/fall-rally/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -6474,17 +6808,27 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "2027 dates aren't announced. The rally usually runs four days in the last week of September (Sept 25–28 in 2025).",
+      "statusNote": "2027 dates aren't announced. The 2026 rally ran Thursday to Saturday, Sept 24–26, so this entry sits on Sept 23–25, 2027.",
       "grassroots": false,
       "sources": [
         {
           "url": "https://travelnevada.com/event/street-vibrations-fall-rally/",
           "label": "Travel Nevada (2025 dates)",
           "kind": "community"
+        },
+        {
+          "url": "https://www.lightningcustoms.com/events/event_54341.html",
+          "label": "LightningCustoms: 2026 Street Vibrations Fall Rally",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.visitrenotahoe.com/iconic-events/street-vibrations",
+          "label": "Visit Reno Tahoe: Street Vibrations",
+          "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Pattern from past years"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Listings and visitor bureau (2027 not posted)"
     },
     {
       "id": "socal-cycle-swap-2027-09-26",
@@ -6785,8 +7129,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "biltwell-150-2027-10-22",
@@ -6965,7 +7309,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
       "grassroots": true,
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "id": "west-marin-toy-run-2027-11-21",
       "title": "West Marin Toy Run",
       "type": "charity-run",
@@ -6982,7 +7326,7 @@
           "kind": "news"
         }
       ],
-      "verifiedVia": "News article",
+      "verifiedVia": "Searched for 2027 dates (not posted)",
       "end": "2027-11-21",
       "series": "west-marin-toy-run"
     },
