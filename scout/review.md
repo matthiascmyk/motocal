@@ -4,7 +4,7 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 ## Needs a fix
 
-- **The Instagram cache didn't refresh on Dec 7, so the 42 new Bay Area accounts aren't in it yet.** The scheduled sync (it fired at 3:52 pm Pacific, hours late) read 105 accounts in 34 minutes, then the flyer check ran into the job's 45-minute limit and the run was cancelled before it saved anything. The cache on the `ig-cache` branch is still the Dec 6 read. The scout raised the job limit to 100 minutes (commit 2d5e6d2). It couldn't start a run itself (GitHub refused the manual trigger), so the new cache arrives with the next scheduled sync, or sooner if you press "Run workflow" on the Instagram watchlist action. (2026-12-08)
+- **Fixed Dec 8, 11:53 am: Instagram cache refreshed** (106 accounts, 371 new posts) by a push tagged `[read instagram]`; with your OK the workflow now lets a push whose message says that do a full read, for when the schedule skips (both Dec 8 scheduled times were skipped). Earlier note: **The Instagram cache didn't refresh on Dec 7, so the 42 new Bay Area accounts weren't in it.** The scheduled sync (it fired at 3:52 pm Pacific, hours late) read 105 accounts in 34 minutes, then the flyer check ran into the job's 45-minute limit and the run was cancelled before it saved anything. The cache on the `ig-cache` branch is still the Dec 6 read. The scout raised the job limit to 100 minutes (commit 2d5e6d2). It couldn't start a run itself (GitHub refused the manual trigger), so the new cache arrives with the next scheduled sync, or sooner if you press "Run workflow" on the Instagram watchlist action. (2026-12-08)
 - **Instagram permissions:** the Dec 7 read reported `@tagged`: "Application does not have permission for this action", and every hashtag: "Instagram Public Content Access ... must be reviewed and approved by Facebook". So tagged posts and hashtag posts won't come through until the Meta app gets those permissions. (2026-12-08)
 - **Eleven of the 42 new watchlist handles fail with "Invalid user id"** (private, personal rather than business or creator, renamed, or misspelled): bayareabike9t, frmfchoppershow, chopperbros2, zenith_motoco, chopperos_1, choppaheadtv, markfkirkland, motocal6999, gremlinwiring, exilecycles, hells_angels_oakland. (2026-12-08)
 - **The 4 am run couldn't read motocal.co/api/status, so takedowns weren't checked.** In the scheduled session the page reader only opens addresses that turned up in a web search during the run; anything else (the status page, and organizer pages typed in from `events.json`) waits for a permission prompt nobody is there to answer, and the shell proxy blocks motocal.co. A read-only query of the same counts in the Cloudflare database was also refused. The scout worked around it for organizer pages by searching for them first, but the status page can't be found that way. Fix: allow motocal.co for this scheduled task (or the cloud environment's allowed domains), or have the status counts pushed into the repo. Meanwhile, check motocal.co/admin for submissions and removal requests yourself. (2026-12-06; still unreachable on the Dec 6 weekend check and the Dec 7 daily run)
@@ -89,12 +89,12 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 ## Flyers Matthias sent in
 
-- 2026-12-06: Flat Track Racing at the Hanford Swap (Apr 30, 2027, Kings Speedway) and the 2027 Hanford swap dates (Apr 30–May 1). Both listed as confirmed from his flyer, with no flyer image attached. When the organizer posts this flyer (Instagram or site), add that link as a source and attach the flyer after the usual check.
+- 2026-12-06: Flat Track Racing at the Hanford Swap (Apr 30, 2027, Kings Speedway) and the 2027 Hanford swap dates (Apr 30–May 1). Both listed as confirmed from his flyer, with no flyer image attached. When the organizer posts this flyer (Instagram or site), add that link as a source and attach the flyer after the usual check. **Dec 8: the organizer posted the flat track flyer** (instagram.com/p/DgHFmH9vlEW, Nov 24: Friday night races, classes TBA, Kings 3/8-mile banked clay); it's attached to the flat track listing and added as a source on the swap.
 
 ## Still no flyer
 
 Major listings with no flyer yet, and where the scout looked (2026-12-07):
-- **Babes East Coast and Babes in Oregon (2027):** their event pages only carry 2022 and 2025 photos, so nothing was attached. Babes in Borrego got its event-page key art. `babesrideout` is now on the Instagram watchlist, so their 2027 posters should show up in the cache.
+- **Babes East Coast and Babes in Oregon (2027):** done Dec 8: both now carry Babes Ride Out's 2027 lineup graphic (instagram.com/p/DgP9CHyFDkR), whose caption lists every 2027 date. Swap in each event's own poster when it drops.
 - **Bay Area Throttle Fest, West Coast Thunder, So-Cal Cycle Swap, Vintage Bike OC:** the sites have no 2027 poster (West Coast Thunder's only graphic is a 2026 vendor promo). NorCal Chopper Show's page image is held in `flyerPending` for the flyer check.
 - **Hanford swap and flat track 2027:** Matthias has the flyer; not yet posted online that the scout can see. (Dec 8: LightningCustoms and the vintagebmw.org page still show only 2026.)
 - **Dec 8 look:** So-Cal Cycle Swap's Eventeny page has only an undated cover image; the High Sierra Rally page has no graphic; Mayhem's only 2027 graphic found is on LightningCustoms (an aggregator, so not used); the Hi Desert 250 flyer is still the PDF the scout can't open. No new flyers attached today.
@@ -102,6 +102,8 @@ Major listings with no flyer yet, and where the scout looked (2026-12-07):
 ## Flyers to read by eye
 
 The OCR can't read these, so the scout can't check them (2026-12-07):
+- **Babes Ride Out 2027 lineup** (attached Dec 8 to Babes East Coast, Babes in Oregon and the new Babes in the Dirt): OCR reads only "SAVE THE DATE(S) BABES 2027 EVENTS"; the dates come from the caption. Check that the slides name East Coast, Oregon and Babes in the Dirt.
+- **Bay Area Throttle Fest** (held in `flyerPending`, Dec 8): bayareathrottlefest.com/wp-content/uploads/IMG_7639-scaled.png, the top image on the 2027 page; filename gives no date. The flyer check will read it.
 - **Mama Tried 2027** (attached): instagramPost on mama-tried-2027-02-20; OCR is noise.
 - **Biltwell 100 2027** (attached): https://www.biltwellinc.com/cdn/shop/files/2027-Biltwell-100-Square-Flyer.jpg; OCR is noise.
 - **David Mann Chopper Fest 2027** (attached): OCR reads the guest-builder list but no date or hours.

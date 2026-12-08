@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:07:36.000Z",
+  "updated": "2026-12-08T20:33:52.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1911,7 +1911,7 @@
         }
       ],
       "lastVerified": "2026-12-08",
-      "verifiedVia": "Organizer's Instagram; event listings (StateRide)",
+      "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
     },
@@ -2780,7 +2780,7 @@
       "end": "2027-01-09",
       "startTime": "10:00",
       "endTime": "17:00",
-      "timeNote": "Early-bird ticket holders get in at 9:30 am. Show bikes roll in by 8 am; awards at 3 pm.",
+      "timeNote": "Early-bird ticket holders get in at 9:30 am. Show bikes roll in by 8 am and awards are at 4 pm. Bike entries close Sunday, Dec 27.",
       "venue": "Del Mar Fairgrounds, Exhibit Hall",
       "address": "2260 Jimmy Durante Blvd, Del Mar, CA 92014",
       "city": "Del Mar",
@@ -2830,9 +2830,14 @@
           "url": "https://www.instagram.com/p/Df0G0dIkuoz/",
           "label": "Biltwell on Instagram: Parts & Labor 2027 flyer",
           "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgsRsG3Ec5q/",
+          "label": "Parts & Labor on Instagram: bike show schedule (Dec 8)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -3143,7 +3148,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -4623,7 +4628,7 @@
       "website": "https://hanfordcycleswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgHFmH9vlEW/",
       "summary": "Friday-night motorcycle flat track racing on Kings Speedway's 3/8-mile banked clay oval, during the Hanford Cycle Swap weekend.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4640,10 +4645,17 @@
           "url": "https://hanfordcycleswap.com/",
           "label": "Hanford Cycle Swap website (still shows 2026 info as of Dec 6, 2026)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgHFmH9vlEW/",
+          "label": "Hanford Cycle Swap on Instagram: flat track flyer (Nov 24)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Event flyer"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-08",
+      "flyerPending": null
     },
     {
       "id": "hanford-motorcycle-swap-2027-04-30",
@@ -4703,6 +4715,11 @@
           "url": "https://vintagebmw.org/52nd-annual-hanford-antique-classic-motorcycle-show/",
           "label": "Vintage BMW club listing (53rd swap)",
           "kind": "community"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgHFmH9vlEW/",
+          "label": "Hanford Cycle Swap on Instagram: Friday night flat track at this year's swap (Nov 24)",
+          "kind": "instagram"
         }
       ],
       "lastVerified": "2026-12-06",
@@ -4813,8 +4830,12 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://bayareathrottlefest.com/wp-content/uploads/IMG_7639-scaled.png",
+        "flyerSource": "https://bayareathrottlefest.com/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-05-09",
@@ -5285,7 +5306,7 @@
       "website": "https://www.babesrideout.com/pages/babes-ride-out-east-coast",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgP9CHyFDkR/",
       "summary": "Babes Ride Out's East Coast campout in the Catskills: four days of riding and camping for women who ride.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5298,10 +5319,22 @@
           "url": "https://www.babesrideout.com/",
           "label": "Babes Ride Out: upcoming events",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgP9CHyFDkR/",
+          "label": "Babes Ride Out on Instagram: 2027 event lineup (Nov 27)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgXq1a2GyuC/",
+          "label": "Babes Ride Out on Instagram: East Coast (Nov 30)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-08",
+      "flyerPending": null
     },
     {
       "id": "motherlode-motorcycle-show-2027-06-05",
@@ -5713,10 +5746,15 @@
           "url": "https://www.bornfreeshow.com/california-born-free-motorcycle-show/admissions-california",
           "label": "Born-Free: admissions",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgqb6viGCSQ/",
+          "label": "Born-Free on Instagram: June 26-27, 2027 (Dec 7)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Organizer's Instagram and website",
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
     },
@@ -6655,7 +6693,7 @@
       "website": "https://www.babesrideout.com/pages/babes-in-oregon",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgP9CHyFDkR/",
       "summary": "Babes Ride Out's Oregon campout near Crescent, about two hours north of the California line: riding and camping for women who ride.",
       "ageLimit": null,
       "rainPlan": null,
@@ -6668,10 +6706,22 @@
           "url": "https://www.babesrideout.com/",
           "label": "Babes Ride Out: upcoming events",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgP9CHyFDkR/",
+          "label": "Babes Ride Out on Instagram: 2027 event lineup (Nov 27)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgcuP89FNUM/",
+          "label": "Babes Ride Out on Instagram: Oregon save the date (Dec 2)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-08",
+      "flyerPending": null
     },
     {
       "id": "norcal-chopper-show-2027-09-17",
@@ -7234,6 +7284,66 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "babes-in-the-dirt-2027-11-05",
+      "series": "babes-in-the-dirt",
+      "title": "Babes in the Dirt",
+      "type": "campout",
+      "tags": [
+        "women-femme",
+        "camping",
+        "beginner-friendly"
+      ],
+      "start": "2027-11-05",
+      "end": "2027-11-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Tickets aren't on sale yet; the organizer takes SMS sign-ups for first access.",
+      "venue": "Lasertown",
+      "address": null,
+      "city": "Johnson Valley",
+      "region": "inland-desert",
+      "lat": 34.4,
+      "lng": -116.61,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Girls 12 to 17 free; adult tickets not on sale yet",
+      "free": false,
+      "organizer": "Babes Ride Out",
+      "organizerInstagram": "babesinthedirt",
+      "website": "https://www.babesrideout.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DgP9CHyFDkR/",
+      "summary": "Babes Ride Out's women's dirt bike weekend in the Johnson Valley desert: trail riding, camping, skills classes and Saturday night moto games. Riders of every level are welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": "Camping on site",
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgSa1cGPVhc/",
+          "label": "Babes in the Dirt on Instagram: save the date (Nov 28)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgcuHD6SqsH/",
+          "label": "Babes in the Dirt on Instagram: Lasertown, Johnson Valley (Dec 2)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgP9CHyFDkR/",
+          "label": "Babes Ride Out on Instagram: 2027 event lineup (Nov 27)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-08"
     },
     {
       "id": "vintage-bike-oc-2027-11-14",
