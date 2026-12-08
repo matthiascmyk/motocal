@@ -4,8 +4,11 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 ## Needs a fix
 
+- **The Instagram cache didn't refresh on Dec 7, so the 42 new Bay Area accounts aren't in it yet.** The scheduled sync (it fired at 3:52 pm Pacific, hours late) read 105 accounts in 34 minutes, then the flyer check ran into the job's 45-minute limit and the run was cancelled before it saved anything. The cache on the `ig-cache` branch is still the Dec 6 read. The scout raised the job limit to 100 minutes (commit 2d5e6d2). It couldn't start a run itself (GitHub refused the manual trigger), so the new cache arrives with the next scheduled sync, or sooner if you press "Run workflow" on the Instagram watchlist action. (2026-12-08)
+- **Instagram permissions:** the Dec 7 read reported `@tagged`: "Application does not have permission for this action", and every hashtag: "Instagram Public Content Access ... must be reviewed and approved by Facebook". So tagged posts and hashtag posts won't come through until the Meta app gets those permissions. (2026-12-08)
+- **Eleven of the 42 new watchlist handles fail with "Invalid user id"** (private, personal rather than business or creator, renamed, or misspelled): bayareabike9t, frmfchoppershow, chopperbros2, zenith_motoco, chopperos_1, choppaheadtv, markfkirkland, motocal6999, gremlinwiring, exilecycles, hells_angels_oakland. (2026-12-08)
 - **The 4 am run couldn't read motocal.co/api/status, so takedowns weren't checked.** In the scheduled session the page reader only opens addresses that turned up in a web search during the run; anything else (the status page, and organizer pages typed in from `events.json`) waits for a permission prompt nobody is there to answer, and the shell proxy blocks motocal.co. A read-only query of the same counts in the Cloudflare database was also refused. The scout worked around it for organizer pages by searching for them first, but the status page can't be found that way. Fix: allow motocal.co for this scheduled task (or the cloud environment's allowed domains), or have the status counts pushed into the repo. Meanwhile, check motocal.co/admin for submissions and removal requests yourself. (2026-12-06; still unreachable on the Dec 6 weekend check and the Dec 7 daily run)
-- **The 4 am run can't open organizer pages unless a search turned them up first.** Both Moto Cal tasks already run with automatic approval; the block is the page reader's own rule (it opens only addresses from a search in the same run, or written in the task prompt). SCOUT.md now tells the scout to search for each page before reading it. The daily task's prompt now also lists the 47 source addresses plus motocal.co/api/status (edited Dec 7 with your OK), so the 4 am run can read them directly. Clear this once a run shows the status page and organizer sites opening. (2026-12-07)
+- **The 4 am run can't open organizer pages unless a search turned them up first.** Both Moto Cal tasks already run with automatic approval; the block is the page reader's own rule (it opens only addresses from a search in the same run, or written in the task prompt). SCOUT.md now tells the scout to search for each page before reading it. The daily task's prompt now also lists the 47 source addresses plus motocal.co/api/status (edited Dec 7 with your OK), so the 4 am run can read them directly. Clear this once a run shows the status page and organizer sites opening. (2026-12-07) **Dec 8: the addresses written in the task prompt still don't open** (the status page and socalcycleswapmeet.com both stopped at an unanswered permission prompt), so the prompt list doesn't count as approval. Pages a search returned, and pages on the same sites, did open (about 80 read). So takedowns are still unchecked: look at motocal.co/admin yourself.
 - **Seven watchlist Instagram handles fail in the cache** with "Invalid user id": eastbayratsmotorcycleclub, sinners.mc.original, friscochoppers, vansandchoppers, steady_rolling_motorcycles, greasykulture, and (new on Dec 6) bayareathrottlefest. That error usually means the account is private, personal rather than a business or creator account, or renamed, so the handle can be right and still fail. Website search on 2026-12-05 found no official site for any of them. Steady Rolling (Oakland shop) still uses the same handle; East Bay Rats have no site the scout could find, so their funcheap venue listing was added as a source. Frisco Choppers works as friscochoppersofficial. If these accounts switch to business or creator, the cache picks them up. (2026-12-05)
 - **Aggregator sources:** American Rider's events page now redirects to ridermagazine.com/american-rider/; update or retire it in `sources.json`. (Cyclefish fixed on Dec 5: the working page is cyclefish.com/motorcycle_events/CALIFORNIA.) The search query "chopper run California {month} {year}" returns helicopter news; consider "chopper motorcycle run California". (2026-12-05)
 
@@ -30,6 +33,10 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 - **Doc Wong Street Riding Clinic** (monthly, free, Belmont start, lecture then a group ride in the Santa Cruz mountains; 32nd year): a well-known Bay Area sportbike community ride, but it's billed as a clinic, and rider training is left off. Say if it should be listed. (2026-12-07)
 
+- **More dealer-hosted holiday events left off** (same question as the Triumph parties): Lifestyle Cycles' toy drive and pancake breakfast (Sun Dec 13, Anaheim), Indian Motorcycle of Orange County's free petting zoo (Sat Dec 19, Westminster), and Riverside Harley-Davidson's "Harleys After Dark" (Dec 31). Dealer-hosted group rides and poker runs did go up (Lifestyle Cycles' Dec 12 ride, the Indian riders group ride Jan 2, Frosty Balls, Ride With Heart). (2026-12-08)
+- **Freezin for a Reason** (Jan 1, 2027): StateRide puts it in Stockton, but its address reads "Hamburg, Pennsylvania, 650 Franklin Street", so it looks like an East Coast ride misfiled. Left off. (2026-12-08)
+- **Lake Havasu Rockabilly Reunion** (Jan 29–31, 2027): on LightningCustoms' list, but it's a rockabilly and hot-rod festival, so it was left off. (2026-12-08)
+
 ## Possible duplicates
 
 - **Nevada County Food & Toy Run (Folsom group ride)**, Sat Dec 12, 9:30 am from 7620 Folsom-Auburn Rd (allevents): looks like a feeder ride to the Nevada County Toy Run, not its own event. Held as a candidate; not merged. (2026-12-07)
@@ -53,6 +60,7 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 - `advpulse-calendar`: https://www.advpulse.com/adv-calendar/ (aggregator; ADV rallies and dual-sport rides). Added 2026-12-07.
 - `lightning-nevada`: https://www.lightningcustoms.com/state/nevada (aggregator; Reno, Tahoe, Laughlin, Las Vegas). Added 2026-12-07.
 - Search `q-dual-sport-rides`: "dual sport ride OR ADV rally California {month} {year}". Added 2026-12-07.
+- Instagram `lifestyle.cycles` (Lifestyle Cycles, Anaheim: its riding group posts monthly rides). Added 2026-12-08.
 
 ## New sources added last week (not cleared yet)
 
@@ -88,7 +96,8 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 Major listings with no flyer yet, and where the scout looked (2026-12-07):
 - **Babes East Coast and Babes in Oregon (2027):** their event pages only carry 2022 and 2025 photos, so nothing was attached. Babes in Borrego got its event-page key art. `babesrideout` is now on the Instagram watchlist, so their 2027 posters should show up in the cache.
 - **Bay Area Throttle Fest, West Coast Thunder, So-Cal Cycle Swap, Vintage Bike OC:** the sites have no 2027 poster (West Coast Thunder's only graphic is a 2026 vendor promo). NorCal Chopper Show's page image is held in `flyerPending` for the flyer check.
-- **Hanford swap and flat track 2027:** Matthias has the flyer; not yet posted online that the scout can see.
+- **Hanford swap and flat track 2027:** Matthias has the flyer; not yet posted online that the scout can see. (Dec 8: LightningCustoms and the vintagebmw.org page still show only 2026.)
+- **Dec 8 look:** So-Cal Cycle Swap's Eventeny page has only an undated cover image; the High Sierra Rally page has no graphic; Mayhem's only 2027 graphic found is on LightningCustoms (an aggregator, so not used); the Hi Desert 250 flyer is still the PDF the scout can't open. No new flyers attached today.
 
 ## Flyers to read by eye
 
@@ -97,5 +106,5 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 - **Biltwell 100 2027** (attached): https://www.biltwellinc.com/cdn/shop/files/2027-Biltwell-100-Square-Flyer.jpg; OCR is noise.
 - **David Mann Chopper Fest 2027** (attached): OCR reads the guest-builder list but no date or hours.
 - **Northwest Motofest 2027** (not attached; candidate): https://www.biltwellinc.com/cdn/shop/files/2027-NWMF-FLYER-SQUARE.jpg. What are the 2027 dates? The listing goes up once they're known.
-- **Hi Desert 250 2027** (listed Jan 30-31 per ADV Pulse): the organizer flyer is a PDF at dualsportwest.com/eventFlyers/27-HD.pdf; RiderPlanet says Jan 29-30. Which is it?
+- **Hi Desert 250 2027** (listed Jan 30-31 per ADV Pulse): the organizer flyer is a PDF at dualsportwest.com/eventFlyers/27-HD.pdf; RiderPlanet says Jan 29-30. Which is it? (Dec 8: RiderPlanet's "32nd Annual" page gives no year, but its sign-in nights fit Fri-Sat, Jan 29-30, 2027; the listing stays on ADV Pulse's Jan 30-31 because that source names the year.)
 

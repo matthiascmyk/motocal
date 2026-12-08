@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:03:35.000Z",
+  "updated": "2026-12-08T12:07:36.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -3174,7 +3174,7 @@
       "status": "confirmed",
       "statusNote": null,
       "grassroots": false,
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "id": "bmw-norcal-january-campout-2027-01-30",
       "title": "BMW Club of NorCal January Campout",
       "type": "campout",
@@ -3735,7 +3735,7 @@
       "status": "confirmed",
       "statusNote": null,
       "grassroots": false,
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "id": "bmw-norcal-february-campout-2027-02-26",
       "title": "BMW Club of NorCal February Campout",
       "type": "campout",
@@ -4020,6 +4020,64 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "arizona-bike-week-2027-03-31",
+      "series": "arizona-bike-week",
+      "title": "Arizona Bike Week",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-03-31",
+      "end": "2027-04-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "WestWorld of Scottsdale",
+      "address": "16601 N Pima Rd, Scottsdale, AZ 85260",
+      "city": "Scottsdale, AZ",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Arizona Bike Week",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Scottsdale's big spring rally with concerts, rides, vendors and bike shows.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 dates aren't confirmed. LightningCustoms lists Arizona Bike Week starting Wednesday, March 31, 2027; ticket resellers list April 8–12; WestWorld's own page and Showsbee still say TBD. The entry sits on March 31 to April 4 until the organizer posts dates.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/az-bike-week/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://community.scottsdaleaz.gov/scottsdaleaz_main/218607",
+          "label": "WestWorld of Scottsdale events (2026 dates)",
+          "kind": "venue"
+        },
+        {
+          "url": "https://www.showsbee.com/fairs/Arizona-Bike-Week.html",
+          "label": "Showsbee: Arizona Bike Week 2027 (TBD)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Listings and venue calendar (organizer hasn't posted 2027)"
+    },
+    {
       "id": "texas-vintage-motorcycle-fandango-2027-04-02",
       "series": "texas-vintage-motorcycle-fandango",
       "title": "Texas Vintage Motorcycle Fandango",
@@ -4179,64 +4237,6 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
-    },
-    {
-      "id": "arizona-bike-week-2027-04-07",
-      "series": "arizona-bike-week",
-      "title": "Arizona Bike Week",
-      "type": "rally",
-      "tags": [
-        "live-music",
-        "vendors"
-      ],
-      "start": "2027-04-07",
-      "end": "2027-04-11",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": null,
-      "venue": "WestWorld of Scottsdale",
-      "address": "16601 N Pima Rd, Scottsdale, AZ 85260",
-      "city": "Scottsdale, AZ",
-      "region": "elsewhere",
-      "lat": null,
-      "lng": null,
-      "geo": null,
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Arizona Bike Week",
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "Scottsdale's big spring rally with concerts, rides, vendors and bike shows.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't announced: WestWorld's event page and Showsbee still show 2027 as TBD. The 2026 rally ran Wednesday to Sunday, April 8–12, and ticket resellers list April 8–12, 2027, so this entry sits on April 7–11.",
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://www.lightningcustoms.com/events/az-bike-week/",
-          "label": "LightningCustoms listing",
-          "kind": "aggregator"
-        },
-        {
-          "url": "https://community.scottsdaleaz.gov/scottsdaleaz_main/218607",
-          "label": "WestWorld of Scottsdale events (2026 dates)",
-          "kind": "venue"
-        },
-        {
-          "url": "https://www.showsbee.com/fairs/Arizona-Bike-Week.html",
-          "label": "Showsbee: Arizona Bike Week 2027 (TBD)",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Venue calendar (2027 not posted)"
     },
     {
       "tags": [],
@@ -4429,8 +4429,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listing"
+      "lastVerified": "2026-12-08",
+      "verifiedVia": "Event listing (LightningCustoms)"
     },
     {
       "id": "babes-in-borrego-2027-04-23",

@@ -234,6 +234,12 @@
           "url": "https://www.zeffy.com/organizations/big-bike-weekend",
           "details": "Only the 2026 poker run (Oct 10) is listed; nothing for 2027 yet.",
           "seen": "2026-12-07"
+        },
+        {
+          "source": "Zeffy organizer page",
+          "url": "https://www.zeffy.com/organizations/big-bike-weekend",
+          "seen": "2026-12-08",
+          "details": "Still shows only the 2026 run (Oct 10, 9 am to 1 pm, 1268 Twin View Blvd, Redding). Site: bigbikeweekend.com. No 2027 date."
         }
       ],
       "venue": null,
@@ -422,6 +428,26 @@
         }
       ],
       "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "highway-thru-hell-poker-run",
+      "title": "Highway Thru Hell Poker Run",
+      "type": "charity-run",
+      "start": null,
+      "end": null,
+      "city": "Tonopah, NV",
+      "region": "out-of-state",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-08",
+      "sightings": [
+        {
+          "source": "LightningCustoms Nevada",
+          "url": "https://www.lightningcustoms.com/events/highway-thru-hell-poker-run/",
+          "seen": "2026-12-08",
+          "details": "Listed for May 15 with no year shown: $40 a bike, $20 a passenger, $300 best hand, $100 worst. Needs a dated source for 2027."
+        }
+      ]
     }
   ]
 }
