@@ -87,11 +87,17 @@ async function overpass(q, f, ms) {
       const name = new URL(host).host;
       try {
         const r = await f(host, { method: "POST", headers: { ...UA, "content-type": "application/x-www-form-urlencoded" }, body: `data=${encodeURIComponent(q)}`, signal: ctl.signal });
+        const text = await r.text();
+        let j;
+        try { j = JSON.parse(text); } catch {
+          // Overpass answers errors (busy, rate limited, bad query) as an HTML page: keep its message
+          const m = /Error<\/strong>:?\s*([^<]{1,220})/i.exec(text);
+          throw new Error(`${name} ${r.status}: ${(m ? m[1] : text.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim().slice(0, 200)}`);
+        }
         if (!r.ok) throw new Error(`${name} ${r.status}`);
-        const j = await r.json();
         if (j.remark && /error|timed out|runtime/i.test(j.remark)) throw new Error(`${name}: ${String(j.remark).slice(0, 70)}`);
         return j.elements || [];
-      } catch (e) { const m = String(e && e.message || e).slice(0, 80); errs.push(m.startsWith(name) ? m : `${name}: ${m}`); throw e; }
+      } catch (e) { const m = String(e && e.message || e).slice(0, 220); errs.push(m.startsWith(name) ? m : `${name}: ${m}`); throw e; }
     })).then((els) => { ctl.abort(); return { els }; });
   } catch { return { err: errs.join("; ") || "no answer" }; }
   finally { clearTimeout(timer); }
@@ -100,7 +106,7 @@ async function overpass(q, f, ms) {
 // One query: a small box around each ~4-mile stretch of the route (fast for Overpass, unlike a
 // corridor around the whole line), stations mapped as points or as buildings. Then only the ones
 // within about a mile and a half of the route, spread out to at most MAX_GAS.
-export async function gasAlong(g, f = fetch, ms = 22000) {
+export async function gasAlong(g, f = fetch, ms = 25000) {
   const n = Math.min(160, Math.max(2, Math.ceil((g.mi || 40) / 4) + 1));
   const along = sample(g.line, n);
   const boxes = [];
@@ -130,6 +136,6 @@ export async function gasAlong(g, f = fetch, ms = 22000) {
     if (gas.every((k) => miles(k.p, x.p) >= gap)) gas.push(x);
   }
   const out = { gas: gas.map((x) => [r4(x.p[0]), r4(x.p[1]), x.name]), gasAt: Date.now() };
-  if (res.err) out.gasErr = res.err;
+  if (res.err) out.gasErr = `${res.err} [${boxes.length} boxes, ${q.length} chars]`.slice(0, 900);
   return out;
 }
