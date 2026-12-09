@@ -86,7 +86,8 @@ const PUMP = `<path d="M-4.5 -5.5h6v11h-6z" /><path d="M-3 -4h3v3h-3z" fill="var
 function routeMap(stops, g) {
   // drawn at about the size it shows, so pins and pumps stay readable on a phone
   const W = Math.round(Math.min(640, Math.max(300, (main.clientWidth || 640) - 80))), H = Math.max(220, Math.round(W * 0.5)), pad = 30;
-  const all = g.line.concat(g.stops.filter(Boolean), g.gas.map((x) => [x[0], x[1]]));
+  const gasList = g.gas || [];
+  const all = g.line.concat(g.stops.filter(Boolean), gasList.map((x) => [x[0], x[1]]));
   const lat0 = all.reduce((n, p) => n + p[0], 0) / all.length;
   const kx = Math.cos((lat0 * Math.PI) / 180);
   const xy = (p) => [p[1] * kx, -p[0]];
@@ -97,11 +98,11 @@ function routeMap(stops, g) {
   const ox = (W - (maxX - minX) * sc) / 2, oy = (H - (maxY - minY) * sc) / 2;
   const at = (p) => { const [x, y] = xy(p); return [Math.round((ox + (x - minX) * sc) * 10) / 10, Math.round((oy + (y - minY) * sc) * 10) / 10]; };
   const path = g.line.map((p, i) => `${i ? "L" : "M"}${at(p).join(" ")}`).join("");
-  const gas = g.gas.map((x) => { const [a, b] = at(x); return `<g class="bd-gas" transform="translate(${a} ${b})"><title>${esc(x[2])}</title><circle r="8.5" />${PUMP}</g>`; }).join("");
+  const gas = gasList.map((x) => { const [a, b] = at(x); return `<g class="bd-gas" transform="translate(${a} ${b})"><title>${esc(x[2])}</title><circle r="8.5" />${PUMP}</g>`; }).join("");
   const pins = g.stops.map((p, i) => { if (!p) return ""; const [a, b] = at(p); return `<g class="bd-pin" transform="translate(${a} ${b})"><title>${esc(stops[i] || "")}</title><circle r="11" /><text y="4.2">${LETTERS[i]}</text></g>`; }).join("");
-  const facts = [g.mi != null ? `${g.mi} mi` : "", g.min ? `about ${g.min >= 60 ? `${Math.floor(g.min / 60)} h ${g.min % 60 ? `${g.min % 60} min` : ""}` : `${g.min} min`} riding` : "", g.gas.length ? plural(g.gas.length, "gas stop") : ""].filter(Boolean).join(" · ");
+  const facts = [g.mi != null ? `${g.mi} mi` : "", g.min ? `about ${g.min >= 60 ? `${Math.floor(g.min / 60)} h ${g.min % 60 ? `${g.min % 60} min` : ""}` : `${g.min} min`} riding` : "", g.gas == null ? "finding gas stations..." : gasList.length ? plural(gasList.length, "gas stop") : "no gas stations found near the route"].filter(Boolean).join(" · ");
   return `<figure class="bd-routemap">
-    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Route map: ${esc(stops.join(", then "))}${g.gas.length ? `, with ${plural(g.gas.length, "gas station")} along the way` : ""}">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Route map: ${esc(stops.join(", then "))}${gasList.length ? `, with ${plural(gasList.length, "gas station")} along the way` : ""}">
       <path class="bd-rm-glow" d="${path}" /><path class="bd-rm-line${g.road ? "" : " straight"}" d="${path}" />${gas}${pins}
     </svg>
     <figcaption class="bd-small">${facts}${g.road ? "" : " · straight lines between stops; Google Maps has the roads"}</figcaption>
@@ -110,7 +111,7 @@ function routeMap(stops, g) {
 function routeCard(stops, g, createdAt, postId, pending = false) {
   const lost = g && g.missing && g.missing.length ? g.missing.map((i) => `"${esc(stops[i] || "")}"`).join(" and ") : "";
   const map = g && g.line && g.line.length > 1
-    ? routeMap(stops, g) + (lost ? `<p class="bd-small">Couldn't find ${lost} on the map, so the map skips it.</p>` : "")
+    ? routeMap(stops, g).replace("<figure", g.gas == null && postId ? `<figure data-wait="${esc(postId)}"` : "<figure") + (lost ? `<p class="bd-small">Couldn't find ${lost} on the map, so the map skips it.</p>` : "")
     : g && g.fail ? `<p class="bd-small bd-rm-wait">No map yet: couldn't find ${lost || "enough of these stops"} on the map. An address, a town, or an event's name from the calendar works.</p>`
     : !g && (pending || (createdAt && Date.now() - Date.parse(createdAt) < 600e3)) ? `<p class="bd-small bd-rm-wait" data-wait="${esc(postId || "")}">Drawing the map...</p>` : "";
   return `<div class="bd-route"${postId ? ` data-route="${esc(postId)}"` : ""}>
@@ -360,18 +361,19 @@ async function thread(id) {
 }
 // A fresh route's map is worked out just after posting: check back a few times and drop it in.
 async function waitForMaps(id, page) {
-  for (let tries = 0; tries < 8 && $("[data-wait]"); tries++) {
+  for (let tries = 0; tries < 10 && $("[data-wait]"); tries++) {
     await new Promise((r) => setTimeout(r, tries < 3 ? 4000 : 8000));
     let d;
     try { d = await api(`thread?${new URLSearchParams({ id, page })}`); } catch { continue; }
     for (const el of $$("[data-wait]")) {
       const p = d.posts.find((x) => x.id === el.dataset.wait);
       if (!p || !p.route || !p.routeGeo) continue;
+      if (el.tagName === "FIGURE" && p.routeGeo.gas == null) continue; // map's up, gas still coming
       const card = el.closest(".bd-route");
       if (card) card.outerHTML = routeCard(p.route, p.routeGeo, null, p.id);
     }
   }
-  for (const el of $$("[data-wait]")) el.textContent = "The map's taking a while. Refresh in a minute.";
+  for (const el of $$("p[data-wait]")) el.textContent = "The map's taking a while. Refresh in a minute.";
 }
 
 // Edit your own post in place. The first post also edits the thread's title and tags, or the listing's details.

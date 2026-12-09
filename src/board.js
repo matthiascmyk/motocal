@@ -10,7 +10,7 @@
 // Same banned-word list and slur switch as the Peanut Gallery (set in admin), same link list (src/links.js).
 import { blocked, compileWords, LINK } from "./gallery.js";
 import { linkAllowed } from "./links.js";
-import { buildRouteGeo, GEO_V } from "./routegeo.js";
+import { buildRouteGeo, gasAlong, GEO_V } from "./routegeo.js";
 
 const COOKIE = "mc_board";
 const SESSION_DAYS = 365;
@@ -437,11 +437,20 @@ async function getThread(env, ctx, url, u, h) {
   ctx.waitUntil(env.DB.prepare("UPDATE board_threads SET views = views + 1 WHERE id = ?").bind(id).run().catch(() => {}));
   const redo = new Set();
   for (const p of posts) {
-    if (!p.route || redo.size >= 1) continue;
+    if (!p.route || redo.size >= 2) continue;
     const g = parse(p.route_geo, null);
     const stale = !g ? Date.now() - Date.parse(p.edited_at || p.created_at) > 120e3
       : !!g.fail && ((g.v || 1) < GEO_V || Date.now() - g.fail > 86400e3);
-    if (stale) { redo.add(p.id); mapRoute(env, ctx, p.id, parse(p.route, null), h); }
+    if (stale) { redo.add(p.id); mapRoute(env, ctx, p.id, parse(p.route, null), h); continue; }
+    // gas still to find: not looked up, cut off, or came back empty with an error (retry after 10 minutes)
+    const gasDue = g && g.line && (g.gas == null ? Date.now() - (g.gasTry || g.at || 0) > 45e3
+      : !g.gas.length && (!g.gasAt || (g.gasErr && Date.now() - g.gasAt > 600e3))); // no gasAt: from before gas was looked up on its own
+    if (gasDue && redo.size < 2) {
+      redo.add(`gas:${p.id}`);
+      const tried = { ...g, gasTry: Date.now() };
+      ctx.waitUntil(env.DB.prepare("UPDATE board_posts SET route_geo = ? WHERE id = ?").bind(JSON.stringify(tried), p.id).run()
+        .then(() => fillGas(env, p.id, tried)).catch((err) => console.error("route gas", err)));
+    }
   }
   let event = null;
   if (t.event_id) { const e = await h.eventsById(t.event_id); if (e) event = { id: e.id, title: e.title, start: e.start, end: e.end, startTime: e.startTime, city: e.city }; }
@@ -485,7 +494,15 @@ function mapRoute(env, ctx, postId, stops, h) {
     try { events = h && h.events ? await h.events() : []; } catch {}
     const g = await buildRouteGeo(stops, geocode, fetch, 1100, eventFinder(events));
     await env.DB.prepare("UPDATE board_posts SET route_geo = ? WHERE id = ?").bind(JSON.stringify(g), postId).run();
+    if (g.line) await fillGas(env, postId, g); // if this runs out of time, the next view picks it up
   })().catch((err) => console.error("route map", err)));
+}
+async function fillGas(env, postId, g) {
+  const more = await gasAlong(g);
+  if (more.gasErr) console.error("route gas", postId, more.gasErr);
+  // only write if the route hasn't been redrawn meanwhile
+  await env.DB.prepare("UPDATE board_posts SET route_geo = ? WHERE id = ? AND json_extract(route_geo, '$.at') = ?")
+    .bind(JSON.stringify({ ...g, ...more }), postId, g.at).run();
 }
 // A stop that names an event on the calendar ("norcal cycle swap") lands on that event's spot:
 // every word typed has to be in the event's name, venue or city. The next one coming up wins.
