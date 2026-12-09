@@ -128,11 +128,11 @@ page({
     <fieldset>
       <legend>You</legend>
       <label class="f"><span class="req">Your email</span><small>Only used to ask about this event. Deleted a year after it.</small><input name="email" type="email" required maxlength="200" autocomplete="email"></label>
-      <label class="f"><span class="req">Your Instagram</span><small>So we can check you're real</small><input name="instagram" required maxlength="40" placeholder="@handle" autocapitalize="off" spellcheck="false"></label>
+      <label class="f"><span>Your Instagram</span><small>Optional. Helps us check you're real, and lets us credit you</small><input name="instagram" maxlength="40" placeholder="@handle" autocapitalize="off" spellcheck="false"></label>
       <div class="full ticks">
         <label><input type="checkbox" name="isOrganizer"> I'm the organizer, or I help run it</label>
         <label><input type="checkbox" name="flyerPermission"> I made the flyer, or the organizer says it's fine to post</label>
-        <label><input type="checkbox" name="credit"> Credit my Instagram on the listing</label>
+        <label><input type="checkbox" name="credit"> Credit my Instagram on the listing (needs your handle above)</label>
       </div>
       <label class="f full">Anything else we should know?<input name="note" maxlength="300"></label>
     </fieldset>

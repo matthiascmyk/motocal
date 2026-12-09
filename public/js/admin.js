@@ -56,7 +56,7 @@ async function load() {
         <dt>Flyer</dt><dd>${link(s.flyer_url)} ${s.flyer_url ? (s.flyer_permission ? "(permission given)" : "(no permission)") : ""}</dd>
         <dt>Description</dt><dd>${esc(s.description || "")}</dd>
         <dt>Tags</dt><dd>${esc((s.tags || []).join(", "))}</dd>
-        <dt>From</dt><dd>${esc(s.email)}, <a href="https://www.instagram.com/${esc(s.instagram)}/" target="_blank" rel="noopener">@${esc(s.instagram)}</a>${s.is_organizer ? ", the organizer" : ""}${s.credit_opt_in ? ", wants credit" : ""}</dd>
+        <dt>From</dt><dd>${esc(s.email)}${s.instagram ? `, <a href="https://www.instagram.com/${esc(s.instagram)}/" target="_blank" rel="noopener">@${esc(s.instagram)}</a>` : ", no Instagram given"}${s.is_organizer ? ", the organizer" : ""}${s.credit_opt_in ? ", wants credit" : ""}</dd>
         ${s.note ? `<dt>Note</dt><dd>${esc(s.note)}</dd>` : ""}
       </dl>
       <div class="edit">
@@ -85,7 +85,7 @@ async function load() {
     </article>`).join("") : `<p>No open reports.</p>`;
 
   $("#people").innerHTML = q.submitters.length ? `<table class="type-table"><thead><tr><th>Email</th><th>Instagram</th><th>Approved</th><th>Trusted</th></tr></thead><tbody>${q.submitters.map((p) => `
-    <tr><td>${esc(p.email)}</td><td>@${esc(p.instagram || "")}</td><td>${p.approved_count}</td><td><label><input type="checkbox" data-trust="${esc(p.email)}"${p.trusted ? " checked" : ""}> trusted</label></td></tr>`).join("")}</tbody></table>` : `<p>Nobody yet. Submitters become trusted after 3 approved events.</p>`;
+    <tr><td>${esc(p.email)}</td><td>${p.instagram ? `@${esc(p.instagram)}` : ""}</td><td>${p.approved_count}</td><td><label><input type="checkbox" data-trust="${esc(p.email)}"${p.trusted ? " checked" : ""}> trusted</label></td></tr>`).join("")}</tbody></table>` : `<p>Nobody yet. Submitters become trusted after 3 approved events.</p>`;
 
   loadBackups();
   loadEdits();

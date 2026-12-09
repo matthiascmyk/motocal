@@ -307,7 +307,9 @@ async function submit(request, env) {
   for (const k of ["website", "ticketUrl", "flyerUrl"]) if (f[k] && !safeUrl(f[k])) errors[k] = "That link doesn't look right. Paste the full address, starting with https://";
   if (f.organizerInstagram && !okHandle(f.organizerInstagram)) errors.organizerInstagram = "That handle doesn't look right.";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email)) errors.email = "Add an email so we can reach you about it.";
-  if (!okHandle(f.instagram)) errors.instagram = "Add your Instagram handle.";
+  // Instagram is optional (Matthias, Dec 9); if given, it has to look like a handle.
+  if (f.instagram && !okHandle(f.instagram)) errors.instagram = "That doesn't look like an Instagram handle.";
+  if (!f.instagram) f.credit = false; // nothing to credit
   if (Object.keys(errors).length) return json({ ok: false, error: "A few fields need a look.", fields: errors }, 400);
 
   const ip = await ipHash(request);
@@ -329,7 +331,7 @@ async function submit(request, env) {
       f.free && !f.admission ? "Free" : f.admission || null, f.organizer || null, f.organizerInstagram || null, f.website || null, f.ticketUrl || null, f.flyerUrl || null,
       f.description || null, JSON.stringify(f.tags), f.email, f.instagram, f.isOrganizer ? 1 : 0, f.flyerPermission ? 1 : 0, f.credit ? 1 : 0, f.note || null, ip,
       trusted ? now : null, trusted ? "auto: trusted submitter" : null),
-    env.DB.prepare("INSERT INTO submitters (email, instagram, created_at) VALUES (?, ?, ?) ON CONFLICT(email) DO UPDATE SET instagram = excluded.instagram").bind(f.email, f.instagram, now),
+    env.DB.prepare("INSERT INTO submitters (email, instagram, created_at) VALUES (?, ?, ?) ON CONFLICT(email) DO UPDATE SET instagram = COALESCE(excluded.instagram, submitters.instagram)").bind(f.email, f.instagram || null, now),
   ]);
   if (trusted) {
     await env.DB.prepare("UPDATE submitters SET approved_count = approved_count + 1 WHERE email = ?").bind(f.email).run();
