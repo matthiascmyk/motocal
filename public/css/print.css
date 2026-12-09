@@ -39,6 +39,38 @@
 .qc-url { margin: 0; font-size: 8pt; }
 .qc-code svg { width: 1.05in; height: 1.05in; display: block; }
 
+/* ---------- wall poster: US Letter, portrait, black (/poster?style=wall) ---------- */
+@font-face { font-family: "MC Arimo"; src: url(/fonts/arimo-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: block; }
+@font-face { font-family: "MC Bebas"; src: url(/fonts/bebas-neue-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: block; }
+@font-face { font-family: "MC Oswald"; src: url(/fonts/oswald-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: block; }
+.poster-pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.poster-pick .btn[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.wall {
+  width: 8.5in; height: 11in; box-sizing: border-box; position: relative; overflow: hidden; margin: 0 auto 40px;
+  background: #0b0b0b; color: #f4f2ee; box-shadow: 0 14px 40px -18px rgba(0,0,0,.8);
+  font-family: "MC Arimo", Arial, Helvetica, sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0;
+  padding: 44px 48px; display: flex; flex-direction: column; justify-content: space-between;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+.wall p { margin: 0; }
+.w-hero { position: relative; height: 590px; }
+.w-bike { position: absolute; right: -8px; bottom: 0; width: 560px; height: 431px; max-width: none; }
+.w-head { position: relative; font-family: "MC Bebas", sans-serif; font-weight: 400; color: #0b0b0b; line-height: .9; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; filter: url(#w-rough); }
+.w-row { display: flex; gap: 16px; align-items: flex-end; }
+.w-box { background: #f4f2ee; padding: 10px 14px 2px; display: flex; align-items: flex-end; gap: 5px; }
+.w-box span { display: inline-block; }
+.w-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
+.w-info { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.w-weeks { font-size: 34px; line-height: 1.15; }
+.w-small { font-family: "MC Oswald", sans-serif; font-weight: 500; font-size: 18px; line-height: 1.25; letter-spacing: .03em; }
+.w-url { font-size: 66px; line-height: 1; text-transform: uppercase; }
+.w-tag { font-family: "MC Oswald", sans-serif; font-weight: 500; font-size: 22px; line-height: 1.2; letter-spacing: .03em; }
+.w-scan { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; flex: none; transform: rotate(-2deg); } /* above the grain so the code scans clean */
+.w-qr { box-sizing: content-box; width: 190px; height: 190px; padding: 14px; background: #f4f2ee; }
+.w-qr svg { width: 100%; height: 100%; display: block; }
+.w-scan p { font-family: "MC Oswald", sans-serif; font-weight: 500; font-size: 22px; letter-spacing: .08em; }
+.w-grain { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+
 @media screen and (max-width: 1180px) {
   .poster-wrap, .cards-wrap { overflow-x: auto; padding-bottom: 10px; }
 }
@@ -47,6 +79,7 @@
   body { background: #fff !important; }
   .wrap { max-width: none; padding: 0; }
   .page-head, .sheet-tools, .masthead, .site-foot, .skip { display: none !important; }
-  .paper { box-shadow: none; margin: 0; }
+  .paper, .wall { box-shadow: none; margin: 0; }
+  .wall { height: 10.98in; } /* a hair under the sheet so no blank second page */
   .qr-card { border-color: #bbb; }
 }

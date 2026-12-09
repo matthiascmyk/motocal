@@ -7,9 +7,29 @@ import { esc, todayPacific, addDays, dow, toISO, monthLabel, typeShort, matches,
 initChrome();
 const short12 = (t) => { const [h, m] = t.split(":").map(Number); return `${h % 12 || 12}${m ? ":" + String(m).padStart(2, "0") : ""}${h < 12 ? "a" : "p"}`; };
 
+const wallQr = () => {
+  const qr = qrcode(0, "M");
+  qr.addData("https://motocal.co/?src=wall");
+  qr.make();
+  $("#w-qr").innerHTML = qr.createSvgTag({ cellSize: 3, margin: 0, scalable: true });
+};
+
 (async () => {
-  const [meta, data] = await Promise.all([getMeta(), getEvents()]);
   const p = new URLSearchParams(location.search);
+  const style = p.get("style") === "wall" ? "wall" : "month";
+  document.querySelectorAll(".poster-pick a").forEach((a) => { if (a.dataset.style === style) a.setAttribute("aria-current", "page"); });
+  if (style === "wall") {
+    // The optional wall poster: one fixed design, portrait, no month data needed.
+    $("#month-wrap").hidden = true;
+    $("#month-pick").hidden = true;
+    $("#wall-wrap").hidden = false;
+    $("#poster-blurb").textContent = "A black wall poster for the shop window or the bulletin board. Letter size, portrait; a copy shop can blow it up to 11x17. It's mostly black ink, so a laser printer or a copy shop does it best.";
+    document.head.insertAdjacentHTML("beforeend", "<style>@media print { @page { size: letter portrait; margin: 0; } }</style>");
+    $("#print").addEventListener("click", () => window.print());
+    wallQr();
+    return;
+  }
+  const [meta, data] = await Promise.all([getMeta(), getEvents()]);
   const today = todayPacific();
   const month = /^\d{4}-\d{2}$/.test(p.get("m") || "") ? p.get("m") : today.slice(0, 7);
   const f = readFilters(p); f.saved = false;

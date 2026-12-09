@@ -19,10 +19,10 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/grenze-gotisch-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script src="/js/theme-init.js?v=20261208c"></script>
-<link rel="stylesheet" href="/css/site.css?v=20261208c">
-<link rel="stylesheet" href="/css/print.css?v=20261208c">
-<link rel="stylesheet" href="/css/poster-page.css?v=20261208c">
+<script src="/js/theme-init.js?v=20261208d"></script>
+<link rel="stylesheet" href="/css/site.css?v=20261208d">
+<link rel="stylesheet" href="/css/print.css?v=20261208d">
+<link rel="stylesheet" href="/css/poster-page.css?v=20261208d">
 </head>
 <body class="">
 <a class="skip" href="#main">Skip to content</a>
@@ -53,13 +53,17 @@
 <main id="main" class="wrap">
   <div class="page-head no-print">
     <h1>Poster</h1>
-    <p>This month on one sheet of letter paper, landscape. Pin it up by the register. It reads fine on a black-and-white copier.</p>
+    <p id="poster-blurb">This month on one sheet of letter paper, landscape. Pin it up by the register. It reads fine on a black-and-white copier.</p>
   </div>
+  <nav class="poster-pick no-print" aria-label="Which poster">
+    <a class="btn" href="/poster" data-style="month">This month's calendar</a>
+    <a class="btn" href="/poster?style=wall" data-style="wall">Wall poster</a>
+  </nav>
   <div class="sheet-tools no-print">
-    <label>Month <select id="poster-month"></select></label>
+    <label id="month-pick">Month <select id="poster-month"></select></label>
     <button class="btn primary" id="print" type="button">Print</button>
   </div>
-  <div class="poster-wrap">
+  <div class="poster-wrap" id="month-wrap">
     <div class="paper poster">
       <div class="p-head">
         <img src="/img/logo-160.png" alt="">
@@ -72,6 +76,41 @@
         <div><p class="p-big">motocal.co</p><p>Every event, kept current. Throwing one? Put it up at motocal.co/submit</p><p>Details change. Check the organizer's page before you ride out.</p></div>
         <p class="p-key"><b>Swap</b> black label: grassroots. Italic: expected, date not announced.</p>
       </div>
+    </div>
+  </div>
+  <div class="poster-wrap" id="wall-wrap" hidden>
+    <div class="wall">
+      <div class="w-hero">
+        <img class="w-bike" src="/img/wall-chopper.png" width="560" height="431" alt="">
+        <p class="w-head"><span class="visually-hidden">Where's the ride?</span>
+          <span class="w-row" aria-hidden="true">
+            <span class="w-box" style="transform:rotate(-2deg)"><span style="font-size:150px;transform:rotate(-1.5deg)">W</span><span style="font-size:136px;transform:translateY(-4px)">H</span><span style="font-size:146px;transform:rotate(2deg)">E</span><span style="font-size:134px;transform:translateY(-2px)">R</span><span style="font-size:148px;transform:rotate(-2deg)">E</span><span style="font-size:138px;transform:rotate(6deg)">'</span><span style="font-size:140px;transform:rotate(1.5deg)">S</span></span>
+            <span class="w-box" style="transform:rotate(1.5deg) translateY(-8px)"><span style="font-size:134px;transform:rotate(2deg)">T</span><span style="font-size:148px;transform:translateY(-3px)">H</span><span style="font-size:136px;transform:rotate(-2deg)">E</span></span>
+          </span>
+          <span class="w-box" aria-hidden="true" style="transform:rotate(-1deg)"><span style="font-size:148px;transform:rotate(-2deg)">R</span><span style="font-size:134px;transform:translateY(-4px)">I</span><span style="font-size:150px;transform:rotate(1.5deg)">D</span><span style="font-size:138px;transform:translateY(-2px) rotate(-1deg)">E</span><span style="font-size:152px;transform:rotate(3deg)">?</span></span>
+        </p>
+      </div>
+      <div class="w-foot">
+        <div class="w-info">
+          <div class="w-weeks"><p>This weekend.</p><p>Next weekend.</p><p>Every weekend.</p></div>
+          <p class="w-small">Swap meets · shakedown runs · bike shows · hangouts</p>
+          <p class="w-url">motocal.co</p>
+          <p class="w-tag">California motorcycle calendar</p>
+        </div>
+        <div class="w-scan">
+          <div class="w-qr" id="w-qr"></div>
+          <p>Scan it</p>
+        </div>
+      </div>
+      <svg class="w-grain" aria-hidden="true" viewBox="0 0 816 1056" preserveAspectRatio="none">
+        <filter id="w-rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter>
+        <filter id="w-mottle" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11"/><feColorMatrix type="matrix" values="0 0 0 0 0.9 0 0 0 0 0.9 0 0 0 0 0.9 2.2 0 0 0 -1.05"/></filter>
+        <filter id="w-speck-b" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="31"/><feColorMatrix type="matrix" values="0 0 0 0 0.04 0 0 0 0 0.04 0 0 0 0 0.04 7 0 0 0 -4.6"/></filter>
+        <filter id="w-speck-w" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="23"/><feColorMatrix type="matrix" values="0 0 0 0 0.96 0 0 0 0 0.95 0 0 0 0 0.93 7 0 0 0 -4.3"/></filter>
+        <rect width="816" height="1056" filter="url(#w-mottle)" opacity="0.22"/>
+        <rect width="816" height="1056" filter="url(#w-speck-b)" opacity="0.6"/>
+        <rect width="816" height="1056" filter="url(#w-speck-w)" opacity="0.45"/>
+      </svg>
     </div>
   </div>
 </main>
@@ -108,7 +147,7 @@
     <p><button class="btn primary" type="submit">Open the review queue</button> <button class="btn" type="button" value="cancel" data-close>Cancel</button></p>
   </form>
 </dialog>
-<script src="/vendor/qrcode/qrcode.js?v=20261208c"></script>
-<script type="module" src="/js/poster.js?v=20261208c"></script>
+<script src="/vendor/qrcode/qrcode.js?v=20261208d"></script>
+<script type="module" src="/js/poster.js?v=20261208d"></script>
 </body>
 </html>
