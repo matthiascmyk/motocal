@@ -7,12 +7,14 @@
 // Also: a weekly database backup into the BACKUPS KV namespace (Sundays, on the daily cron).
 //   GET  /e/<id>         shareable event page;  /e/<id>.ics  one-event calendar file
 //   GET  /feed.ics       subscribable calendar feed, same filters as the site
+//   GET  /api/chat/info  Peanut Gallery: on/off and how many are in;  /api/chat/ws  the room's WebSocket
 import META from "../public/data/meta.json";
 import {
   esc, todayPacific, addDays, daysBetween, readFilters, matches, filterSummary, sortEvents,
   eventDetailHTML, monthLabel, typeLabel, shortWhen, safeUrl, TZ,
 } from "../public/js/render.js";
 import { head, masthead, footer, ASSET_V } from "./chrome.js";
+export { PeanutGallery } from "./gallery.js";
 
 const SITE = "https://motocal.co";
 const TYPES = new Set(META.types.map((t) => t.id));
@@ -29,7 +31,7 @@ const CSP = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https:",
   "font-src 'self'",
-  "connect-src 'self' https://cloudflareinsights.com",
+  "connect-src 'self' wss://motocal.co wss://www.motocal.co https://cloudflareinsights.com",
   "frame-src https://www.instagram.com",
   "frame-ancestors 'none'",
   "base-uri 'self'",
@@ -61,6 +63,7 @@ export default {
       if (p === "/api/report" && request.method === "POST") return await report(request, env, url);
       if (p === "/api/status" && request.method === "GET") return await status(env);
       if (p === "/api/edits" && request.method === "GET") return await publicEdits(env);
+      if (p.startsWith("/api/chat/")) return await chat(request, env, p.slice("/api/chat/".length));
       if (p.startsWith("/api/admin/")) return await admin(request, env, url, p.slice("/api/admin/".length));
       if (p.startsWith("/api/")) return bad("Not found.", 404);
       if (p === "/feed.ics") return await feed(env, url);
@@ -488,6 +491,14 @@ async function admin(request, env, url, action) {
     return new Response(body, { headers: { "content-type": "application/json", "content-disposition": `attachment; filename="motocal-${name.slice(7)}.json"`, "cache-control": "no-store" } });
   }
   if (action === "backup-now" && request.method === "POST") { await backup(env); return json({ ok: true }); }
+  if (action === "chat") {
+    if (!env.GALLERY) return bad("The Peanut Gallery isn't set up on this Worker.", 503);
+    const r = request.method === "POST"
+      ? await gallery(env).fetch("https://gallery/admin/do", { method: "POST", headers: { "content-type": "application/json" }, body: await request.text() })
+      : await gallery(env).fetch("https://gallery/admin/list");
+    chatInfo.at = 0;
+    return json(await r.json(), r.status);
+  }
 
   if (request.method !== "POST") return bad("Not found.", 404);
   let b;
@@ -537,6 +548,38 @@ async function admin(request, env, url, action) {
     return json({ ok: true });
   }
   return bad("Not found.", 404);
+}
+
+// ---------------------------------------------------------------- Peanut Gallery (chat)
+// The room itself is the PeanutGallery Durable Object in gallery.js; this just routes to it.
+const gallery = (env) => env.GALLERY.get(env.GALLERY.idFromName("main"));
+let chatInfo = { at: 0, data: null };
+
+async function chat(request, env, action) {
+  if (!env.GALLERY) return bad("The Peanut Gallery is offline.", 503);
+  if (action === "info" && request.method === "GET") {
+    if (!chatInfo.data || Date.now() - chatInfo.at > 10_000) {
+      chatInfo = { at: Date.now(), data: await (await gallery(env).fetch("https://gallery/info")).json() };
+    }
+    return json(chatInfo.data);
+  }
+  if (action === "ws") {
+    if ((request.headers.get("upgrade") || "").toLowerCase() !== "websocket") return bad("Connect with a WebSocket.", 426);
+    if (!sameOrigin(request)) return bad("Join from motocal.co.", 403);
+    const headers = new Headers(request.headers);
+    headers.set("x-who", await chatWho(request, env));
+    return gallery(env).fetch("https://gallery/ws", { headers });
+  }
+  return bad("Not found.", 404);
+}
+
+// Who's who in the chat, for rate limits and bans: a salted hash of the IP (the /64 block for IPv6,
+// so a ban can't be dodged by hopping addresses inside one connection). Never shown or stored anywhere else.
+async function chatWho(request, env) {
+  let ip = request.headers.get("cf-connecting-ip") || "0.0.0.0";
+  if (ip.includes(":")) ip = ip.split(":").slice(0, 4).join(":");
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${ip}|${env.CHAT_SALT || "motocal-peanut-gallery"}`));
+  return [...new Uint8Array(buf)].slice(0, 16).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 // ---------------------------------------------------------------- event pages

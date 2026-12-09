@@ -155,8 +155,32 @@ function initGate() {
   }
 }
 
+// ---------- Peanut Gallery (the chat) ----------
+// Shows once it's switched on in admin. Until then, only on browsers that opened a test link
+// (motocal.co/?peanut; ?peanut=off forgets it) and for Matthias when he's signed in.
+const PG_TEST = "motocal.pg.test";
+function initGallery() {
+  if (/^\/(poster|qr)(\.html)?\/?$/.test(location.pathname)) return; // print pages
+  let test = false, admin = false;
+  try {
+    const p = new URLSearchParams(location.search);
+    if (p.has("peanut")) {
+      if (p.get("peanut") === "off") localStorage.removeItem(PG_TEST); else localStorage.setItem(PG_TEST, "1");
+      p.delete("peanut");
+      history.replaceState(history.state, "", location.pathname + (p.toString() ? `?${p}` : "") + location.hash);
+    }
+    test = localStorage.getItem(PG_TEST) === "1";
+    admin = !!sessionStorage.getItem(ADMIN_KEY);
+  } catch {}
+  fetch("/api/chat/info").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((info) => {
+    if (!info || (!info.enabled && !test && !admin)) return;
+    import("./gallery.js").then((m) => m.mount(info)).catch((err) => console.error("Peanut Gallery", err));
+  });
+}
+
 export function initChrome() {
   initGate();
+  initGallery();
   const toggle = $(".theme-toggle");
   if (toggle) {
     toggle.setAttribute("aria-label", theme() === "dark" ? "Switch to the light theme" : "Switch to the dark theme");

@@ -89,6 +89,7 @@ async function load() {
 
   loadBackups();
   loadEdits();
+  loadChat();
   $("#recent").innerHTML = q.recent.length ? `<ul>${q.recent.map((r) => `<li>${esc(r.state)}: ${esc(r.title)} <small>(${esc((r.reviewed_at || "").slice(0, 10))}${r.review_note ? `, ${esc(r.review_note)}` : ""})</small></li>`).join("")}</ul>` : "<p>Nothing yet.</p>";
 }
 
@@ -151,6 +152,54 @@ document.addEventListener("click", async (e) => {
   if (e.target.closest("#backup-now")) {
     try { await api("backup-now", {}); toast("Backed up."); loadBackups(); } catch (err) { if (err.message !== "auth") toast(err.message); }
   }
+});
+
+// ---------- Peanut Gallery ----------
+let chatOn = false;
+async function loadChat() {
+  let c;
+  try { c = await api("chat"); } catch (err) { if (err.message !== "auth") $("#pg-state").textContent = err.message; return; }
+  chatOn = c.enabled;
+  $("#pg-state").innerHTML = c.enabled
+    ? `<strong>On for everyone.</strong> ${c.online} in the chat right now.`
+    : `<strong>Test mode.</strong> Only browsers that opened the test link (and you, signed in) see it. ${c.online} in the chat right now.`;
+  const t = $("#pg-toggle");
+  t.hidden = false;
+  t.textContent = c.enabled ? "Back to test mode" : "Turn it on for everyone";
+  t.classList.toggle("primary", !c.enabled);
+  const label = { 0: "", 1: " (flagged down)", 2: " (deleted)" };
+  $("#pg-msgs").innerHTML = c.messages.length ? `<ul class="pg-admin-list">${c.messages.slice(0, 100).map((m) => `
+    <li data-mid="${m.id}"${m.hidden ? ' class="down"' : ""}><b>${esc(m.name)}</b> <small>${esc(new Date(m.at).toLocaleString())} · ${m.staff ? "you" : `key ${esc(m.key)}`}${m.flags ? ` · ${m.flags} flag${m.flags === 1 ? "" : "s"}` : ""}${label[m.hidden]}</small><br>${esc(m.body)}
+      <span class="row-btns">${m.hidden ? `<button class="btn" type="button" data-pg-do="restore">Put back</button>` : `<button class="btn" type="button" data-pg-do="delete">Delete</button>`}${m.staff ? "" : `<button class="btn" type="button" data-pg-do="ban">Ban 30 days</button>`}</span></li>`).join("")}</ul>` : "<p>No messages yet.</p>";
+  $("#pg-bans").innerHTML = c.bans.length ? `<ul>${c.bans.map((b) => `<li>${esc(b.name || "")} (key ${esc(b.key)}) until ${esc(b.until.slice(0, 10))} <button class="btn" type="button" data-pg-unban="${esc(b.key)}">Unban</button></li>`).join("")}</ul>` : "<p>Nobody's banned.</p>";
+}
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("#pg-toggle, #pg-copy, [data-pg-do], [data-pg-unban]");
+  if (!b) return;
+  try {
+    if (b.id === "pg-copy") {
+      try { await navigator.clipboard.writeText("https://motocal.co/?peanut"); toast("Test link copied"); }
+      catch { window.prompt("Copy this link:", "https://motocal.co/?peanut"); }
+      return;
+    }
+    b.disabled = true;
+    if (b.id === "pg-toggle") { await api("chat", { action: chatOn ? "disable" : "enable" }); toast(chatOn ? "Back in test mode." : "The Peanut Gallery is open to everyone."); }
+    else if (b.dataset.pgUnban) { await api("chat", { action: "unban", key: b.dataset.pgUnban }); toast("Unbanned."); }
+    else {
+      const action = b.dataset.pgDo, id = Number(b.closest("[data-mid]").dataset.mid);
+      if (action === "ban" && !confirm("Ban this person from the Peanut Gallery for 30 days?")) { b.disabled = false; return; }
+      const r = await api("chat", { action, id });
+      toast(action === "ban" ? `Banned. ${r.removed} message${r.removed === 1 ? "" : "s"} taken down.` : "Done.");
+    }
+    loadChat();
+  } catch (err) { if (err.message !== "auth") toast(err.message); b.disabled = false; }
+});
+$("#pg-post").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const input = e.target.elements.body;
+  if (!input.value.trim()) return;
+  try { await api("chat", { action: "post", body: input.value }); input.value = ""; toast("Posted."); loadChat(); }
+  catch (err) { if (err.message !== "auth") toast(err.message); }
 });
 
 if (sessionStorage.getItem(KEY)) load(); else showLogin();

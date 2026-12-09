@@ -28,5 +28,8 @@
   // The same run backs up the database on Sundays (into the BACKUPS namespace).
   "triggers": { "crons": ["17 11 * * *"] },
   "kv_namespaces": [{ "binding": "BACKUPS", "id": "12561c89bfc54114a158c97efb6e3a09" }],
+  // The Peanut Gallery chat room (src/gallery.js): one Durable Object with its own SQLite storage.
+  "durable_objects": { "bindings": [{ "name": "GALLERY", "class_name": "PeanutGallery" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PeanutGallery"] }],
   "observability": { "enabled": true }
 }
