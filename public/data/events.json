@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:33:52.000Z",
+  "updated": "2026-12-09T12:02:43.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1624,7 +1624,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -1676,8 +1676,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Event listings (StateRide)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "id": "bfc-ventura-county-toy-run-2026-12-12",
@@ -1739,8 +1739,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Organizer's flyer; event listings (StateRide)",
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)",
       "flyerSource": "http://bikersforchrist.org/events",
       "flyerVerified": "2026-12-06"
     },
@@ -1812,7 +1812,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "id": "lifestyle-cycles-french-dip-ride-2026-12-12",
       "series": "lifestyle-cycles-group-ride",
       "title": "Lifestyle Cycles Group Ride: French Dip at Philippe's",
@@ -1838,6 +1838,56 @@
         }
       ],
       "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "los-angeles-toy-run-2026-12-12",
+      "series": "los-angeles-toy-run",
+      "title": "Los Angeles Toy Run (39th annual)",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Date and 9 am start come from Eventbrite's California listing, which names Harley-Davidson of Glendale as the venue. The event page didn't open for the scout, so check it for the route, kickstands-up time and what to bring.",
+      "venue": "Harley-Davidson of Glendale",
+      "address": null,
+      "city": "Glendale",
+      "region": "greater-la",
+      "lat": 34.143,
+      "lng": -118.255,
+      "geo": "city",
+      "meetup": "Harley-Davidson of Glendale",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": "https://www.eventbrite.com/e/39th-annual-los-angeles-toy-run-tickets-2005044141000",
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 39th annual Los Angeles Toy Run, a Saturday-morning holiday charity ride that gathers at Harley-Davidson of Glendale.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.eventbrite.com/e/39th-annual-los-angeles-toy-run-tickets-2005044141000",
+          "label": "Eventbrite listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.eventbrite.com/d/united-states--california/motorcycle-events/",
+          "label": "Eventbrite: California motorcycle events",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listing (Eventbrite)"
     },
     {
       "id": "nevada-county-toy-run-2026-12-12",
@@ -1910,7 +1960,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -2016,8 +2066,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Event listings (StateRide)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "id": "bakersfield-toy-run-2026-12-13",
@@ -2085,8 +2135,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Organizer's flyer; event listings (StateRide)",
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)",
       "flyerSource": "https://bakersfieldtoyrun.org/",
       "flyerVerified": "2026-12-06"
     },
@@ -2141,8 +2191,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Event listings (StateRide)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "id": "tijuana-toy-run-2026-12-13",
@@ -2199,8 +2249,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Event listings (StateRide)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "id": "vintage-bike-oc-2026-12-13",
@@ -2254,8 +2304,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Event listings (LightningCustoms, StateRide)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish, LightningCustoms)"
     },
     {
       "id": "shriners-toy-run-2026-12-20",
@@ -2301,7 +2351,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Event listing"
     },
     {
@@ -2354,8 +2404,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "id": "socal-cycle-swap-2026-12-27",
@@ -2413,8 +2463,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Event listings (LightningCustoms, StateRide)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish, LightningCustoms)"
     },
     {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
@@ -2559,8 +2609,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "id": "ridn-free-polar-bear-ride-2027-01-01",
@@ -2611,8 +2661,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-07",
-      "verifiedVia": "Event listings"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "tags": [
@@ -2691,7 +2741,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "id": "imrg-san-diego-new-year-ride-2027-01-02",
       "series": "imrg-san-diego-group-ride",
       "title": "Indian Motorcycle Riders Group Ride (All Bikes Welcome)",
@@ -2716,7 +2766,7 @@
           "kind": "aggregator"
         }
       ],
-      "verifiedVia": "Event listing"
+      "verifiedVia": "Event listings (StateRide, CycleFish)"
     },
     {
       "id": "parts-labor-industry-shindig-2027-01-08",
@@ -2837,7 +2887,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -3148,7 +3198,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -4037,7 +4087,7 @@
       "end": "2027-04-04",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "Dates from event listings (LightningCustoms, CycleFish, which bill it as the 30th anniversary). Ticket resellers show April 8–12 and the organizer hasn't posted 2027 dates yet, so check before you go.",
       "venue": "WestWorld of Scottsdale",
       "address": "16601 N Pima Rd, Scottsdale, AZ 85260",
       "city": "Scottsdale, AZ",
@@ -4059,8 +4109,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't confirmed. LightningCustoms lists Arizona Bike Week starting Wednesday, March 31, 2027; ticket resellers list April 8–12; WestWorld's own page and Showsbee still say TBD. The entry sits on March 31 to April 4 until the organizer posts dates.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -4077,10 +4127,15 @@
           "url": "https://www.showsbee.com/fairs/Arizona-Bike-Week.html",
           "label": "Showsbee: Arizona Bike Week 2027 (TBD)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/99729/arizona-bike-week-2027-30th-anniversary",
+          "label": "CycleFish listing (Mar 31–Apr 4, 2027)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Listings and venue calendar (organizer hasn't posted 2027)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Event listings (LightningCustoms, CycleFish)"
     },
     {
       "id": "texas-vintage-motorcycle-fandango-2027-04-02",
@@ -4982,7 +5037,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -5160,7 +5215,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
       "grassroots": false,
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "id": "db-motorcycle-fun-run-2027-05-29",
       "title": "DB Motorcycle Fun Run",
       "type": "charity-run",
@@ -5469,7 +5524,7 @@
       "status": "expected",
       "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
       "grassroots": true,
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "id": "vampires-mc-santa-cruz-rally-2027-06-11",
       "title": "Vampires MC Santa Cruz Rally",
       "type": "campout",
@@ -5800,7 +5855,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -5951,8 +6006,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "City's rally page (2027 not posted)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "idle-hands-show-2027-07-10",
@@ -6421,7 +6476,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -6877,8 +6932,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Listings and visitor bureau (2027 not posted)"
+      "lastVerified": "2026-12-09",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "socal-cycle-swap-2027-09-26",
@@ -7179,7 +7234,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -7419,7 +7474,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
       "grassroots": true,
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "id": "west-marin-toy-run-2027-11-21",
       "title": "West Marin Toy Run",
       "type": "charity-run",
