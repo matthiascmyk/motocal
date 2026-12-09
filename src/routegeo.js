@@ -76,7 +76,9 @@ export async function buildRouteGeo(stops, geocode, f = fetch, pause = 1100, fin
   return { v: GEO_V, stops: pts, line, gas: null, mi, min, road, missing, at: Date.now() }; // gas: null = not looked up yet
 }
 
-const OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+// Overpass's public servers mostly don't answer the Worker in time (shared Cloudflare addresses use up
+// their per-IP quota; the mirrors were down on Dec 8), so it gets a short try and Nominatim does the rest.
+const OVERPASS = ["https://overpass-api.de/api/interpreter"];
 // Ask every server at once; the first good answer wins. Whole thing gives up at `ms`.
 async function overpass(q, f, ms) {
   const ctl = new AbortController();
@@ -102,6 +104,33 @@ async function overpass(q, f, ms) {
   } catch { return { err: errs.join("; ") || "no answer" }; }
   finally { clearTimeout(timer); }
 }
+// Nominatim's "gas station" search, bounded to a box around each stretch of the route (up to 14
+// stretches, one search a second, stopping at the deadline). 40 results a box at most.
+async function nominatimFuel(g, f, deadline) {
+  const k = Math.min(14, Math.max(1, Math.ceil((g.mi || 30) / 30)));
+  const pts = sample(g.line, Math.min(g.line.length, k * 12 + 1));
+  const per = Math.max(1, Math.floor((pts.length - 1) / k));
+  const els = [], errs = [];
+  for (let i = 0; i < pts.length - 1 && Date.now() < deadline - 1500; i += per) {
+    const seg = pts.slice(i, i + per + 1);
+    const lats = seg.map((p) => p[0]), lngs = seg.map((p) => p[1]);
+    const pLat = 0.02, pLng = 0.02 / Math.cos((lats[0] * Math.PI) / 180);
+    const box = [Math.min(...lngs) - pLng, Math.max(...lats) + pLat, Math.max(...lngs) + pLng, Math.min(...lats) - pLat].map((x) => x.toFixed(4)).join(",");
+    if (i) await sleep(1050);
+    try {
+      const u = `https://nominatim.openstreetmap.org/search?${new URLSearchParams({ q: "gas station", format: "jsonv2", limit: "40", bounded: "1", viewbox: box })}`;
+      const r = await f(u, { headers: UA, signal: AbortSignal.timeout(Math.max(1000, Math.min(6000, deadline - Date.now()))) });
+      if (!r.ok) { errs.push(`nominatim ${r.status}`); continue; }
+      for (const x of await r.json()) {
+        if (x.category && x.category !== "amenity") continue;
+        if (x.type && x.type !== "fuel") continue;
+        els.push({ type: x.osm_type || "n", id: x.osm_id || x.place_id, lat: Number(x.lat), lon: Number(x.lon), tags: { name: x.name || "" } });
+      }
+    } catch (e) { errs.push(`nominatim: ${String(e && e.message || e).slice(0, 60)}`); }
+  }
+  return { els, err: errs.length ? errs.slice(0, 3).join("; ") : els.length ? null : "nominatim: no gas stations in range" };
+}
+
 // Gas stations along an already-drawn route: { gas: [[lat, lng, name], ...], gasErr?, gasAt }.
 // One query: a small box around each ~4-mile stretch of the route (fast for Overpass, unlike a
 // corridor around the whole line), stations mapped as points or as buildings. Then only the ones
@@ -116,7 +145,12 @@ export async function gasAlong(g, f = fetch, ms = 25000) {
     boxes.push([Math.min(a[0], b[0]) - pLat, Math.min(a[1], b[1]) - pLng, Math.max(a[0], b[0]) + pLat, Math.max(a[1], b[1]) + pLng].map((x) => x.toFixed(4)).join(","));
   }
   const q = `[out:json][timeout:20];(${boxes.map((b) => `nwr["amenity"="fuel"](${b});`).join("")});out center 600;`;
-  const res = await overpass(q, f, ms);
+  const t0 = Date.now();
+  let res = await overpass(q, f, Math.min(6000, ms));
+  if (!res.els || !res.els.length) {
+    const nom = await nominatimFuel(g, f, t0 + ms);
+    if (nom.els.length || !res.els) res = { els: nom.els, err: nom.els.length ? null : [res.err, nom.err].filter(Boolean).join(" | ") };
+  }
   const dense = sample(g.line, Math.min(g.line.length, 600));
   const seen = new Set();
   const found = (res.els || []).map((e) => {
