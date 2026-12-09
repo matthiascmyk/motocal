@@ -84,7 +84,8 @@ const wazeUrl = (stop) => `https://waze.com/ul?${new URLSearchParams({ q: stop, 
 // The route as a GPS-style sketch: the road line, lettered stops and gas stations. No map tiles, no labels.
 const PUMP = `<path d="M-4.5 -5.5h6v11h-6z" /><path d="M-3 -4h3v3h-3z" fill="var(--bg)" /><path d="M1.5 -3.5l2.5 2v5.5a1 1 0 0 0 2 0v-6l-2 -2" fill="none" stroke="currentColor" stroke-width="1.2" />`;
 function routeMap(stops, g) {
-  const W = 640, H = 320, pad = 34;
+  // drawn at about the size it shows, so pins and pumps stay readable on a phone
+  const W = Math.round(Math.min(640, Math.max(300, (main.clientWidth || 640) - 80))), H = Math.max(220, Math.round(W * 0.5)), pad = 30;
   const all = g.line.concat(g.stops.filter(Boolean), g.gas.map((x) => [x[0], x[1]]));
   const lat0 = all.reduce((n, p) => n + p[0], 0) / all.length;
   const kx = Math.cos((lat0 * Math.PI) / 180);
