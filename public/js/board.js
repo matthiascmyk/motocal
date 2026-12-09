@@ -107,12 +107,12 @@ function routeMap(stops, g) {
     <figcaption class="bd-small">${facts}${g.road ? "" : " · straight lines between stops; Google Maps has the roads"}</figcaption>
   </figure>`;
 }
-function routeCard(stops, g, createdAt, postId) {
+function routeCard(stops, g, createdAt, postId, pending = false) {
   const lost = g && g.missing && g.missing.length ? g.missing.map((i) => `"${esc(stops[i] || "")}"`).join(" and ") : "";
   const map = g && g.line && g.line.length > 1
     ? routeMap(stops, g) + (lost ? `<p class="bd-small">Couldn't find ${lost} on the map, so the map skips it.</p>` : "")
     : g && g.fail ? `<p class="bd-small bd-rm-wait">No map yet: couldn't find ${lost || "enough of these stops"} on the map. An address, a town, or an event's name from the calendar works.</p>`
-    : !g && createdAt && Date.now() - Date.parse(createdAt) < 600e3 ? `<p class="bd-small bd-rm-wait" data-wait="${esc(postId || "")}">Drawing the map...</p>` : "";
+    : !g && (pending || (createdAt && Date.now() - Date.parse(createdAt) < 600e3)) ? `<p class="bd-small bd-rm-wait" data-wait="${esc(postId || "")}">Drawing the map...</p>` : "";
   return `<div class="bd-route"${postId ? ` data-route="${esc(postId)}"` : ""}>
     <div class="bd-route-h"><span class="bd-eyebrow">Route</span><span class="bd-small">${stops.length} stops</span></div>
     ${map}
@@ -287,7 +287,7 @@ async function thread(id) {
         <div class="bd-posthead"><span>${new Date(p.createdAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}${p.editedAt ? ` · edited ${ago(p.editedAt)}` : ""}</span><a href="#p-${esc(p.id)}">#${(page - 1) * 50 + i + 1}</a></div>
         ${p.quote ? `<blockquote class="bd-quote"><span class="bd-eyebrow">${esc(p.quote.handle || "")} wrote</span>${bodyHTML(p.quote.body)}</blockquote>` : ""}
         <div class="bd-text">${bodyHTML(p.body)}</div>
-        ${p.route ? routeCard(p.route, p.routeGeo, p.editedAt || p.createdAt, p.id) : ""}
+        ${p.route ? routeCard(p.route, p.routeGeo, p.editedAt || p.createdAt, p.id, p.routePending) : ""}
         ${p.photos.length ? `<div class="bd-photos">${p.photos.map((ph) => `<a href="/bp/${esc(ph)}" target="_blank" rel="noopener"><img src="/bp/${esc(ph)}" alt="Photo from ${esc(p.user.handle)}" loading="lazy"></a>`).join("")}</div>` : ""}
         <div class="bd-reacts">${reactions(p)}
           <span class="bd-tools">${p.mine && ME && !ME.banned && !t.locked ? `<button class="bd-ghost" type="button" data-edit="${esc(p.id)}">Edit</button>` : ""}${ME && !t.locked ? `<button class="bd-ghost" type="button" data-quote="${esc(p.id)}" data-who="${esc(p.user.handle)}">Quote</button>` : ""}${ME && !p.mine ? `<button class="bd-ghost" type="button" data-flag="${esc(p.id)}">Report</button>` : ""}

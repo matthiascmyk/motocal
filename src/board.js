@@ -435,13 +435,13 @@ async function getThread(env, ctx, url, u, h) {
   for (const r of mine.results) (my[r.post_id] ||= []).push(r.kind);
   const qById = Object.fromEntries(quotes.results.map((q) => [q.id, q.hidden ? { handle: q.handle, body: "[removed]" } : { handle: q.handle, body: q.body.slice(0, 400) }]));
   ctx.waitUntil(env.DB.prepare("UPDATE board_threads SET views = views + 1 WHERE id = ?").bind(id).run().catch(() => {}));
-  let redo = 0;
+  const redo = new Set();
   for (const p of posts) {
-    if (!p.route || redo >= 1) continue;
+    if (!p.route || redo.size >= 1) continue;
     const g = parse(p.route_geo, null);
     const stale = !g ? Date.now() - Date.parse(p.edited_at || p.created_at) > 120e3
       : !!g.fail && ((g.v || 1) < GEO_V || Date.now() - g.fail > 86400e3);
-    if (stale) { redo++; mapRoute(env, ctx, p.id, parse(p.route, null), h); }
+    if (stale) { redo.add(p.id); mapRoute(env, ctx, p.id, parse(p.route, null), h); }
   }
   let event = null;
   if (t.event_id) { const e = await h.eventsById(t.event_id); if (e) event = { id: e.id, title: e.title, start: e.start, end: e.end, startTime: e.startTime, city: e.city }; }
@@ -450,7 +450,7 @@ async function getThread(env, ctx, url, u, h) {
     lat: t.lat, lng: t.lng,
     posts: posts.map((p) => ({
       id: p.id, op: !!p.is_op, body: p.body, createdAt: p.created_at, route: parse(p.route, null), photos: parse(p.photos, []),
-      routeGeo: p.route ? parse(p.route_geo, null) : null,
+      routeGeo: p.route && !redo.has(p.id) ? parse(p.route_geo, null) : null, routePending: redo.has(p.id),
       editedAt: p.edited_at || null, quote: p.quote_id ? qById[p.quote_id] || null : null, user: who[p.user_id] || { handle: "[gone]" }, mine: u ? p.user_id === u.id : false,
       counts: counts[p.id] || {}, reacted: my[p.id] || [],
     })),
