@@ -8,7 +8,8 @@ const NAME_KEY = "motocal.pg.name", OPEN_KEY = "motocal.pg.open", MINE_KEY = "mo
 const WIDE = matchMedia("(min-width: 900px)");
 const DOCK = matchMedia("(min-width: 1200px)");
 const NAME_OK = /^[\p{L}\p{N}][\p{L}\p{N} ._'-]{1,23}$/u;
-const LINKS = /(?:https?:\/\/)?(?:www\.)?(?:motocal\.co|instagram\.com)(?:\/[^\s<>"']*)?/gi;
+// Same shape as the server's link check (src/gallery.js); the server already decided which links may stay.
+const LINKS = /(?:https?:\/\/|www\.)[^\s<>"]+|\b(?:[a-z0-9-]+\.)+(?:com|net|org|io|co|us|uk|de|it|fr|es|nl|se|jp|ca|au|mx|gov|edu|info|biz|me|tv|cc|app|dev|xyz|ru|cn|shop|store|site|online|top|link|ly|gg|club|moto|bike|in|at|show|events?)\b(?:\/[^\s<>"]*)?/gi;
 const HANDLES = ["Shovelhead", "Panhead", "Knucklehead", "Ironhead", "Flathead", "Hardtail", "Sissy Bar", "Ape Hanger", "Kickstart",
   "Springer", "Jockey Shift", "Peanut Tank", "King Queen", "Fishtail", "Mousetrap", "Magneto", "Wishbone", "Bobber", "Rigid", "Gooseneck"];
 
@@ -62,7 +63,7 @@ export function mount(info) {
       <button class="btn primary" type="submit">Send</button>
     </div>
     <p class="pg-msg" role="status"></p>
-    <p class="pg-rules">Be cool. No hate, no selling, no doxxing. Flag what breaks it. Only motocal.co and Instagram links.</p>
+    <p class="pg-rules">Be cool. No hate, no selling, no doxxing. Flag what breaks it. Links: event pages, Instagram and known motorcycle sites.</p>
   </form>
 </aside>`;
   document.body.append(S.root);
@@ -235,11 +236,11 @@ function linkify(p, text) {
   let i = 0;
   for (const match of text.matchAll(LINKS)) {
     if (match.index > i) p.append(text.slice(i, match.index));
-    const raw = match[0].replace(/[).,!?]+$/, "");
+    const raw = match[0].replace(/[).,!?:;'"]+$/, "");
     const href = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
     const a = document.createElement("a");
     a.href = href; a.textContent = raw.replace(/^https?:\/\/(www\.)?/i, "");
-    if (/instagram\.com/i.test(raw)) { a.target = "_blank"; a.rel = "noopener nofollow ugc"; }
+    if (!/^(https?:\/\/)?(www\.)?motocal\.co(\/|$)/i.test(raw)) { a.target = "_blank"; a.rel = "noopener nofollow ugc"; }
     p.append(a);
     i = match.index + raw.length;
   }

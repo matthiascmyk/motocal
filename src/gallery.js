@@ -7,6 +7,7 @@
 // Off (the default) means test mode: the room works, but the site only shows it to browsers that
 // opened a ?peanut link and to Matthias. He flips it on for everyone from the admin page.
 import { DurableObject } from "cloudflare:workers";
+import { linkAllowed } from "./links.js";
 
 const KEEP = 300;            // messages kept; older ones are deleted for good
 const BACKLOG = 80;          // messages sent to someone who just joined
@@ -16,9 +17,9 @@ const BAN_DAYS = 30;
 const STAFF_NAME = "Moto Cal";
 const NAME_OK = /^[\p{L}\p{N}][\p{L}\p{N} ._'-]{1,23}$/u;
 const RESERVED = /^(moto\s*cal|motocal(69)?|admin(istrator)?|mod(erator)?s?|staff|official|system)$/i;
-// Links: only to Moto Cal itself and Instagram (where every event lives). Everything else is spam bait.
-const LINK = /(?:https?:\/\/|www\.)[^\s]+|\b[a-z0-9-]+\.(?:com|net|org|io|co|xyz|ru|shop|site|top|info|biz|me|link|app|ly|gg)\b(?:\/[^\s]*)?/gi;
-const LINK_OK = /^(?:https?:\/\/)?(?:www\.)?(?:motocal\.co|instagram\.com)(?:[/?#]|$)/i;
+// Anything that looks like a link: a scheme, www., or a bare domain. Which ones pass is up to links.js
+// (event sites, scout sources, known motorcycle brands); everything else is spam bait.
+export const LINK = /(?:https?:\/\/|www\.)[^\s<>"]+|\b(?:[a-z0-9-]+\.)+(?:com|net|org|io|co|us|uk|de|it|fr|es|nl|se|jp|ca|au|mx|gov|edu|info|biz|me|tv|cc|app|dev|xyz|ru|cn|shop|store|site|online|top|link|ly|gg|club|moto|bike|in|at|show|events?)\b(?:\/[^\s<>"]*)?/gi;
 // Hate slurs only. Swearing is fine; this is a motorcycle site.
 const SLURS = /\b(n+[i!]+g+(?:[e]+r+|[a]+h?|u+h)s?|f+[a]+g+(?:[o]+t+)?s?|k+[i]+k+e+s?|c+h+[i]+n+k+s?|s+p+[i]+c+k?s?|w+e+t+b+a+c+k+s?|b+e+a+n+e+r+s?|t+r+[a]+n+n+(?:y|ie)s?|g+[o]{2,}k+s?|r+a+g+h+e+a+d+s?|t+o+w+e+l+h+e+a+d+s?)\b/i;
 const LEET = { "0": "o", "1": "i", "3": "e", "4": "a", "@": "a", "$": "s", "5": "s", "7": "t", "!": "i", "|": "i" };
@@ -40,7 +41,9 @@ export function checkBody(raw) {
   if (!body) return { error: "Say something first." };
   if (body.length > MAX_LEN) return { error: `Keep it under ${MAX_LEN} characters.` };
   if (SLURS.test(deLeet(body))) return { error: "Not that word. Not in here." };
-  for (const l of body.match(LINK) || []) if (!LINK_OK.test(l)) return { error: "Only motocal.co and Instagram links go in here." };
+  for (const l of body.match(LINK) || []) {
+    if (!linkAllowed(l.replace(/[).,!?:;'"]+$/, ""))) return { error: "Links go to event sites, Instagram and known motorcycle sites only." };
+  }
   if (/(.)\1{14,}/.test(body)) return { error: "Easy on the keyboard." };
   return { body };
 }
@@ -248,7 +251,7 @@ export class PeanutGallery extends DurableObject {
       }
       case "post": {
         const c = checkBody(b.body);
-        if (c.error && !/links go in here/.test(c.error)) throw new Error(c.error);
+        if (c.error && !/^Links go to/.test(c.error)) throw new Error(c.error); // Moto Cal can link anywhere
         const body = squash(b.body, MAX_LEN);
         if (!body) throw new Error("Say something first.");
         const msg = this.insert(STAFF_NAME, body, "staff", true);
