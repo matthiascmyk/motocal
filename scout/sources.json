@@ -772,6 +772,15 @@
       "addedBy": "scout",
       "addedOn": "2026-12-07",
       "active": true
+    },
+    {
+      "id": "eventbrite-california-moto",
+      "kind": "aggregator",
+      "url": "https://www.eventbrite.com/d/united-states--california/motorcycle-events/",
+      "label": "Eventbrite: California motorcycle events (statewide)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-09",
+      "active": true
     }
   ],
   "instagram": [

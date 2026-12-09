@@ -448,6 +448,106 @@
           "details": "Listed for May 15 with no year shown: $40 a bike, $20 a passenger, $300 best hand, $100 worst. Needs a dated source for 2027."
         }
       ]
+    },
+    {
+      "id": "yogis-hoedown-2026-12-12",
+      "title": "Yogi's Hoedown",
+      "type": "club-party",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": null,
+      "region": null,
+      "venue": "Legacy Whiskey Tavern",
+      "organizer": null,
+      "firstSeen": "2026-12-09",
+      "sightings": [
+        {
+          "source": "Instagram cache: @chopperchrash",
+          "url": "https://www.instagram.com/p/Dgqzszfx7ve/",
+          "seen": "2026-12-09",
+          "details": "Dec 8 post invites people to Yogi's Hoedown at Legacy Whiskey Tavern \"this Saturday\" (Dec 12), with a chopper photo. No town, time or host; a web search found no Legacy Whiskey Tavern. Needs the town to list."
+        }
+      ]
+    },
+    {
+      "id": "santa-cruise-2026-12-12",
+      "title": "Santa Cruise 2026 (holiday group ride)",
+      "type": "run",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "city": "Venice",
+      "region": "greater-la",
+      "venue": "Windward Plaza",
+      "organizer": null,
+      "firstSeen": "2026-12-09",
+      "sightings": [
+        {
+          "source": "Eventbrite California motorcycle listing",
+          "url": "https://www.eventbrite.com/e/santa-cruise-2026-las-biggest-holiday-group-ride-tickets-2005248449091",
+          "seen": "2026-12-09",
+          "details": "Billed as LA's biggest holiday group ride, Saturday 3 pm from Windward Plaza, Venice, under Eventbrite's motorcycle category. The event page didn't open, so it's unclear whether it's a motorcycle ride or a bicycle ride. List it once a page says motorcycles."
+        }
+      ]
+    },
+    {
+      "id": "road-to-roses-show-2027",
+      "title": "Road to Roses Classic Motorcycle & Car Show",
+      "type": "ride-in-show",
+      "start": null,
+      "end": null,
+      "city": "San Luis Obispo",
+      "region": "central-coast",
+      "venue": "Madonna Inn",
+      "organizer": null,
+      "firstSeen": "2026-12-09",
+      "sightings": [
+        {
+          "source": "Eventbrite California motorcycle listing",
+          "url": "https://www.eventbrite.com/e/road-to-roses-classic-motorcycle-car-show-tickets-1999621037351",
+          "seen": "2026-12-09",
+          "details": "Listed at the Madonna Inn with no date on the listing card; the event page didn't open. Needs the date."
+        }
+      ]
+    },
+    {
+      "id": "vfw-riders-toy-run-king-city-2026",
+      "title": "VFW Riders Toy Run",
+      "type": "charity-run",
+      "start": null,
+      "end": null,
+      "city": "King City",
+      "region": "central-coast",
+      "venue": null,
+      "organizer": "Veterans of Foreign Wars, Department of California",
+      "firstSeen": "2026-12-09",
+      "sightings": [
+        {
+          "source": "Zeffy ticketing page",
+          "url": "https://www.zeffy.com/en-US/ticketing/vfw-riders-toy-run--2026",
+          "seen": "2026-12-09",
+          "details": "2026 toy run page with an address at 599 Bitterwater Rd, King City, and vendor spaces ($50, food $500). No date or ride times on the page."
+        }
+      ]
+    },
+    {
+      "id": "great-pumpkin-motorcycle-run",
+      "title": "The Great Pumpkin Motorcycle Run",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "venue": "Fort Mason Center",
+      "organizer": "Equator Coffees, Ace Motorsports, Marin Speed Shop, Scuderia West",
+      "firstSeen": "2026-12-09",
+      "sightings": [
+        {
+          "source": "Fort Mason event page",
+          "url": "https://fortmason.org/?p=8205",
+          "seen": "2026-12-09",
+          "details": "Free ride from Fort Mason at 9 am over the Golden Gate to the Petaluma Pumpkin Patch, ending at The Block Petaluma; dated Oct 29 with no year. An autumn ride; watch for a 2027 date."
+        }
+      ]
     }
   ]
 }
