@@ -139,6 +139,7 @@ async function mountMaps() {
     try {
       el.innerHTML = "";
       const map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false, zoomSnap: 0.25 });
+      map.attributionControl.setPrefix(false); // keep the credit to one short line (OpenStreetMap, CARTO)
       const tiles = L.tileLayer(tileUrl(), TILE_OPTS).addTo(map);
       MAPS.push({ map, tiles });
       const { g, stops } = x;
@@ -152,7 +153,7 @@ async function mountMaps() {
         if (!p) return;
         L.marker(p, { title: stops[i] || "", keyboard: false, zIndexOffset: 1000, icon: L.divIcon({ className: "bd-stop-pin", iconSize: [26, 26], iconAnchor: [13, 13], html: `<span>${LETTERS[i]}</span>` }) }).addTo(map);
       });
-      map.fitBounds(L.latLngBounds(g.line.concat(g.stops.filter(Boolean))), { padding: [26, 26], maxZoom: 15 });
+      map.fitBounds(L.latLngBounds(g.line.concat(g.stops.filter(Boolean))), { paddingTopLeft: [26, 26], paddingBottomRight: [26, 40], maxZoom: 15 });
     } catch (err) {
       console.error("route map", err);
       el.innerHTML = sketch; // keep the sketch
