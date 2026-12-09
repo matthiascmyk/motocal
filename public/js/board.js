@@ -81,9 +81,37 @@ function gmapsUrl(stops) {
   return `https://www.google.com/maps/dir/?${p}`;
 }
 const wazeUrl = (stop) => `https://waze.com/ul?${new URLSearchParams({ q: stop, navigate: "yes" })}`;
-function routeCard(stops) {
+// The route as a GPS-style sketch: the road line, lettered stops and gas stations. No map tiles, no labels.
+const PUMP = `<path d="M-4.5 -5.5h6v11h-6z" /><path d="M-3 -4h3v3h-3z" fill="var(--bg)" /><path d="M1.5 -3.5l2.5 2v5.5a1 1 0 0 0 2 0v-6l-2 -2" fill="none" stroke="currentColor" stroke-width="1.2" />`;
+function routeMap(stops, g) {
+  const W = 640, H = 320, pad = 34;
+  const all = g.line.concat(g.stops.filter(Boolean), g.gas.map((x) => [x[0], x[1]]));
+  const lat0 = all.reduce((n, p) => n + p[0], 0) / all.length;
+  const kx = Math.cos((lat0 * Math.PI) / 180);
+  const xy = (p) => [p[1] * kx, -p[0]];
+  const P = all.map(xy);
+  const minX = Math.min(...P.map((p) => p[0])), maxX = Math.max(...P.map((p) => p[0]));
+  const minY = Math.min(...P.map((p) => p[1])), maxY = Math.max(...P.map((p) => p[1]));
+  const sc = Math.min((W - 2 * pad) / Math.max(maxX - minX, 1e-6), (H - 2 * pad) / Math.max(maxY - minY, 1e-6));
+  const ox = (W - (maxX - minX) * sc) / 2, oy = (H - (maxY - minY) * sc) / 2;
+  const at = (p) => { const [x, y] = xy(p); return [Math.round((ox + (x - minX) * sc) * 10) / 10, Math.round((oy + (y - minY) * sc) * 10) / 10]; };
+  const path = g.line.map((p, i) => `${i ? "L" : "M"}${at(p).join(" ")}`).join("");
+  const gas = g.gas.map((x) => { const [a, b] = at(x); return `<g class="bd-gas" transform="translate(${a} ${b})"><title>${esc(x[2])}</title><circle r="8.5" />${PUMP}</g>`; }).join("");
+  const pins = g.stops.map((p, i) => { if (!p) return ""; const [a, b] = at(p); return `<g class="bd-pin" transform="translate(${a} ${b})"><title>${esc(stops[i] || "")}</title><circle r="11" /><text y="4.2">${LETTERS[i]}</text></g>`; }).join("");
+  const facts = [g.mi != null ? `${g.mi} mi` : "", g.min ? `about ${g.min >= 60 ? `${Math.floor(g.min / 60)} h ${g.min % 60 ? `${g.min % 60} min` : ""}` : `${g.min} min`} riding` : "", g.gas.length ? plural(g.gas.length, "gas stop") : ""].filter(Boolean).join(" · ");
+  return `<figure class="bd-routemap">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Route map: ${esc(stops.join(", then "))}${g.gas.length ? `, with ${plural(g.gas.length, "gas station")} along the way` : ""}">
+      <path class="bd-rm-glow" d="${path}" /><path class="bd-rm-line${g.road ? "" : " straight"}" d="${path}" />${gas}${pins}
+    </svg>
+    <figcaption class="bd-small">${facts}${g.road ? "" : " · straight lines between stops; Google Maps has the roads"}</figcaption>
+  </figure>`;
+}
+function routeCard(stops, g, createdAt) {
+  const map = g && g.line && g.line.length > 1 ? routeMap(stops, g)
+    : !g && createdAt && Date.now() - Date.parse(createdAt) < 180e3 ? `<p class="bd-small bd-rm-wait">Drawing the map. Refresh in a minute.</p>` : "";
   return `<div class="bd-route">
     <div class="bd-route-h"><span class="bd-eyebrow">Route</span><span class="bd-small">${stops.length} stops</span></div>
+    ${map}
     <ol class="bd-route-stops">${stops.map((s, i) => `<li><span class="bd-stop" aria-hidden="true">${LETTERS[i]}</span>${esc(s)}</li>`).join("")}</ol>
     <p class="bd-row"><a class="btn primary" href="${esc(gmapsUrl(stops))}" target="_blank" rel="noopener">Open in Google Maps</a>
       <a class="btn" href="${esc(wazeUrl(stops[0]))}" target="_blank" rel="noopener">Waze to the start</a>
@@ -96,6 +124,11 @@ function routeCard(stops) {
 function setTab(which) {
   for (const a of $$(".bd-tabs a")) {
     if (a.dataset.tab === which) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  }
+  // the site nav has Board and Classifieds side by side: light up the one you're in
+  const nav = which === "classifieds" ? "classifieds" : "board";
+  for (const a of $$('.nav a[data-nav="board"], .nav a[data-nav="classifieds"]')) {
+    if (a.dataset.nav === nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   }
 }
 function headButton(view, label) {
@@ -247,13 +280,13 @@ async function thread(id) {
         <span class="bd-whostats"><span>Posts ${kfmt(p.user.posts || 0)}</span> <span>Upvotes ${kfmt(p.user.upvotes || 0)}</span> <span>Joined ${p.user.joined ? month(p.user.joined) : ""}</span></span>
       </div>
       <div class="bd-postbody">
-        <div class="bd-posthead"><span>${new Date(p.createdAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}</span><a href="#p-${esc(p.id)}">#${(page - 1) * 50 + i + 1}</a></div>
+        <div class="bd-posthead"><span>${new Date(p.createdAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}${p.editedAt ? ` · edited ${ago(p.editedAt)}` : ""}</span><a href="#p-${esc(p.id)}">#${(page - 1) * 50 + i + 1}</a></div>
         ${p.quote ? `<blockquote class="bd-quote"><span class="bd-eyebrow">${esc(p.quote.handle || "")} wrote</span>${bodyHTML(p.quote.body)}</blockquote>` : ""}
         <div class="bd-text">${bodyHTML(p.body)}</div>
-        ${p.route ? routeCard(p.route) : ""}
+        ${p.route ? routeCard(p.route, p.routeGeo, p.editedAt || p.createdAt) : ""}
         ${p.photos.length ? `<div class="bd-photos">${p.photos.map((ph) => `<a href="/bp/${esc(ph)}" target="_blank" rel="noopener"><img src="/bp/${esc(ph)}" alt="Photo from ${esc(p.user.handle)}" loading="lazy"></a>`).join("")}</div>` : ""}
         <div class="bd-reacts">${reactions(p)}
-          <span class="bd-tools">${ME && !t.locked ? `<button class="bd-ghost" type="button" data-quote="${esc(p.id)}" data-who="${esc(p.user.handle)}">Quote</button>` : ""}${ME && !p.mine ? `<button class="bd-ghost" type="button" data-flag="${esc(p.id)}">Report</button>` : ""}
+          <span class="bd-tools">${p.mine && ME && !ME.banned && !t.locked ? `<button class="bd-ghost" type="button" data-edit="${esc(p.id)}">Edit</button>` : ""}${ME && !t.locked ? `<button class="bd-ghost" type="button" data-quote="${esc(p.id)}" data-who="${esc(p.user.handle)}">Quote</button>` : ""}${ME && !p.mine ? `<button class="bd-ghost" type="button" data-flag="${esc(p.id)}">Report</button>` : ""}
           ${isAdmin ? `<button class="bd-ghost" type="button" data-adm="hide" data-post="${esc(p.id)}">Hide</button><button class="bd-ghost" type="button" data-adm="delete" data-post="${esc(p.id)}">Delete for good</button>${p.user.id ? `<button class="bd-ghost" type="button" data-adm="ban" data-user="${esc(p.user.id)}">Ban 30 days</button>` : ""}` : ""}</span>
         </div>
         ${p.user.signature ? `<div class="bd-sig">${linkify(p.user.signature)}</div>` : ""}
@@ -294,8 +327,9 @@ async function thread(id) {
     });
   }
   main.addEventListener("click", async (e) => {
-    const b = e.target.closest("[data-adm], [data-sold], [data-quote]");
+    const b = e.target.closest("[data-adm], [data-sold], [data-quote], [data-edit]");
     if (!b) return;
+    if (b.dataset.edit) { await editPost(d, b.dataset.edit); return; }
     if (b.dataset.quote && f) {
       f.dataset.quote = b.dataset.quote;
       let chip = $(".bd-quoting", f);
@@ -320,12 +354,41 @@ async function thread(id) {
   if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
 }
 
+// Edit your own post in place. The first post also edits the thread's title and tags, or the listing's details.
+async function editPost(d, postId) {
+  const p = d.posts.find((x) => x.id === postId), t = d.thread, listing = t.kind === "listing";
+  const box = $(`#p-${CSS.escape(postId)} .bd-postbody`);
+  if (!p || !box || $(".bd-editform", box)) return;
+  const events = p.op && !listing ? await upcomingEvents(t.eventId) : [];
+  const keep = box.innerHTML;
+  box.innerHTML = `<form class="bd-form bd-editform">
+    <h3 class="bd-h2 bd-full">Edit your ${p.op ? (listing ? "listing" : "post") : "reply"}</h3>
+    ${p.op ? metaFields(listing, { ...t, eventId: t.eventId }, events) : ""}
+    ${composerFields({ bodyLabel: listing && p.op ? "Details" : "Your post", required: p.op && !listing, rows: 7, body: p.body, hasPhotos: p.photos.length > 0 })}
+    <p class="bd-row bd-full"><button class="btn primary" type="submit">Save changes</button> <button class="btn" type="button" data-cancel>Cancel</button></p>
+    <p class="form-msg bd-full" role="status"></p>
+  </form>`;
+  const f = $(".bd-editform", box);
+  const c = bindComposer(f, { photos: p.photos, route: p.route });
+  if (p.op && !listing) limitTags(f);
+  $("[data-cancel]", f).addEventListener("click", () => { box.innerHTML = keep; });
+  f.elements.body.focus();
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(f, async () => {
+      await api("edit", { postId, body: f.elements.body.value, route: c.route(), photos: c.photos(), ...(p.op ? metaValues(f, listing) : {}) });
+      history.replaceState(null, "", `${location.pathname}${location.search}#p-${postId}`);
+      location.reload();
+    });
+  });
+}
+
 // ---------------------------------------------------------------- writing: body, photos, route
-function composerFields({ bodyLabel = "Your post", required = true, rows = 6 } = {}) {
-  return `<label class="f bd-full"><span>${bodyLabel}</span><textarea name="body" rows="${rows}" maxlength="5000"${required ? " required" : ""}></textarea></label>
-    ${PHOTOS ? `<div class="bd-full"><div class="bd-thumbs"></div>
-      <label class="btn bd-addphotos"><input type="file" accept="image/*" multiple class="visually-hidden"> Add photos</label>
-      <span class="bd-small">Up to 8. Location data is stripped before they upload.</span></div>` : ""}
+function composerFields({ bodyLabel = "Your post", required = true, rows = 6, body = "", hasPhotos = false } = {}) {
+  return `<label class="f bd-full"><span>${bodyLabel}</span><textarea name="body" rows="${rows}" maxlength="5000"${required ? " required" : ""}>${esc(body)}</textarea></label>
+    ${PHOTOS || hasPhotos ? `<div class="bd-full"><div class="bd-thumbs"></div>
+      ${PHOTOS ? `<label class="btn bd-addphotos"><input type="file" accept="image/*" multiple class="visually-hidden"> Add photos</label>
+      <span class="bd-small">Up to 8. Location data is stripped before they upload.</span>` : ""}</div>` : ""}
     <div class="bd-full bd-routebox">
       <button class="btn" type="button" data-route-toggle>Add a route</button>
       <div class="bd-route-ed" hidden>
@@ -335,7 +398,7 @@ function composerFields({ bodyLabel = "Your post", required = true, rows = 6 } =
       </div>
     </div>`;
 }
-function bindComposer(root) {
+function bindComposer(root, init = {}) {
   const photos = [];
   const ed = $(".bd-route-ed", root), list = $(".bd-stops", root), toggle = $("[data-route-toggle]", root);
   const stops = () => $$("input", list).map((i) => i.value.trim()).filter(Boolean);
@@ -372,6 +435,19 @@ function bindComposer(root) {
       relabel();
     }
   });
+  const thumbBox = $(".bd-thumbs", root);
+  const addThumb = (id, src) => {
+    const ph = document.createElement("span");
+    ph.className = "bd-thumb";
+    ph.innerHTML = `<img src="${esc(src)}" alt=""><button type="button" aria-label="Remove this photo">×</button>`;
+    $("button", ph).addEventListener("click", () => { photos.splice(photos.indexOf(id), 1); ph.remove(); });
+    thumbBox.append(ph);
+  };
+  for (const id of init.photos || []) { photos.push(id); if (thumbBox) addThumb(id, `/bp/${id}`); }
+  if (init.route && init.route.length) {
+    ed.hidden = false; toggle.hidden = true;
+    for (const stop of init.route) addStop(stop);
+  }
   const file = $('input[type="file"]', root);
   if (file) file.addEventListener("change", async () => {
     const thumbs = $(".bd-thumbs", root);
@@ -386,9 +462,8 @@ function bindComposer(root) {
         const j = await r.json().catch(() => ({}));
         if (!j.ok) throw new Error(j.error || "That photo didn't upload.");
         photos.push(j.id);
-        ph.className = "bd-thumb"; ph.textContent = "";
-        ph.innerHTML = `<img src="${thumb}" alt=""><button type="button" aria-label="Remove this photo">×</button>`;
-        $("button", ph).addEventListener("click", () => { photos.splice(photos.indexOf(j.id), 1); ph.remove(); });
+        ph.remove();
+        addThumb(j.id, thumb);
       } catch (err) { ph.remove(); toast(err.message || "That photo didn't work. Try a JPEG."); }
     }
     file.value = "";
@@ -420,45 +495,62 @@ async function send(form, fn) {
   } finally { btn.disabled = false; }
 }
 
-// ---------------------------------------------------------------- new thread / new listing
+// ---------------------------------------------------------------- new thread / new listing / edits
+async function upcomingEvents(keep) {
+  try {
+    const today = todayPacific();
+    const all = (await getEvents()).events;
+    const list = all.filter((e) => (e.end || e.start) >= today && e.status !== "cancelled").slice(0, 150);
+    const cur = keep && all.find((e) => e.id === keep);
+    if (cur && !list.includes(cur)) list.unshift(cur);
+    return list;
+  } catch { return []; }
+}
+// v = the values to start with (empty for a new post)
+function metaFields(listing, v = {}, events = []) {
+  const type = v.listingType || "sell";
+  if (listing) return `<fieldset class="bd-full bd-seg"><legend>What kind?</legend>${Object.entries(KIND).map(([k, l]) => `<label><input type="radio" name="listingType" value="${k}"${k === type ? " checked" : ""}> ${l}</label>`).join("")}</fieldset>
+    <label class="f bd-full"><span>Title</span><input name="title" maxlength="120" required placeholder="What is it?" value="${esc(v.title || "")}"></label>
+    <label class="f"><span>Price in dollars</span><input name="price" inputmode="numeric" maxlength="9" placeholder="$" value="${v.price != null && type !== "free" ? esc(v.price) : ""}"><small class="bd-small">Needed for a sale. For wanted or trade it's optional.</small></label>
+    <label class="f"><span>Category</span><select name="category">${Object.entries(CATS).map(([k, l]) => `<option value="${k}"${k === v.category ? " selected" : ""}>${l}</option>`).join("")}</select></label>
+    <label class="f bd-full"><span>Where is it? A city or ZIP</span><input name="city" maxlength="60" required placeholder="Oakland" value="${esc(v.city || "")}"><small class="bd-small">Used for the distance sort. Don't put your street address.</small></label>`;
+  const tags = v.tags || [];
+  return `<label class="f bd-full"><span>Title</span><input name="title" maxlength="120" required placeholder="What's it about?" value="${esc(v.title || "")}"></label>
+    <fieldset class="bd-full bd-seg"><legend>Tags, up to 3</legend>${TAGS.map((t) => `<label><input type="checkbox" name="tags" value="${esc(t)}"${tags.includes(t) ? " checked" : ""}> #${esc(t)}</label>`).join("")}</fieldset>
+    <label class="f bd-full"><span>About an event on the calendar? (optional)</span><select name="eventId"><option value="">No</option>${events.map((e) => `<option value="${esc(e.id)}"${e.id === v.eventId ? " selected" : ""}>${esc(shortWhen(e))}: ${esc(e.title)}</option>`).join("")}</select></label>`;
+}
+function metaValues(f, listing) {
+  const el = f.elements;
+  if (listing) return { title: el.title.value, listingType: el.listingType.value, price: el.price.value, category: el.category.value, city: el.city.value };
+  return { title: el.title.value, tags: $$('input[name="tags"]:checked', f).map((i) => i.value), eventId: el.eventId.value || null };
+}
+function limitTags(f) {
+  f.addEventListener("change", (e) => {
+    if (e.target.name === "tags" && $$('input[name="tags"]:checked', f).length > 3) { e.target.checked = false; toast("Three tags at most."); }
+  });
+}
+
 async function compose(kind) {
   const listing = kind === "listing";
   setTab(listing ? "classifieds" : "feed");
   headBtns.innerHTML = "";
   if (!ME) { location.replace("/board?view=join"); return; }
   document.title = `${listing ? "Post a listing" : "New post"} | The Board | Moto Cal`;
-  let events = [];
-  if (!listing) {
-    try {
-      const today = todayPacific();
-      events = (await getEvents()).events.filter((e) => (e.end || e.start) >= today && e.status !== "cancelled").slice(0, 150);
-    } catch {}
-  }
+  const events = listing ? [] : await upcomingEvents();
   main.innerHTML = `<form class="bd-form bd-card" id="bd-new">
     <h2 class="bd-h2">${listing ? "Post a listing" : "New post"}</h2>
-    ${listing ? `<fieldset class="bd-full bd-seg"><legend>What kind?</legend>${Object.entries(KIND).map(([k, l], i) => `<label><input type="radio" name="listingType" value="${k}"${i === 0 ? " checked" : ""}> ${l}</label>`).join("")}</fieldset>` : ""}
-    <label class="f bd-full"><span>Title</span><input name="title" maxlength="120" required placeholder="${listing ? "What is it?" : "What's it about?"}"></label>
-    ${listing ? `<label class="f"><span>Price in dollars</span><input name="price" inputmode="numeric" maxlength="9" placeholder="$"><small class="bd-small">Needed for a sale. For wanted or trade it's optional.</small></label>
-      <label class="f"><span>Category</span><select name="category">${Object.entries(CATS).map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select></label>
-      <label class="f bd-full"><span>Where is it? A city or ZIP</span><input name="city" maxlength="60" required placeholder="Oakland"><small class="bd-small">Used for the distance sort. Don't put your street address.</small></label>`
-    : `<fieldset class="bd-full bd-seg"><legend>Tags, up to 3</legend>${TAGS.map((t) => `<label><input type="checkbox" name="tags" value="${esc(t)}"> #${esc(t)}</label>`).join("")}</fieldset>
-      <label class="f bd-full"><span>About an event on the calendar? (optional)</span><select name="eventId"><option value="">No</option>${events.map((e) => `<option value="${esc(e.id)}">${esc(shortWhen(e))}: ${esc(e.title)}</option>`).join("")}</select></label>`}
+    ${metaFields(listing, {}, events)}
     ${composerFields({ bodyLabel: listing ? "Details: condition, what fits it, how to reach you on here" : "Your post", required: !listing, rows: 8 })}
     <p class="bd-row bd-send bd-full"><span class="bd-small">Posting as <strong>${esc(ME.handle)}</strong> ${bike(ME.bike)}${listing ? ". Listings run 30 days." : ""}</span><button class="btn primary bd-big" type="submit">${listing ? "Post listing" : "Post it"}</button></p>
     <p class="form-msg bd-full" role="status"></p>
   </form>`;
   const f = $("#bd-new");
   const c = bindComposer(f);
-  if (!listing) f.addEventListener("change", (e) => {
-    if (e.target.name === "tags" && $$('input[name="tags"]:checked', f).length > 3) { e.target.checked = false; toast("Three tags at most."); }
-  });
+  if (!listing) limitTags(f);
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
     await send(f, async () => {
-      const body = { kind, title: f.elements.title.value, body: f.elements.body.value, route: c.route(), photos: c.photos() };
-      if (listing) Object.assign(body, { listingType: f.elements.listingType.value, price: f.elements.price.value, category: f.elements.category.value, city: f.elements.city.value });
-      else Object.assign(body, { tags: $$('input[name="tags"]:checked', f).map((i) => i.value), eventId: f.elements.eventId.value || null });
-      const r = await api("thread", body);
+      const r = await api("thread", { kind, body: f.elements.body.value, route: c.route(), photos: c.photos(), ...metaValues(f, listing) });
       location.href = `/board?t=${encodeURIComponent(r.id)}`;
     });
   });

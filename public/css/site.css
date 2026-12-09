@@ -866,3 +866,16 @@ html.pg-bar .pg-title { font-size: 1.7rem; }
 .bd-stops li { display: flex; align-items: center; gap: 6px; }
 .bd-stops input { flex: 1 1 auto; min-width: 0; }
 .bd-preview { display: grid; gap: 4px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 6px; }
+/* route map: a GPS-style sketch, no tiles */
+.bd-routemap { margin: 12px 0 4px; }
+.bd-routemap svg { display: block; width: 100%; height: auto; border-radius: 6px; background: color-mix(in srgb, var(--cell) 70%, #0f1713); border: 1px solid var(--line); }
+.bd-rm-glow { fill: none; stroke: var(--accent); stroke-opacity: 0.18; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+.bd-rm-line { fill: none; stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.bd-rm-line.straight { stroke-dasharray: 8 7; }
+.bd-pin circle { fill: var(--accent); stroke: var(--bg); stroke-width: 2.5; }
+.bd-pin text { fill: var(--on-accent); font: 900 12px var(--sans); text-anchor: middle; }
+.bd-gas { color: var(--ink); }
+.bd-gas circle { fill: var(--bg); stroke: var(--ink-2); stroke-width: 1.2; }
+.bd-gas > path:first-of-type { fill: currentColor; }
+.bd-routemap figcaption { margin-top: 6px; }
+.bd-rm-wait { margin: 10px 0 0; font-style: italic; }

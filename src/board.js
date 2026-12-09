@@ -10,6 +10,7 @@
 // Same banned-word list and slur switch as the Peanut Gallery (set in admin), same link list (src/links.js).
 import { blocked, compileWords, LINK } from "./gallery.js";
 import { linkAllowed } from "./links.js";
+import { buildRouteGeo } from "./routegeo.js";
 
 const COOKIE = "mc_board";
 const SESSION_DAYS = 365;
@@ -39,7 +40,7 @@ const SCHEMA = [
     sold INTEGER NOT NULL DEFAULT 0, expires_at TEXT)`,
   `CREATE TABLE IF NOT EXISTS board_posts (id TEXT PRIMARY KEY, thread_id TEXT NOT NULL, user_id TEXT NOT NULL, body TEXT NOT NULL,
     quote_id TEXT, route TEXT, photos TEXT NOT NULL DEFAULT '[]', created_at TEXT NOT NULL, hidden INTEGER NOT NULL DEFAULT 0,
-    is_op INTEGER NOT NULL DEFAULT 0)`,
+    is_op INTEGER NOT NULL DEFAULT 0, edited_at TEXT, route_geo TEXT)`,
   `CREATE TABLE IF NOT EXISTS board_votes (post_id TEXT NOT NULL, user_id TEXT NOT NULL, kind TEXT NOT NULL, created_at TEXT NOT NULL,
     PRIMARY KEY (post_id, user_id, kind))`,
   `CREATE TABLE IF NOT EXISTS board_flags (post_id TEXT NOT NULL, user_id TEXT NOT NULL, created_at TEXT NOT NULL, PRIMARY KEY (post_id, user_id))`,
@@ -56,6 +57,10 @@ let schemaReady = false;
 export async function ensureSchema(env) {
   if (schemaReady) return;
   await env.DB.batch(SCHEMA.map((s) => env.DB.prepare(s)));
+  // Columns added after launch (Dec 8 2026): add them to tables made before, once.
+  const cols = (await env.DB.prepare("PRAGMA table_info(board_posts)").all()).results.map((c) => c.name);
+  if (!cols.includes("edited_at")) await env.DB.prepare("ALTER TABLE board_posts ADD COLUMN edited_at TEXT").run().catch(() => {});
+  if (!cols.includes("route_geo")) await env.DB.prepare("ALTER TABLE board_posts ADD COLUMN route_geo TEXT").run().catch(() => {});
   schemaReady = true;
 }
 
@@ -234,8 +239,9 @@ export async function boardApi(request, env, ctx, action, h) {
         return h.json({ ok: true }, 200, { "set-cookie": clearCookie() });
       }
       case "POST profile": return h.json(await profile(env, u, b));
-      case "POST thread": return h.json(await newThread(env, u, b, h));
-      case "POST reply": return h.json(await reply(env, u, b));
+      case "POST thread": return h.json(await newThread(env, ctx, u, b, h));
+      case "POST reply": return h.json(await reply(env, ctx, u, b));
+      case "POST edit": return h.json(await edit(env, ctx, u, b, h));
       case "POST vote": return h.json(await vote(env, u, b));
       case "POST flag": return h.json(await flag(env, u, b));
       case "POST sold": return h.json(await markSold(env, u, b));
@@ -429,6 +435,13 @@ async function getThread(env, ctx, url, u, h) {
   for (const r of mine.results) (my[r.post_id] ||= []).push(r.kind);
   const qById = Object.fromEntries(quotes.results.map((q) => [q.id, q.hidden ? { handle: q.handle, body: "[removed]" } : { handle: q.handle, body: q.body.slice(0, 400) }]));
   ctx.waitUntil(env.DB.prepare("UPDATE board_threads SET views = views + 1 WHERE id = ?").bind(id).run().catch(() => {}));
+  let redo = 0;
+  for (const p of posts) {
+    if (!p.route || redo >= 1) continue;
+    const g = parse(p.route_geo, null);
+    const stale = !g ? Date.now() - Date.parse(p.edited_at || p.created_at) > 120e3 : g.fail && Date.now() - g.fail > 86400e3;
+    if (stale) { redo++; mapRoute(env, ctx, p.id, parse(p.route, null)); }
+  }
   let event = null;
   if (t.event_id) { const e = await h.eventsById(t.event_id); if (e) event = { id: e.id, title: e.title, start: e.start, end: e.end, startTime: e.startTime, city: e.city }; }
   return {
@@ -436,7 +449,8 @@ async function getThread(env, ctx, url, u, h) {
     lat: t.lat, lng: t.lng,
     posts: posts.map((p) => ({
       id: p.id, op: !!p.is_op, body: p.body, createdAt: p.created_at, route: parse(p.route, null), photos: parse(p.photos, []),
-      quote: p.quote_id ? qById[p.quote_id] || null : null, user: who[p.user_id] || { handle: "[gone]" }, mine: u ? p.user_id === u.id : false,
+      routeGeo: p.route ? parse(p.route_geo, null) : null,
+      editedAt: p.edited_at || null, quote: p.quote_id ? qById[p.quote_id] || null : null, user: who[p.user_id] || { handle: "[gone]" }, mine: u ? p.user_id === u.id : false,
       counts: counts[p.id] || {}, reacted: my[p.id] || [],
     })),
   };
@@ -462,7 +476,14 @@ async function paceCheck(env, u) {
   if (n.n >= 30) oops("That's a lot of posts for one hour. Take a break.", 429);
 }
 
-async function newThread(env, u, b, h) {
+// The route card's map: worked out after the post is saved, then stored with it (see routegeo.js).
+function mapRoute(env, ctx, postId, stops) {
+  if (!stops || stops.length < 2) return;
+  ctx.waitUntil(buildRouteGeo(stops, geocode).then((g) => env.DB.prepare("UPDATE board_posts SET route_geo = ? WHERE id = ?").bind(JSON.stringify(g), postId).run())
+    .catch((err) => console.error("route map", err)));
+}
+
+async function newThread(env, ctx, u, b, h) {
   mustPost(u);
   const kind = b.kind === "listing" ? "listing" : "post";
   const title = line(b.title, MAX_TITLE + 1);
@@ -489,21 +510,7 @@ async function newThread(env, u, b, h) {
   }
   const L = { listing_type: null, price: null, category: null, city: null, lat: null, lng: null, expires_at: null };
   if (kind === "listing") {
-    if (!LISTING_TYPES.includes(b.listingType)) oops("For sale, wanted, trade or free?");
-    if (!CATEGORIES.includes(b.category)) oops("Pick a category.");
-    L.listing_type = b.listingType;
-    L.category = b.category;
-    if (b.listingType === "sell") {
-      const p = int(String(b.price ?? "").replace(/[$,\s]/g, ""));
-      if (p == null || p < 0 || p > 1_000_000) oops("Put a price on it, in whole dollars.");
-      L.price = p;
-    } else if (b.listingType === "free") L.price = 0;
-    else if (b.price !== "" && b.price != null) { const p = int(String(b.price).replace(/[$,\s]/g, "")); if (p != null && p >= 0 && p <= 1_000_000) L.price = p; }
-    L.city = line(b.city, 60);
-    if (!L.city) oops("Where is it? A city or ZIP is enough.");
-    await checkText(env, L.city, "city");
-    const g = await geocode(L.city);
-    if (g) { L.lat = g.lat; L.lng = g.lng; }
+    Object.assign(L, await listingFields(env, b));
     L.expires_at = ahead(LISTING_DAYS * 86400e3);
   }
   const tid = rid(10), pid = rid(12), at = now();
@@ -517,10 +524,90 @@ async function newThread(env, u, b, h) {
   ];
   if (photos.length) stmts.push(env.DB.prepare(`UPDATE board_photos SET post_id = ? WHERE id IN (${photos.map(() => "?").join(",")})`).bind(pid, ...photos));
   await env.DB.batch(stmts);
+  mapRoute(env, ctx, pid, route);
   return { ok: true, id: tid };
 }
 
-async function reply(env, u, b) {
+async function listingFields(env, b, prev = null) {
+  if (!LISTING_TYPES.includes(b.listingType)) oops("For sale, wanted, trade or free?");
+  if (!CATEGORIES.includes(b.category)) oops("Pick a category.");
+  const L = { listing_type: b.listingType, category: b.category, price: null };
+  const money = (v) => int(String(v ?? "").replace(/[$,\s]/g, ""));
+  if (b.listingType === "sell") {
+    const p = money(b.price);
+    if (p == null || p < 0 || p > 1_000_000) oops("Put a price on it, in whole dollars.");
+    L.price = p;
+  } else if (b.listingType === "free") L.price = 0;
+  else if (b.price !== "" && b.price != null) { const p = money(b.price); if (p != null && p >= 0 && p <= 1_000_000) L.price = p; }
+  L.city = line(b.city, 60);
+  if (!L.city) oops("Where is it? A city or ZIP is enough.");
+  await checkText(env, L.city, "city");
+  if (prev && prev.city === L.city) { L.lat = prev.lat; L.lng = prev.lng; }
+  else { const g = await geocode(L.city); L.lat = g ? g.lat : null; L.lng = g ? g.lng : null; }
+  return L;
+}
+
+// Editing your own post. The first post of a thread also carries the thread's title and tags
+// (or, for a listing, its type, price, category and place). Photos can be removed or added, up to 8.
+async function edit(env, ctx, u, b, h) {
+  mustPost(u);
+  const p = await env.DB.prepare("SELECT * FROM board_posts WHERE id = ?").bind(String(b.postId || "")).first();
+  if (!p || p.hidden) oops("That post's gone.", 404);
+  if (p.user_id !== u.id) oops("You can only edit your own posts.", 403);
+  const t = await env.DB.prepare("SELECT * FROM board_threads WHERE id = ?").bind(p.thread_id).first();
+  if (!t || t.hidden) oops("That thread's gone.", 404);
+  if (t.locked) oops("This thread is locked.");
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_posts WHERE user_id = ? AND edited_at > ?").bind(u.id, ago(3600e3)).first();
+  if (n.n >= 30) oops("That's a lot of edits for one hour. Take a break.", 429);
+  const body = para(b.body, MAX_BODY + 1);
+  const route = cleanRoute(b.route);
+  if (body.length > MAX_BODY) oops(`Keep it under ${MAX_BODY} characters.`);
+  await checkText(env, body);
+  if (route) for (const s of route) await checkText(env, s, "route");
+  // photos: keep the ones still listed, claim any new uploads, drop the rest
+  const had = parse(p.photos, []);
+  const wanted = Array.isArray(b.photos) ? [...new Set(b.photos.map(String))] : had;
+  const keep = had.filter((x) => wanted.includes(x));
+  const fresh = wanted.some((x) => !had.includes(x)) ? await claimPhotos(env, u, wanted.filter((x) => !had.includes(x))) : [];
+  const photos = [...keep, ...fresh].slice(0, MAX_PHOTOS);
+  const gone = had.filter((x) => !photos.includes(x));
+  if (!body && !route && !photos.length) oops("A post can't be empty.");
+  const at = now();
+  const routeChanged = JSON.stringify(route) !== JSON.stringify(parse(p.route, null));
+  const stmts = [env.DB.prepare("UPDATE board_posts SET body = ?, route = ?, photos = ?, edited_at = ? WHERE id = ?")
+    .bind(body, route ? JSON.stringify(route) : null, JSON.stringify(photos), at, p.id)];
+  if (routeChanged) stmts.push(env.DB.prepare("UPDATE board_posts SET route_geo = NULL WHERE id = ?").bind(p.id));
+  if (fresh.length) stmts.push(env.DB.prepare(`UPDATE board_photos SET post_id = ? WHERE id IN (${fresh.map(() => "?").join(",")})`).bind(p.id, ...fresh));
+  if (gone.length) stmts.push(env.DB.prepare(`DELETE FROM board_photos WHERE post_id = ? AND id IN (${gone.map(() => "?").join(",")})`).bind(p.id, ...gone));
+  if (p.is_op) {
+    const title = line(b.title, MAX_TITLE + 1);
+    if (title.length < 4) oops("Give it a title.");
+    if (title.length > MAX_TITLE) oops(`Keep the title under ${MAX_TITLE} characters.`);
+    await checkText(env, title, "title");
+    if (t.kind === "post") {
+      if (!body) oops("Say something first.");
+      const tags = [...new Set((Array.isArray(b.tags) ? b.tags : []).map(String))].filter((x) => BOARD_TAGS.includes(x)).slice(0, 3);
+      let eventId = null;
+      if (b.eventId) { const e = await h.eventsById(String(b.eventId)); if (!e) oops("That event isn't on the calendar."); eventId = e.id; }
+      stmts.push(env.DB.prepare("UPDATE board_threads SET title = ?, tags = ?, event_id = ?, has_route = ?, photo_count = ?, cover_photo = ? WHERE id = ?")
+        .bind(title, JSON.stringify(tags), eventId, route ? 1 : 0, photos.length, photos[0] || null, t.id));
+    } else {
+      const L = await listingFields(env, b, t);
+      stmts.push(env.DB.prepare(`UPDATE board_threads SET title = ?, listing_type = ?, price = ?, category = ?, city = ?, lat = ?, lng = ?,
+          has_route = ?, photo_count = ?, cover_photo = ? WHERE id = ?`)
+        .bind(title, L.listing_type, L.price, L.category, L.city, L.lat, L.lng, route ? 1 : 0, photos.length, photos[0] || null, t.id));
+    }
+  }
+  await env.DB.batch(stmts);
+  if (routeChanged) mapRoute(env, ctx, p.id, route);
+  if (gone.length) await purgePhotoCache(gone);
+  return { ok: true };
+}
+async function purgePhotoCache(ids) {
+  try { for (const id of ids) await caches.default.delete(`https://motocal.co/bp/${id}`); } catch {}
+}
+
+async function reply(env, ctx, u, b) {
   mustPost(u);
   const t = await env.DB.prepare("SELECT * FROM board_threads WHERE id = ?").bind(String(b.threadId || "")).first();
   if (!t || t.hidden) oops("That thread's gone.", 404);
@@ -546,6 +633,7 @@ async function reply(env, u, b) {
   ];
   if (photos.length) stmts.push(env.DB.prepare(`UPDATE board_photos SET post_id = ? WHERE id IN (${photos.map(() => "?").join(",")})`).bind(pid, ...photos));
   await env.DB.batch(stmts);
+  mapRoute(env, ctx, pid, route);
   return { ok: true, id: pid };
 }
 
@@ -670,6 +758,7 @@ export async function boardAdmin(request, env, url) {
       if (!p.hidden) await hidePost(env, p, true);
       if (a === "delete") { // for good: the photos go too
         await env.DB.prepare("DELETE FROM board_photos WHERE post_id = ?").bind(p.id).run();
+        await purgePhotoCache(parse(p.photos, []));
         await env.DB.prepare("UPDATE board_posts SET photos = '[]' WHERE id = ?").bind(p.id).run();
       }
     }
