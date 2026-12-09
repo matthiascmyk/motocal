@@ -6,7 +6,7 @@
 //   /board?view=join | me     sign up or sign in | your profile
 //   /board?link=<token>       a one-time sign-in link from another device (or an email)
 // Talks to /api/board/* (src/board.js). Matthias, signed in to admin in this tab, gets mod buttons.
-import { $, $$, initChrome, toast, getEvents } from "./ui.js";
+import { $, $$, initChrome, toast, getEvents, theme } from "./ui.js";
 import { esc, shortWhen, todayPacific } from "./render.js";
 
 initChrome();
@@ -83,7 +83,8 @@ function gmapsUrl(stops) {
 const wazeUrl = (stop) => `https://waze.com/ul?${new URLSearchParams({ q: stop, navigate: "yes" })}`;
 // The route as a GPS-style sketch: the road line, lettered stops and gas stations. No map tiles, no labels.
 const PUMP = `<path d="M-4.5 -5.5h6v11h-6z" /><path d="M-3 -4h3v3h-3z" fill="var(--bg)" /><path d="M1.5 -3.5l2.5 2v5.5a1 1 0 0 0 2 0v-6l-2 -2" fill="none" stroke="currentColor" stroke-width="1.2" />`;
-function routeMap(stops, g) {
+function routeMap(stops, g, postId) {
+  if (postId) GEO.set(postId, { stops, g });
   // drawn at about the size it shows, so pins and pumps stay readable on a phone
   const W = Math.round(Math.min(640, Math.max(300, (main.clientWidth || 640) - 80))), H = Math.max(220, Math.round(W * 0.5)), pad = 30;
   const gasList = g.gas || [];
@@ -102,16 +103,70 @@ function routeMap(stops, g) {
   const pins = g.stops.map((p, i) => { if (!p) return ""; const [a, b] = at(p); return `<g class="bd-pin" transform="translate(${a} ${b})"><title>${esc(stops[i] || "")}</title><circle r="11" /><text y="4.2">${LETTERS[i]}</text></g>`; }).join("");
   const facts = [g.mi != null ? `${g.mi} mi` : "", g.min ? `about ${g.min >= 60 ? `${Math.floor(g.min / 60)} h ${g.min % 60 ? `${g.min % 60} min` : ""}` : `${g.min} min`} riding` : "", g.gas == null ? "finding gas stations..." : gasList.length ? plural(gasList.length, "gas stop") : "no gas stations found near the route"].filter(Boolean).join(" · ");
   return `<figure class="bd-routemap">
-    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Route map: ${esc(stops.join(", then "))}${gasList.length ? `, with ${plural(gasList.length, "gas station")} along the way` : ""}">
+    <div class="bd-rmap"${postId ? ` data-map="${esc(postId)}"` : ""} role="img" aria-label="Route map: ${esc(stops.join(", then "))}${gasList.length ? `, with ${plural(gasList.length, "gas station")} along the way` : ""}">
+    <svg viewBox="0 0 ${W} ${H}" aria-hidden="true">
       <path class="bd-rm-glow" d="${path}" /><path class="bd-rm-line${g.road ? "" : " straight"}" d="${path}" />${gas}${pins}
-    </svg>
+    </svg></div>
     <figcaption class="bd-small">${facts}${g.road ? "" : " · straight lines between stops; Google Maps has the roads"}</figcaption>
   </figure>`;
 }
+// The real map under the route: CARTO's label-free basemap (streets, land and water, nothing else),
+// dark or light to match the site. Leaflet is the same copy the calendar's map uses. If it can't
+// load, the SVG sketch above stays.
+const GEO = new Map(); // post id -> { stops, g }
+const MAPS = [];       // { map, tiles } for theme switches
+let leafletReady = null;
+function loadLeaflet() {
+  leafletReady ||= new Promise((resolve, reject) => {
+    const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "/vendor/leaflet/leaflet.css"; document.head.append(css);
+    const sc = document.createElement("script"); sc.src = "/vendor/leaflet/leaflet.js"; sc.onload = resolve; sc.onerror = reject; document.head.append(sc);
+  });
+  return leafletReady;
+}
+const tileUrl = () => `https://{s}.basemaps.cartocdn.com/${theme() === "light" ? "light" : "dark"}_nolabels/{z}/{x}/{y}{r}.png`;
+const TILE_OPTS = { maxZoom: 18, subdomains: "abcd", attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>' };
+async function mountMaps() {
+  const els = $$(".bd-rmap[data-map]:not([data-mounted])");
+  if (!els.length) return;
+  try { await loadLeaflet(); } catch { return; }
+  const L = window.L;
+  const gold = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#d9a21f";
+  for (const el of els) {
+    const x = GEO.get(el.dataset.map);
+    if (!x || !el.isConnected) continue;
+    el.dataset.mounted = "1";
+    const sketch = el.innerHTML;
+    try {
+      el.innerHTML = "";
+      const map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false, zoomSnap: 0.25 });
+      const tiles = L.tileLayer(tileUrl(), TILE_OPTS).addTo(map);
+      MAPS.push({ map, tiles });
+      const { g, stops } = x;
+      L.polyline(g.line, { color: "#000", opacity: 0.35, weight: 10, interactive: false }).addTo(map);
+      L.polyline(g.line, { color: gold, weight: 4.5, opacity: 1, dashArray: g.road ? null : "8 7", interactive: false }).addTo(map);
+      for (const [lat, lng, name] of g.gas || []) {
+        L.marker([lat, lng], { title: name, keyboard: false, icon: L.divIcon({ className: "bd-gas-pin", iconSize: [22, 22], iconAnchor: [11, 11],
+          html: `<svg viewBox="-11 -11 22 22" width="22" height="22" aria-hidden="true"><circle r="9.5" />${PUMP}</svg>` }) }).addTo(map);
+      }
+      g.stops.forEach((p, i) => {
+        if (!p) return;
+        L.marker(p, { title: stops[i] || "", keyboard: false, zIndexOffset: 1000, icon: L.divIcon({ className: "bd-stop-pin", iconSize: [26, 26], iconAnchor: [13, 13], html: `<span>${LETTERS[i]}</span>` }) }).addTo(map);
+      });
+      map.fitBounds(L.latLngBounds(g.line.concat(g.stops.filter(Boolean))), { padding: [26, 26], maxZoom: 15 });
+    } catch (err) {
+      console.error("route map", err);
+      el.innerHTML = sketch; // keep the sketch
+    }
+  }
+}
+document.addEventListener("themechange", () => {
+  for (const m of MAPS) { m.map.removeLayer(m.tiles); m.tiles = window.L.tileLayer(tileUrl(), TILE_OPTS).addTo(m.map); }
+});
+
 function routeCard(stops, g, createdAt, postId, pending = false) {
   const lost = g && g.missing && g.missing.length ? g.missing.map((i) => `"${esc(stops[i] || "")}"`).join(" and ") : "";
   const map = g && g.line && g.line.length > 1
-    ? routeMap(stops, g).replace("<figure", g.gas == null && postId ? `<figure data-wait="${esc(postId)}"` : "<figure") + (lost ? `<p class="bd-small">Couldn't find ${lost} on the map, so the map skips it.</p>` : "")
+    ? routeMap(stops, g, postId).replace("<figure", g.gas == null && postId ? `<figure data-wait="${esc(postId)}"` : "<figure") + (lost ? `<p class="bd-small">Couldn't find ${lost} on the map, so the map skips it.</p>` : "")
     : g && g.fail ? `<p class="bd-small bd-rm-wait">No map yet: couldn't find ${lost || "enough of these stops"} on the map. An address, a town, or an event's name from the calendar works.</p>`
     : !g && (pending || (createdAt && Date.now() - Date.parse(createdAt) < 600e3)) ? `<p class="bd-small bd-rm-wait" data-wait="${esc(postId || "")}">Drawing the map...</p>` : "";
   return `<div class="bd-route"${postId ? ` data-route="${esc(postId)}"` : ""}>
@@ -357,6 +412,7 @@ async function thread(id) {
     } catch (err) { toast(err.message); }
   });
   if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  mountMaps();
   waitForMaps(id, page);
 }
 // A fresh route's map is worked out just after posting: check back a few times and drop it in.
@@ -372,6 +428,7 @@ async function waitForMaps(id, page) {
       const card = el.closest(".bd-route");
       if (card) card.outerHTML = routeCard(p.route, p.routeGeo, null, p.id);
     }
+    mountMaps();
   }
   for (const el of $$("p[data-wait]")) el.textContent = "The map's taking a while. Refresh in a minute.";
 }

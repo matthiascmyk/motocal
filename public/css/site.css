@@ -879,3 +879,13 @@ html.pg-bar .pg-title { font-size: 1.7rem; }
 .bd-gas > path:first-of-type { fill: currentColor; }
 .bd-routemap figcaption { margin-top: 6px; }
 .bd-rm-wait { margin: 10px 0 0; font-style: italic; }
+/* route map on a real basemap (Leaflet + CARTO no-labels tiles); the SVG sketch is the fallback */
+.bd-rmap { position: relative; height: clamp(230px, 46vw, 360px); border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: var(--cell); z-index: 0; }
+.bd-rmap > svg { width: 100%; height: 100%; border: 0; border-radius: 0; }
+.bd-rmap.leaflet-container { font: inherit; }
+.bd-stop-pin span { display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font: 900 13px var(--sans); border: 2.5px solid var(--bg); box-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.bd-gas-pin { color: var(--ink); }
+.bd-gas-pin svg { display: block; filter: drop-shadow(0 1px 2px rgba(0,0,0,.5)); }
+.bd-gas-pin circle { fill: var(--bg); stroke: var(--ink-2); stroke-width: 1.2; }
+.bd-gas-pin svg > path:first-of-type { fill: currentColor; }
+.bd-rmap .leaflet-control-zoom a { background: var(--bg-2); color: var(--ink); border-color: var(--line); }
