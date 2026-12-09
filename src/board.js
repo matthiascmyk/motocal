@@ -443,8 +443,8 @@ async function getThread(env, ctx, url, u, h) {
       : !!g.fail && ((g.v || 1) < GEO_V || Date.now() - g.fail > 86400e3);
     if (stale) { redo.add(p.id); mapRoute(env, ctx, p.id, parse(p.route, null), h); continue; }
     // gas still to find: not looked up, cut off, or came back empty with an error (retry after 10 minutes)
-    const gasDue = g && g.line && (g.gas == null ? Date.now() - (g.gasTry || g.at || 0) > 45e3
-      : !g.gas.length && (!g.gasAt || (g.gasErr && Date.now() - g.gasAt > 600e3))); // no gasAt: from before gas was looked up on its own
+    const gasDue = g && g.line && Date.now() - (g.gasTry || g.at || 0) > 40e3 && (g.gas == null
+      || (!g.gas.length && (!g.gasAt || (g.gasErr && Date.now() - g.gasAt > 600e3)))); // no gasAt: from before gas was looked up on its own
     if (gasDue && redo.size < 2) {
       redo.add(`gas:${p.id}`);
       const tried = { ...g, gasTry: Date.now() };
@@ -459,7 +459,8 @@ async function getThread(env, ctx, url, u, h) {
     lat: t.lat, lng: t.lng,
     posts: posts.map((p) => ({
       id: p.id, op: !!p.is_op, body: p.body, createdAt: p.created_at, route: parse(p.route, null), photos: parse(p.photos, []),
-      routeGeo: p.route && !redo.has(p.id) ? parse(p.route_geo, null) : null, routePending: redo.has(p.id),
+      routeGeo: !p.route || redo.has(p.id) ? null : redo.has(`gas:${p.id}`) ? { ...parse(p.route_geo, {}), gas: null } : parse(p.route_geo, null),
+      routePending: redo.has(p.id),
       editedAt: p.edited_at || null, quote: p.quote_id ? qById[p.quote_id] || null : null, user: who[p.user_id] || { handle: "[gone]" }, mine: u ? p.user_id === u.id : false,
       counts: counts[p.id] || {}, reacted: my[p.id] || [],
     })),

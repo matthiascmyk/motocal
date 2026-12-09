@@ -76,37 +76,52 @@ export async function buildRouteGeo(stops, geocode, f = fetch, pause = 1100, fin
   return { v: GEO_V, stops: pts, line, gas: null, mi, min, road, missing, at: Date.now() }; // gas: null = not looked up yet
 }
 
-const OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
-async function overpassFuel(points, f) {
-  const q = `[out:json][timeout:20];node["amenity"="fuel"](around:1500,${points.map((p) => `${p[0]},${p[1]}`).join(",")});out 200;`;
-  let err = "";
-  for (const host of OVERPASS) {
-    try {
-      const r = await f(host, { method: "POST", headers: { ...UA, "content-type": "application/x-www-form-urlencoded" }, body: `data=${encodeURIComponent(q)}`, signal: AbortSignal.timeout(22000) });
-      if (!r.ok) { err = `${new URL(host).host} ${r.status}`; continue; }
-      const j = await r.json();
-      if (j.remark && /error|timed out|runtime/i.test(j.remark)) { err = `${new URL(host).host}: ${String(j.remark).slice(0, 80)}`; continue; }
-      return { found: j.elements || [] };
-    } catch (e) { err = `${new URL(host).host}: ${String(e && e.message || e).slice(0, 60)}`; }
-  }
-  return { err };
+const OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+// Ask every server at once; the first good answer wins. Whole thing gives up at `ms`.
+async function overpass(q, f, ms) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  const errs = [];
+  try {
+    return await Promise.any(OVERPASS.map(async (host) => {
+      const name = new URL(host).host;
+      try {
+        const r = await f(host, { method: "POST", headers: { ...UA, "content-type": "application/x-www-form-urlencoded" }, body: `data=${encodeURIComponent(q)}`, signal: ctl.signal });
+        if (!r.ok) throw new Error(`${name} ${r.status}`);
+        const j = await r.json();
+        if (j.remark && /error|timed out|runtime/i.test(j.remark)) throw new Error(`${name}: ${String(j.remark).slice(0, 70)}`);
+        return j.elements || [];
+      } catch (e) { const m = String(e && e.message || e).slice(0, 80); errs.push(m.startsWith(name) ? m : `${name}: ${m}`); throw e; }
+    })).then((els) => { ctl.abort(); return { els }; });
+  } catch { return { err: errs.join("; ") || "no answer" }; }
+  finally { clearTimeout(timer); }
 }
-// Gas stations along an already-drawn route: { gas: [[lat, lng, name], ...], gasErr?, gasAt }
-export async function gasAlong(g, f = fetch) {
-  const pts = Math.min(120, Math.max(20, Math.ceil((g.mi || 50) / 6)));
-  const along = sample(g.line, pts);
-  const chunks = [];
-  for (let i = 0; i < along.length; i += 30) chunks.push(along.slice(Math.max(0, i - 1), i + 30));
-  const results = [];
-  for (let i = 0; i < chunks.length; i += 2) results.push(...await Promise.all(chunks.slice(i, i + 2).map((c) => overpassFuel(c, f))));
-  const errs = results.filter((r) => r.err).map((r) => r.err);
+// Gas stations along an already-drawn route: { gas: [[lat, lng, name], ...], gasErr?, gasAt }.
+// One query: a small box around each ~4-mile stretch of the route (fast for Overpass, unlike a
+// corridor around the whole line), stations mapped as points or as buildings. Then only the ones
+// within about a mile and a half of the route, spread out to at most MAX_GAS.
+export async function gasAlong(g, f = fetch, ms = 22000) {
+  const n = Math.min(160, Math.max(2, Math.ceil((g.mi || 40) / 4) + 1));
+  const along = sample(g.line, n);
+  const boxes = [];
+  for (let i = 0; i < Math.max(1, along.length - 1); i++) {
+    const a = along[i], b = along[Math.min(i + 1, along.length - 1)];
+    const pLat = 0.02, pLng = 0.02 / Math.cos((a[0] * Math.PI) / 180);
+    boxes.push([Math.min(a[0], b[0]) - pLat, Math.min(a[1], b[1]) - pLng, Math.max(a[0], b[0]) + pLat, Math.max(a[1], b[1]) + pLng].map((x) => x.toFixed(4)).join(","));
+  }
+  const q = `[out:json][timeout:20];(${boxes.map((b) => `nwr["amenity"="fuel"](${b});`).join("")});out center 600;`;
+  const res = await overpass(q, f, ms);
+  const dense = sample(g.line, Math.min(g.line.length, 600));
   const seen = new Set();
-  const found = results.flatMap((r) => r.found || []).filter((e) => typeof e.lat === "number" && !seen.has(e.id) && seen.add(e.id)).map((e) => {
-    const p = [e.lat, e.lon];
+  const found = (res.els || []).map((e) => {
+    const lat = typeof e.lat === "number" ? e.lat : e.center && e.center.lat, lon = typeof e.lon === "number" ? e.lon : e.center && e.center.lon;
+    if (typeof lat !== "number" || seen.has(`${e.type}${e.id}`)) return null;
+    seen.add(`${e.type}${e.id}`);
+    const p = [lat, lon];
     let best = 0, d = Infinity;
-    along.forEach((a, i) => { const x = miles(a, p); if (x < d) { d = x; best = i; } });
-    return { p, i: best, name: String((e.tags && (e.tags.brand || e.tags.name)) || "Gas").slice(0, 40) };
-  }).sort((a, b) => a.i - b.i);
+    dense.forEach((a, i) => { const x = miles(a, p); if (x < d) { d = x; best = i; } });
+    return d <= 1.5 ? { p, i: best, name: String((e.tags && (e.tags.brand || e.tags.name)) || "Gas").slice(0, 40) } : null;
+  }).filter(Boolean).sort((a, b) => a.i - b.i);
   // keep them spread out: in town there are dozens, and the map only needs "there's gas around here"
   const gap = Math.max(1.5, (g.mi || 0) / MAX_GAS);
   const gas = [];
@@ -115,6 +130,6 @@ export async function gasAlong(g, f = fetch) {
     if (gas.every((k) => miles(k.p, x.p) >= gap)) gas.push(x);
   }
   const out = { gas: gas.map((x) => [r4(x.p[0]), r4(x.p[1]), x.name]), gasAt: Date.now() };
-  if (errs.length) out.gasErr = errs.slice(0, 3).join("; ");
+  if (res.err) out.gasErr = res.err;
   return out;
 }

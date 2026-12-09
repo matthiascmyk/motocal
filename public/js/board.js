@@ -368,7 +368,7 @@ async function waitForMaps(id, page) {
     for (const el of $$("[data-wait]")) {
       const p = d.posts.find((x) => x.id === el.dataset.wait);
       if (!p || !p.route || !p.routeGeo) continue;
-      if (el.tagName === "FIGURE" && p.routeGeo.gas == null) continue; // map's up, gas still coming
+      if (el.tagName.toLowerCase() === "figure" && p.routeGeo.gas == null) continue; // map's up, gas still coming
       const card = el.closest(".bd-route");
       if (card) card.outerHTML = routeCard(p.route, p.routeGeo, null, p.id);
     }
