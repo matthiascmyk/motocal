@@ -10,7 +10,7 @@
 // Same banned-word list and slur switch as the Peanut Gallery (set in admin), same link list (src/links.js).
 import { blocked, compileWords, LINK } from "./gallery.js";
 import { linkAllowed } from "./links.js";
-import { buildRouteGeo } from "./routegeo.js";
+import { buildRouteGeo, GEO_V } from "./routegeo.js";
 
 const COOKIE = "mc_board";
 const SESSION_DAYS = 365;
@@ -240,7 +240,7 @@ export async function boardApi(request, env, ctx, action, h) {
       }
       case "POST profile": return h.json(await profile(env, u, b));
       case "POST thread": return h.json(await newThread(env, ctx, u, b, h));
-      case "POST reply": return h.json(await reply(env, ctx, u, b));
+      case "POST reply": return h.json(await reply(env, ctx, u, b, h));
       case "POST edit": return h.json(await edit(env, ctx, u, b, h));
       case "POST vote": return h.json(await vote(env, u, b));
       case "POST flag": return h.json(await flag(env, u, b));
@@ -439,8 +439,9 @@ async function getThread(env, ctx, url, u, h) {
   for (const p of posts) {
     if (!p.route || redo >= 1) continue;
     const g = parse(p.route_geo, null);
-    const stale = !g ? Date.now() - Date.parse(p.edited_at || p.created_at) > 120e3 : g.fail && Date.now() - g.fail > 86400e3;
-    if (stale) { redo++; mapRoute(env, ctx, p.id, parse(p.route, null)); }
+    const stale = !g ? Date.now() - Date.parse(p.edited_at || p.created_at) > 120e3
+      : !!g.fail && ((g.v || 1) < GEO_V || Date.now() - g.fail > 86400e3);
+    if (stale) { redo++; mapRoute(env, ctx, p.id, parse(p.route, null), h); }
   }
   let event = null;
   if (t.event_id) { const e = await h.eventsById(t.event_id); if (e) event = { id: e.id, title: e.title, start: e.start, end: e.end, startTime: e.startTime, city: e.city }; }
@@ -477,10 +478,36 @@ async function paceCheck(env, u) {
 }
 
 // The route card's map: worked out after the post is saved, then stored with it (see routegeo.js).
-function mapRoute(env, ctx, postId, stops) {
+function mapRoute(env, ctx, postId, stops, h) {
   if (!stops || stops.length < 2) return;
-  ctx.waitUntil(buildRouteGeo(stops, geocode).then((g) => env.DB.prepare("UPDATE board_posts SET route_geo = ? WHERE id = ?").bind(JSON.stringify(g), postId).run())
-    .catch((err) => console.error("route map", err)));
+  ctx.waitUntil((async () => {
+    let events = [];
+    try { events = h && h.events ? await h.events() : []; } catch {}
+    const g = await buildRouteGeo(stops, geocode, fetch, 1100, eventFinder(events));
+    await env.DB.prepare("UPDATE board_posts SET route_geo = ? WHERE id = ?").bind(JSON.stringify(g), postId).run();
+  })().catch((err) => console.error("route map", err)));
+}
+// A stop that names an event on the calendar ("norcal cycle swap") lands on that event's spot:
+// every word typed has to be in the event's name, venue or city. The next one coming up wins.
+const FILLER = new Set(["the", "and", "a", "an", "at", "of", "in", "to", "on"]);
+const words = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").split(" ").filter((w) => w && !FILLER.has(w));
+function eventFinder(events) {
+  const today = new Date().toISOString().slice(0, 10);
+  const indexed = events.filter((e) => typeof e.lat === "number" && typeof e.lng === "number")
+    .map((e) => {
+      const w = words(`${e.title} ${e.venue || ""} ${e.city || ""}`);
+      return { e, have: new Set([...w, ...w.slice(1).map((x, i) => w[i] + x)]), up: (e.end || e.start) >= today }; // "so cal" also counts as "socal"
+    });
+  return (q) => {
+    const want = words(q);
+    if (want.length < 2) return null; // one word ("oakland") is a place, not an event
+    let best = null;
+    for (const x of indexed) {
+      if (!want.every((w) => x.have.has(w))) continue;
+      if (!best || (x.up && !best.up) || (x.up === best.up && (x.up ? x.e.start < best.e.start : x.e.start > best.e.start))) best = x;
+    }
+    return best ? { lat: best.e.lat, lng: best.e.lng } : null;
+  };
 }
 
 async function newThread(env, ctx, u, b, h) {
@@ -524,7 +551,7 @@ async function newThread(env, ctx, u, b, h) {
   ];
   if (photos.length) stmts.push(env.DB.prepare(`UPDATE board_photos SET post_id = ? WHERE id IN (${photos.map(() => "?").join(",")})`).bind(pid, ...photos));
   await env.DB.batch(stmts);
-  mapRoute(env, ctx, pid, route);
+  mapRoute(env, ctx, pid, route, h);
   return { ok: true, id: tid };
 }
 
@@ -599,7 +626,7 @@ async function edit(env, ctx, u, b, h) {
     }
   }
   await env.DB.batch(stmts);
-  if (routeChanged) mapRoute(env, ctx, p.id, route);
+  if (routeChanged) mapRoute(env, ctx, p.id, route, h);
   if (gone.length) await purgePhotoCache(gone);
   return { ok: true };
 }
@@ -607,7 +634,7 @@ async function purgePhotoCache(ids) {
   try { for (const id of ids) await caches.default.delete(`https://motocal.co/bp/${id}`); } catch {}
 }
 
-async function reply(env, ctx, u, b) {
+async function reply(env, ctx, u, b, h) {
   mustPost(u);
   const t = await env.DB.prepare("SELECT * FROM board_threads WHERE id = ?").bind(String(b.threadId || "")).first();
   if (!t || t.hidden) oops("That thread's gone.", 404);
@@ -633,7 +660,7 @@ async function reply(env, ctx, u, b) {
   ];
   if (photos.length) stmts.push(env.DB.prepare(`UPDATE board_photos SET post_id = ? WHERE id IN (${photos.map(() => "?").join(",")})`).bind(pid, ...photos));
   await env.DB.batch(stmts);
-  mapRoute(env, ctx, pid, route);
+  mapRoute(env, ctx, pid, route, h);
   return { ok: true, id: pid };
 }
 

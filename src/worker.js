@@ -69,6 +69,7 @@ export default {
       if (p.startsWith("/api/board/")) {
         return await boardApi(request, env, ctx, p.slice("/api/board/".length), {
           json, bad, ipHash, sameOrigin, eventsById: async (id) => (await loadEvents(env, url)).events.find((e) => e.id === id) || null,
+          events: async () => (await loadEvents(env, url)).events,
         });
       }
       if (p.startsWith("/api/admin/")) return await admin(request, env, url, p.slice("/api/admin/".length));

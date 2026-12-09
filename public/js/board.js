@@ -107,10 +107,13 @@ function routeMap(stops, g) {
     <figcaption class="bd-small">${facts}${g.road ? "" : " · straight lines between stops; Google Maps has the roads"}</figcaption>
   </figure>`;
 }
-function routeCard(stops, g, createdAt) {
-  const map = g && g.line && g.line.length > 1 ? routeMap(stops, g)
-    : !g && createdAt && Date.now() - Date.parse(createdAt) < 180e3 ? `<p class="bd-small bd-rm-wait">Drawing the map. Refresh in a minute.</p>` : "";
-  return `<div class="bd-route">
+function routeCard(stops, g, createdAt, postId) {
+  const lost = g && g.missing && g.missing.length ? g.missing.map((i) => `"${esc(stops[i] || "")}"`).join(" and ") : "";
+  const map = g && g.line && g.line.length > 1
+    ? routeMap(stops, g) + (lost ? `<p class="bd-small">Couldn't find ${lost} on the map, so the map skips it.</p>` : "")
+    : g && g.fail ? `<p class="bd-small bd-rm-wait">No map yet: couldn't find ${lost || "enough of these stops"} on the map. An address, a town, or an event's name from the calendar works.</p>`
+    : !g && createdAt && Date.now() - Date.parse(createdAt) < 600e3 ? `<p class="bd-small bd-rm-wait" data-wait="${esc(postId || "")}">Drawing the map...</p>` : "";
+  return `<div class="bd-route"${postId ? ` data-route="${esc(postId)}"` : ""}>
     <div class="bd-route-h"><span class="bd-eyebrow">Route</span><span class="bd-small">${stops.length} stops</span></div>
     ${map}
     <ol class="bd-route-stops">${stops.map((s, i) => `<li><span class="bd-stop" aria-hidden="true">${LETTERS[i]}</span>${esc(s)}</li>`).join("")}</ol>
@@ -284,7 +287,7 @@ async function thread(id) {
         <div class="bd-posthead"><span>${new Date(p.createdAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}${p.editedAt ? ` · edited ${ago(p.editedAt)}` : ""}</span><a href="#p-${esc(p.id)}">#${(page - 1) * 50 + i + 1}</a></div>
         ${p.quote ? `<blockquote class="bd-quote"><span class="bd-eyebrow">${esc(p.quote.handle || "")} wrote</span>${bodyHTML(p.quote.body)}</blockquote>` : ""}
         <div class="bd-text">${bodyHTML(p.body)}</div>
-        ${p.route ? routeCard(p.route, p.routeGeo, p.editedAt || p.createdAt) : ""}
+        ${p.route ? routeCard(p.route, p.routeGeo, p.editedAt || p.createdAt, p.id) : ""}
         ${p.photos.length ? `<div class="bd-photos">${p.photos.map((ph) => `<a href="/bp/${esc(ph)}" target="_blank" rel="noopener"><img src="/bp/${esc(ph)}" alt="Photo from ${esc(p.user.handle)}" loading="lazy"></a>`).join("")}</div>` : ""}
         <div class="bd-reacts">${reactions(p)}
           <span class="bd-tools">${p.mine && ME && !ME.banned && !t.locked ? `<button class="bd-ghost" type="button" data-edit="${esc(p.id)}">Edit</button>` : ""}${ME && !t.locked ? `<button class="bd-ghost" type="button" data-quote="${esc(p.id)}" data-who="${esc(p.user.handle)}">Quote</button>` : ""}${ME && !p.mine ? `<button class="bd-ghost" type="button" data-flag="${esc(p.id)}">Report</button>` : ""}
@@ -353,6 +356,22 @@ async function thread(id) {
     } catch (err) { toast(err.message); }
   });
   if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  waitForMaps(id, page);
+}
+// A fresh route's map is worked out just after posting: check back a few times and drop it in.
+async function waitForMaps(id, page) {
+  for (let tries = 0; tries < 8 && $("[data-wait]"); tries++) {
+    await new Promise((r) => setTimeout(r, tries < 3 ? 4000 : 8000));
+    let d;
+    try { d = await api(`thread?${new URLSearchParams({ id, page })}`); } catch { continue; }
+    for (const el of $$("[data-wait]")) {
+      const p = d.posts.find((x) => x.id === el.dataset.wait);
+      if (!p || !p.route || !p.routeGeo) continue;
+      const card = el.closest(".bd-route");
+      if (card) card.outerHTML = routeCard(p.route, p.routeGeo, null, p.id);
+    }
+  }
+  for (const el of $$("[data-wait]")) el.textContent = "The map's taking a while. Refresh in a minute.";
 }
 
 // Edit your own post in place. The first post also edits the thread's title and tags, or the listing's details.

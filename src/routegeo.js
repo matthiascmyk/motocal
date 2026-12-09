@@ -1,6 +1,8 @@
 // Works out the little map on a route card: where the stops are, the road line between them,
 // and gas stations along the way. Runs once per route, after the post is saved (never while someone waits).
-//   stops      Nominatim (OpenStreetMap search), through the geocode function board.js already uses
+//   stops      in order: "lat, lng" typed in; an event on the calendar ("norcal cycle swap"); Nominatim
+//              (OpenStreetMap search); then Photon (komoot's fuzzier OpenStreetMap search), nudged toward
+//              the stop before it
 //   road line  the public OSRM server (router.project-osrm.org); if it's down, straight lines between stops
 //   gas        Overpass (OpenStreetMap data): amenity=fuel within about a mile of the line, thinned out
 // Every step can fail on its own without losing the rest.
@@ -23,19 +25,38 @@ function sample(line, max) {
   return out;
 }
 
-export async function buildRouteGeo(stops, geocode, f = fetch, pause = 1100) {
+export const GEO_V = 2; // bump when the way stops are found gets better: older failures are tried again
+
+async function photon(q, near, f) {
+  try {
+    const p = new URLSearchParams({ q, limit: "5", lang: "en" });
+    if (near) { p.set("lat", near[0]); p.set("lon", near[1]); }
+    const r = await f(`https://photon.komoot.io/api/?${p}`, { headers: UA, signal: AbortSignal.timeout(5000) });
+    const hit = ((await r.json()).features || []).find((x) => ["US", "MX"].includes(x.properties && x.properties.countrycode));
+    if (!hit) return null;
+    const [lng, lat] = hit.geometry.coordinates;
+    return [r4(lat), r4(lng)];
+  } catch { return null; }
+}
+
+export async function buildRouteGeo(stops, geocode, f = fetch, pause = 1100, findEvent = () => null) {
   const pts = [];
   let asked = false;
   for (const s of stops) {
     const m = LATLNG.exec(s);
     if (m && Math.abs(+m[1]) <= 90 && Math.abs(+m[2]) <= 180) { pts.push([r4(+m[1]), r4(+m[2])]); continue; }
+    const e = findEvent(s);
+    if (e) { pts.push([r4(e.lat), r4(e.lng)]); continue; }
     if (asked) await sleep(pause); // Nominatim asks for one search a second
     asked = true;
     const g = await geocode(s).catch(() => null);
-    pts.push(g ? [g.lat, g.lng] : null);
+    if (g) { pts.push([g.lat, g.lng]); continue; }
+    const near = [...pts].reverse().find(Boolean) || [37.5, -120.5]; // the stop before, or the middle of California
+    pts.push(await photon(s, near, f));
   }
   const placed = pts.filter(Boolean);
-  if (placed.length < 2) return { v: 1, fail: Date.now() };
+  const missing = pts.map((p, i) => (p ? -1 : i)).filter((i) => i >= 0);
+  if (placed.length < 2) return { v: GEO_V, fail: Date.now(), missing };
 
   let line = placed, mi = null, min = null, road = false;
   try {
@@ -72,5 +93,5 @@ export async function buildRouteGeo(stops, geocode, f = fetch, pause = 1100) {
     }
     gas = gas.map((g) => [r4(g.p[0]), r4(g.p[1]), g.name]);
   } catch {}
-  return { v: 1, stops: pts, line, gas, mi, min, road, at: Date.now() };
+  return { v: GEO_V, stops: pts, line, gas, mi, min, road, missing, at: Date.now() };
 }
