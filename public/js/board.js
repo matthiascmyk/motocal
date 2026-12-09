@@ -110,9 +110,10 @@ function routeMap(stops, g, postId) {
     <figcaption class="bd-small">${facts}${g.road ? "" : " · straight lines between stops; Google Maps has the roads"}</figcaption>
   </figure>`;
 }
-// The real map under the route: CARTO's label-free basemap (streets, land and water, nothing else),
-// dark or light to match the site. Leaflet is the same copy the calendar's map uses. If it can't
-// load, the SVG sketch above stays.
+// The real map under the route: Esri's label-free gray canvas (streets, land and water, nothing else),
+// dark or light to match the site; no key needed. (CARTO's no-labels tiles started asking for an API
+// key on Dec 8.) If Esri's tiles fail, it falls back to OpenStreetMap's own tiles, like the calendar.
+// Leaflet is the same copy the calendar's map uses. If it can't load, the SVG sketch above stays.
 const GEO = new Map(); // post id -> { stops, g }
 const MAPS = [];       // { map, tiles } for theme switches
 let leafletReady = null;
@@ -123,8 +124,21 @@ function loadLeaflet() {
   });
   return leafletReady;
 }
-const tileUrl = () => `https://{s}.basemaps.cartocdn.com/${theme() === "light" ? "light" : "dark"}_nolabels/{z}/{x}/{y}{r}.png`;
-const TILE_OPTS = { maxZoom: 18, subdomains: "abcd", attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>' };
+const tileUrl = () => `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${theme() === "light" ? "Light" : "Dark"}_Gray_Base/MapServer/tile/{z}/{y}/{x}`;
+const TILE_OPTS = { maxZoom: 18, maxNativeZoom: 16, attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a>, data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> and others' };
+const OSM_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+const OSM_OPTS = { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' };
+function addTiles(m) {
+  let fails = 0;
+  m.tiles = window.L.tileLayer(tileUrl(), TILE_OPTS).addTo(m.map);
+  m.tiles.on("tileerror", () => {
+    if (++fails !== 4 || m.osm) return; // a few failures: switch to OpenStreetMap
+    m.map.removeLayer(m.tiles);
+    m.osm = true;
+    m.map.getContainer().classList.add("osm-tiles");
+    m.tiles = window.L.tileLayer(OSM_URL, OSM_OPTS).addTo(m.map);
+  });
+}
 async function mountMaps() {
   const els = $$(".bd-rmap[data-map]:not([data-mounted])");
   if (!els.length) return;
@@ -140,8 +154,9 @@ async function mountMaps() {
       el.innerHTML = "";
       const map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false, zoomSnap: 0.25 });
       map.attributionControl.setPrefix(false); // keep the credit to one short line (OpenStreetMap, CARTO)
-      const tiles = L.tileLayer(tileUrl(), TILE_OPTS).addTo(map);
-      MAPS.push({ map, tiles });
+      const entry = { map };
+      addTiles(entry);
+      MAPS.push(entry);
       const { g, stops } = x;
       L.polyline(g.line, { color: "#000", opacity: 0.35, weight: 10, interactive: false }).addTo(map);
       L.polyline(g.line, { color: gold, weight: 4.5, opacity: 1, dashArray: g.road ? null : "8 7", interactive: false }).addTo(map);
@@ -161,7 +176,7 @@ async function mountMaps() {
   }
 }
 document.addEventListener("themechange", () => {
-  for (const m of MAPS) { m.map.removeLayer(m.tiles); m.tiles = window.L.tileLayer(tileUrl(), TILE_OPTS).addTo(m.map); }
+  for (const m of MAPS) if (!m.osm) { m.map.removeLayer(m.tiles); addTiles(m); }
 });
 
 function routeCard(stops, g, createdAt, postId, pending = false) {

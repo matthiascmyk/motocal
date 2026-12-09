@@ -889,3 +889,4 @@ html.pg-bar .pg-title { font-size: 1.7rem; }
 .bd-gas-pin svg > path:first-of-type { fill: currentColor; }
 .bd-rmap .leaflet-control-zoom a { background: var(--bg-2); color: var(--ink); border-color: var(--line); }
 .bd-rmap .leaflet-control-attribution { font-size: 10px; line-height: 1.5; padding: 0 5px; white-space: nowrap; }
+:root[data-theme="dark"] .bd-rmap.osm-tiles .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.88) saturate(0.55); }
