@@ -444,7 +444,7 @@ async function getThread(env, ctx, url, u, h) {
     if (stale) { redo.add(p.id); mapRoute(env, ctx, p.id, parse(p.route, null), h); continue; }
     // gas still to find: not looked up, cut off, or came back empty with an error (retry after 10 minutes)
     const gasDue = g && g.line && Date.now() - (g.gasTry || g.at || 0) > 40e3 && (g.gas == null
-      || (!g.gas.length && (!g.gasAt || (g.gasErr && Date.now() - g.gasAt > 600e3)))); // no gasAt: from before gas was looked up on its own
+      || (!g.gas.length && (!g.gasAt || (g.gasErr && Date.now() - g.gasAt > 90e3)))); // no gasAt: from before gas was looked up on its own
     if (gasDue && redo.size < 2) {
       redo.add(`gas:${p.id}`);
       const tried = { ...g, gasTry: Date.now() };
