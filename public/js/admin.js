@@ -155,7 +155,7 @@ document.addEventListener("click", async (e) => {
 });
 
 // ---------- Peanut Gallery ----------
-let chatOn = false;
+let chatOn = false, wordsDirty = false;
 async function loadChat() {
   let c;
   try { c = await api("chat"); } catch (err) { if (err.message !== "auth") $("#pg-state").textContent = err.message; return; }
@@ -171,6 +171,10 @@ async function loadChat() {
   $("#pg-msgs").innerHTML = c.messages.length ? `<ul class="pg-admin-list">${c.messages.slice(0, 100).map((m) => `
     <li data-mid="${m.id}"${m.hidden ? ' class="down"' : ""}><b>${esc(m.name)}</b> <small>${esc(new Date(m.at).toLocaleString())} · ${m.staff ? "you" : `key ${esc(m.key)}`}${m.flags ? ` · ${m.flags} flag${m.flags === 1 ? "" : "s"}` : ""}${label[m.hidden]}</small><br>${esc(m.body)}
       <span class="row-btns">${m.hidden ? `<button class="btn" type="button" data-pg-do="restore">Put back</button>` : `<button class="btn" type="button" data-pg-do="delete">Delete</button>`}${m.staff ? "" : `<button class="btn" type="button" data-pg-do="ban">Ban 30 days</button>`}</span></li>`).join("")}</ul>` : "<p>No messages yet.</p>";
+  if (!wordsDirty) {
+    $("#pg-words").value = (c.words || []).join("\n");
+    $('#pg-words-form [name="slurs"]').checked = c.slurs !== false;
+  }
   $("#pg-bans").innerHTML = c.bans.length ? `<ul>${c.bans.map((b) => `<li>${esc(b.name || "")} (key ${esc(b.key)}) until ${esc(b.until.slice(0, 10))} <button class="btn" type="button" data-pg-unban="${esc(b.key)}">Unban</button></li>`).join("")}</ul>` : "<p>Nobody's banned.</p>";
 }
 document.addEventListener("click", async (e) => {
@@ -193,6 +197,20 @@ document.addEventListener("click", async (e) => {
     }
     loadChat();
   } catch (err) { if (err.message !== "auth") toast(err.message); b.disabled = false; }
+});
+$("#pg-words-form").addEventListener("input", () => { wordsDirty = true; });
+$("#pg-words-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = e.target, msg = $("#pg-words-msg"), btn = f.querySelector("button");
+  btn.disabled = true; msg.className = "form-msg"; msg.textContent = "Saving…";
+  try {
+    const r = await api("chat", { action: "words", words: f.elements.words.value, slurs: f.elements.slurs.checked });
+    wordsDirty = false;
+    f.elements.words.value = r.words.join("\n");
+    msg.textContent = `Saved. ${r.words.length} word${r.words.length === 1 ? "" : "s"} banned${r.slurs ? ", plus the slur filter" : ", slur filter off"}.${r.removed ? ` Took down ${r.removed} message${r.removed === 1 ? "" : "s"}.` : ""}`;
+    loadChat();
+  } catch (err) { if (err.message !== "auth") { msg.className = "form-msg err"; msg.textContent = err.message; } }
+  finally { btn.disabled = false; }
 });
 $("#pg-post").addEventListener("submit", async (e) => {
   e.preventDefault();

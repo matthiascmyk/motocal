@@ -287,6 +287,14 @@ page({
         <p>Three different people flagging a message takes it down until you look. Ban takes the person off for 30 days and removes what they said in the last day.</p>
         <div id="pg-msgs"></div>
         <h3>Bans</h3><div id="pg-bans"></div>
+        <h3>Banned words</h3>
+        <form id="pg-words-form" class="pg-words">
+          <label class="chk"><input type="checkbox" name="slurs" checked> Block hate slurs (built in: racial, ethnic, homophobic and transphobic slurs, l33t spellings too)</label>
+          <label for="pg-words">Your list, one word or phrase per line. Matches whole words in any capitalization, plus stretched (fuuuck) and l33t (sh1t) spellings. End a word with * to catch everything that starts with it: <code>fuck*</code> also gets fucking, <code>crypto*</code> gets cryptocurrency.</label>
+          <textarea id="pg-words" name="words" rows="8" spellcheck="false" placeholder="one per line"></textarea>
+          <p class="row-btns"><button class="btn primary" type="submit">Save banned words</button> <span class="form-msg" id="pg-words-msg" role="status"></span></p>
+          <p>Saving also takes down anything already in the chat that breaks the new list. People see “Not that word. Not in here.” when they try one.</p>
+        </form>
       </section>
       <section><h2 class="display">Backups</h2><p>The database (submissions, submitters, reports) is copied every Sunday; the last 12 copies are kept.</p><div id="backups"></div><p><button class="btn" type="button" id="backup-now">Back up now</button></p></section>
       <section><h2 class="display">Scout</h2><p>The scout's sources and run log live in the GitHub repo: <code>scout/sources.json</code> and <code>scout/log/</code>.</p></section>

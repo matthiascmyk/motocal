@@ -28,19 +28,55 @@ const now = () => new Date().toISOString();
 const squash = (s, max) => (typeof s === "string" ? s.replace(/[\u0000-\u001f\u007f​-‏‪-‮⁦-⁩]/g, " ").replace(/\s+/g, " ").trim().slice(0, max) : "");
 const deLeet = (s) => s.toLowerCase().replace(/[0134@$57!|]/g, (c) => LEET[c]).replace(/[._*-]+(?=\w)/g, "");
 
-export function checkName(raw) {
+// Matthias's banned words: one word or phrase per entry, matched as whole words in any capitalization,
+// including stretched ("fuuuck") and l33t ("sh1t") spellings. A trailing * matches anything that starts
+// with it ("crypto*"). Each letter run in the word becomes "at least that many", so "ass" won't hit "as".
+export function cleanWords(list) {
+  const out = [];
+  for (const raw of Array.isArray(list) ? list : String(list || "").split(/\r?\n|,/)) {
+    const w = String(raw).toLowerCase().replace(/\s+/g, " ").trim().slice(0, 60);
+    if (w && /[\p{L}\p{N}]/u.test(w) && !out.includes(w)) out.push(w);
+    if (out.length >= 500) break;
+  }
+  return out;
+}
+export function compileWords(words) {
+  const parts = [];
+  for (const w of words) {
+    const star = w.endsWith("*");
+    const core = w.replace(/\*+$/, "").trim();
+    if (!core) continue;
+    let pat = "";
+    for (const run of core.match(/(.)\1*/gsu) || []) {
+      const ch = run[0];
+      if (ch === " ") { pat += "[^\\p{L}\\p{N}]+"; continue; }
+      const esc = ch.replace(/[.*+?^${}()|[\]\\/-]/g, "\\$&");
+      pat += run.length === 1 ? `${esc}+` : `${esc}{${run.length},}`;
+    }
+    parts.push(star ? `${pat}[\\p{L}\\p{N}]*` : pat);
+  }
+  return parts.length ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${parts.join("|")})(?![\\p{L}\\p{N}])`, "iu") : null;
+}
+// filter = { slurs: built-in hate-slur filter on?, words: compiled banned-word pattern or null }
+const blocked = (text, filter = { slurs: true, words: null }) => {
+  const plain = deLeet(text);
+  if (filter.slurs !== false && SLURS.test(plain)) return true;
+  return !!(filter.words && (filter.words.test(plain) || filter.words.test(text.toLowerCase())));
+};
+
+export function checkName(raw, filter) {
   const name = squash(raw, 24);
   if (!NAME_OK.test(name)) return { error: "Pick a name: 2 to 24 letters or numbers." };
   if (RESERVED.test(name)) return { error: "That name's taken. Pick another." };
-  if (SLURS.test(deLeet(name))) return { error: "Pick another name." };
+  if (blocked(name, filter)) return { error: "Pick another name." };
   return { name };
 }
 
-export function checkBody(raw) {
+export function checkBody(raw, filter) {
   const body = squash(raw, MAX_LEN + 1);
   if (!body) return { error: "Say something first." };
   if (body.length > MAX_LEN) return { error: `Keep it under ${MAX_LEN} characters.` };
-  if (SLURS.test(deLeet(body))) return { error: "Not that word. Not in here." };
+  if (blocked(body, filter)) return { error: "Not that word. Not in here." };
   for (const l of body.match(LINK) || []) {
     if (!linkAllowed(l.replace(/[).,!?:;'"]+$/, ""))) return { error: "Links go to event sites, Instagram and known motorcycle sites only." };
   }
@@ -72,9 +108,13 @@ export class PeanutGallery extends DurableObject {
   }
 
   // ------------------------------------------------------------ helpers
-  enabled() {
-    const r = this.sql.exec("SELECT v FROM settings WHERE k = 'enabled'").toArray()[0];
-    return r ? r.v === "1" : false;
+  setting(k) { const r = this.sql.exec("SELECT v FROM settings WHERE k = ?", k).toArray()[0]; return r ? r.v : null; }
+  put(k, v) { this.sql.exec("INSERT INTO settings (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v", k, v); }
+  enabled() { return this.setting("enabled") === "1"; }
+  words() { try { return JSON.parse(this.setting("words") || "[]"); } catch { return []; } }
+  filter() {
+    if (!this._filter) this._filter = { slurs: this.setting("slurs") !== "0", words: compileWords(this.words()) };
+    return this._filter;
   }
   ban(who) {
     const r = this.sql.exec("SELECT until FROM bans WHERE who = ?", who).toArray()[0];
@@ -147,9 +187,9 @@ export class PeanutGallery extends DurableObject {
     const nonce = typeof m.nonce === "string" ? m.nonce.slice(0, 20) : null;
     const no = (error) => this.send(ws, { t: "err", error, nonce });
     if (this.ban(who)) return no("You're out of the Peanut Gallery for now.");
-    const n = checkName(m.name);
+    const n = checkName(m.name, this.filter());
     if (n.error) return no(n.error);
-    const b = checkBody(m.body);
+    const b = checkBody(m.body, this.filter());
     if (b.error) return no(b.error);
     // Rate limits, per open chat (so a whole bike night on one Wi-Fi isn't throttled as one person):
     // one message a second and a half, eight in thirty seconds, no instant repeats.
@@ -200,7 +240,7 @@ export class PeanutGallery extends DurableObject {
         (SELECT COUNT(*) FROM flags f WHERE f.msg_id = m.id) AS flags
       FROM messages m ORDER BY m.id DESC LIMIT 200`).toArray();
     const bans = this.sql.exec("SELECT substr(who, 1, 6) AS key, until, name, at FROM bans WHERE until > ? ORDER BY at DESC", now()).toArray();
-    return { ok: true, enabled: this.enabled(), online: this.online(), messages, bans };
+    return { ok: true, enabled: this.enabled(), online: this.online(), messages, bans, words: this.words(), slurs: this.filter().slurs };
   }
 
   adminDo(b) {
@@ -214,9 +254,27 @@ export class PeanutGallery extends DurableObject {
       case "enable":
       case "disable": {
         const on = b.action === "enable";
-        this.sql.exec("INSERT INTO settings (k, v) VALUES ('enabled', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v", on ? "1" : "0");
+        this.put("enabled", on ? "1" : "0");
         this.broadcast({ t: "mode", enabled: on });
         return { enabled: on };
+      }
+      case "words": {
+        // Save the banned-word list and the slur switch, then take down anything already up that breaks the new rules.
+        const words = cleanWords(b.words);
+        const compiled = compileWords(words);
+        this.put("words", JSON.stringify(words));
+        this.put("slurs", b.slurs === false ? "0" : "1");
+        this._filter = { slurs: b.slurs !== false, words: compiled };
+        const live = this.sql.exec("SELECT id, name, body FROM messages WHERE hidden = 0 AND staff = 0").toArray();
+        let removed = 0;
+        for (const r of live) {
+          if (blocked(r.body, this._filter) || blocked(r.name, this._filter)) {
+            this.sql.exec("UPDATE messages SET hidden = 2 WHERE id = ?", r.id);
+            this.broadcast({ t: "gone", id: r.id });
+            removed++;
+          }
+        }
+        return { words, slurs: this._filter.slurs, removed };
       }
       case "delete": {
         msgRow();
@@ -250,7 +308,7 @@ export class PeanutGallery extends DurableObject {
         return {};
       }
       case "post": {
-        const c = checkBody(b.body);
+        const c = checkBody(b.body, { slurs: false, words: null }); // Moto Cal isn't filtered
         if (c.error && !/^Links go to/.test(c.error)) throw new Error(c.error); // Moto Cal can link anywhere
         const body = squash(b.body, MAX_LEN);
         if (!body) throw new Error("Say something first.");

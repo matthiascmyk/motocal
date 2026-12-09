@@ -701,3 +701,8 @@ html.pg-bar .pg-title { font-size: 1.7rem; }
 .pg-admin-list small { color: var(--ink-3); }
 .pg-admin-list .row-btns { display: flex; gap: 6px; margin-top: 4px; }
 .pg-admin-list .btn { min-height: 0; padding: 3px 10px; font-size: 0.8rem; }
+.pg-words { display: grid; gap: 8px; max-width: 640px; }
+.pg-words .chk { display: flex; gap: 8px; align-items: flex-start; }
+.pg-words textarea { font: 0.95rem/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 10px 12px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); resize: vertical; }
+.pg-words textarea:focus { border-color: var(--accent); outline: none; }
+.pg-words p { margin: 0; }
