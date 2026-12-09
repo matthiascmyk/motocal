@@ -335,12 +335,40 @@ page({
           <p>Saving also takes down anything already in the chat that breaks the new list. People see “Not that word. Not in here.” when they try one.</p>
         </form>
       </section>
+      <section id="bd-admin"><h2 class="display">The Board</h2>
+        <p id="bd-state">Loading…</p>
+        <p class="row-btns"><button class="btn primary" type="button" id="bd-photos" hidden></button> <a class="btn" href="/board">Open the board</a></p>
+        <p>Photo uploads stay off until you switch them on here. Three different people reporting a post hides it until you look. Delete takes a post down for good, photos included. Ban keeps the person from posting, voting or reporting for 30 days.</p>
+        <div id="bd-posts"></div>
+        <h3>Accounts</h3><div id="bd-users"></div>
+      </section>
       <section><h2 class="display">Backups</h2><p>The database (submissions, submitters, reports) is copied every Sunday; the last 12 copies are kept.</p><div id="backups"></div><p><button class="btn" type="button" id="backup-now">Back up now</button></p></section>
       <section><h2 class="display">Scout</h2><p>The scout's sources and run log live in the GitHub repo: <code>scout/sources.json</code> and <code>scout/log/</code>.</p></section>
     </div>
   </div>
 </main>`,
   scripts: mod("admin"),
+});
+
+page({
+  file: "board.html", path: "/board", active: "board", bodyClass: "page-board", title: "The Board",
+  description: "The Moto Cal message board: ride plans, builds, tech talk and classifieds for California riders. Every kind of bike.",
+  body: `<main id="main" class="wrap board">
+  <div class="bd-head">
+    <div><p class="bd-eyebrow">Moto Cal message board</p><h1 class="display bd-title">The Board</h1></div>
+    <div class="bd-head-btns" id="bd-head-btns"></div>
+  </div>
+  <nav class="bd-tabs" aria-label="Board sections">
+    <a href="/board" data-tab="feed">Feed</a>
+    <a href="/board?view=classifieds" data-tab="classifieds">Classifieds</a>
+  </nav>
+  <div class="bd-layout">
+    <div class="bd-main" id="bd-main"><p class="loading">Loading the board...</p></div>
+    <aside class="bd-side" id="bd-side" aria-label="Your account and the rules"></aside>
+  </div>
+  <noscript><p>The board needs JavaScript switched on.</p></noscript>
+</main>`,
+  scripts: mod("board"),
 });
 
 page({

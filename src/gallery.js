@@ -58,7 +58,7 @@ export function compileWords(words) {
   return parts.length ? new RegExp(`(?<![\\p{L}\\p{N}])(?:${parts.join("|")})(?![\\p{L}\\p{N}])`, "iu") : null;
 }
 // filter = { slurs: built-in hate-slur filter on?, words: compiled banned-word pattern or null }
-const blocked = (text, filter = { slurs: true, words: null }) => {
+export const blocked = (text, filter = { slurs: true, words: null }) => {
   const plain = deLeet(text);
   if (filter.slurs !== false && SLURS.test(plain)) return true;
   return !!(filter.words && (filter.words.test(plain) || filter.words.test(text.toLowerCase())));
@@ -164,6 +164,8 @@ export class PeanutGallery extends DurableObject {
       return new Response(null, { status: 101, webSocket: client });
     }
     if (url.pathname === "/info") return Response.json({ enabled: this.enabled(), online: this.online(), last: this.last() });
+    // The Board (src/board.js) uses the same banned-word list and slur switch Matthias sets here.
+    if (url.pathname === "/filter") return Response.json({ words: this.words(), slurs: this.filter().slurs });
     if (url.pathname === "/admin/list") return Response.json(this.adminList());
     if (url.pathname === "/admin/do" && request.method === "POST") {
       const b = await request.json().catch(() => ({}));

@@ -8,6 +8,7 @@
 //   GET  /e/<id>         shareable event page;  /e/<id>.ics  one-event calendar file
 //   GET  /feed.ics       subscribable calendar feed, same filters as the site
 //   GET  /api/chat/info  Peanut Gallery: on/off and how many are in;  /api/chat/ws  the room's WebSocket
+//   GET  /board          the message board page;  /api/board/*  its API (src/board.js);  /bp/<id>  board photos
 import META from "../public/data/meta.json";
 import {
   esc, todayPacific, addDays, daysBetween, readFilters, matches, filterSummary, sortEvents,
@@ -15,6 +16,7 @@ import {
 } from "../public/js/render.js";
 import { head, masthead, footer, ASSET_V } from "./chrome.js";
 export { PeanutGallery } from "./gallery.js";
+import { boardApi, boardAdmin, boardDaily, servePhoto, ensureSchema, BOARD_BACKUP_TABLES } from "./board.js";
 
 const SITE = "https://motocal.co";
 const TYPES = new Set(META.types.map((t) => t.id));
@@ -64,9 +66,17 @@ export default {
       if (p === "/api/status" && request.method === "GET") return await status(env);
       if (p === "/api/edits" && request.method === "GET") return await publicEdits(env);
       if (p.startsWith("/api/chat/")) return await chat(request, env, p.slice("/api/chat/".length));
+      if (p.startsWith("/api/board/")) {
+        return await boardApi(request, env, ctx, p.slice("/api/board/".length), {
+          json, bad, ipHash, sameOrigin, eventsById: async (id) => (await loadEvents(env, url)).events.find((e) => e.id === id) || null,
+        });
+      }
       if (p.startsWith("/api/admin/")) return await admin(request, env, url, p.slice("/api/admin/".length));
       if (p.startsWith("/api/")) return bad("Not found.", 404);
       if (p === "/feed.ics") return await feed(env, url);
+      if (p === "/board" || p === "/board/") return await boardPage(env, url);
+      const bp = /^\/bp\/([a-z2-9]{16})$/.exec(p);
+      if (bp) return await servePhoto(request, env, ctx, bp[1]);
       if (p === "/sitemap.xml") return await sitemap(env, url);
       const m = /^\/e\/([a-z0-9][a-z0-9-]{1,140})(\.ics)?\/?$/.exec(p);
       if (m) return await eventPage(env, url, m[1], !!m[2]);
@@ -81,6 +91,7 @@ export default {
   // Daily: forget submitter emails 12 months after their event (privacy promise on the submit page).
   async scheduled(event, env, ctx) {
     if (!env.DB) return;
+    ctx.waitUntil(boardDaily(env).catch((err) => console.error("board daily", err)));
     // Sundays: back up the database too (folded into the daily cron to keep the account's cron count low).
     if (new Date(event.scheduledTime).getUTCDay() === 0) ctx.waitUntil(backup(env));
     const cutoff = addDays(todayPacific(), -365);
@@ -331,7 +342,8 @@ async function submit(request, env) {
 // D1 Time Travel covers the last 30 days on top of that.
 async function backup(env) {
   if (!env.BACKUPS) return;
-  const tables = ["submissions", "submitters", "reports", "edits"];
+  await ensureSchema(env);
+  const tables = ["submissions", "submitters", "reports", "edits", ...BOARD_BACKUP_TABLES];
   const out = { at: new Date().toISOString(), tables: {} };
   for (const t of tables) out.tables[t] = (await env.DB.prepare(`SELECT * FROM ${t}`).all()).results;
   const key = `backup/${out.at.slice(0, 10)}`;
@@ -491,6 +503,10 @@ async function admin(request, env, url, action) {
     return new Response(body, { headers: { "content-type": "application/json", "content-disposition": `attachment; filename="motocal-${name.slice(7)}.json"`, "cache-control": "no-store" } });
   }
   if (action === "backup-now" && request.method === "POST") { await backup(env); return json({ ok: true }); }
+  if (action === "board") {
+    const r = await boardAdmin(request, env, url);
+    return json(r, r.ok ? 200 : 400);
+  }
   if (action === "chat") {
     if (!env.GALLERY) return bad("The Peanut Gallery isn't set up on this Worker.", 503);
     const r = request.method === "POST"
@@ -582,6 +598,15 @@ async function chatWho(request, env) {
   return [...new Uint8Array(buf)].slice(0, 16).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+// ---------------------------------------------------------------- the board page
+// Static shell from public/board.html (built by scripts/build-pages.mjs); served here so it can allow
+// "near me" (geolocation) for the Classifieds distance sort. Everything else on the site keeps it off.
+async function boardPage(env, url) {
+  const res = await env.ASSETS.fetch(new Request(new URL("/board", url.origin)));
+  if (!res.ok) return res;
+  return html(await res.text(), 200, { "permissions-policy": "geolocation=(self), camera=(), microphone=()", "cache-control": "public, max-age=60" });
+}
+
 // ---------------------------------------------------------------- event pages
 async function eventPage(env, url, id, ics) {
   const { events } = await loadEvents(env, url);
@@ -624,7 +649,7 @@ ${footer()}
 async function sitemap(env, url) {
   const { events } = await loadEvents(env, url);
   const from = addDays(todayPacific(), -400);
-  const urls = ["/", "/submit", "/about", "/archive", "/poster"].map((u) => `${SITE}${u}`)
+  const urls = ["/", "/board", "/submit", "/about", "/archive", "/poster"].map((u) => `${SITE}${u}`)
     .concat(events.filter((e) => e.status !== "expected" && (e.end || e.start) >= from).map((e) => `${SITE}/e/${e.id}`));
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join("\n")}\n</urlset>\n`;
   return new Response(body, { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=3600", ...BASE_HEADERS } });

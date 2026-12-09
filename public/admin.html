@@ -20,8 +20,8 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/grenze-gotisch-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script src="/js/theme-init.js?v=20261208d"></script>
-<link rel="stylesheet" href="/css/site.css?v=20261208d">
+<script src="/js/theme-init.js?v=20261209a"></script>
+<link rel="stylesheet" href="/css/site.css?v=20261209a">
 </head>
 <body class="">
 <a class="skip" href="#main">Skip to content</a>
@@ -35,6 +35,7 @@
     <nav class="nav" aria-label="Site">
       <a href="/" data-nav="calendar">Calendar</a>
       <a href="/?view=map" data-nav="map">Map</a>
+      <a href="/board" data-nav="board">Board</a>
       <a href="/submit" data-nav="submit">Submit an event</a>
       <a href="/about" data-nav="about">About</a>
     </nav>
@@ -82,6 +83,13 @@
           <p>Saving also takes down anything already in the chat that breaks the new list. People see “Not that word. Not in here.” when they try one.</p>
         </form>
       </section>
+      <section id="bd-admin"><h2 class="display">The Board</h2>
+        <p id="bd-state">Loading…</p>
+        <p class="row-btns"><button class="btn primary" type="button" id="bd-photos" hidden></button> <a class="btn" href="/board">Open the board</a></p>
+        <p>Photo uploads stay off until you switch them on here. Three different people reporting a post hides it until you look. Delete takes a post down for good, photos included. Ban keeps the person from posting, voting or reporting for 30 days.</p>
+        <div id="bd-posts"></div>
+        <h3>Accounts</h3><div id="bd-users"></div>
+      </section>
       <section><h2 class="display">Backups</h2><p>The database (submissions, submitters, reports) is copied every Sunday; the last 12 copies are kept.</p><div id="backups"></div><p><button class="btn" type="button" id="backup-now">Back up now</button></p></section>
       <section><h2 class="display">Scout</h2><p>The scout's sources and run log live in the GitHub repo: <code>scout/sources.json</code> and <code>scout/log/</code>.</p></section>
     </div>
@@ -120,6 +128,6 @@
     <p><button class="btn primary" type="submit">Open the review queue</button> <button class="btn" type="button" value="cancel" data-close>Cancel</button></p>
   </form>
 </dialog>
-<script type="module" src="/js/admin.js?v=20261208d"></script>
+<script type="module" src="/js/admin.js?v=20261209a"></script>
 </body>
 </html>

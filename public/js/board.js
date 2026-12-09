@@ -1,0 +1,590 @@
+// The Board, in the browser. One page; the URL picks the view:
+//   /board                    the Feed (?sort=active|hot|new &tag= &page=)
+//   /board?view=classifieds   Classifieds (filters live in the URL too)
+//   /board?t=<id>             a thread or listing, with its replies
+//   /board?view=new | sell    write a post | post a listing
+//   /board?view=join | me     sign up or sign in | your profile
+//   /board?link=<token>       a one-time sign-in link from another device (or an email)
+// Talks to /api/board/* (src/board.js). Matthias, signed in to admin in this tab, gets mod buttons.
+import { $, $$, initChrome, toast, getEvents } from "./ui.js";
+import { esc, shortWhen, todayPacific } from "./render.js";
+
+initChrome();
+const params = new URLSearchParams(location.search);
+const main = $("#bd-main"), side = $("#bd-side"), headBtns = $("#bd-head-btns");
+let ME = null, PHOTOS = false, EMAIL = false, TAGS = [];
+const adminPass = () => { try { return sessionStorage.getItem("motocal.admin") || ""; } catch { return ""; } };
+const KIND = { sell: "For sale", want: "Wanted", trade: "Trade", free: "Free" };
+const CATS = { parts: "Parts", bikes: "Bikes", gear: "Gear", tools: "Tools", other: "Other" };
+const LETTERS = "ABCDEFGHIJ";
+const SORT_HELP = {
+  active: "Threads with the newest replies on top. Any reply bumps a thread back up.",
+  hot: "Upvotes, fading with age, so new threads get a shot.",
+  new: "Newest threads first.",
+};
+const UP = `<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+async function api(path, body) {
+  const r = await fetch(`/api/board/${path}`, body === undefined ? {} : { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({ ok: false, error: `Something broke (${r.status}). Try again.` }));
+  if (!j.ok) { const e = new Error(j.error || "That didn't work."); e.status = r.status; throw e; }
+  return j;
+}
+async function adminApi(body) {
+  const r = await fetch("/api/admin/board", { method: "POST", headers: { authorization: `Bearer ${adminPass()}`, "content-type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({}));
+  if (!j.ok) throw new Error(j.error || "That didn't work.");
+  return j;
+}
+
+// ---------------------------------------------------------------- little formatters
+function ago(iso) {
+  const s = (Date.now() - Date.parse(iso)) / 1000;
+  if (s < 60) return "just now";
+  if (s < 3600) return `${Math.floor(s / 60)} min ago`;
+  if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
+  if (s < 172800) return "yesterday";
+  if (s < 7 * 86400) return `${Math.floor(s / 86400)} days ago`;
+  const d = new Date(iso);
+  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", ...(d.getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
+}
+const kfmt = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n));
+const money = (n) => `$${Number(n).toLocaleString("en-US")}`;
+const plural = (n, w) => `${n} ${n === 1 ? w : w.endsWith("y") ? `${w.slice(0, -1)}ies` : `${w}s`}`;
+const month = (ym) => { const [y, m] = ym.split("-").map(Number); return new Date(Date.UTC(y, m - 1, 15)).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }); };
+const initials = (h) => (h.replace(/[^A-Za-z0-9]/g, "").slice(0, 2) || "?").toUpperCase();
+const bike = (b) => (b ? `<span class="bd-bike">${esc(b)}</span>` : "");
+const tagChip = (t) => `<a class="bd-tag" href="/board?tag=${esc(t)}">#${esc(t)}</a>`;
+function priceText(l) {
+  if (l.listingType === "sell") return money(l.price ?? 0);
+  if (l.listingType === "free") return "Free";
+  if (l.listingType === "want") return l.price != null ? `Wanted, up to ${money(l.price)}` : "Wanted";
+  return l.price != null ? `Trade or ${money(l.price)}` : "Trade";
+}
+
+function linkify(raw) {
+  let out = "", last = 0;
+  for (const m of raw.matchAll(/(?:https?:\/\/|www\.)[^\s<>"]+/gi)) {
+    const u = m[0].replace(/[).,!?:;'"]+$/, "");
+    out += esc(raw.slice(last, m.index));
+    out += `<a href="${esc(u.startsWith("http") ? u : `https://${u}`)}" rel="nofollow ugc noopener" target="_blank">${esc(u)}</a>`;
+    last = m.index + u.length;
+  }
+  return out + esc(raw.slice(last));
+}
+const bodyHTML = (t) => (t ? t.split(/\n{2,}/).map((p) => `<p>${linkify(p).replace(/\n/g, "<br>")}</p>`).join("") : "");
+
+// ---------------------------------------------------------------- routes
+function gmapsUrl(stops) {
+  const p = new URLSearchParams({ api: "1", origin: stops[0], destination: stops[stops.length - 1], travelmode: "driving" });
+  if (stops.length > 2) p.set("waypoints", stops.slice(1, -1).join("|"));
+  return `https://www.google.com/maps/dir/?${p}`;
+}
+const wazeUrl = (stop) => `https://waze.com/ul?${new URLSearchParams({ q: stop, navigate: "yes" })}`;
+function routeCard(stops) {
+  return `<div class="bd-route">
+    <div class="bd-route-h"><span class="bd-eyebrow">Route</span><span class="bd-small">${stops.length} stops</span></div>
+    <ol class="bd-route-stops">${stops.map((s, i) => `<li><span class="bd-stop" aria-hidden="true">${LETTERS[i]}</span>${esc(s)}</li>`).join("")}</ol>
+    <p class="bd-row"><a class="btn primary" href="${esc(gmapsUrl(stops))}" target="_blank" rel="noopener">Open in Google Maps</a>
+      <a class="btn" href="${esc(wazeUrl(stops[0]))}" target="_blank" rel="noopener">Waze to the start</a>
+      <button class="btn" type="button" data-copy="${esc(stops.map((s, i) => `${LETTERS[i]}. ${s}`).join("\n"))}">Copy stops</button></p>
+    <p class="bd-small">Google Maps gets the whole route${stops.length > 5 ? " (from a phone's browser it may only take the first 5 stops; the app or a computer takes them all)" : ""}. Waze only takes one destination, so it gets you to the start.</p>
+  </div>`;
+}
+
+// ---------------------------------------------------------------- shared pieces
+function setTab(which) {
+  for (const a of $$(".bd-tabs a")) {
+    if (a.dataset.tab === which) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  }
+}
+function headButton(view, label) {
+  headBtns.innerHTML = `<a class="btn primary bd-big" href="${ME ? `/board?view=${view}` : "/board?view=join"}"><span aria-hidden="true">+</span> ${esc(label)}</a>`;
+}
+function pager(page, pages, href) {
+  if (pages <= 1) return "";
+  const nums = [...new Set([1, page - 1, page, page + 1, pages])].filter((n) => n >= 1 && n <= pages).sort((a, b) => a - b);
+  return `<nav class="bd-pager" aria-label="Pages"><span class="bd-small">Page ${page} of ${pages}</span><span class="bd-row">
+    ${nums.map((n) => `<a class="btn${n === page ? " primary" : ""}" href="${href(n)}"${n === page ? ' aria-current="page"' : ""}>${n}</a>`).join("")}
+    ${page < pages ? `<a class="btn" href="${href(page + 1)}">Next</a>` : ""}</span></nav>`;
+}
+function renderSide() {
+  side.innerHTML = `${ME ? `<section class="bd-card">
+      <div class="bd-me"><span class="bd-av" aria-hidden="true">${esc(initials(ME.handle))}</span>
+        <div><strong>${esc(ME.handle)}</strong><br>${bike(ME.bike)}</div></div>
+      <dl class="bd-stats"><div><dt>Posts</dt><dd>${kfmt(ME.posts || 0)}</dd></div><div><dt>Upvotes</dt><dd>${kfmt(ME.upvotes || 0)}</dd></div><div><dt>Joined</dt><dd>${month(ME.joined)}</dd></div></dl>
+      ${ME.banned ? `<p class="form-msg err">You're off the board for now.</p>` : ""}
+      <p class="bd-row"><a class="btn" href="/board?view=me">Your profile</a> <button class="btn" type="button" id="bd-signout">Sign out</button></p>
+    </section>` : params.get("view") === "join" ? "" : `<section class="bd-card"><h2 class="bd-h2">Join the board</h2>
+      <p>A handle, an email and what you ride. No password.</p>
+      <p class="bd-row"><a class="btn primary" href="/board?view=join">Sign up</a> <a class="btn" href="/board?view=join#signin">Sign in</a></p></section>`}
+    <section class="bd-card"><h2 class="bd-h2">House rules</h2>
+      <ol class="bd-rules"><li>Don't be a cunt.</li><li>No scams.</li><li>Spam and ragebaiters get banned.</li></ol></section>`;
+  const so = $("#bd-signout");
+  if (so) so.addEventListener("click", async () => { await api("signout", {}).catch(() => {}); location.href = "/board"; });
+}
+function fail(err) {
+  main.innerHTML = `<div class="bd-empty"><p>${esc(err.message || "Something broke. Try again.")}</p><p><a class="btn" href="/board">Back to the board</a></p></div>`;
+}
+
+// ---------------------------------------------------------------- the Feed
+function feedUrl(o) {
+  const p = new URLSearchParams();
+  if (o.sort && o.sort !== "active") p.set("sort", o.sort);
+  if (o.tag) p.set("tag", o.tag);
+  if (o.page && o.page > 1) p.set("page", o.page);
+  return `/board${p.toString() ? `?${p}` : ""}`;
+}
+async function feed() {
+  setTab("feed");
+  headButton("new", "New post");
+  const d = await api(`threads?${new URLSearchParams({ sort: params.get("sort") || "active", tag: params.get("tag") || "", page: params.get("page") || "1" })}`);
+  const rows = d.threads.map((t) => `<tr class="${t.pinned ? "pinned" : ""}">
+      <td class="bd-vote"><button class="bd-up" type="button" data-vote="${esc(t.opPostId)}" aria-pressed="${t.voted}" aria-label="Upvote: ${esc(t.title)}">${UP}</button><span class="bd-score" data-count="${esc(t.opPostId)}">${t.score}</span></td>
+      <td class="bd-topic">
+        ${t.pinned ? `<span class="bd-eyebrow">Pinned</span>` : ""}
+        <a class="bd-ttl" href="/board?t=${esc(t.id)}">${esc(t.title)}</a>
+        <span class="bd-meta">${t.tags.map(tagChip).join("")}${t.eventId ? `<span class="bd-cal">On the calendar</span>` : ""}${t.hasRoute ? `<span class="bd-cal">Route</span>` : ""}${t.photos ? `<span class="bd-small">${plural(t.photos, "photo")}</span>` : ""}${t.locked ? `<span class="bd-small">Locked</span>` : ""}</span>
+        <span class="bd-by">by <strong>${esc(t.author.handle)}</strong> ${bike(t.author.bike)} · ${ago(t.createdAt)}</span>
+      </td>
+      <td class="bd-num"><span class="bd-mobile-label">Replies </span>${t.replies}</td>
+      <td class="bd-num"><span class="bd-mobile-label">Views </span>${kfmt(t.views)}</td>
+      <td class="bd-last"><span class="bd-mobile-label">Last post </span>${ago(t.lastAt)} <span class="bd-lastby">by ${esc(t.lastBy)}</span></td>
+    </tr>`).join("");
+  main.innerHTML = `
+    <div class="bd-bar">
+      <div class="bd-chips" role="group" aria-label="Sort">${["active", "hot", "new"].map((s) => `<a class="bd-chip" href="${feedUrl({ sort: s, tag: d.tag })}"${s === d.sort ? ' aria-current="true"' : ""}>${s[0].toUpperCase() + s.slice(1)}</a>`).join("")}</div>
+      <p class="bd-small">${SORT_HELP[d.sort]}</p>
+    </div>
+    <div class="bd-chips bd-tagbar" role="group" aria-label="Filter by tag">${["", ...TAGS].map((t) => `<a class="bd-chip" href="${feedUrl({ sort: d.sort, tag: t })}"${t === (d.tag || "") ? ' aria-current="true"' : ""}>${t ? `#${esc(t)}` : "All"}</a>`).join("")}</div>
+    ${d.threads.length ? `<table class="bd-table">
+      <thead><tr><th scope="col" class="bd-vote">Votes</th><th scope="col">Topic</th><th scope="col" class="bd-num">Replies</th><th scope="col" class="bd-num">Views</th><th scope="col">Last post</th></tr></thead>
+      <tbody>${rows}</tbody></table>`
+    : `<div class="bd-empty"><p>${d.tag ? `Nothing tagged #${esc(d.tag)} yet.` : "Nobody's posted yet. Be the first."}</p><p><a class="btn primary" href="${ME ? "/board?view=new" : "/board?view=join"}">Start a thread</a></p></div>`}
+    ${pager(d.page, d.pages, (n) => feedUrl({ sort: d.sort, tag: d.tag, page: n }))}`;
+}
+
+// ---------------------------------------------------------------- Classifieds
+async function classifieds() {
+  setTab("classifieds");
+  headButton("sell", "Post a listing");
+  const q = new URLSearchParams(location.search);
+  q.delete("view");
+  const near = q.get("near") || "", hasGeo = q.has("lat");
+  const sel = (name, opts, cur) => `<select name="${name}" id="cf-${name}">${opts.map(([v, l]) => `<option value="${esc(v)}"${String(v) === String(cur ?? "") ? " selected" : ""}>${esc(l)}</option>`).join("")}</select>`;
+  main.innerHTML = `<form class="bd-filters" id="cf">
+      <label class="bd-f"><span>Type</span>${sel("type", [["", "All types"], ...Object.entries(KIND)], q.get("type"))}</label>
+      <label class="bd-f"><span>Category</span>${sel("cat", [["", "All categories"], ...Object.entries(CATS)], q.get("cat"))}</label>
+      <div class="bd-f"><span id="cf-from">Distance from</span>
+        <div class="bd-row" role="group" aria-labelledby="cf-from">
+          <button class="btn${hasGeo ? " primary" : ""}" type="button" id="cf-me" aria-pressed="${hasGeo}">Near me</button>
+          <input name="near" aria-label="Or a city or ZIP" placeholder="or city / ZIP" value="${esc(near)}" size="12" maxlength="80">
+        </div></div>
+      <label class="bd-f"><span>Within</span>${sel("within", [["", "Any distance"], ["10", "10 mi"], ["25", "25 mi"], ["50", "50 mi"], ["100", "100 mi"], ["250", "250 mi"]], q.get("within"))}</label>
+      <label class="bd-f"><span>Max price</span><input name="max" inputmode="numeric" placeholder="$ any" value="${esc(q.get("max") || "")}" size="7" maxlength="8"></label>
+      <label class="bd-check"><input type="checkbox" name="photos" value="1"${q.get("photos") === "1" ? " checked" : ""}> Has photos</label>
+      <label class="bd-f"><span>Sort</span>${sel("sort", [["closest", "Closest first"], ["new", "Newest"], ["price", "Price, low to high"]], q.get("sort") || (hasGeo || near ? "closest" : "new"))}</label>
+      <button class="btn primary" type="submit">Show</button>
+    </form>
+    <div id="cf-list"><p class="loading">Loading listings...</p></div>`;
+  const f = $("#cf");
+  const go = (extra = {}) => {
+    const p = new URLSearchParams({ view: "classifieds" });
+    for (const [k, v] of new FormData(f)) if (v) p.set(k, v);
+    if (hasGeo && !extra.dropGeo && !p.get("near")) { p.set("lat", q.get("lat")); p.set("lng", q.get("lng")); }
+    for (const [k, v] of Object.entries(extra)) if (k !== "dropGeo") p.set(k, v);
+    if (p.get("near")) { p.delete("lat"); p.delete("lng"); }
+    location.search = p.toString();
+  };
+  f.addEventListener("submit", (e) => { e.preventDefault(); go(); });
+  $("#cf-me").addEventListener("click", () => {
+    if (hasGeo) { f.elements.near.value = ""; return go({ dropGeo: true }); }
+    if (!navigator.geolocation) return toast("This browser can't share your location. Type a city or ZIP.");
+    toast("Finding you...");
+    navigator.geolocation.getCurrentPosition(
+      (pos) => { f.elements.near.value = ""; go({ lat: pos.coords.latitude.toFixed(2), lng: pos.coords.longitude.toFixed(2), sort: "closest" }); },
+      () => toast("Couldn't get your location. Type a city or ZIP instead."),
+      { maximumAge: 600000, timeout: 10000 },
+    );
+  });
+  let d;
+  try { d = await api(`listings?${q}`); } catch (err) { $("#cf-list").innerHTML = `<div class="bd-empty"><p>${esc(err.message)}</p></div>`; return; }
+  const pageHref = (n) => { const p = new URLSearchParams(location.search); p.set("page", n); return `/board?${p}`; };
+  $("#cf-list").innerHTML = d.listings.length ? `
+    <p class="bd-small">${plural(d.total, "listing")}${d.from ? `, ${d.sort === "closest" ? "closest first, " : ""}measured from ${d.from === "you" ? "you" : esc(d.from)}` : ""}.</p>
+    <div class="bd-grid">${d.listings.map((l) => `<article class="bd-listing${l.sold ? " sold" : ""}">
+      <a class="bd-lphoto" href="/board?t=${esc(l.id)}" tabindex="-1" aria-hidden="true">${l.cover ? `<img src="/bp/${esc(l.cover)}" alt="" loading="lazy">` : `<span>No photo</span>`}</a>
+      <div class="bd-lbody">
+        <div class="bd-lprice"><strong>${l.sold ? `<s>${esc(priceText(l))}</s>` : esc(priceText(l))}</strong>${l.sold || l.listingType === "sell" ? `<span class="bd-kind">${l.sold ? "Sold" : "For sale"}</span>` : ""}</div>
+        <a class="bd-ltitle" href="/board?t=${esc(l.id)}">${esc(l.title)}</a>
+        <span class="bd-dist">${l.miles != null ? `${kfmt(l.miles)} mi · ` : ""}${esc(l.city || "")}</span>
+        <span class="bd-small">${ago(l.createdAt)}${l.photos ? ` · ${plural(l.photos, "photo")}` : ""} · ${CATS[l.category] || ""}</span>
+        <span class="bd-small">${esc(l.author.handle)} ${bike(l.author.bike)}</span>
+      </div></article>`).join("")}</div>
+    ${pager(d.page, d.pages, pageHref)}`
+    : `<div class="bd-empty"><p>No listings match that yet.</p><p><a class="btn primary" href="${ME ? "/board?view=sell" : "/board?view=join"}">Post a listing</a></p></div>`;
+}
+
+// ---------------------------------------------------------------- a thread
+async function thread(id) {
+  const page = Number(params.get("page")) || 1;
+  const d = await api(`thread?${new URLSearchParams({ id, page })}`);
+  const t = d.thread, listing = t.kind === "listing";
+  setTab(listing ? "classifieds" : "feed");
+  headButton(listing ? "sell" : "new", listing ? "Post a listing" : "New post");
+  document.title = `${t.title} | The Board | Moto Cal`;
+  const isAdmin = !!adminPass();
+  const reactions = (p) => [["up", null], ["in", "I'm in"], ["respect", "Respect"], ["ha", "Ha"]].map(([k, label]) => {
+    const n = p.counts[k] || 0, on = p.reacted.includes(k);
+    if (k === "up") return `<button class="bd-react${on ? " on" : ""}" type="button" data-react="up" data-post="${esc(p.id)}" aria-pressed="${on}" aria-label="Upvote">${UP}<span data-n>${n}</span></button>`;
+    return `<button class="bd-react${on ? " on" : ""}" type="button" data-react="${k}" data-post="${esc(p.id)}" aria-pressed="${on}">${label}<span data-n>${n ? ` · ${n}` : ""}</span></button>`;
+  }).join("");
+  const posts = d.posts.map((p, i) => `<article class="bd-post${p.user.handle === "Moto Cal" ? " staff" : ""}" id="p-${esc(p.id)}">
+      <div class="bd-who">
+        <span class="bd-av big" aria-hidden="true">${esc(initials(p.user.handle || "?"))}</span>
+        <strong>${esc(p.user.handle)}</strong>${bike(p.user.bike)}
+        ${p.op ? `<span class="bd-op">${listing ? "Seller" : "Started thread"}</span>` : ""}
+        <span class="bd-whostats"><span>Posts ${kfmt(p.user.posts || 0)}</span> <span>Upvotes ${kfmt(p.user.upvotes || 0)}</span> <span>Joined ${p.user.joined ? month(p.user.joined) : ""}</span></span>
+      </div>
+      <div class="bd-postbody">
+        <div class="bd-posthead"><span>${new Date(p.createdAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}</span><a href="#p-${esc(p.id)}">#${(page - 1) * 50 + i + 1}</a></div>
+        ${p.quote ? `<blockquote class="bd-quote"><span class="bd-eyebrow">${esc(p.quote.handle || "")} wrote</span>${bodyHTML(p.quote.body)}</blockquote>` : ""}
+        <div class="bd-text">${bodyHTML(p.body)}</div>
+        ${p.route ? routeCard(p.route) : ""}
+        ${p.photos.length ? `<div class="bd-photos">${p.photos.map((ph) => `<a href="/bp/${esc(ph)}" target="_blank" rel="noopener"><img src="/bp/${esc(ph)}" alt="Photo from ${esc(p.user.handle)}" loading="lazy"></a>`).join("")}</div>` : ""}
+        <div class="bd-reacts">${reactions(p)}
+          <span class="bd-tools">${ME && !t.locked ? `<button class="bd-ghost" type="button" data-quote="${esc(p.id)}" data-who="${esc(p.user.handle)}">Quote</button>` : ""}${ME && !p.mine ? `<button class="bd-ghost" type="button" data-flag="${esc(p.id)}">Report</button>` : ""}
+          ${isAdmin ? `<button class="bd-ghost" type="button" data-adm="hide" data-post="${esc(p.id)}">Hide</button><button class="bd-ghost" type="button" data-adm="delete" data-post="${esc(p.id)}">Delete for good</button>${p.user.id ? `<button class="bd-ghost" type="button" data-adm="ban" data-user="${esc(p.user.id)}">Ban 30 days</button>` : ""}` : ""}</span>
+        </div>
+        ${p.user.signature ? `<div class="bd-sig">${linkify(p.user.signature)}</div>` : ""}
+      </div>
+    </article>`).join("");
+  const crumbs = listing ? `<a href="/board?view=classifieds">Classifieds</a>` : `<a href="/board">Feed</a>${t.tags[0] ? ` / ${tagChip(t.tags[0])}` : ""}`;
+  main.innerHTML = `<nav class="bd-crumb" aria-label="Breadcrumb">${crumbs}</nav>
+    <header class="bd-thead">
+      <h2 class="bd-ttl-big">${esc(t.title)}</h2>
+      <p class="bd-meta">${t.tags.map(tagChip).join("")}${d.event ? `<a class="bd-cal" href="/e/${esc(d.event.id)}">On the calendar: ${esc(d.event.title)}, ${esc(shortWhen(d.event))}</a>` : ""}
+        <span class="bd-small">${plural(t.replies, "reply")} · ${plural(t.views, "view")} · started ${ago(t.createdAt)}${t.locked ? " · locked" : ""}</span></p>
+      ${listing ? `<div class="bd-lbox"><strong class="bd-lbig">${esc(priceText(t))}</strong>
+        <span>${t.sold ? "Sold" : KIND[t.listingType]} · ${CATS[t.category] || ""} · ${esc(t.city || "")}</span>
+        ${d.mine ? `<button class="btn" type="button" data-sold="${t.sold ? 0 : 1}">${t.sold ? "Mark it available" : "Mark it sold"}</button>` : ""}</div>` : ""}
+      ${isAdmin ? `<p class="bd-row bd-admbar"><span class="bd-eyebrow">Mod</span>
+        <button class="btn" type="button" data-adm="${t.pinned ? "unpin" : "pin"}">${t.pinned ? "Unpin" : "Pin"}</button>
+        <button class="btn" type="button" data-adm="${t.locked ? "unlock" : "lock"}">${t.locked ? "Unlock" : "Lock"}</button></p>` : ""}
+    </header>
+    <div class="bd-posts">${posts}</div>
+    ${pager(d.page, d.pages, (n) => `/board?t=${esc(id)}&page=${n}`)}
+    <section class="bd-card bd-replybox" id="reply" aria-label="Reply">
+      ${t.locked ? `<p>This thread is locked.</p>` : ME ? (ME.banned ? `<p>You're off the board for now.</p>` : `<h2 class="bd-h2">${listing ? "Ask about it" : "Reply"}</h2>
+        <form id="bd-reply" class="bd-form">${composerFields({ bodyLabel: "Your reply", required: false })}
+          <p class="bd-row bd-send"><span class="bd-small">Posting as <strong>${esc(ME.handle)}</strong> ${bike(ME.bike)}</span><button class="btn primary bd-big" type="submit">Post reply</button></p>
+          <p class="form-msg" role="status"></p></form>`)
+        : `<p><a class="btn primary" href="/board?view=join">Sign up to reply</a> <a class="btn" href="/board?view=join#signin">Sign in</a></p>`}
+    </section>`;
+  const f = $("#bd-reply");
+  if (f) {
+    const c = bindComposer(f);
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      await send(f, async () => {
+        await api("reply", { threadId: id, body: f.elements.body.value, quoteId: f.dataset.quote || null, route: c.route(), photos: c.photos() });
+        history.replaceState(null, "", `/board?t=${encodeURIComponent(id)}${d.pages > 1 ? `&page=${d.pages}` : ""}#reply`);
+        location.reload();
+      });
+    });
+  }
+  main.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-adm], [data-sold], [data-quote]");
+    if (!b) return;
+    if (b.dataset.quote && f) {
+      f.dataset.quote = b.dataset.quote;
+      let chip = $(".bd-quoting", f);
+      if (!chip) { chip = document.createElement("p"); chip.className = "bd-quoting bd-small"; f.prepend(chip); }
+      chip.innerHTML = `Quoting <strong>${esc(b.dataset.who)}</strong>. <button class="bd-ghost" type="button">Don't quote</button>`;
+      $("button", chip).addEventListener("click", () => { delete f.dataset.quote; chip.remove(); });
+      f.elements.body.focus();
+      return;
+    }
+    if (b.dataset.sold) {
+      try { await api("sold", { threadId: id, sold: b.dataset.sold === "1" }); location.reload(); } catch (err) { toast(err.message); }
+      return;
+    }
+    const a = b.dataset.adm;
+    if (a === "delete" && !confirm("Delete this post for good, photos too?")) return;
+    if (a === "ban" && !confirm("Ban this person for 30 days?")) return;
+    try {
+      await adminApi({ action: a, postId: b.dataset.post, threadId: id, userId: b.dataset.user, days: 30 });
+      toast("Done."); setTimeout(() => location.reload(), 500);
+    } catch (err) { toast(err.message); }
+  });
+  if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+}
+
+// ---------------------------------------------------------------- writing: body, photos, route
+function composerFields({ bodyLabel = "Your post", required = true, rows = 6 } = {}) {
+  return `<label class="f bd-full"><span>${bodyLabel}</span><textarea name="body" rows="${rows}" maxlength="5000"${required ? " required" : ""}></textarea></label>
+    ${PHOTOS ? `<div class="bd-full"><div class="bd-thumbs"></div>
+      <label class="btn bd-addphotos"><input type="file" accept="image/*" multiple class="visually-hidden"> Add photos</label>
+      <span class="bd-small">Up to 8. Location data is stripped before they upload.</span></div>` : ""}
+    <div class="bd-full bd-routebox">
+      <button class="btn" type="button" data-route-toggle>Add a route</button>
+      <div class="bd-route-ed" hidden>
+        <p class="bd-small">Stops in order: a start, anything along the way, and a finish. An address, a place name or a "lat, lng" all work. Up to 10.</p>
+        <ol class="bd-stops"></ol>
+        <p class="bd-row"><button class="btn" type="button" data-add-stop>Add a stop</button> <a class="btn" target="_blank" rel="noopener" data-test-route href="#">Check it in Google Maps</a> <button class="btn" type="button" data-route-clear>Remove the route</button></p>
+      </div>
+    </div>`;
+}
+function bindComposer(root) {
+  const photos = [];
+  const ed = $(".bd-route-ed", root), list = $(".bd-stops", root), toggle = $("[data-route-toggle]", root);
+  const stops = () => $$("input", list).map((i) => i.value.trim()).filter(Boolean);
+  const relabel = () => $$("li", list).forEach((li, i) => { $(".bd-stop", li).textContent = LETTERS[i]; $("input", li).setAttribute("aria-label", `Stop ${LETTERS[i]}`); });
+  const addStop = (v = "") => {
+    if ($$("li", list).length >= 10) return toast("Ten stops is the most.");
+    const li = document.createElement("li");
+    li.innerHTML = `<span class="bd-stop" aria-hidden="true"></span><input maxlength="120" placeholder="Address, place or lat, lng">
+      <button class="bd-ghost" type="button" data-mv="-1" aria-label="Move up">↑</button><button class="bd-ghost" type="button" data-mv="1" aria-label="Move down">↓</button><button class="bd-ghost" type="button" data-rm aria-label="Remove this stop">×</button>`;
+    $("input", li).value = v;
+    list.append(li); relabel();
+    return li;
+  };
+  toggle.addEventListener("click", () => {
+    ed.hidden = false; toggle.hidden = true;
+    if (!$$("li", list).length) { addStop(); addStop(); }
+    $("input", list).focus();
+  });
+  $("[data-add-stop]", root).addEventListener("click", () => { const li = addStop(); if (li) $("input", li).focus(); });
+  $("[data-route-clear]", root).addEventListener("click", () => { list.innerHTML = ""; ed.hidden = true; toggle.hidden = false; });
+  $("[data-test-route]", root).addEventListener("click", (e) => {
+    const s = stops();
+    if (s.length < 2) { e.preventDefault(); return toast("Add a start and a finish first."); }
+    e.currentTarget.href = gmapsUrl(s);
+  });
+  list.addEventListener("click", (e) => {
+    const li = e.target.closest("li");
+    if (!li) return;
+    if (e.target.closest("[data-rm]")) { li.remove(); relabel(); }
+    const mv = e.target.closest("[data-mv]");
+    if (mv) {
+      const sib = mv.dataset.mv === "-1" ? li.previousElementSibling : li.nextElementSibling;
+      if (sib) mv.dataset.mv === "-1" ? sib.before(li) : sib.after(li);
+      relabel();
+    }
+  });
+  const file = $('input[type="file"]', root);
+  if (file) file.addEventListener("change", async () => {
+    const thumbs = $(".bd-thumbs", root);
+    for (const fl of [...file.files]) {
+      if (photos.length >= 8) { toast("Eight photos is the most."); break; }
+      const ph = document.createElement("span");
+      ph.className = "bd-thumb busy"; ph.textContent = "Uploading";
+      thumbs.append(ph);
+      try {
+        const { blob, thumb } = await shrink(fl);
+        const r = await fetch("/api/board/photo", { method: "POST", headers: { "content-type": "image/jpeg" }, body: blob });
+        const j = await r.json().catch(() => ({}));
+        if (!j.ok) throw new Error(j.error || "That photo didn't upload.");
+        photos.push(j.id);
+        ph.className = "bd-thumb"; ph.textContent = "";
+        ph.innerHTML = `<img src="${thumb}" alt=""><button type="button" aria-label="Remove this photo">×</button>`;
+        $("button", ph).addEventListener("click", () => { photos.splice(photos.indexOf(j.id), 1); ph.remove(); });
+      } catch (err) { ph.remove(); toast(err.message || "That photo didn't work. Try a JPEG."); }
+    }
+    file.value = "";
+  });
+  return { route: () => (ed.hidden ? null : stops()), photos: () => photos.slice() };
+}
+// Resize to 1600 px and re-encode as JPEG in the browser: smaller uploads, and no GPS or camera data.
+async function shrink(fl) {
+  const bmp = await createImageBitmap(fl, { imageOrientation: "from-image" });
+  const draw = (max) => {
+    const s = Math.min(1, max / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(bmp.width * s); c.height = Math.round(bmp.height * s);
+    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    return c;
+  };
+  const big = draw(1600);
+  let blob = await new Promise((r) => big.toBlob(r, "image/jpeg", 0.82));
+  if (blob && blob.size > 1_400_000) blob = await new Promise((r) => big.toBlob(r, "image/jpeg", 0.6));
+  if (!blob) throw new Error("That photo didn't work. Try a JPEG.");
+  return { blob, thumb: draw(200).toDataURL("image/jpeg", 0.7) };
+}
+async function send(form, fn) {
+  const btn = $('button[type="submit"]', form), msg = $(".form-msg", form);
+  btn.disabled = true; msg.textContent = ""; msg.classList.remove("err");
+  try { await fn(); } catch (err) {
+    msg.textContent = err.message; msg.classList.add("err");
+    if (err.status === 401) msg.innerHTML = `${esc(err.message)} <a href="/board?view=join">Sign in</a>`;
+  } finally { btn.disabled = false; }
+}
+
+// ---------------------------------------------------------------- new thread / new listing
+async function compose(kind) {
+  const listing = kind === "listing";
+  setTab(listing ? "classifieds" : "feed");
+  headBtns.innerHTML = "";
+  if (!ME) { location.replace("/board?view=join"); return; }
+  document.title = `${listing ? "Post a listing" : "New post"} | The Board | Moto Cal`;
+  let events = [];
+  if (!listing) {
+    try {
+      const today = todayPacific();
+      events = (await getEvents()).events.filter((e) => (e.end || e.start) >= today && e.status !== "cancelled").slice(0, 150);
+    } catch {}
+  }
+  main.innerHTML = `<form class="bd-form bd-card" id="bd-new">
+    <h2 class="bd-h2">${listing ? "Post a listing" : "New post"}</h2>
+    ${listing ? `<fieldset class="bd-full bd-seg"><legend>What kind?</legend>${Object.entries(KIND).map(([k, l], i) => `<label><input type="radio" name="listingType" value="${k}"${i === 0 ? " checked" : ""}> ${l}</label>`).join("")}</fieldset>` : ""}
+    <label class="f bd-full"><span>Title</span><input name="title" maxlength="120" required placeholder="${listing ? "What is it?" : "What's it about?"}"></label>
+    ${listing ? `<label class="f"><span>Price in dollars</span><input name="price" inputmode="numeric" maxlength="9" placeholder="$"><small class="bd-small">Needed for a sale. For wanted or trade it's optional.</small></label>
+      <label class="f"><span>Category</span><select name="category">${Object.entries(CATS).map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select></label>
+      <label class="f bd-full"><span>Where is it? A city or ZIP</span><input name="city" maxlength="60" required placeholder="Oakland"><small class="bd-small">Used for the distance sort. Don't put your street address.</small></label>`
+    : `<fieldset class="bd-full bd-seg"><legend>Tags, up to 3</legend>${TAGS.map((t) => `<label><input type="checkbox" name="tags" value="${esc(t)}"> #${esc(t)}</label>`).join("")}</fieldset>
+      <label class="f bd-full"><span>About an event on the calendar? (optional)</span><select name="eventId"><option value="">No</option>${events.map((e) => `<option value="${esc(e.id)}">${esc(shortWhen(e))}: ${esc(e.title)}</option>`).join("")}</select></label>`}
+    ${composerFields({ bodyLabel: listing ? "Details: condition, what fits it, how to reach you on here" : "Your post", required: !listing, rows: 8 })}
+    <p class="bd-row bd-send bd-full"><span class="bd-small">Posting as <strong>${esc(ME.handle)}</strong> ${bike(ME.bike)}${listing ? ". Listings run 30 days." : ""}</span><button class="btn primary bd-big" type="submit">${listing ? "Post listing" : "Post it"}</button></p>
+    <p class="form-msg bd-full" role="status"></p>
+  </form>`;
+  const f = $("#bd-new");
+  const c = bindComposer(f);
+  if (!listing) f.addEventListener("change", (e) => {
+    if (e.target.name === "tags" && $$('input[name="tags"]:checked', f).length > 3) { e.target.checked = false; toast("Three tags at most."); }
+  });
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(f, async () => {
+      const body = { kind, title: f.elements.title.value, body: f.elements.body.value, route: c.route(), photos: c.photos() };
+      if (listing) Object.assign(body, { listingType: f.elements.listingType.value, price: f.elements.price.value, category: f.elements.category.value, city: f.elements.city.value });
+      else Object.assign(body, { tags: $$('input[name="tags"]:checked', f).map((i) => i.value), eventId: f.elements.eventId.value || null });
+      const r = await api("thread", body);
+      location.href = `/board?t=${encodeURIComponent(r.id)}`;
+    });
+  });
+}
+
+// ---------------------------------------------------------------- sign up, sign in, profile
+function join() {
+  setTab(null);
+  headBtns.innerHTML = "";
+  document.title = "Join the board | Moto Cal";
+  if (ME) { location.replace("/board?view=me"); return; }
+  main.innerHTML = `<form class="bd-form bd-card" id="bd-join">
+      <h2 class="bd-h2">Sign up</h2>
+      <p class="bd-full">No password. You're signed in on this device right away.</p>
+      <label class="f"><span>Handle</span><input name="handle" maxlength="20" required pattern="[A-Za-z0-9_]{3,20}" autocomplete="username" placeholder="kickstart_kat"><small class="bd-small">Shows on everything you post. 3 to 20 letters, numbers or underscores.</small></label>
+      <label class="f"><span>Email</span><input name="email" type="email" maxlength="200" required autocomplete="email"><small class="bd-small">Only for signing in. Never shown.</small></label>
+      <label class="f bd-full"><span>Your current bike</span><input name="bike" maxlength="40" required placeholder="'79 Shovelhead"><small class="bd-small">Type whatever you ride. It shows next to your name, and you can change it any time.</small></label>
+      <div class="bd-full bd-preview"><span class="bd-eyebrow">How it shows on your posts</span><span>by <strong data-pv="handle">your_handle</strong> <span class="bd-bike" data-pv="bike">'79 Shovelhead</span> · just now</span></div>
+      <p class="bd-row bd-send bd-full"><span class="bd-small">You're agreeing to the house rules: don't be a cunt, no scams, no spam or ragebait.</span><button class="btn primary bd-big" type="submit">Join the board</button></p>
+      <p class="form-msg bd-full" role="status"></p>
+    </form>
+    <section class="bd-card" id="signin">
+      <h2 class="bd-h2">Already on the board?</h2>
+      ${EMAIL ? `<form id="bd-signin" class="bd-row"><label class="visually-hidden" for="si-email">Email</label><input id="si-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn primary" type="submit">Email me a sign-in link</button><span class="form-msg" role="status"></span></form>`
+      : `<p>On a phone or computer where you're already signed in, open <strong>Your profile</strong> and tap <strong>Sign in another device</strong>. Open that link here and you're in.</p>`}
+    </section>`;
+  const f = $("#bd-join");
+  f.addEventListener("input", () => {
+    $('[data-pv="handle"]', f).textContent = f.elements.handle.value.replace(/[^A-Za-z0-9_]/g, "") || "your_handle";
+    $('[data-pv="bike"]', f).textContent = f.elements.bike.value || "'79 Shovelhead";
+  });
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(f, async () => {
+      await api("signup", { handle: f.elements.handle.value, email: f.elements.email.value, bike: f.elements.bike.value });
+      toast("Welcome to the board.");
+      location.href = "/board";
+    });
+  });
+  const si = $("#bd-signin");
+  if (si) si.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(si, async () => { await api("signin", { email: si.elements.email.value }); $(".form-msg", si).textContent = "If that email has an account, a link is on its way. Check spam too."; });
+  });
+}
+function profile() {
+  setTab(null);
+  headBtns.innerHTML = "";
+  if (!ME) { location.replace("/board?view=join"); return; }
+  document.title = "Your profile | The Board | Moto Cal";
+  main.innerHTML = `<form class="bd-form bd-card" id="bd-me">
+      <h2 class="bd-h2">${esc(ME.handle)}</h2>
+      <p class="bd-full bd-small">Joined ${month(ME.joined)} · signed up with ${esc(ME.email)}</p>
+      <label class="f"><span>Your current bike</span><input name="bike" maxlength="40" required value="${esc(ME.bike)}"></label>
+      <label class="f"><span>Signature (optional)</span><input name="signature" maxlength="140" value="${esc(ME.signature)}" placeholder="'79 FLH, rigid, kickstart only"><small class="bd-small">Shows under your posts.</small></label>
+      <p class="bd-row bd-full"><button class="btn primary" type="submit">Save</button></p>
+      <p class="form-msg bd-full" role="status"></p>
+    </form>
+    <section class="bd-card">
+      <h2 class="bd-h2">Sign in another device</h2>
+      <p>Get a one-time link, then open it on your other phone or computer. It works once, for 15 minutes.</p>
+      <p class="bd-row"><button class="btn" type="button" id="bd-devlink">Get a sign-in link</button></p>
+      <p class="bd-row" id="bd-devlink-out" hidden><input readonly aria-label="Your sign-in link" size="40"><button class="btn" type="button" data-copy="">Copy</button></p>
+    </section>`;
+  const f = $("#bd-me");
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(f, async () => { const r = await api("profile", { bike: f.elements.bike.value, signature: f.elements.signature.value }); ME = { ...ME, ...r.me }; renderSide(); toast("Saved."); });
+  });
+  $("#bd-devlink").addEventListener("click", async () => {
+    try {
+      const r = await api("device-link", {});
+      const out = $("#bd-devlink-out");
+      out.hidden = false; $("input", out).value = r.link; $("[data-copy]", out).dataset.copy = r.link;
+      $("input", out).select();
+    } catch (err) { toast(err.message); }
+  });
+}
+
+// ---------------------------------------------------------------- clicks that work on every view
+document.addEventListener("click", async (e) => {
+  const copy = e.target.closest("[data-copy]");
+  if (copy && copy.dataset.copy) {
+    try { await navigator.clipboard.writeText(copy.dataset.copy); toast("Copied."); } catch { window.prompt("Copy this:", copy.dataset.copy); }
+    return;
+  }
+  const v = e.target.closest("[data-vote], [data-react], [data-flag]");
+  if (!v) return;
+  if (!ME) { location.href = "/board?view=join"; return; }
+  try {
+    if (v.dataset.flag) {
+      if (!confirm("Report this post? Three reports hides it until a mod looks.")) return;
+      await api("flag", { postId: v.dataset.flag });
+      toast("Reported. Thanks.");
+      return;
+    }
+    const postId = v.dataset.vote || v.dataset.post, kind = v.dataset.vote ? "up" : v.dataset.react;
+    const r = await api("vote", { postId, kind });
+    v.setAttribute("aria-pressed", String(r.on));
+    v.classList.toggle("on", r.on);
+    if (v.dataset.vote) { const n = $(`[data-count="${CSS.escape(postId)}"]`); if (n) n.textContent = r.count; }
+    else { const n = $("[data-n]", v); if (n) n.textContent = kind === "up" ? r.count : r.count ? ` · ${r.count}` : ""; }
+  } catch (err) { toast(err.message); }
+});
+
+// ---------------------------------------------------------------- start
+async function start() {
+  const link = params.get("link");
+  if (link) {
+    history.replaceState(null, "", "/board");
+    try { await api("use-link", { token: link }); toast("You're signed in."); } catch (err) { toast(err.message); }
+  }
+  try {
+    const m = await api("me");
+    ME = m.me; PHOTOS = m.photos; EMAIL = m.email; TAGS = m.tags;
+  } catch (err) { return fail(err); }
+  renderSide();
+  try {
+    const t = params.get("t"), view = link ? null : params.get("view");
+    if (t) await thread(t);
+    else if (view === "classifieds") await classifieds();
+    else if (view === "new") await compose("post");
+    else if (view === "sell") await compose("listing");
+    else if (view === "join") join();
+    else if (view === "me") profile();
+    else await feed();
+  } catch (err) { fail(err); }
+}
+start();

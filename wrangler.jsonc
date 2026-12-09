@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Moto Cal: the Worker serves ./public and handles /api, /e/<id> pages and /feed.ics.
+  // Moto Cal: the Worker serves ./public and handles /api, /e/<id> pages, /feed.ics and the board (/board, /bp/<photo>).
   // Every push to main redeploys (Cloudflare Workers Builds).
   "name": "motocal",
   "main": "src/worker.js",
@@ -14,7 +14,7 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*", "/e/*", "/feed.ics", "/sitemap.xml"]
+    "run_worker_first": ["/api/*", "/e/*", "/feed.ics", "/sitemap.xml", "/board", "/board/", "/bp/*"]
   },
   "d1_databases": [
     {

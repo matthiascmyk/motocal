@@ -1,0 +1,696 @@
+// The Board: Moto Cal's message board (motocal.co/board).
+//   Feed         threads with tags; sorted Active (a reply bumps a thread), Hot (upvotes fading with age) or New
+//   Classifieds  for sale / wanted / trade / free listings, sortable by distance from you or a city/ZIP
+//   Accounts     light: a handle, an email and the bike you ride. Signing up signs you in on that device;
+//                another device gets in with a one-time link from your profile (or an emailed link, once
+//                RESEND_API_KEY and BOARD_EMAIL_FROM are set on the Worker).
+//   Routes       any post can carry a list of stops that opens in Google Maps (the whole route) or Waze (the start)
+//   Photos       stored in D1, resized and stripped of location data in the browser before upload.
+//                Off until Matthias switches them on in admin.
+// Same banned-word list and slur switch as the Peanut Gallery (set in admin), same link list (src/links.js).
+import { blocked, compileWords, LINK } from "./gallery.js";
+import { linkAllowed } from "./links.js";
+
+const COOKIE = "mc_board";
+const SESSION_DAYS = 365;
+const PAGE = 30;
+const LISTING_PAGE = 24;
+export const BOARD_TAGS = ["rides", "builds", "tech", "ride-reports", "events", "swap-talk", "street", "dirt", "off-topic"];
+const LISTING_TYPES = ["sell", "want", "trade", "free"];
+const CATEGORIES = ["parts", "bikes", "gear", "tools", "other"];
+const REACTIONS = ["up", "in", "respect", "ha"];
+const HANDLE_OK = /^[A-Za-z0-9_]{3,20}$/;
+const RESERVED = /^(moto_?cal(69)?|admin(istrator)?|mods?|moderators?|staff|official|system|support|root)$/i;
+const MAX_TITLE = 120, MAX_BODY = 5000, MAX_STOPS = 10, MAX_PHOTOS = 8, MAX_PHOTO_BYTES = 1_500_000;
+const FLAGS_TO_HIDE = 3;
+const LISTING_DAYS = 30;
+
+const SCHEMA = [
+  `CREATE TABLE IF NOT EXISTS board_users (id TEXT PRIMARY KEY, handle TEXT NOT NULL, handle_lc TEXT NOT NULL UNIQUE,
+    email TEXT NOT NULL, email_lc TEXT NOT NULL UNIQUE, bike TEXT, signature TEXT, created_at TEXT NOT NULL, banned_until TEXT, ip_hash TEXT)`,
+  `CREATE TABLE IF NOT EXISTS board_sessions (token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS board_links (token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS board_threads (id TEXT PRIMARY KEY, kind TEXT NOT NULL DEFAULT 'post', user_id TEXT NOT NULL,
+    op_post_id TEXT, title TEXT NOT NULL, tags TEXT NOT NULL DEFAULT '[]', event_id TEXT, created_at TEXT NOT NULL,
+    last_at TEXT NOT NULL, last_user_id TEXT, replies INTEGER NOT NULL DEFAULT 0, views INTEGER NOT NULL DEFAULT 0,
+    score INTEGER NOT NULL DEFAULT 0, pinned INTEGER NOT NULL DEFAULT 0, locked INTEGER NOT NULL DEFAULT 0,
+    hidden INTEGER NOT NULL DEFAULT 0, has_route INTEGER NOT NULL DEFAULT 0, photo_count INTEGER NOT NULL DEFAULT 0,
+    cover_photo TEXT, listing_type TEXT, price INTEGER, category TEXT, city TEXT, lat REAL, lng REAL,
+    sold INTEGER NOT NULL DEFAULT 0, expires_at TEXT)`,
+  `CREATE TABLE IF NOT EXISTS board_posts (id TEXT PRIMARY KEY, thread_id TEXT NOT NULL, user_id TEXT NOT NULL, body TEXT NOT NULL,
+    quote_id TEXT, route TEXT, photos TEXT NOT NULL DEFAULT '[]', created_at TEXT NOT NULL, hidden INTEGER NOT NULL DEFAULT 0,
+    is_op INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS board_votes (post_id TEXT NOT NULL, user_id TEXT NOT NULL, kind TEXT NOT NULL, created_at TEXT NOT NULL,
+    PRIMARY KEY (post_id, user_id, kind))`,
+  `CREATE TABLE IF NOT EXISTS board_flags (post_id TEXT NOT NULL, user_id TEXT NOT NULL, created_at TEXT NOT NULL, PRIMARY KEY (post_id, user_id))`,
+  `CREATE TABLE IF NOT EXISTS board_photos (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, post_id TEXT, type TEXT NOT NULL, data BLOB NOT NULL, created_at TEXT NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS board_settings (k TEXT PRIMARY KEY, v TEXT)`,
+  `CREATE INDEX IF NOT EXISTS idx_bt_list ON board_threads(kind, hidden, pinned, last_at)`,
+  `CREATE INDEX IF NOT EXISTS idx_bt_user ON board_threads(user_id, created_at)`,
+  `CREATE INDEX IF NOT EXISTS idx_bp_thread ON board_posts(thread_id, created_at)`,
+  `CREATE INDEX IF NOT EXISTS idx_bp_user ON board_posts(user_id, created_at)`,
+  `CREATE INDEX IF NOT EXISTS idx_bv_user ON board_votes(user_id)`,
+  `CREATE INDEX IF NOT EXISTS idx_bph_user ON board_photos(user_id, created_at)`,
+];
+let schemaReady = false;
+export async function ensureSchema(env) {
+  if (schemaReady) return;
+  await env.DB.batch(SCHEMA.map((s) => env.DB.prepare(s)));
+  schemaReady = true;
+}
+
+// ---------------------------------------------------------------- small helpers
+const now = () => new Date().toISOString();
+const ago = (ms) => new Date(Date.now() - ms).toISOString();
+const ahead = (ms) => new Date(Date.now() + ms).toISOString();
+const squash = (s, max) => (typeof s === "string" ? s.replace(/[\u0000-\u0008\u000b-\u001f\u007f​-‏‪-‮⁦-⁩]/g, "").replace(/[ \t]+/g, " ").trim().slice(0, max) : "");
+const line = (s, max) => squash(String(s ?? "").replace(/\s+/g, " "), max);
+const para = (s, max) => squash(String(s ?? "").replace(/\r\n?/g, "\n").replace(/\n{3,}/g, "\n\n"), max);
+function rid(n = 10) {
+  const a = crypto.getRandomValues(new Uint8Array(n));
+  return [...a].map((b) => "abcdefghijkmnpqrstuvwxyz23456789"[b % 32]).join("");
+}
+function token() {
+  const a = crypto.getRandomValues(new Uint8Array(32));
+  return btoa(String.fromCharCode(...a)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+async function sha(s) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+const parse = (s, fb) => { try { return s ? JSON.parse(s) : fb; } catch { return fb; } };
+const int = (v) => { const n = Number.parseInt(v, 10); return Number.isFinite(n) ? n : null; };
+class Oops extends Error { constructor(msg, status = 400) { super(msg); this.status = status; } }
+const oops = (msg, status) => { throw new Oops(msg, status); };
+
+function cookieToken(request) {
+  const m = /(?:^|;\s*)mc_board=([A-Za-z0-9_-]{20,})/.exec(request.headers.get("cookie") || "");
+  return m ? m[1] : null;
+}
+const setCookie = (t) => `${COOKIE}=${t}; Path=/; Max-Age=${SESSION_DAYS * 86400}; HttpOnly; Secure; SameSite=Lax`;
+const clearCookie = () => `${COOKIE}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`;
+
+async function me(env, request) {
+  const t = cookieToken(request);
+  if (!t) return null;
+  return await env.DB.prepare("SELECT u.* FROM board_sessions s JOIN board_users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.expires_at > ?")
+    .bind(await sha(t), now()).first();
+}
+async function startSession(env, userId) {
+  const t = token();
+  await env.DB.prepare("INSERT INTO board_sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)")
+    .bind(await sha(t), userId, now(), ahead(SESSION_DAYS * 86400e3)).run();
+  return setCookie(t);
+}
+const banned = (u) => !!(u && u.banned_until && u.banned_until > now());
+function mustPost(u) {
+  if (!u) oops("Sign in first.", 401);
+  if (banned(u)) oops("You're off the board for now.", 403);
+}
+
+async function setting(env, k) {
+  const r = await env.DB.prepare("SELECT v FROM board_settings WHERE k = ?").bind(k).first();
+  return r ? r.v : null;
+}
+const photosOn = async (env) => (await setting(env, "photos")) === "1";
+
+// The Peanut Gallery's banned words and slur switch, read from the chat room once a minute.
+let filt = { at: 0, f: null };
+async function filter(env) {
+  if (filt.f && Date.now() - filt.at < 60_000) return filt.f;
+  let f = { slurs: true, words: null };
+  try {
+    if (env.GALLERY) {
+      const j = await (await env.GALLERY.get(env.GALLERY.idFromName("main")).fetch("https://gallery/filter")).json();
+      f = { slurs: j.slurs !== false, words: compileWords(j.words || []) };
+    }
+  } catch {}
+  filt = { at: Date.now(), f };
+  return f;
+}
+async function checkText(env, text, what = "post") {
+  if (!text) return;
+  if (blocked(text, await filter(env))) oops(`Not that word. Change your ${what}.`);
+  for (const l of text.match(LINK) || []) {
+    if (!linkAllowed(l.replace(/[).,!?:;'"]+$/, ""))) oops("Links go to event sites, Instagram and known motorcycle sites only. For directions, add a route instead.");
+  }
+  if (/(.)\1{24,}/.test(text)) oops("Easy on the keyboard.");
+}
+
+function cleanRoute(raw) {
+  if (raw == null || raw === "" || (Array.isArray(raw) && !raw.length)) return null;
+  if (!Array.isArray(raw)) oops("That route didn't come through. Try again.");
+  const stops = raw.map((s) => line(s, 120)).filter(Boolean);
+  if (stops.length < 2) oops("A route needs at least a start and a finish.");
+  if (stops.length > MAX_STOPS) oops(`Keep a route to ${MAX_STOPS} stops.`);
+  return stops;
+}
+
+async function geocode(q) {
+  try {
+    const zip = /^\d{5}$/.test(q);
+    const params = new URLSearchParams({ format: "json", limit: "1", countrycodes: "us,mx" });
+    if (zip) params.set("postalcode", q); else params.set("q", /,/.test(q) ? q : `${q}, California`);
+    const r = await fetch(`https://nominatim.openstreetmap.org/search?${params}`, {
+      headers: { "user-agent": "MotoCal/1.0 (+https://motocal.co)", referer: "https://motocal.co" },
+      signal: AbortSignal.timeout(4000), cf: { cacheTtl: 604800, cacheEverything: true },
+    });
+    let [hit] = await r.json();
+    if (!hit && !zip && !/,/.test(q)) {
+      const r2 = await fetch(`https://nominatim.openstreetmap.org/search?${new URLSearchParams({ format: "json", limit: "1", countrycodes: "us,mx", q })}`, {
+        headers: { "user-agent": "MotoCal/1.0 (+https://motocal.co)", referer: "https://motocal.co" }, signal: AbortSignal.timeout(4000),
+      });
+      [hit] = await r2.json();
+    }
+    if (!hit) return null;
+    return { lat: Math.round(Number(hit.lat) * 1000) / 1000, lng: Math.round(Number(hit.lon) * 1000) / 1000 };
+  } catch { return null; }
+}
+function miles(a, b) {
+  const R = 3958.8, rad = (d) => (d * Math.PI) / 180;
+  const dLat = rad(b.lat - a.lat), dLng = rad(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+// Public bits of a user, with post counts, upvotes received and join month.
+async function people(env, ids) {
+  ids = [...new Set(ids.filter(Boolean))];
+  if (!ids.length) return {};
+  const q = ids.map(() => "?").join(",");
+  const [u, c, v] = await env.DB.batch([
+    env.DB.prepare(`SELECT id, handle, bike, signature, created_at, banned_until FROM board_users WHERE id IN (${q})`).bind(...ids),
+    env.DB.prepare(`SELECT user_id, COUNT(*) AS n FROM board_posts WHERE hidden = 0 AND user_id IN (${q}) GROUP BY user_id`).bind(...ids),
+    env.DB.prepare(`SELECT p.user_id, COUNT(*) AS n FROM board_votes v JOIN board_posts p ON p.id = v.post_id WHERE v.kind = 'up' AND p.user_id IN (${q}) GROUP BY p.user_id`).bind(...ids),
+  ]);
+  const posts = Object.fromEntries(c.results.map((r) => [r.user_id, r.n]));
+  const ups = Object.fromEntries(v.results.map((r) => [r.user_id, r.n]));
+  return Object.fromEntries(u.results.map((r) => [r.id, {
+    id: r.id, handle: r.handle, bike: r.bike || "", signature: r.signature || "", joined: r.created_at.slice(0, 7),
+    posts: posts[r.id] || 0, upvotes: ups[r.id] || 0, banned: banned(r),
+  }]));
+}
+const self = (u) => u && { id: u.id, handle: u.handle, bike: u.bike || "", signature: u.signature || "", email: u.email, joined: u.created_at.slice(0, 7), banned: banned(u) };
+
+function threadOut(t, who) {
+  const a = who[t.user_id] || {}, l = who[t.last_user_id] || {};
+  return {
+    id: t.id, kind: t.kind, title: t.title, tags: parse(t.tags, []), eventId: t.event_id, createdAt: t.created_at, lastAt: t.last_at,
+    replies: t.replies, views: t.views, score: t.score, pinned: !!t.pinned, locked: !!t.locked, hidden: !!t.hidden,
+    hasRoute: !!t.has_route, photos: t.photo_count, cover: t.cover_photo, opPostId: t.op_post_id,
+    author: { handle: a.handle || "[gone]", bike: a.bike || "" }, lastBy: l.handle || a.handle || "",
+    ...(t.kind === "listing" ? { listingType: t.listing_type, price: t.price, category: t.category, city: t.city, sold: !!t.sold, expiresAt: t.expires_at } : {}),
+  };
+}
+
+// ---------------------------------------------------------------- the API
+// h = helpers from the Worker: { json, bad, ipHash, sameOrigin, eventsById }
+export async function boardApi(request, env, ctx, action, h) {
+  if (!env.DB) return h.bad("The board is offline right now.", 503);
+  await ensureSchema(env);
+  const url = new URL(request.url);
+  const post = request.method === "POST";
+  if (post && !h.sameOrigin(request)) return h.bad("Post from motocal.co.", 403);
+  let b = {};
+  if (post && action !== "photo") { try { b = await request.json(); } catch { return h.bad("Send it as JSON."); } }
+  try {
+    const u = await me(env, request);
+    switch (`${request.method} ${action}`) {
+      case "GET me": {
+        const mine = u ? (await people(env, [u.id]))[u.id] || {} : null;
+        return h.json({ ok: true, me: u ? { ...self(u), posts: mine.posts || 0, upvotes: mine.upvotes || 0 } : null,
+          photos: await photosOn(env), email: !!(env.RESEND_API_KEY && env.BOARD_EMAIL_FROM), tags: BOARD_TAGS });
+      }
+      case "GET threads": return h.json(await listThreads(env, url, u));
+      case "GET listings": return h.json(await listListings(env, url, u));
+      case "GET thread": return h.json(await getThread(env, ctx, url, u, h));
+      case "POST signup": return await signup(env, request, b, h);
+      case "POST signin": return await signin(env, b, h);
+      case "POST use-link": return await useLink(env, b, h);
+      case "POST device-link": mustPost(u); return await deviceLink(env, u, h);
+      case "POST signout": {
+        const t = cookieToken(request);
+        if (t) await env.DB.prepare("DELETE FROM board_sessions WHERE token_hash = ?").bind(await sha(t)).run();
+        return h.json({ ok: true }, 200, { "set-cookie": clearCookie() });
+      }
+      case "POST profile": return h.json(await profile(env, u, b));
+      case "POST thread": return h.json(await newThread(env, u, b, h));
+      case "POST reply": return h.json(await reply(env, u, b));
+      case "POST vote": return h.json(await vote(env, u, b));
+      case "POST flag": return h.json(await flag(env, u, b));
+      case "POST sold": return h.json(await markSold(env, u, b));
+      case "POST photo": return h.json(await upload(env, u, request));
+      case "GET geocode": {
+        const q = line(url.searchParams.get("q"), 80);
+        if (!q) return h.bad("Type a city or ZIP.");
+        const g = await geocode(q);
+        return g ? h.json({ ok: true, ...g }) : h.bad("Couldn't find that place. Try a ZIP code.");
+      }
+    }
+    return h.bad("Not found.", 404);
+  } catch (err) {
+    if (err instanceof Oops) return h.bad(err.message, err.status);
+    throw err;
+  }
+}
+
+// ---------------------------------------------------------------- accounts
+async function signup(env, request, b, h) {
+  const handle = line(b.handle, 30).replace(/^@+/, "");
+  const email = line(b.email, 200).toLowerCase();
+  const bike = line(b.bike, 40);
+  if (!HANDLE_OK.test(handle)) oops("Handles are 3 to 20 letters, numbers or underscores.");
+  if (RESERVED.test(handle)) oops("That handle's taken. Pick another.");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) oops("That email doesn't look right.");
+  if (!bike) oops("Tell us what you ride.");
+  const f = await filter(env);
+  if (blocked(handle, f) || blocked(bike, f)) oops("Pick something else.");
+  await checkText(env, bike, "bike");
+  const ip = await h.ipHash(request);
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_users WHERE ip_hash = ? AND created_at > ?").bind(ip, ago(86400e3)).first();
+  if (n.n >= 3) oops("That's enough new accounts from here for today.", 429);
+  const taken = await env.DB.prepare("SELECT handle_lc, email_lc FROM board_users WHERE handle_lc = ? OR email_lc = ?").bind(handle.toLowerCase(), email).first();
+  if (taken && taken.handle_lc === handle.toLowerCase()) oops("That handle's taken. Pick another.");
+  if (taken) oops("That email already has an account. Sign in instead.");
+  const id = rid(12);
+  await env.DB.prepare("INSERT INTO board_users (id, handle, handle_lc, email, email_lc, bike, created_at, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+    .bind(id, handle, handle.toLowerCase(), email, email, bike, now(), ip).run();
+  const cookie = await startSession(env, id);
+  const u = await env.DB.prepare("SELECT * FROM board_users WHERE id = ?").bind(id).first();
+  return h.json({ ok: true, me: self(u) }, 200, { "set-cookie": cookie });
+}
+
+async function newLink(env, userId, minutes) {
+  const t = token();
+  await env.DB.prepare("INSERT INTO board_links (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)")
+    .bind(await sha(t), userId, now(), ahead(minutes * 60e3)).run();
+  return `https://motocal.co/board?link=${t}`;
+}
+async function deviceLink(env, u, h) {
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_links WHERE user_id = ? AND created_at > ?").bind(u.id, ago(3600e3)).first();
+  if (n.n >= 10) oops("That's a lot of links. Try again in an hour.", 429);
+  return h.json({ ok: true, link: await newLink(env, u.id, 15), minutes: 15 });
+}
+async function signin(env, b, h) {
+  const email = line(b.email, 200).toLowerCase();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) oops("That email doesn't look right.");
+  if (!(env.RESEND_API_KEY && env.BOARD_EMAIL_FROM)) {
+    oops("Email sign-in links aren't switched on yet. On a phone or computer where you're signed in, open your profile and tap \"Sign in another device\".", 503);
+  }
+  const u = await env.DB.prepare("SELECT id, handle FROM board_users WHERE email_lc = ?").bind(email).first();
+  if (u) {
+    const recent = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_links WHERE user_id = ? AND created_at > ?").bind(u.id, ago(3600e3)).first();
+    if (recent.n < 5) {
+      const link = await newLink(env, u.id, 30);
+      await fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
+        body: JSON.stringify({
+          from: env.BOARD_EMAIL_FROM, to: email, subject: "Your Moto Cal sign-in link",
+          text: `Hey ${u.handle},\n\nTap this to sign in to the Moto Cal board. It works once, for 30 minutes:\n\n${link}\n\nDidn't ask for this? Ignore it.\n`,
+        }),
+      }).catch(() => {});
+    }
+  }
+  return h.json({ ok: true }); // same answer either way: don't tell strangers who has an account
+}
+async function useLink(env, b, h) {
+  const t = String(b.token || "");
+  if (!/^[A-Za-z0-9_-]{20,}$/.test(t)) oops("That link doesn't work.");
+  const th = await sha(t);
+  const row = await env.DB.prepare("SELECT * FROM board_links WHERE token_hash = ?").bind(th).first();
+  if (!row || row.used || row.expires_at < now()) oops("That link has expired or was already used. Get a new one.");
+  await env.DB.prepare("UPDATE board_links SET used = 1 WHERE token_hash = ?").bind(th).run();
+  const cookie = await startSession(env, row.user_id);
+  const u = await env.DB.prepare("SELECT * FROM board_users WHERE id = ?").bind(row.user_id).first();
+  return h.json({ ok: true, me: self(u) }, 200, { "set-cookie": cookie });
+}
+async function profile(env, u, b) {
+  if (!u) oops("Sign in first.", 401);
+  const bike = line(b.bike, 40), sig = line(b.signature, 140);
+  if (!bike) oops("Tell us what you ride.");
+  if (blocked(bike, await filter(env))) oops("Pick something else.");
+  await checkText(env, bike, "bike");
+  await checkText(env, sig, "signature");
+  await env.DB.prepare("UPDATE board_users SET bike = ?, signature = ? WHERE id = ?").bind(bike, sig || null, u.id).run();
+  return { ok: true, me: { ...self(u), bike, signature: sig } };
+}
+
+// ---------------------------------------------------------------- reading
+async function listThreads(env, url, u) {
+  const q = url.searchParams;
+  const sort = ["active", "hot", "new"].includes(q.get("sort")) ? q.get("sort") : "active";
+  const tag = BOARD_TAGS.includes(q.get("tag")) ? q.get("tag") : null;
+  const page = Math.min(Math.max(int(q.get("page")) || 1, 1), 200);
+  let where = "kind = 'post' AND hidden = 0";
+  const binds = [];
+  if (tag) { where += " AND EXISTS (SELECT 1 FROM json_each(board_threads.tags) WHERE value = ?)"; binds.push(tag); }
+  let rows, total;
+  if (sort === "hot") {
+    // Hot: upvotes (plus half a point per reply) divided by age, so a fresh thread with a few votes
+    // beats an old one with lots. Worked out here over the 500 most recently active threads.
+    const all = (await env.DB.prepare(`SELECT * FROM board_threads WHERE ${where} ORDER BY last_at DESC LIMIT 500`).bind(...binds).all()).results;
+    const t0 = Date.now();
+    const heat = (t) => (t.score + t.replies / 2 + 1) / Math.pow((t0 - Date.parse(t.created_at)) / 3600e3 + 2, 1.5);
+    all.sort((a, b) => b.pinned - a.pinned || heat(b) - heat(a));
+    total = all.length;
+    rows = all.slice((page - 1) * PAGE, page * PAGE);
+  } else {
+    const col = sort === "new" ? "created_at" : "last_at";
+    total = (await env.DB.prepare(`SELECT COUNT(*) AS n FROM board_threads WHERE ${where}`).bind(...binds).first()).n;
+    rows = (await env.DB.prepare(`SELECT * FROM board_threads WHERE ${where} ORDER BY pinned DESC, ${col} DESC LIMIT ? OFFSET ?`)
+      .bind(...binds, PAGE, (page - 1) * PAGE).all()).results;
+  }
+  const who = await people(env, rows.flatMap((t) => [t.user_id, t.last_user_id]));
+  let mine = new Set();
+  if (u && rows.length) {
+    const ids = rows.map((t) => t.op_post_id);
+    mine = new Set((await env.DB.prepare(`SELECT post_id FROM board_votes WHERE kind = 'up' AND user_id = ? AND post_id IN (${ids.map(() => "?").join(",")})`)
+      .bind(u.id, ...ids).all()).results.map((r) => r.post_id));
+  }
+  return { ok: true, sort, tag, page, pages: Math.max(1, Math.ceil(total / PAGE)), total, threads: rows.map((t) => ({ ...threadOut(t, who), voted: mine.has(t.op_post_id) })) };
+}
+
+async function listListings(env, url, u) {
+  const q = url.searchParams;
+  let where = "kind = 'listing' AND hidden = 0 AND expires_at > ?";
+  const binds = [now()];
+  if (LISTING_TYPES.includes(q.get("type"))) { where += " AND listing_type = ?"; binds.push(q.get("type")); }
+  if (CATEGORIES.includes(q.get("cat"))) { where += " AND category = ?"; binds.push(q.get("cat")); }
+  const max = int(q.get("max"));
+  if (max != null && max >= 0) { where += " AND (price IS NULL OR price <= ?)"; binds.push(max); }
+  if (q.get("photos") === "1") where += " AND photo_count > 0";
+  let rows = (await env.DB.prepare(`SELECT * FROM board_threads WHERE ${where} ORDER BY created_at DESC LIMIT 500`).bind(...binds).all()).results;
+  // Where distances are measured from: the browser's location, or a city/ZIP typed in.
+  let from = null, fromLabel = null;
+  const lat = Number(q.get("lat")), lng = Number(q.get("lng"));
+  if (q.get("lat") && Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180) { from = { lat, lng }; fromLabel = "you"; }
+  else if (line(q.get("near"), 80)) {
+    from = await geocode(line(q.get("near"), 80));
+    fromLabel = line(q.get("near"), 80);
+    if (!from) return { ok: false, error: "Couldn't find that place. Try a ZIP code." };
+  }
+  for (const r of rows) r.miles = from && r.lat != null ? Math.round(miles(from, r)) : null;
+  const within = int(q.get("within"));
+  if (from && within) rows = rows.filter((r) => r.miles != null && r.miles <= within);
+  let sort = ["closest", "new", "price"].includes(q.get("sort")) ? q.get("sort") : from ? "closest" : "new";
+  if (sort === "closest" && !from) sort = "new";
+  const pr = (r) => (r.price == null ? (r.listing_type === "free" ? 0 : 1e9) : r.price);
+  rows.sort((a, b) => a.sold - b.sold || (sort === "closest" ? (a.miles ?? 1e9) - (b.miles ?? 1e9)
+    : sort === "price" ? pr(a) - pr(b) : b.created_at.localeCompare(a.created_at)));
+  const page = Math.min(Math.max(int(q.get("page")) || 1, 1), 50);
+  const total = rows.length;
+  rows = rows.slice((page - 1) * LISTING_PAGE, page * LISTING_PAGE);
+  const who = await people(env, rows.map((t) => t.user_id));
+  return { ok: true, sort, from: fromLabel, page, pages: Math.max(1, Math.ceil(total / LISTING_PAGE)), total,
+    listings: rows.map((t) => ({ ...threadOut(t, who), miles: t.miles })) };
+}
+
+async function getThread(env, ctx, url, u, h) {
+  const id = String(url.searchParams.get("id") || "");
+  const t = await env.DB.prepare("SELECT * FROM board_threads WHERE id = ?").bind(id).first();
+  if (!t || t.hidden) oops("That thread's gone.", 404);
+  const page = Math.min(Math.max(int(url.searchParams.get("page")) || 1, 1), 500);
+  const per = 50;
+  const posts = (await env.DB.prepare("SELECT * FROM board_posts WHERE thread_id = ? AND hidden = 0 ORDER BY created_at ASC LIMIT ? OFFSET ?")
+    .bind(id, per, (page - 1) * per).all()).results;
+  const count = (await env.DB.prepare("SELECT COUNT(*) AS n FROM board_posts WHERE thread_id = ? AND hidden = 0").bind(id).first()).n;
+  const ids = posts.map((p) => p.id);
+  const quoteIds = [...new Set(posts.map((p) => p.quote_id).filter(Boolean))];
+  const qm = (a) => a.map(() => "?").join(",");
+  const [rx, mine, quotes] = ids.length ? await env.DB.batch([
+    env.DB.prepare(`SELECT post_id, kind, COUNT(*) AS n FROM board_votes WHERE post_id IN (${qm(ids)}) GROUP BY post_id, kind`).bind(...ids),
+    env.DB.prepare(`SELECT post_id, kind FROM board_votes WHERE user_id = ? AND post_id IN (${qm(ids)})`).bind(u ? u.id : "-", ...ids),
+    env.DB.prepare(`SELECT p.id, p.body, p.hidden, u.handle FROM board_posts p LEFT JOIN board_users u ON u.id = p.user_id WHERE p.id IN (${qm(quoteIds.length ? quoteIds : ["-"])})`).bind(...(quoteIds.length ? quoteIds : ["-"])),
+  ]) : [{ results: [] }, { results: [] }, { results: [] }];
+  const who = await people(env, [t.user_id, t.last_user_id, ...posts.map((p) => p.user_id)]);
+  const counts = {}, my = {};
+  for (const r of rx.results) (counts[r.post_id] ||= {})[r.kind] = r.n;
+  for (const r of mine.results) (my[r.post_id] ||= []).push(r.kind);
+  const qById = Object.fromEntries(quotes.results.map((q) => [q.id, q.hidden ? { handle: q.handle, body: "[removed]" } : { handle: q.handle, body: q.body.slice(0, 400) }]));
+  ctx.waitUntil(env.DB.prepare("UPDATE board_threads SET views = views + 1 WHERE id = ?").bind(id).run().catch(() => {}));
+  let event = null;
+  if (t.event_id) { const e = await h.eventsById(t.event_id); if (e) event = { id: e.id, title: e.title, start: e.start, end: e.end, startTime: e.startTime, city: e.city }; }
+  return {
+    ok: true, thread: threadOut(t, who), event, page, pages: Math.max(1, Math.ceil(count / per)), mine: u ? t.user_id === u.id : false,
+    lat: t.lat, lng: t.lng,
+    posts: posts.map((p) => ({
+      id: p.id, op: !!p.is_op, body: p.body, createdAt: p.created_at, route: parse(p.route, null), photos: parse(p.photos, []),
+      quote: p.quote_id ? qById[p.quote_id] || null : null, user: who[p.user_id] || { handle: "[gone]" }, mine: u ? p.user_id === u.id : false,
+      counts: counts[p.id] || {}, reacted: my[p.id] || [],
+    })),
+  };
+}
+
+// ---------------------------------------------------------------- writing
+async function claimPhotos(env, u, raw) {
+  if (raw == null || (Array.isArray(raw) && !raw.length)) return [];
+  if (!Array.isArray(raw)) oops("Those photos didn't come through.");
+  if (!(await photosOn(env))) oops("Photos aren't switched on yet.");
+  const ids = [...new Set(raw.map(String))].filter((x) => /^[a-z2-9]{16}$/.test(x)).slice(0, MAX_PHOTOS);
+  if (!ids.length) return [];
+  const rows = (await env.DB.prepare(`SELECT id FROM board_photos WHERE user_id = ? AND post_id IS NULL AND id IN (${ids.map(() => "?").join(",")})`)
+    .bind(u.id, ...ids).all()).results;
+  const ok = new Set(rows.map((r) => r.id));
+  return ids.filter((x) => ok.has(x));
+}
+
+async function paceCheck(env, u) {
+  const last = await env.DB.prepare("SELECT created_at FROM board_posts WHERE user_id = ? ORDER BY created_at DESC LIMIT 1").bind(u.id).first();
+  if (last && Date.now() - Date.parse(last.created_at) < 15_000) oops("Slow down a little. Give it a few seconds.", 429);
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_posts WHERE user_id = ? AND created_at > ?").bind(u.id, ago(3600e3)).first();
+  if (n.n >= 30) oops("That's a lot of posts for one hour. Take a break.", 429);
+}
+
+async function newThread(env, u, b, h) {
+  mustPost(u);
+  const kind = b.kind === "listing" ? "listing" : "post";
+  const title = line(b.title, MAX_TITLE + 1);
+  const body = para(b.body, MAX_BODY + 1);
+  if (title.length < 4) oops("Give it a title.");
+  if (title.length > MAX_TITLE) oops(`Keep the title under ${MAX_TITLE} characters.`);
+  if (kind === "post" && !body) oops("Say something first.");
+  if (body.length > MAX_BODY) oops(`Keep it under ${MAX_BODY} characters.`);
+  await checkText(env, title, "title");
+  await checkText(env, body);
+  await paceCheck(env, u);
+  const since = kind === "post" ? ago(3600e3) : ago(86400e3);
+  const made = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_threads WHERE user_id = ? AND kind = ? AND created_at > ?").bind(u.id, kind, since).first();
+  if (made.n >= (kind === "post" ? 5 : 8)) oops(kind === "post" ? "That's enough new threads for an hour." : "That's enough listings for one day.", 429);
+  const route = cleanRoute(b.route);
+  if (route) for (const s of route) await checkText(env, s, "route");
+  const photos = await claimPhotos(env, u, b.photos);
+  const tags = [...new Set((Array.isArray(b.tags) ? b.tags : []).map(String))].filter((x) => BOARD_TAGS.includes(x)).slice(0, 3);
+  let eventId = null;
+  if (kind === "post" && b.eventId) {
+    const e = await h.eventsById(String(b.eventId));
+    if (!e) oops("That event isn't on the calendar.");
+    eventId = e.id;
+  }
+  const L = { listing_type: null, price: null, category: null, city: null, lat: null, lng: null, expires_at: null };
+  if (kind === "listing") {
+    if (!LISTING_TYPES.includes(b.listingType)) oops("For sale, wanted, trade or free?");
+    if (!CATEGORIES.includes(b.category)) oops("Pick a category.");
+    L.listing_type = b.listingType;
+    L.category = b.category;
+    if (b.listingType === "sell") {
+      const p = int(String(b.price ?? "").replace(/[$,\s]/g, ""));
+      if (p == null || p < 0 || p > 1_000_000) oops("Put a price on it, in whole dollars.");
+      L.price = p;
+    } else if (b.listingType === "free") L.price = 0;
+    else if (b.price !== "" && b.price != null) { const p = int(String(b.price).replace(/[$,\s]/g, "")); if (p != null && p >= 0 && p <= 1_000_000) L.price = p; }
+    L.city = line(b.city, 60);
+    if (!L.city) oops("Where is it? A city or ZIP is enough.");
+    await checkText(env, L.city, "city");
+    const g = await geocode(L.city);
+    if (g) { L.lat = g.lat; L.lng = g.lng; }
+    L.expires_at = ahead(LISTING_DAYS * 86400e3);
+  }
+  const tid = rid(10), pid = rid(12), at = now();
+  const stmts = [
+    env.DB.prepare(`INSERT INTO board_threads (id, kind, user_id, op_post_id, title, tags, event_id, created_at, last_at, last_user_id, has_route, photo_count, cover_photo,
+      listing_type, price, category, city, lat, lng, expires_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
+      .bind(tid, kind, u.id, pid, title, JSON.stringify(tags), eventId, at, at, u.id, route ? 1 : 0, photos.length, photos[0] || null,
+        L.listing_type, L.price, L.category, L.city, L.lat, L.lng, L.expires_at),
+    env.DB.prepare("INSERT INTO board_posts (id, thread_id, user_id, body, route, photos, created_at, is_op) VALUES (?, ?, ?, ?, ?, ?, ?, 1)")
+      .bind(pid, tid, u.id, body, route ? JSON.stringify(route) : null, JSON.stringify(photos), at),
+  ];
+  if (photos.length) stmts.push(env.DB.prepare(`UPDATE board_photos SET post_id = ? WHERE id IN (${photos.map(() => "?").join(",")})`).bind(pid, ...photos));
+  await env.DB.batch(stmts);
+  return { ok: true, id: tid };
+}
+
+async function reply(env, u, b) {
+  mustPost(u);
+  const t = await env.DB.prepare("SELECT * FROM board_threads WHERE id = ?").bind(String(b.threadId || "")).first();
+  if (!t || t.hidden) oops("That thread's gone.", 404);
+  if (t.locked) oops("This thread is locked.");
+  const body = para(b.body, MAX_BODY + 1);
+  const route = cleanRoute(b.route);
+  const photos = await claimPhotos(env, u, b.photos);
+  if (!body && !route && !photos.length) oops("Say something first.");
+  if (body.length > MAX_BODY) oops(`Keep it under ${MAX_BODY} characters.`);
+  await checkText(env, body);
+  if (route) for (const s of route) await checkText(env, s, "route");
+  await paceCheck(env, u);
+  let quote = null;
+  if (b.quoteId) {
+    const q = await env.DB.prepare("SELECT id FROM board_posts WHERE id = ? AND thread_id = ? AND hidden = 0").bind(String(b.quoteId), t.id).first();
+    quote = q ? q.id : null;
+  }
+  const pid = rid(12), at = now();
+  const stmts = [
+    env.DB.prepare("INSERT INTO board_posts (id, thread_id, user_id, body, quote_id, route, photos, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(pid, t.id, u.id, body, quote, route ? JSON.stringify(route) : null, JSON.stringify(photos), at),
+    env.DB.prepare("UPDATE board_threads SET replies = replies + 1, last_at = ?, last_user_id = ? WHERE id = ?").bind(at, u.id, t.id),
+  ];
+  if (photos.length) stmts.push(env.DB.prepare(`UPDATE board_photos SET post_id = ? WHERE id IN (${photos.map(() => "?").join(",")})`).bind(pid, ...photos));
+  await env.DB.batch(stmts);
+  return { ok: true, id: pid };
+}
+
+async function vote(env, u, b) {
+  mustPost(u);
+  const kind = String(b.kind || "");
+  if (!REACTIONS.includes(kind)) oops("Which reaction?");
+  const p = await env.DB.prepare("SELECT id, thread_id, user_id, is_op FROM board_posts WHERE id = ? AND hidden = 0").bind(String(b.postId || "")).first();
+  if (!p) oops("That post's gone.", 404);
+  if (kind === "up" && p.user_id === u.id) oops("Can't upvote your own post.");
+  const had = await env.DB.prepare("SELECT 1 AS x FROM board_votes WHERE post_id = ? AND user_id = ? AND kind = ?").bind(p.id, u.id, kind).first();
+  const stmts = [had
+    ? env.DB.prepare("DELETE FROM board_votes WHERE post_id = ? AND user_id = ? AND kind = ?").bind(p.id, u.id, kind)
+    : env.DB.prepare("INSERT OR IGNORE INTO board_votes (post_id, user_id, kind, created_at) VALUES (?, ?, ?, ?)").bind(p.id, u.id, kind, now())];
+  if (kind === "up" && p.is_op) stmts.push(env.DB.prepare("UPDATE board_threads SET score = (SELECT COUNT(*) FROM board_votes WHERE post_id = ? AND kind = 'up') WHERE id = ?").bind(p.id, p.thread_id));
+  await env.DB.batch(stmts);
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_votes WHERE post_id = ? AND kind = ?").bind(p.id, kind).first();
+  return { ok: true, on: !had, count: n.n };
+}
+
+async function flag(env, u, b) {
+  mustPost(u);
+  const p = await env.DB.prepare("SELECT id, thread_id, user_id, is_op FROM board_posts WHERE id = ? AND hidden = 0").bind(String(b.postId || "")).first();
+  if (!p) return { ok: true };
+  if (p.user_id === u.id) oops("That's your own post.");
+  await env.DB.prepare("INSERT OR IGNORE INTO board_flags (post_id, user_id, created_at) VALUES (?, ?, ?)").bind(p.id, u.id, now()).run();
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_flags WHERE post_id = ?").bind(p.id).first();
+  if (n.n >= FLAGS_TO_HIDE) await hidePost(env, p, true);
+  return { ok: true };
+}
+
+async function hidePost(env, p, hide) {
+  const stmts = [env.DB.prepare("UPDATE board_posts SET hidden = ? WHERE id = ?").bind(hide ? 1 : 0, p.id)];
+  if (p.is_op) stmts.push(env.DB.prepare("UPDATE board_threads SET hidden = ? WHERE id = ?").bind(hide ? 1 : 0, p.thread_id));
+  else stmts.push(env.DB.prepare("UPDATE board_threads SET replies = MAX(0, replies + ?) WHERE id = ?").bind(hide ? -1 : 1, p.thread_id));
+  await env.DB.batch(stmts);
+}
+
+async function markSold(env, u, b) {
+  mustPost(u);
+  const t = await env.DB.prepare("SELECT id, user_id, kind FROM board_threads WHERE id = ?").bind(String(b.threadId || "")).first();
+  if (!t || t.kind !== "listing") oops("That listing's gone.", 404);
+  if (t.user_id !== u.id) oops("That's not your listing.", 403);
+  await env.DB.prepare("UPDATE board_threads SET sold = ? WHERE id = ?").bind(b.sold ? 1 : 0, t.id).run();
+  return { ok: true, sold: !!b.sold };
+}
+
+// Photos: the browser resizes to 1600 px and re-encodes as JPEG (which drops GPS and camera data)
+// before sending. Here we only check it really is an image, not too big, and not too many a day.
+async function upload(env, u, request) {
+  mustPost(u);
+  if (!(await photosOn(env))) oops("Photos aren't switched on yet.");
+  const type = (request.headers.get("content-type") || "").split(";")[0].trim();
+  if (!["image/jpeg", "image/png", "image/webp"].includes(type)) oops("Send a JPEG, PNG or WebP.");
+  const len = int(request.headers.get("content-length"));
+  if (len != null && len > MAX_PHOTO_BYTES) oops("That photo's too big.");
+  const buf = new Uint8Array(await request.arrayBuffer());
+  if (buf.byteLength > MAX_PHOTO_BYTES || buf.byteLength < 100) oops("That photo's too big or empty.");
+  const jpg = buf[0] === 0xff && buf[1] === 0xd8, png = buf[0] === 0x89 && buf[1] === 0x50, webp = buf[8] === 0x57 && buf[9] === 0x45;
+  if (!(jpg || png || webp)) oops("That isn't a photo.");
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_photos WHERE user_id = ? AND created_at > ?").bind(u.id, ago(86400e3)).first();
+  if (n.n >= 40) oops("That's enough photos for today.", 429);
+  const id = rid(16);
+  await env.DB.prepare("INSERT INTO board_photos (id, user_id, type, data, created_at) VALUES (?, ?, ?, ?, ?)")
+    .bind(id, u.id, jpg ? "image/jpeg" : png ? "image/png" : "image/webp", buf, now()).run();
+  return { ok: true, id };
+}
+
+export async function servePhoto(request, env, ctx, id) {
+  if (!/^[a-z2-9]{16}$/.test(id) || !env.DB) return new Response("Not found.", { status: 404 });
+  const cache = caches.default;
+  const hit = await cache.match(request);
+  if (hit) return hit;
+  await ensureSchema(env);
+  const r = await env.DB.prepare("SELECT type, data FROM board_photos WHERE id = ? AND post_id IS NOT NULL").bind(id).first();
+  if (!r) return new Response("Not found.", { status: 404, headers: { "cache-control": "no-store" } });
+  const res = new Response(new Uint8Array(r.data), {
+    headers: { "content-type": r.type, "cache-control": "public, max-age=86400", "x-content-type-options": "nosniff", "content-security-policy": "default-src 'none'" },
+  });
+  ctx.waitUntil(cache.put(request, res.clone()));
+  return res;
+}
+
+// Daily tidy (from the Worker's cron): photos never attached to a post, expired sessions and links.
+export async function boardDaily(env) {
+  await ensureSchema(env);
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM board_photos WHERE post_id IS NULL AND created_at < ?").bind(ago(86400e3)),
+    env.DB.prepare("DELETE FROM board_sessions WHERE expires_at < ?").bind(now()),
+    env.DB.prepare("DELETE FROM board_links WHERE expires_at < ?").bind(ago(86400e3)),
+  ]);
+}
+
+// ---------------------------------------------------------------- admin (behind ADMIN_PASSWORD, from worker.js)
+export async function boardAdmin(request, env, url) {
+  await ensureSchema(env);
+  if (request.method === "GET") {
+    const [posts, users, s] = await env.DB.batch([
+      env.DB.prepare(`SELECT p.id, p.thread_id, p.body, p.created_at, p.hidden, p.is_op, p.photos, t.title, t.kind, t.pinned, t.locked, u.handle, u.id AS user_id,
+          (SELECT COUNT(*) FROM board_flags f WHERE f.post_id = p.id) AS flags
+        FROM board_posts p JOIN board_threads t ON t.id = p.thread_id LEFT JOIN board_users u ON u.id = p.user_id
+        ORDER BY flags > 0 DESC, p.created_at DESC LIMIT 150`),
+      env.DB.prepare(`SELECT u.id, u.handle, u.email, u.bike, u.created_at, u.banned_until,
+          (SELECT COUNT(*) FROM board_posts p WHERE p.user_id = u.id) AS posts FROM board_users u ORDER BY u.created_at DESC LIMIT 200`),
+      env.DB.prepare("SELECT k, v FROM board_settings"),
+    ]);
+    const settings = Object.fromEntries(s.results.map((r) => [r.k, r.v]));
+    return { ok: true, photos: settings.photos === "1", posts: posts.results.map((p) => ({ ...p, photos: parse(p.photos, []).length })), users: users.results };
+  }
+  let b;
+  try { b = await request.json(); } catch { return { ok: false, error: "Bad request." }; }
+  const a = String(b.action || "");
+  if (a === "photos") {
+    await env.DB.prepare("INSERT INTO board_settings (k, v) VALUES ('photos', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(b.on ? "1" : "0").run();
+    return { ok: true, photos: !!b.on };
+  }
+  if (["hide", "restore", "delete"].includes(a)) {
+    const p = await env.DB.prepare("SELECT id, thread_id, user_id, is_op, hidden, photos FROM board_posts WHERE id = ?").bind(String(b.postId || "")).first();
+    if (!p) return { ok: false, error: "That post is gone." };
+    if (a === "restore") { if (p.hidden) await hidePost(env, p, false); await env.DB.prepare("DELETE FROM board_flags WHERE post_id = ?").bind(p.id).run(); }
+    else {
+      if (!p.hidden) await hidePost(env, p, true);
+      if (a === "delete") { // for good: the photos go too
+        await env.DB.prepare("DELETE FROM board_photos WHERE post_id = ?").bind(p.id).run();
+        await env.DB.prepare("UPDATE board_posts SET photos = '[]' WHERE id = ?").bind(p.id).run();
+      }
+    }
+    return { ok: true };
+  }
+  if (["pin", "unpin", "lock", "unlock"].includes(a)) {
+    const col = a.endsWith("pin") ? "pinned" : "locked";
+    await env.DB.prepare(`UPDATE board_threads SET ${col} = ? WHERE id = ?`).bind(a.startsWith("un") ? 0 : 1, String(b.threadId || "")).run();
+    return { ok: true };
+  }
+  if (a === "ban" || a === "unban") {
+    const days = Math.min(Math.max(int(b.days) || 30, 1), 3650);
+    const uid = String(b.userId || "");
+    await env.DB.prepare("UPDATE board_users SET banned_until = ? WHERE id = ?").bind(a === "ban" ? ahead(days * 86400e3) : null, uid).run();
+    if (a === "ban" && b.hideAll) {
+      const ps = (await env.DB.prepare("SELECT id, thread_id, user_id, is_op FROM board_posts WHERE user_id = ? AND hidden = 0").bind(uid).all()).results;
+      for (const p of ps) await hidePost(env, p, true);
+    }
+    return { ok: true };
+  }
+  return { ok: false, error: "Not found." };
+}
+
+export const BOARD_BACKUP_TABLES = ["board_users", "board_threads", "board_posts", "board_votes", "board_flags", "board_settings"];

@@ -90,6 +90,7 @@ async function load() {
   loadBackups();
   loadEdits();
   loadChat();
+  loadBoard();
   $("#recent").innerHTML = q.recent.length ? `<ul>${q.recent.map((r) => `<li>${esc(r.state)}: ${esc(r.title)} <small>(${esc((r.reviewed_at || "").slice(0, 10))}${r.review_note ? `, ${esc(r.review_note)}` : ""})</small></li>`).join("")}</ul>` : "<p>Nothing yet.</p>";
 }
 
@@ -221,3 +222,36 @@ $("#pg-post").addEventListener("submit", async (e) => {
 });
 
 if (sessionStorage.getItem(KEY)) load(); else showLogin();
+
+// ---------- The Board ----------
+let boardPhotos = false;
+async function loadBoard() {
+  let b;
+  try { b = await api("board"); } catch (err) { if (err.message !== "auth") $("#bd-state").textContent = err.message; return; }
+  boardPhotos = b.photos;
+  $("#bd-state").innerHTML = `${b.users.length} account${b.users.length === 1 ? "" : "s"}. Photo uploads are <strong>${b.photos ? "on" : "off"}</strong>.`;
+  const t = $("#bd-photos");
+  t.hidden = false; t.textContent = b.photos ? "Turn photo uploads off" : "Turn photo uploads on";
+  $("#bd-posts").innerHTML = b.posts.length ? `<ul class="pg-admin-list">${b.posts.map((p) => `<li data-post="${esc(p.id)}" data-user="${esc(p.user_id || "")}" data-thread="${esc(p.thread_id)}"${p.hidden ? ' class="gone"' : ""}>
+      <span><strong>${esc(p.handle || "?")}</strong> in <a href="/board?t=${esc(p.thread_id)}">${esc(p.title)}</a>${p.kind === "listing" ? " (listing)" : ""}${p.is_op ? " · first post" : ""}${p.flags ? ` · <strong>${p.flags} report${p.flags === 1 ? "" : "s"}</strong>` : ""}${p.photos ? ` · ${p.photos} photo${p.photos === 1 ? "" : "s"}` : ""}${p.hidden ? " · hidden" : ""}<br>${esc(String(p.body).slice(0, 220))}</span>
+      <span class="row-btns">${p.hidden ? `<button class="btn" type="button" data-bd="restore">Put back</button>` : `<button class="btn" type="button" data-bd="hide">Hide</button>`}<button class="btn" type="button" data-bd="delete">Delete for good</button>${p.is_op ? `<button class="btn" type="button" data-bd="${p.pinned ? "unpin" : "pin"}">${p.pinned ? "Unpin" : "Pin"}</button><button class="btn" type="button" data-bd="${p.locked ? "unlock" : "lock"}">${p.locked ? "Unlock" : "Lock"}</button>` : ""}<button class="btn" type="button" data-bd="ban">Ban 30 days</button></span></li>`).join("")}</ul>` : "<p>No posts yet.</p>";
+  $("#bd-users").innerHTML = b.users.length ? `<ul>${b.users.map((u) => `<li data-user="${esc(u.id)}"><strong>${esc(u.handle)}</strong> (${esc(u.bike || "")}) ${esc(u.email)} · ${u.posts} post${u.posts === 1 ? "" : "s"} · joined ${esc(u.created_at.slice(0, 10))}${u.banned_until && u.banned_until > new Date().toISOString() ? ` · banned until ${esc(u.banned_until.slice(0, 10))} <button class="btn" type="button" data-bd="unban">Unban</button>` : ""}</li>`).join("")}</ul>` : "<p>No accounts yet.</p>";
+}
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("#bd-photos, [data-bd]");
+  if (!b) return;
+  try {
+    if (b.id === "bd-photos") {
+      if (!boardPhotos && !confirm("Turn on photo uploads for everyone with an account?")) return;
+      await api("board", { action: "photos", on: !boardPhotos });
+    } else {
+      const li = b.closest("[data-user], [data-post]");
+      const a = b.dataset.bd;
+      if (a === "delete" && !confirm("Delete this post for good, photos too?")) return;
+      if (a === "ban" && !confirm("Ban this person for 30 days?")) return;
+      await api("board", { action: a, postId: li.dataset.post, threadId: li.dataset.thread, userId: li.dataset.user, days: 30 });
+    }
+    toast("Done.");
+    loadBoard();
+  } catch (err) { if (err.message !== "auth") toast(err.message); }
+});
