@@ -31,17 +31,17 @@ export function mount(info) {
   S.root.className = "pg-root";
   S.root.innerHTML = `
 <button class="pg-launch" type="button" aria-expanded="false" aria-controls="pg-panel">
-  <span class="pg-launch-name">Peanut Gallery</span>
+  <span class="pg-launch-name">Chat</span>
   <span class="pg-launch-n" aria-hidden="true"></span>
   <span class="pg-launch-last"></span>
   <span class="pg-launch-dot" hidden></span>
   <svg class="pg-chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 7l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
 </button>
-<aside class="pg" id="pg-panel" aria-label="Peanut Gallery chat" hidden>
+<aside class="pg" id="pg-panel" aria-label="Chat" hidden>
   <header class="pg-head">
-    <h2 class="pg-title">Peanut Gallery</h2>
+    <h2 class="pg-title">Chat</h2>
     <p class="pg-sub"><span class="pg-live" aria-hidden="true"></span><span class="pg-status">Connecting…</span></p>
-    <button class="icon-btn pg-close" type="button" aria-label="Close the Peanut Gallery">&#10005;</button>
+    <button class="icon-btn pg-close" type="button" aria-label="Close the chat">&#10005;</button>
   </header>
   <p class="pg-test" hidden>Test mode. Only people with the test link can see this room.</p>
   <div class="pg-scroll">
@@ -263,7 +263,7 @@ function paintLaunch() {
   last.textContent = S.last ? `${S.last.name}: ${S.last.body}` : "Talk bikes with whoever's here";
   const dot = $(".pg-launch-dot");
   dot.hidden = !S.unread;
-  $(".pg-launch").setAttribute("aria-label", `Open the Peanut Gallery chat${n ? `, ${n} here` : ""}${S.unread ? `, ${S.unread} new` : ""}`);
+  $(".pg-launch").setAttribute("aria-label", `Open the chat${n ? `, ${n} here` : ""}${S.unread ? `, ${S.unread} new` : ""}`);
 }
 function paintOnline() {
   const n = S.online;
@@ -280,7 +280,7 @@ function say(s, err = false) { const m = $(".pg-msg"); m.textContent = s; m.clas
 function setBanned(on) {
   S.banned = on;
   for (const el of S.root.querySelectorAll(".pg-row input, .pg-row button")) el.disabled = on;
-  if (on) say("You're out of the Peanut Gallery for now.", true);
+  if (on) say("You're out of the chat for now.", true);
 }
 
 function scroller() { return $(".pg-scroll"); }

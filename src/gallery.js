@@ -186,7 +186,7 @@ export class PeanutGallery extends DurableObject {
   say(ws, who, m) {
     const nonce = typeof m.nonce === "string" ? m.nonce.slice(0, 20) : null;
     const no = (error) => this.send(ws, { t: "err", error, nonce });
-    if (this.ban(who)) return no("You're out of the Peanut Gallery for now.");
+    if (this.ban(who)) return no("You're out of the chat for now.");
     const n = checkName(m.name, this.filter());
     if (n.error) return no(n.error);
     const b = checkBody(m.body, this.filter());
