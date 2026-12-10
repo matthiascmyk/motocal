@@ -4982,6 +4982,66 @@
       "flyerPending": null
     },
     {
+      "id": "hellfest-west-2027-02-20",
+      "series": "hellfest-west",
+      "title": "Hellfest West",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "all-ages"
+      ],
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "Both days start at noon, per the TicketWeb listing. End times not posted.",
+      "venue": "The Fox Theater",
+      "address": "301 S Garey Ave, Pomona, CA 91766",
+      "city": "Pomona",
+      "region": "greater-la",
+      "lat": 34.055,
+      "lng": -117.75,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$120 two-day pass plus fees",
+      "free": false,
+      "organizer": "Trustkill & SOS Booking",
+      "organizerInstagram": "hellfestdotcom",
+      "website": "https://www.hellfest.com/",
+      "ticketUrl": "https://www.ticketweb.com/event/hellfest-west-2027-the-fox-theater-tickets/15054963",
+      "flyer": "https://images.squarespace-cdn.com/content/v1/678571ee1592ac378280906a/1796747198943-E7EW4DQQTYOW6DR7F4AP/image-asset.jpeg",
+      "instagramPost": null,
+      "summary": "Two days of metallic hardcore, metalcore and deathcore at the Fox Theater, with Between The Buried And Me, Life Of Agony, Xibalba, Prayer For Cleansing, Bulldoze and Congress on the first announcement.",
+      "ageLimit": "All ages",
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.hellfest.com/",
+          "label": "Organizer's site (dates, venue, first-announcement poster)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.ticketweb.com/event/hellfest-west-2027-the-fox-theater-tickets/15054963",
+          "label": "TicketWeb two-day pass (start time, price, all ages)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://lambgoat.com/news/55517/between-the-buried-and-me-sleeping-giant-and-more-revealed-for-hellfest-west-2027/",
+          "label": "Lambgoat: first lineup",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "verifiedVia": "Organizer's site",
+      "flyerVerified": "2026-12-10",
+      "flyerSource": "https://www.hellfest.com/"
+    },
+    {
       "tags": [
         "camping"
       ],
@@ -7942,6 +8002,57 @@
       "lastVerified": "2026-12-06",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "mosswood-meltdown-2027-07-10",
+      "series": "mosswood-meltdown",
+      "title": "Mosswood Meltdown",
+      "type": "rally",
+      "tags": [
+        "live-music"
+      ],
+      "start": "2027-07-10",
+      "end": "2027-07-11",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Times and the 2027 lineup aren't posted yet. Holiday-special tickets are on sale on the festival's site.",
+      "venue": "Mosswood Park",
+      "address": "3612 Webster St, Oakland, CA 94609",
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.825,
+      "lng": -122.261,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Total Trash Productions",
+      "organizerInstagram": null,
+      "website": "https://mosswoodmeltdown.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Two days of garage punk, post-punk and noise rock in Mosswood Park, hosted by John Waters.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://mosswoodmeltdown.com/",
+          "label": "Organizer's site (2027 dates, holiday-special tickets)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "verifiedVia": "Organizer's site",
+      "flyerPending": {
+        "flyer": "https://mosswoodmeltdown.com/wp-content/uploads/2026/12/images-1.jpg",
+        "flyerSource": "https://mosswoodmeltdown.com/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-07-11",
