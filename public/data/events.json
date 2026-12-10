@@ -4026,6 +4026,64 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "mojave-experience-2027-03-19",
+      "series": "mojave-experience",
+      "title": "Mojave Experience",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "startTime": "16:00",
+      "endTime": "23:00",
+      "timeNote": "Friday 4 pm to Sunday 11 pm, per the Lake.com listing.",
+      "venue": "Joshua Tree Lake",
+      "address": "2601 Sunfair Rd, Joshua Tree, CA 92252",
+      "city": "Joshua Tree",
+      "region": "inland-desert",
+      "lat": 34.135,
+      "lng": -116.313,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Mojave Experience",
+      "organizerInstagram": "mojave_experience_festival",
+      "website": "https://www.mojaveexperience.net",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A three-day heavy and desert rock festival at Joshua Tree Lake, with handmade and vintage vendors alongside the bands.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://theobelisk.net/obelisk/2026/07/20/mojave-experience-2027-mondo-generator-high-desert-queen/",
+          "label": "The Obelisk: 2027 lineup news",
+          "kind": "news"
+        },
+        {
+          "url": "https://www.lake.com/events/mojave-experience/",
+          "label": "Lake.com event listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/mojave_experience_festival/",
+          "label": "Organizer's Instagram (vendor call)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "verifiedVia": "News and event listings"
+    },
+    {
       "id": "socal-cycle-swap-2027-03-28",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -4247,6 +4305,58 @@
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://donniesmithbikeshow.com/",
       "flyerVerified": "2026-12-07"
+    },
+    {
+      "id": "alameda-rock-roll-flea-market-2027-04-03",
+      "series": "alameda-rock-roll-flea-market",
+      "title": "Alameda Rock & Roll Flea Market",
+      "type": "swap-meet",
+      "tags": [
+        "vendors"
+      ],
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Hours for this date aren't posted yet. Recent markets ran 10 am to 6 pm.",
+      "venue": "Faction Brewing",
+      "address": "2501 Monarch St, Alameda, CA",
+      "city": "Alameda",
+      "region": "bay-area",
+      "lat": 37.765,
+      "lng": -122.242,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Alameda Rock & Roll Flea Market",
+      "organizerInstagram": "alamedarockandrollfleamarket",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A rock and roll flea market in the Faction Brewing hangar at Alameda Point: records, vintage clothes, art, posters and oddities from local vendors.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/alamedarockandrollfleamarket/",
+          "label": "Organizer's Instagram (save-the-date post with Faction Brewing)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://sf.funcheap.com/3-alameda-rocknroll-flea-market-50-vendors-2026/",
+          "label": "Funcheap listing for the December 2026 market (venue and hours)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "norcal-cycle-car-swap-2027-04-04",
