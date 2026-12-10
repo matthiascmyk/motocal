@@ -52,7 +52,7 @@ export function masthead(active) {
       <img class="logo" src="/img/logo-160.png" width="56" height="80" alt="">
       <span class="wordmark">Moto Cal</span>
     </a>
-    <p class="tagline">California motorcycle runs, swaps, meets and shows</p>
+    <p class="tagline">ALL CALIFORNIA MOTORCYCLE RUNS, SWAPS, MEETS AND SHOWS, AND MAJOR US SHOWS AND RALLYS</p>
     <nav class="nav" aria-label="Site">
       ${NAV.map(([id, href, label]) => `<a href="${href}" data-nav="${id}"${id === active ? ' aria-current="page"' : ""}>${label}</a>`).join("\n      ")}
     </nav>
