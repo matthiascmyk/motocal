@@ -118,3 +118,19 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 - **Northwest Motofest 2027** (not attached; candidate): https://www.biltwellinc.com/cdn/shop/files/2027-NWMF-FLYER-SQUARE.jpg. What are the 2027 dates? The listing goes up once they're known.
 - **Hi Desert 250 2027** (listed Jan 30-31 per ADV Pulse): the organizer flyer is a PDF at dualsportwest.com/eventFlyers/27-HD.pdf; RiderPlanet says Jan 29-30. Which is it? (Dec 8: RiderPlanet's "32nd Annual" page gives no year, but its sign-in nights fit Fri-Sat, Jan 29-30, 2027; the listing stays on ADV Pulse's Jan 30-31 because that source names the year.)
 
+## From the Dec 10 megarun
+
+- **Moved back to expected:** Biggs H.O.G. New Year's Day ride and the Gilroy Burrito Run. Their only sources were the 2025 and 2026 editions; nothing posted for 2027 yet.
+- **UBNC toy run (Dec 6, expected):** the date passed and UBNC's own calendar never listed it (Dec 6 shows a veterans ride). Suggest deleting it.
+- **Biker Babes workshop (Jan 10):** $75 and sold out; its Eventbrite text also says "July 12". It's a paid workshop, which may count as a training course. Keep or drop?
+- **Vintage Bike OC Aug-Dec 2027:** the organizer lists meets only through July 2027. The later entries don't come from the organizer.
+- **Scope calls (left off for now):** Overland Expo SoCal (Mar 13-14, Costa Mesa, overlanding trade show), Lifestyle Cycles toy-drive pancake breakfast (Dec 13), North State Lighted Christmas Cruise (Redding, Dec 12; maybe a car cruise), Friends of Steve McQueen show (Jun 4-6, mostly cars), Lake Havasu Rockabilly Reunion (Jan 29-31), Salton Sea scooter Grand Prix (Apr 18, licensed endurance race).
+- **Rippin' listings:** 17 December toy runs and rides came from rippin.app's SoCal list (one poster collects them). Each listing's timeNote says the details come from a listing. About 9 more Rippin' events (Dec 11-24) weren't opened; one is a "SoCal Shutdown" light parade that may be a street-takeover crew.
+- **Majors added from listing sites only:** Laconia (motorcycles.news), Myrtle Beach spring rally and Cave Creek Bike Week (LightningCustoms). Cycle Showcase St. Louis: the year comes from the 2027 logo next to "February 13th and 14th".
+
+### Flyers attached by filename and alt text (read by eye)
+- Arizona Bike Week: azbikeweek.com 30th-anniversary 2027 logo.
+- Glory Daze 2027, Cycle Showcase STL 2027, Leesburg Bikefest 2027: each organizer's 2027 logo.
+- LA Toy Run: the Eventbrite main image (alt "39th Annual Los Angeles Toy Run").
+- Road to Roses 2027: the Eventbrite main image (uploaded Oct 26, 2026).
+- Held in flyerPending: Misfits ADV Rally Vol. 5 share image, Colorado Motorcycle Expo header image.

@@ -246,26 +246,6 @@
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "quaid-hd-toy-run-2026",
-      "title": "Quaid Harley-Davidson Toy Run",
-      "type": "charity-run",
-      "start": null,
-      "end": null,
-      "city": "Loma Linda",
-      "region": "inland-desert",
-      "organizer": "Quaid Harley-Davidson",
-      "sightings": [
-        {
-          "source": "Loma Linda City News (2016 run)",
-          "url": "https://lomalinda.citynewsgroup.com/articles/9e6ff73a8a2a6dfaa516d47f293087f1",
-          "seen": "2026-12-06",
-          "details": "24th annual ran Sun Dec 18, 2016, $10 per bike plus a toy, ending at Loma Linda University Childrens Hospital. No 2026 sighting yet."
-        }
-      ],
-      "venue": null,
-      "firstSeen": "2026-12-06"
-    },
-    {
       "id": "one-moto-show-2027",
       "title": "The One Motorcycle Show",
       "type": "major-show",
@@ -350,26 +330,6 @@
       "firstSeen": "2026-12-07"
     },
     {
-      "id": "misfits-adv-rally-2027",
-      "title": "Misfits ADV Rally",
-      "type": "campout",
-      "start": null,
-      "end": null,
-      "city": "Hollister",
-      "region": "central-coast",
-      "venue": "Hollister Hills SVRA",
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "Moto Misadventures 2026 rally list",
-          "url": "https://payhip.com/motomisadventures/2026rallies",
-          "seen": "2026-12-07",
-          "details": "2026 edition Apr 16-19 at Hollister Hills SVRA, four-day ADV campout. Watch for 2027."
-        }
-      ],
-      "firstSeen": "2026-12-07"
-    },
-    {
       "id": "warped-to-the-future-2027",
       "title": "Warped to the Future ADV rally",
       "type": "campout",
@@ -430,26 +390,6 @@
       "firstSeen": "2026-12-07"
     },
     {
-      "id": "highway-thru-hell-poker-run",
-      "title": "Highway Thru Hell Poker Run",
-      "type": "charity-run",
-      "start": null,
-      "end": null,
-      "city": "Tonopah, NV",
-      "region": "out-of-state",
-      "venue": null,
-      "organizer": null,
-      "firstSeen": "2026-12-08",
-      "sightings": [
-        {
-          "source": "LightningCustoms Nevada",
-          "url": "https://www.lightningcustoms.com/events/highway-thru-hell-poker-run/",
-          "seen": "2026-12-08",
-          "details": "Listed for May 15 with no year shown: $40 a bike, $20 a passenger, $300 best hand, $100 worst. Needs a dated source for 2027."
-        }
-      ]
-    },
-    {
       "id": "yogis-hoedown-2026-12-12",
       "title": "Yogi's Hoedown",
       "type": "club-party",
@@ -466,46 +406,6 @@
           "url": "https://www.instagram.com/p/Dgqzszfx7ve/",
           "seen": "2026-12-09",
           "details": "Dec 8 post invites people to Yogi's Hoedown at Legacy Whiskey Tavern \"this Saturday\" (Dec 12), with a chopper photo. No town, time or host; a web search found no Legacy Whiskey Tavern. Needs the town to list."
-        }
-      ]
-    },
-    {
-      "id": "santa-cruise-2026-12-12",
-      "title": "Santa Cruise 2026 (holiday group ride)",
-      "type": "run",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "city": "Venice",
-      "region": "greater-la",
-      "venue": "Windward Plaza",
-      "organizer": null,
-      "firstSeen": "2026-12-09",
-      "sightings": [
-        {
-          "source": "Eventbrite California motorcycle listing",
-          "url": "https://www.eventbrite.com/e/santa-cruise-2026-las-biggest-holiday-group-ride-tickets-2005248449091",
-          "seen": "2026-12-09",
-          "details": "Billed as LA's biggest holiday group ride, Saturday 3 pm from Windward Plaza, Venice, under Eventbrite's motorcycle category. The event page didn't open, so it's unclear whether it's a motorcycle ride or a bicycle ride. List it once a page says motorcycles."
-        }
-      ]
-    },
-    {
-      "id": "road-to-roses-show-2027",
-      "title": "Road to Roses Classic Motorcycle & Car Show",
-      "type": "ride-in-show",
-      "start": null,
-      "end": null,
-      "city": "San Luis Obispo",
-      "region": "central-coast",
-      "venue": "Madonna Inn",
-      "organizer": null,
-      "firstSeen": "2026-12-09",
-      "sightings": [
-        {
-          "source": "Eventbrite California motorcycle listing",
-          "url": "https://www.eventbrite.com/e/road-to-roses-classic-motorcycle-car-show-tickets-1999621037351",
-          "seen": "2026-12-09",
-          "details": "Listed at the Madonna Inn with no date on the listing card; the event page didn't open. Needs the date."
         }
       ]
     },
@@ -546,6 +446,346 @@
           "url": "https://fortmason.org/?p=8205",
           "seen": "2026-12-09",
           "details": "Free ride from Fort Mason at 9 am over the Golden Gate to the Petaluma Pumpkin Patch, ending at The Block Petaluma; dated Oct 29 with no year. An autumn ride; watch for a 2027 date."
+        }
+      ]
+    },
+    {
+      "id": "humboldt-hells-angels-bike-night-2026-12-18",
+      "title": "Humboldt Hells Angels Bike Night",
+      "type": "bike-night",
+      "start": "2026-12-18",
+      "end": null,
+      "city": "Eureka",
+      "region": "north-coast",
+      "venue": null,
+      "organizer": "Hells Angels MC Humboldt",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "UBNC Humboldt calendar",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Calendar lists it Fri Dec 18, 2026 with no time or place."
+        }
+      ]
+    },
+    {
+      "id": "stonybarf-2027",
+      "title": "StonyBARF XXIV",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Stonyford",
+      "region": "sacramento",
+      "venue": null,
+      "organizer": "Bay Area Riders Forum members",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "BARF forum index",
+          "url": "https://www.bayarearidersforum.com/forums/",
+          "seen": "2026-12-10",
+          "details": "Thread title says April or May 2027; off-road campout, no date yet."
+        }
+      ]
+    },
+    {
+      "id": "the-californian-2027",
+      "title": "The Californian vintage motorcycle show",
+      "type": "ride-in-show",
+      "start": "2027-03-06",
+      "end": null,
+      "city": "Arcadia",
+      "region": "greater-la",
+      "venue": "Santa Anita Park",
+      "organizer": null,
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Rippin listing",
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "seen": "2026-12-10",
+          "details": "Rippin says it returns Mar 6, 2027; organizer site and Santa Anita still show May 2, 2026. Confirm on the organizer page."
+        }
+      ]
+    },
+    {
+      "id": "north-state-lighted-christmas-cruise-2026-12-12",
+      "title": "North State Lighted Christmas Cruise & Toy Drive",
+      "type": "charity-run",
+      "start": "2026-12-12",
+      "end": null,
+      "city": "Redding",
+      "region": "far-north",
+      "venue": "Walmart, Dana Dr (meetup)",
+      "organizer": null,
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Rippin listing",
+          "url": "https://live.rippin.app/meets/3rd-annual-north-state-lighted-christmas-cruise-toy-drive-walmart-supercenter-1515-dana-dr-5-30-pm-to-everything-medical-2376-athens-ave-redding-ca",
+          "seen": "2026-12-10",
+          "details": "Dated listing, but unclear whether it is a motorcycle ride or a mixed car cruise."
+        }
+      ]
+    },
+    {
+      "id": "sacramento-toy-run-2026-12-20",
+      "title": "Sacramento Toy Run",
+      "type": "charity-run",
+      "start": "2026-12-20",
+      "end": null,
+      "city": "Sacramento",
+      "region": "sacramento",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "BARF forum reply",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Only a forum reply mentions Dec 20; no organizer page found."
+        }
+      ]
+    },
+    {
+      "id": "friends-of-steve-mcqueen-show-2027",
+      "title": "Friends of Steve McQueen Car & Motorcycle Show",
+      "type": "ride-in-show",
+      "start": "2027-06-04",
+      "end": null,
+      "city": "Chino Hills",
+      "region": "inland-desert",
+      "venue": "Boys Republic",
+      "organizer": null,
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "LightningCustoms California",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Jun 4-6, 2027. Car and motorcycle show; cars look like the main focus (scope call)."
+        }
+      ]
+    },
+    {
+      "id": "north-meets-south-2027",
+      "title": "North Meets South (H.O.G. riding event)",
+      "type": "rally",
+      "start": "2027-06-17",
+      "end": null,
+      "city": "Gold Beach, OR",
+      "region": "out-of-state",
+      "venue": null,
+      "organizer": "Local H.O.G. chapters",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Organizer site",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Jun 17-20, 2027; unclear whether non-HOG riders can register."
+        }
+      ]
+    },
+    {
+      "id": "barber-vintage-festival-2027",
+      "title": "Barber Vintage Festival",
+      "type": "rally",
+      "start": "2027-10-08",
+      "end": null,
+      "city": "Leeds, AL",
+      "region": "elsewhere",
+      "venue": "Barber Motorsports Park",
+      "organizer": "Barber",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "AHRMA 2027 schedule",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "AHRMA puts its Barber weekend at Oct 8-11, 2027; Barber site still shows 2026."
+        }
+      ]
+    },
+    {
+      "id": "handbuilt-invitational-la-2027",
+      "title": "Handbuilt Invitational Los Angeles",
+      "type": "major-show",
+      "start": null,
+      "end": null,
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "venue": null,
+      "organizer": "Revival Cycles",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Revival Handbuilt page",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Heading reads Handbuilt Show 2027: Austin + Los Angeles; no LA date yet."
+        }
+      ]
+    },
+    {
+      "id": "dykes-on-bikes-sf-pride-2027",
+      "title": "Dykes on Bikes contingent at SF Pride",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "venue": null,
+      "organizer": "SF Dykes on Bikes",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Eventbrite (2026 edition)",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "2026 was Sun Jun 28; add when the 2027 page posts."
+        }
+      ]
+    },
+    {
+      "id": "bmw-norcal-49er-rally-2027",
+      "title": "BMW Club of NorCal 49er Rally",
+      "type": "rally",
+      "start": null,
+      "end": null,
+      "city": "Mariposa",
+      "region": "sacramento",
+      "venue": "Mariposa County Fairgrounds",
+      "organizer": "BMW Club of Northern California",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Club events page",
+          "url": "https://bmwnorcal.wildapricot.org/Events",
+          "seen": "2026-12-10",
+          "details": "Memorial Day weekend each year; 2027 not posted."
+        }
+      ]
+    },
+    {
+      "id": "ladoc-season-kickoff-2027",
+      "title": "LA Ducati Owners Club season kickoff",
+      "type": "club-party",
+      "start": null,
+      "end": null,
+      "city": "Glendale",
+      "region": "greater-la",
+      "venue": null,
+      "organizer": "LA Ducati Owners Club",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Eventbrite (2026 edition)",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "2026 kickoff was Apr 4; watch for 2027."
+        }
+      ]
+    },
+    {
+      "id": "big-bear-dual-sport-weekend-2027",
+      "title": "Big Bear Moto Classic Rock Dual Sport Weekend",
+      "type": "rally",
+      "start": null,
+      "end": null,
+      "city": "Big Bear Lake",
+      "region": "inland-desert",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Search result",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "2026 edition Jun 17-19; no 2027 date."
+        }
+      ]
+    },
+    {
+      "id": "revzilla-newport-bike-night-2027",
+      "title": "RevZilla Bike Night (Newport Beach)",
+      "type": "bike-night",
+      "start": null,
+      "end": null,
+      "city": "Newport Beach",
+      "region": "greater-la",
+      "venue": "RevZilla Newport Beach",
+      "organizer": "RevZilla",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "revzilla.com events",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Second Wednesday monthly, Mar-Oct in 2026; 2027 not posted."
+        }
+      ]
+    },
+    {
+      "id": "san-pedro-car-motorcycle-show-2027-05-09",
+      "title": "6th Annual Car & Motorcycle Show Fundraiser",
+      "type": "ride-in-show",
+      "start": "2027-05-09",
+      "end": null,
+      "city": "San Pedro",
+      "region": "greater-la",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "StateRide",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "No venue, organizer or time; may be a car show with a bike class."
+        }
+      ]
+    },
+    {
+      "id": "run-for-the-wall-2027",
+      "title": "Run For The Wall (Ontario send-off)",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "Ontario",
+      "region": "inland-desert",
+      "venue": null,
+      "organizer": "Run For The Wall",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "Search results",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Cross-country veterans ride leaves Ontario each May; 2027 date not found."
+        }
+      ]
+    },
+    {
+      "id": "talelordz-mc-weekend-2027-02-19",
+      "title": "TaleLordz MC Nation & Goddess of the Lordz weekend",
+      "type": "club-party",
+      "start": "2027-02-19",
+      "end": null,
+      "city": "Riverside",
+      "region": "inland-desert",
+      "venue": null,
+      "organizer": "TaleLordz MC",
+      "firstSeen": "2026-12-10",
+      "sightings": [
+        {
+          "source": "allevents Riverside list",
+          "url": null,
+          "seen": "2026-12-10",
+          "details": "Location TBA; detail page not opened."
         }
       ]
     }

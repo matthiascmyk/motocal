@@ -781,6 +781,51 @@
       "addedBy": "scout",
       "addedOn": "2026-12-09",
       "active": true
+    },
+    {
+      "id": "breaking-away-adventures",
+      "kind": "organizer",
+      "url": "https://breakingawayadventures.squarespace.com/calendar",
+      "label": "Breaking Away Adventures calendar (Misfits ADV Rally)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-10",
+      "active": true
+    },
+    {
+      "id": "socal-amca",
+      "kind": "organizer",
+      "url": "https://www.socalamca.com/",
+      "label": "SoCal Antique Motorcycle Club of America events",
+      "addedBy": "scout",
+      "addedOn": "2026-12-10",
+      "active": true
+    },
+    {
+      "id": "az-bike-week",
+      "kind": "organizer",
+      "url": "https://azbikeweek.com/",
+      "label": "Arizona Bike Week",
+      "addedBy": "scout",
+      "addedOn": "2026-12-10",
+      "active": true
+    },
+    {
+      "id": "glory-daze",
+      "kind": "organizer",
+      "url": "https://www.glorydazepgh.com/",
+      "label": "Glory Daze Motorcycle Show",
+      "addedBy": "scout",
+      "addedOn": "2026-12-10",
+      "active": true
+    },
+    {
+      "id": "thunder-rode",
+      "kind": "organizer",
+      "url": "https://thunderrodebikefest.com",
+      "label": "Thunder-Rode BikeFest (Kingman)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-10",
+      "active": true
     }
   ],
   "instagram": [
