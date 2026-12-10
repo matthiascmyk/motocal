@@ -150,7 +150,7 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 **Checked, nothing found:** the small December toy runs and drives (club and Rippin' listings with no page or graphic online), Halal Harleys, Vintage Bike OC, So-Cal Cycle Swap, BMW NorCal campouts, AFT Ventura and Silver Dollar (no 2027 event pages yet), Alameda flea market, Highway Thru Hell, Banner Run, VAREP Fresno, Motherlode, West Coast Thunder, Thunder-Rode, Americade, Myrtle Beach (organizer sites confirm dates, no 2027 poster). Hi Desert 250: the 2027 flyer is a PDF on dualsportwest.com, which was down today. Biker Babes' Eventbrite image link is broken.
 
 **Things to look at:**
-- Halal Harleys Mar 14 and Apr 11: the Eventbrite link used as their website now opens an unrelated event. Probably should be cleared.
+- Halal Harleys Mar 14 and Apr 11: the Eventbrite link used as their website opened an unrelated event (Laughs & Lingerie, El Rukn MC, 2025). Cleared Dec 10 on Matthias's yes.
 - Mojave Experience: the ticket page puts the Friday kickoff at Freedom Plaza, 29 Palms, at 5 pm; the listing says 4 pm at Joshua Tree Lake.
 - Quaid H-D toy run: the dealer page says 9 am to noon, but its flyer matches the listing (registration 10:30, KSU 1 pm).
 - Biker Babes (Jan 10): the Eventbrite text still says "Sunday, July 12th".
