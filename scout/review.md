@@ -151,7 +151,7 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 
 **Things to look at:**
 - Halal Harleys Mar 14 and Apr 11: the Eventbrite link used as their website opened an unrelated event (Laughs & Lingerie, El Rukn MC, 2025). Cleared Dec 10 on Matthias's yes.
-- Mojave Experience: the ticket page puts the Friday kickoff at Freedom Plaza, 29 Palms, at 5 pm; the listing says 4 pm at Joshua Tree Lake.
+- Mojave Experience: the ticket page puts the Friday kickoff at Freedom Plaza, 29 Palms, at 5 pm. Fixed Dec 10 on Matthias's ask (start 5 pm, timeNote names both places).
 - Quaid H-D toy run: the dealer page says 9 am to noon, but its flyer matches the listing (registration 10:30, KSU 1 pm).
 - Biker Babes (Jan 10): the Eventbrite text still says "Sunday, July 12th".
 - Folsom ride to the Nevada County Toy Run: the toy run's own flyer is in the Instagram cache (DgeTjSySheJ) but belongs to the main run, not this feeder ride, so it wasn't attached.

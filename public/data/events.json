@@ -5423,9 +5423,9 @@
       ],
       "start": "2027-03-19",
       "end": "2027-03-21",
-      "startTime": "16:00",
+      "startTime": "17:00",
       "endTime": "23:00",
-      "timeNote": "Friday 4 pm to Sunday 11 pm, per the Lake.com listing.",
+      "timeNote": "Friday night kickoff at 5 pm at Freedom Plaza in 29 Palms, per the 2027 ticket page; Saturday and Sunday at Joshua Tree Lake RV & Campground (ends Sunday 11 pm per the Lake.com listing).",
       "venue": "Joshua Tree Lake",
       "address": "2601 Sunfair Rd, Joshua Tree, CA 92252",
       "city": "Joshua Tree",
@@ -5473,7 +5473,7 @@
         }
       ],
       "lastVerified": "2026-12-10",
-      "verifiedVia": "News and event listings",
+      "verifiedVia": "Ticket page",
       "flyerSource": "https://ticketstripe.com/mojaveexperience2027",
       "flyerVerified": "2026-12-10"
     },
