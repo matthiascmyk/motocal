@@ -134,3 +134,25 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 - LA Toy Run: the Eventbrite main image (alt "39th Annual Los Angeles Toy Run").
 - Road to Roses 2027: the Eventbrite main image (uploaded Oct 26, 2026).
 - Held in flyerPending: Misfits ADV Rally Vol. 5 share image, Colorado Motorcycle Expo header image.
+
+## Flyer and link sweep, Dec 10 (events through Jun 10, 2027)
+
+85 upcoming listings lacked a flyer, a link, or both. Every one was searched (organizer site, host dealer or venue, ticket pages, the Instagram cache).
+
+**Flyers attached and read by eye (flyerVerified 2026-12-10):** OAK Friday night ride (organizer's BARF post image, Dec 11, meet 7 pm, KSU 7:30), Yucaipa Christmas parade ride (parade graphic on the IE IMRG Meetup, Dec 12, 2026), Quaid H-D LLUCH toy run (dealer flyer, Dec 13, 2026, KSU 1 pm), ABATE 38 Los Ninos toy run (flyer on Territorial H-D's page, Dec 19, 2026), Modesto swap and pancake breakfast (Mitchell's flyer, Feb 13, 2027, 8 am to noon), Cave Creek Bike Week (2027 logo on the Hideaway page), Mojave Experience (ticket page flyer, Mar 19-21, 2027, JT Lake), Misfits ADV Rally Vol. 5 (the page's Vol. 5 artwork, no date), Bay Area Throttle Fest (moved out of flyerPending: shows San Jose, May 1, 2027), Hanford swap (organizer's flat track post, already on the flat track listing; it names the swap's Friday races, no date).
+
+**Held in flyerPending:** Frosty Balls poker run (Las Vegas H-D image, alt "26th Annual Frosty Balls Poker Run"; the file downloads instead of displaying, so not read).
+
+**Removed from flyerPending:** Colorado Motorcycle Expo header image. It's a smoky video still, not a flyer.
+
+**Links added:** Frosty Balls (dealer events page + registration form), Modesto swap (dealer event page), Cave Creek (Hideaway 2027 page), Cycle Gear Seaside bike nights (Cycle Gear's bike night page for Jan and Feb; the store page for Mar, which gives no date), Vintage Torque Fest (event site, shows no 2027 dates yet), Fire Hogs memorial ride (club's ride page, still shows 2026), Biker Babes (Eventbrite ticket page), Mojave Experience (2027 ticket page), New Year Good Vibes ride and IMRG San Diego New Year ride (Facebook event links given as the event website on CycleFish; not opened).
+
+**Checked, nothing found:** the small December toy runs and drives (club and Rippin' listings with no page or graphic online), Halal Harleys, Vintage Bike OC, So-Cal Cycle Swap, BMW NorCal campouts, AFT Ventura and Silver Dollar (no 2027 event pages yet), Alameda flea market, Highway Thru Hell, Banner Run, VAREP Fresno, Motherlode, West Coast Thunder, Thunder-Rode, Americade, Myrtle Beach (organizer sites confirm dates, no 2027 poster). Hi Desert 250: the 2027 flyer is a PDF on dualsportwest.com, which was down today. Biker Babes' Eventbrite image link is broken.
+
+**Things to look at:**
+- Halal Harleys Mar 14 and Apr 11: the Eventbrite link used as their website now opens an unrelated event. Probably should be cleared.
+- Mojave Experience: the ticket page puts the Friday kickoff at Freedom Plaza, 29 Palms, at 5 pm; the listing says 4 pm at Joshua Tree Lake.
+- Quaid H-D toy run: the dealer page says 9 am to noon, but its flyer matches the listing (registration 10:30, KSU 1 pm).
+- Biker Babes (Jan 10): the Eventbrite text still says "Sunday, July 12th".
+- Folsom ride to the Nevada County Toy Run: the toy run's own flyer is in the Instagram cache (DgeTjSySheJ) but belongs to the main run, not this feeder ride, so it wasn't attached.
+- Myrtle Beach: myrtlebeachbikeweek.com/events/spring-rally/ would be a better website than the home page.

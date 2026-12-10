@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:25:16.000Z",
+  "updated": "2026-12-10T22:45:52.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1704,7 +1704,7 @@
       "organizerInstagram": null,
       "website": "https://www.bayarearidersforum.com/forums/threads/%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87oak-monthly-night-ride-12-11-26%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87.568248/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.bayarearidersforum.com/forums/data/attachments/331/331224-b74514c2b6433e0e59ba02cce9a705dc.jpg",
       "instagramPost": null,
       "summary": "A monthly evening group ride open to all bikes and skill levels, leaving from East Oakland and winding through the East Bay, with a free raffle at the end.",
       "ageLimit": null,
@@ -1722,7 +1722,9 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's forum post (BARF)",
-      "flyerPending": null
+      "flyerPending": null,
+      "flyerSource": "https://www.bayarearidersforum.com/forums/threads/%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87oak-monthly-night-ride-12-11-26%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87.568248/",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "4-horsemen-toy-drive-party-2026-12-12",
@@ -2387,7 +2389,7 @@
       "organizerInstagram": null,
       "website": "https://www.meetup.com/inland-empire-imrg/events/316380766/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://secure.meetupstatic.com/photos/event/8/9/e/6/600_535955302.jpeg",
       "instagramPost": null,
       "summary": "The Inland Empire Indian riders group rides from Redlands to the Yucaipa Christmas Parade in holiday dress and bike lights.",
       "ageLimit": null,
@@ -2401,11 +2403,18 @@
           "url": "https://live.rippin.app/meets/yucaipa-christmas-parade-ride-ie-imrg-hyr-motorsports-217-redlands-blvd-redlands-ca-92373",
           "label": "Rippin' listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.meetup.com/inland-empire-imrg/events/316380766/",
+          "label": "Flyer page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (Rippin')",
-      "flyerPending": null
+      "flyerPending": null,
+      "flyerSource": "https://www.meetup.com/inland-empire-imrg/events/316380766/",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "yuma-hog-toy-run-2026-12-12",
@@ -2481,7 +2490,7 @@
       "organizerInstagram": null,
       "website": "https://quaidharleydavidsonlomalinda.com/event/52452/lluch-toy-run",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://cdn.room58.com/2026/10/23/a081e597c5dab021efdfa8a5abbc9d6c_7da9a4c628458e81.png",
       "instagramPost": null,
       "summary": "The 31st annual toy run from Quaid Harley-Davidson collects toys and donations for patients at Loma Linda University Children's Hospital, led out by the Loma Linda Fire Department in past years.",
       "ageLimit": null,
@@ -2500,11 +2509,18 @@
           "url": "https://aboutredlands.com/redlands-events/9230-30th-annual-loma-linda-children-s-hospital-toy-run",
           "label": "About Redlands: 2025 (30th) run details",
           "kind": "community"
+        },
+        {
+          "url": "https://quaidharleydavidsonlomalinda.com/event/52452/lluch-toy-run",
+          "label": "Flyer page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (Rippin')",
-      "flyerPending": null
+      "flyerPending": null,
+      "flyerSource": "https://quaidharleydavidsonlomalinda.com/event/52452/lluch-toy-run",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "bakersfield-toy-run-2026-12-13",
@@ -3007,7 +3023,7 @@
       "organizerInstagram": null,
       "website": "https://territorialhd.com/event/52275/2026-12-19losninos",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://cdn.room58.com/2026/10/14/196f6321fb9ed1b51a797d0c69e787e9_a050497cd7696efb.jpg",
       "instagramPost": null,
       "summary": "Imperial Valley's rider-rights group ABATE Local 38 holds its 36th annual toy run for local kids, starting from El Centro.",
       "ageLimit": null,
@@ -3021,11 +3037,18 @@
           "url": "https://live.rippin.app/meets/36th-annual-los-ni-os-toy-run-abate-local-38-2351-s-4th-st-el-centro-ca",
           "label": "Rippin' listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://territorialhd.com/event/52275/2026-12-19losninos",
+          "label": "Flyer page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (Rippin')",
-      "flyerPending": null
+      "flyerPending": null,
+      "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "ec-riders-drop-into-the-desert-toy-ride-2026-12-19",
@@ -3732,7 +3755,7 @@
       "free": true,
       "organizer": "Miller Built Cycles and 41live",
       "organizerInstagram": "millerbuilt_cycles_inc",
-      "website": null,
+      "website": "https://www.facebook.com/events/1165545932824781/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -3828,8 +3851,8 @@
       "free": false,
       "organizer": "Las Vegas Harley-Davidson",
       "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
+      "website": "https://www.lasvegasharleydavidson.com/About/Events",
+      "ticketUrl": "https://share.hsforms.com/1XUlku0ewRWi2m_V0-GyCVw5ltbd",
       "flyer": null,
       "instagramPost": null,
       "ageLimit": null,
@@ -3860,9 +3883,23 @@
           "url": "https://www.cyclefish.com/motorcycle_event/101908/26th-annual-frosty-balls-poker-run",
           "label": "CycleFish listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.lasvegasharleydavidson.com/About/Events",
+          "label": "Event page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://share.hsforms.com/1XUlku0ewRWi2m_V0-GyCVw5ltbd",
+          "label": "Ticket page",
+          "kind": "organizer"
         }
       ],
-      "verifiedVia": "Listing site (StateRide)"
+      "verifiedVia": "Listing site (StateRide)",
+      "flyerPending": {
+        "flyer": "https://cdpcdn.dx1app.com/products-private/prod/266f66e5-e33e-4008-9b4d-de982d1c54e7/c146f93f-1d36-4f18-868e-afcc014acc6e/Event/Campaign/e5c3cb28-390f-40f3-a593-b4f00137cfcc/F000000003_480px.jpg",
+        "flyerSource": "https://www.lasvegasharleydavidson.com/About/Events"
+      }
     },
     {
       "tags": [],
@@ -3878,7 +3915,7 @@
       "free": false,
       "organizer": "Indian Motorcycle Riders Group, San Diego chapter",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.facebook.com/events/2381025366001321",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -4066,7 +4103,7 @@
       "organizer": "Pacific Coast Cycles",
       "organizerInstagram": null,
       "website": null,
-      "ticketUrl": null,
+      "ticketUrl": "https://www.eventbrite.com/e/biker-babes-motorcycle-workshop-for-women-learn-maintenance-ride-prep-tickets-2004136779056",
       "flyer": null,
       "instagramPost": null,
       "summary": "A hands-on maintenance and ride-prep workshop for women riders at Pacific Coast Cycles.",
@@ -4216,7 +4253,7 @@
       "free": true,
       "organizer": "Cycle Gear Seaside",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -4232,6 +4269,11 @@
           "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
           "label": "Monterey County Now",
           "kind": "news"
+        },
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Event page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
@@ -4558,10 +4600,7 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://static.wixstatic.com/media/a8e44c_ddcd5a9c94e044ea8e3e51582837b0b7f000.jpg",
-        "flyerSource": "https://coloradomotorcycleexpo.com/"
-      }
+      "flyerPending": null
     },
     {
       "id": "david-mann-chopper-fest-2027-02-06",
@@ -4696,7 +4735,7 @@
       "free": true,
       "organizer": "Cycle Gear Seaside",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -4712,6 +4751,11 @@
           "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
           "label": "Monterey County Now",
           "kind": "news"
+        },
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Event page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -4802,9 +4846,9 @@
       "free": true,
       "organizer": "Mitchell's Modesto Harley-Davidson",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://mitchellsmodestohd.com/event/53331/swap-meet-pancake-breakfast",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://cdn.room58.com/2026/11/24/e37618d4532f4e56a475c68bb88d5705_ca0dd7bb1bc0e1fa.png",
       "instagramPost": null,
       "summary": "A Saturday-morning parts swap in the dealer's lot with a free pancake breakfast.",
       "ageLimit": null,
@@ -4823,10 +4867,17 @@
           "url": "https://www.cyclefish.com/motorcycle_event/102580/swap-meet-pancake-breakfast",
           "label": "CycleFish listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://mitchellsmodestohd.com/event/53331/swap-meet-pancake-breakfast",
+          "label": "Event page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing sites (LightningCustoms, CycleFish)"
+      "verifiedVia": "Listing sites (LightningCustoms, CycleFish)",
+      "flyerSource": "https://mitchellsmodestohd.com/event/53331/swap-meet-pancake-breakfast",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "halal-harleys-show-2027-02-14",
@@ -5224,7 +5275,7 @@
       "free": true,
       "organizer": "Cycle Gear Seaside",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.cyclegear.com/stores/cycle-gear-seaside-ca-store-171",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -5240,6 +5291,11 @@
           "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
           "label": "Monterey County Now",
           "kind": "news"
+        },
+        {
+          "url": "https://www.cyclegear.com/stores/cycle-gear-seaside-ca-store-171",
+          "label": "Event page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -5384,8 +5440,8 @@
       "organizer": "Mojave Experience",
       "organizerInstagram": "mojave_experience_festival",
       "website": "https://www.mojaveexperience.net",
-      "ticketUrl": null,
-      "flyer": null,
+      "ticketUrl": "https://ticketstripe.com/mojaveexperience2027",
+      "flyer": "https://tickethookups.s3.us-west-1.amazonaws.com/aimgs/722002/1774736867444-IMG_2888.jpeg",
       "instagramPost": null,
       "summary": "A three-day heavy and desert rock festival at Joshua Tree Lake, with handmade and vintage vendors alongside the bands.",
       "ageLimit": null,
@@ -5409,10 +5465,17 @@
           "url": "https://www.instagram.com/mojave_experience_festival/",
           "label": "Organizer's Instagram (vendor call)",
           "kind": "instagram"
+        },
+        {
+          "url": "https://ticketstripe.com/mojaveexperience2027",
+          "label": "Ticket page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
-      "verifiedVia": "News and event listings"
+      "verifiedVia": "News and event listings",
+      "flyerSource": "https://ticketstripe.com/mojaveexperience2027",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "cave-creek-bike-week-2027-03-26",
@@ -5441,9 +5504,9 @@
       "free": false,
       "organizer": null,
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://hideaway-usa.com/2027/03/26/cave-creek-bike-week-2027",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://hideaway-usa.com/api/assets/wp-content/uploads/2027/cave-creek-bike-week-2027-logo.png",
       "instagramPost": null,
       "summary": "Ten days of rallies, music and rides in the biker bars of Cave Creek north of Phoenix, running alongside Arizona Bike Week.",
       "ageLimit": null,
@@ -5462,11 +5525,18 @@
           "url": "https://www.lightningcustoms.com/motorcycle-events/",
           "label": "LightningCustoms national calendar",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://hideaway-usa.com/2027/03/26/cave-creek-bike-week-2027",
+          "label": "Event page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (LightningCustoms)",
-      "flyerPending": null
+      "flyerPending": null,
+      "flyerSource": "https://hideaway-usa.com/2027/03/26/cave-creek-bike-week-2027",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "socal-cycle-swap-2027-03-28",
@@ -5982,7 +6052,7 @@
       "organizerInstagram": "breakingawayadventures",
       "website": "https://www.breakingawayadventures.com/calendar/misfits-vol5",
       "ticketUrl": "https://breakingawayadventures.squarespace.com/events/p/misfits-adventure-rally-vol5",
-      "flyer": null,
+      "flyer": "https://images.squarespace-cdn.com/content/v1/5cf1aca0f116b200010e1d83/b5443178-4a65-471d-8451-cd9fb38bd2e8/LedZeppelin_V5.png",
       "instagramPost": null,
       "summary": "A four-day adventure and dual-sport campout at Hollister Hills SVRA with guided street and dirt rides, riding instruction, catered meals, a challenge course, raffles and awards. Open to all rider levels on dirt, ADV or plated street bikes.",
       "ageLimit": null,
@@ -6005,10 +6075,9 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://static1.squarespace.com/static/5cf1aca0f116b200010e1d83/t/6aa1836e4b08934e6b0e8bc6/1788969838317/Nevermind_V5.png?format=1500w",
-        "flyerSource": "https://breakingawayadventures.squarespace.com/calendar/misfits-vol5"
-      }
+      "flyerPending": null,
+      "flyerSource": "https://breakingawayadventures.squarespace.com/calendar/misfits-vol5",
+      "flyerVerified": "2026-12-10"
     },
     {
       "tags": [],
@@ -6417,7 +6486,7 @@
       "website": "https://hanfordcycleswap.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgHFmH9vlEW/",
       "summary": "The Hanford Cycle Swap, a two-day spring motorcycle swap meet and bike show at the Kings County Fairgrounds, now in its sixth decade. For 2027 it adds Friday-night flat track racing at Kings Speedway on the fairgrounds.",
       "ageLimit": null,
       "rainPlan": null,
@@ -6452,7 +6521,8 @@
         }
       ],
       "lastVerified": "2026-12-06",
-      "verifiedVia": "Event flyer"
+      "verifiedVia": "Event flyer",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "vintage-torque-fest-2027-04-30",
@@ -6482,7 +6552,7 @@
       "free": false,
       "organizer": "Vintage Torque Fest",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.vintagetorquefest.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -6503,6 +6573,11 @@
           "url": "https://lightningcustoms.com/events/vintage-torque-fest",
           "label": "LightningCustoms listing (Apr 30-May 1, 2027)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.vintagetorquefest.com/",
+          "label": "Event page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -6538,7 +6613,7 @@
       "organizerInstagram": "bayareathrottlefest",
       "website": "https://bayareathrottlefest.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://bayareathrottlefest.com/wp-content/uploads/IMG_7639-scaled.png",
       "instagramPost": null,
       "summary": "A one-day motorcycle festival in San Jose with a performance bike show, a stunt show, custom helmet painting, food trucks and around 60 vendors. Proceeds go to a local nonprofit.",
       "ageLimit": null,
@@ -6561,10 +6636,9 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://bayareathrottlefest.com/wp-content/uploads/IMG_7639-scaled.png",
-        "flyerSource": "https://bayareathrottlefest.com/"
-      }
+      "flyerPending": null,
+      "flyerSource": "https://bayareathrottlefest.com/",
+      "flyerVerified": "2026-12-10"
     },
     {
       "id": "myrtle-beach-bike-week-spring-2027-05-07",
@@ -6796,7 +6870,7 @@
       "free": false,
       "organizer": "LA County Fire Hogs M/C",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.firehogsmc-lacofd.org/?page_id=889",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -6812,6 +6886,11 @@
           "url": "https://stateride.info/events/la-county-fire-hogs-m-c-11th-annual-memorial-ride-santa-clarita-ca-2027-05-15",
           "label": "StateRide listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.firehogsmc-lacofd.org/?page_id=889",
+          "label": "Event page",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-10",
