@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:45:52.000Z",
+  "updated": "2026-12-11T19:40:18Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -4819,6 +4819,59 @@
       "flyerVerified": "2026-12-10"
     },
     {
+      "id": "octo-winter-meet-2027-02-13",
+      "series": "octo-winter-meet",
+      "title": "O.C.T.O. Winter Meet",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vintage-only",
+        "food",
+        "raffle"
+      ],
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "startTime": "06:00",
+      "endTime": "14:00",
+      "timeNote": "Gates open at 6 am. For 1967 and earlier VW buses only (display or swap); enter off Faculty Ave. No pets, no overnight camping.",
+      "venue": "Long Beach Veterans Memorial Stadium",
+      "address": "5000 E. Lew Davis St, Long Beach, CA 90808",
+      "city": "Long Beach",
+      "region": "greater-la",
+      "lat": 33.818,
+      "lng": -118.137,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 per person for spectators and for buses showing or swapping; kids 12 and under free; other vendors $60 a space; free spectator parking",
+      "free": false,
+      "organizer": "Orange County Transporter Organization (OCTO)",
+      "organizerInstagram": "oc_transporter_organization",
+      "website": "https://octo.org/",
+      "ticketUrl": null,
+      "flyer": "https://img1.wsimg.com/isteam/ip/7f572174-a597-4321-9bbb-93c77adabd70/BD%20Poster%20001-29e92fb.png",
+      "instagramPost": null,
+      "summary": "OCTO's winter swap and display meet for split-window and early bay VW buses (1967 and earlier) in the Veterans Stadium lot in Long Beach, with food trucks and a raffle.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://octo.org/",
+          "label": "OCTO website (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": null,
+      "flyerSource": "https://octo.org/",
+      "flyerVerified": "2026-12-11"
+    },
+    {
       "id": "modesto-swap-pancake-breakfast-2027-02-13",
       "series": "modesto-swap-pancake-breakfast",
       "title": "Swap Meet & Pancake Breakfast",
@@ -4978,61 +5031,6 @@
       "verifiedVia": "Organizer's website"
     },
     {
-      "id": "mama-tried-2027-02-20",
-      "series": "mama-tried",
-      "title": "Mama Tried Motorcycle Show",
-      "type": "major-show",
-      "tags": [
-        "bike-show",
-        "vendors"
-      ],
-      "start": "2027-02-20",
-      "end": "2027-02-21",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": null,
-      "venue": null,
-      "address": null,
-      "city": "Milwaukee, WI",
-      "region": "elsewhere",
-      "lat": null,
-      "lng": null,
-      "geo": null,
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Mama Tried",
-      "organizerInstagram": "mamatriedshow",
-      "website": "https://mamatriedshow.com",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DfdBoByHRCn/",
-      "summary": "Milwaukee's winter custom and vintage motorcycle show, with a week of pre-parties and racing around it (the Harley-Davidson Museum races Thursday, Flat Out Friday ice-free flat track on Friday).",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://www.lightningcustoms.com/events/mama-tried-show/",
-          "label": "LightningCustoms listing",
-          "kind": "aggregator"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgfYFPzEWDE/",
-          "label": "Chicken Fried Choppers on Instagram: Feb 20–21 and the week's schedule",
-          "kind": "community"
-        }
-      ],
-      "lastVerified": "2026-12-05",
-      "verifiedVia": "Two independent sources",
-      "flyerVerified": "2026-12-06",
-      "flyerPending": null
-    },
-    {
       "id": "hellfest-west-2027-02-20",
       "series": "hellfest-west",
       "title": "Hellfest West",
@@ -5091,6 +5089,61 @@
       "verifiedVia": "Organizer's site",
       "flyerVerified": "2026-12-10",
       "flyerSource": "https://www.hellfest.com/"
+    },
+    {
+      "id": "mama-tried-2027-02-20",
+      "series": "mama-tried",
+      "title": "Mama Tried Motorcycle Show",
+      "type": "major-show",
+      "tags": [
+        "bike-show",
+        "vendors"
+      ],
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Milwaukee, WI",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Mama Tried",
+      "organizerInstagram": "mamatriedshow",
+      "website": "https://mamatriedshow.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DfdBoByHRCn/",
+      "summary": "Milwaukee's winter custom and vintage motorcycle show, with a week of pre-parties and racing around it (the Harley-Davidson Museum races Thursday, Flat Out Friday ice-free flat track on Friday).",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.lightningcustoms.com/events/mama-tried-show/",
+          "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgfYFPzEWDE/",
+          "label": "Chicken Fried Choppers on Instagram: Feb 20–21 and the week's schedule",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-05",
+      "verifiedVia": "Two independent sources",
+      "flyerVerified": "2026-12-06",
+      "flyerPending": null
     },
     {
       "tags": [
@@ -7005,6 +7058,59 @@
       "flyerVerified": "2026-12-07"
     },
     {
+      "id": "bus-city-2027-05-20",
+      "series": "bus-city",
+      "title": "Bus City",
+      "type": "campout",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "In 2025 the gate opened Thursday at noon and the campout ran to Sunday at 11 am. No reservations; camping is cash only.",
+      "venue": "Schoolhouse Canyon Campground",
+      "address": "12600 River Rd, Guerneville, CA",
+      "city": "Guerneville",
+      "region": "north-coast",
+      "lat": 38.502,
+      "lng": -122.996,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bus City crew (VW Camper Family)",
+      "organizerInstagram": null,
+      "website": "https://vwcamperfamily.ning.com/events/bus-city-xvii",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A long-running VW bus campout in the redwoods along the Russian River, taking over Schoolhouse Canyon the weekend before it opens for the season.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": "Cash only at the campground, no reservations",
+      "status": "expected",
+      "statusNote": "2027 dates aren't announced. Bus City runs the weekend before Memorial Day (May 15 to 18 in 2025), so this sits on May 20 to 23.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://vwcamperfamily.ning.com/events/bus-city-xvii",
+          "label": "VW Camper Family: Bus City XVII (2025)",
+          "kind": "community"
+        },
+        {
+          "url": "https://vwcamperfamily.ning.com/events/bus-city-xv",
+          "label": "VW Camper Family: Bus City XV (2023)",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Community event page (2025)",
+      "flyerPending": null
+    },
+    {
       "id": "banner-run-campout-2027-05-21",
       "series": "banner-run-campout",
       "title": "Banner Run & Campout",
@@ -7401,6 +7507,59 @@
       "verifiedVia": "Organizer's flyer, confirmed by Moto Cal",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "octo-meet-2027-06-05",
+      "series": "octo-meet",
+      "title": "O.C.T.O. Meet",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vintage-only",
+        "food",
+        "raffle"
+      ],
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "startTime": "06:00",
+      "endTime": "14:00",
+      "timeNote": "Gates open at 6 am. For 1967 and earlier VW buses only (display or swap); enter off Faculty Ave. No pets, no overnight camping.",
+      "venue": "Long Beach Veterans Memorial Stadium",
+      "address": "5000 E. Lew Davis St, Long Beach, CA 90808",
+      "city": "Long Beach",
+      "region": "greater-la",
+      "lat": 33.818,
+      "lng": -118.137,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 per person for spectators and for buses showing or swapping; kids 12 and under free; other vendors $60 a space; free spectator parking",
+      "free": false,
+      "organizer": "Orange County Transporter Organization (OCTO)",
+      "organizerInstagram": "oc_transporter_organization",
+      "website": "https://octo.org/",
+      "ticketUrl": null,
+      "flyer": "https://img1.wsimg.com/isteam/ip/7f572174-a597-4321-9bbb-93c77adabd70/BD%20Poster%20001-29e92fb.png",
+      "instagramPost": null,
+      "summary": "OCTO's summer swap and display meet for VW buses from 1967 and earlier at Long Beach Veterans Stadium, with food trucks and a raffle.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://octo.org/",
+          "label": "OCTO website (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": null,
+      "flyerSource": "https://octo.org/",
+      "flyerVerified": "2026-12-11"
     },
     {
       "id": "motoblot-2027-06-11",
@@ -8020,6 +8179,57 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Searched for 2027 dates (not posted)"
+    },
+    {
+      "id": "van-nationals-2027-07-07",
+      "series": "van-nationals",
+      "title": "54th Van Nationals",
+      "type": "rally",
+      "tags": [
+        "camping",
+        "vendors"
+      ],
+      "start": "2027-07-07",
+      "end": "2027-07-11",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "The flyer says July 7 to 11. Pre-registration is open on the organizer's site; gate times and prices aren't posted yet.",
+      "venue": "Jasper County Fairgrounds",
+      "address": null,
+      "city": "Rensselaer, IN",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "National Truck-in Board",
+      "organizerInstagram": null,
+      "website": "https://www.2027vannationals.com/",
+      "ticketUrl": "https://www.2027vannationals.com/product-page/pre-reg-van-july-7-11",
+      "flyer": "https://static.wixstatic.com/media/6bf549_d2e732aa17b34504aea42d4a5bd34888~mv2.jpg",
+      "instagramPost": null,
+      "summary": "The National Truck-in Board's annual custom van gathering, the big one of the vanning scene, this year at the Jasper County Fairgrounds in Indiana.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": "Camping on the fairgrounds",
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.2027vannationals.com/home",
+          "label": "2027 Van Nationals website",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": null,
+      "flyerSource": "https://www.2027vannationals.com/home",
+      "flyerVerified": "2026-12-11"
     },
     {
       "id": "idle-hands-show-2027-07-10",
@@ -8685,6 +8895,60 @@
       "verifiedVia": "Listing site (StateRide)"
     },
     {
+      "id": "nor-cal-bus-fest-2027-08-29",
+      "series": "nor-cal-bus-fest",
+      "title": "Nor Cal Bus Fest",
+      "type": "ride-in-show",
+      "tags": [
+        "swap-area",
+        "vendors"
+      ],
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Past editions opened at 8 am on a Sunday.",
+      "venue": "Contra Costa County Fairgrounds",
+      "address": "1201 W 10th St, Antioch, CA 94509",
+      "city": "Antioch",
+      "region": "bay-area",
+      "lat": 38.005,
+      "lng": -121.806,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Nor Cal Bus Fest",
+      "organizerInstagram": null,
+      "website": "https://www.facebook.com/norcalbusfest/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Northern California's big VW bus show at the Contra Costa County Fairgrounds in Antioch: a day of buses on display plus a parts swap.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 date isn't announced. Bus Fest runs on a Sunday in late August at the Antioch fairgrounds (Aug 30 in 2026, Aug 25 in 2024), so this sits on the last Sunday of August.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://allevents.in/org/norcal-bus-fest/13053879",
+          "label": "allevents: Norcal Bus Fest (past dates)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.facebook.com/norcalbusfest/",
+          "label": "Norcal Bus Fest on Facebook",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (allevents)",
+      "flyerPending": null
+    },
+    {
       "tags": [],
       "startTime": "09:00",
       "endTime": null,
@@ -9299,6 +9563,59 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "octo-fest-2027-10-09",
+      "series": "octo-fest",
+      "title": "O.C.T.O. Fest",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area",
+        "vintage-only",
+        "food",
+        "raffle"
+      ],
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "startTime": "06:00",
+      "endTime": "14:00",
+      "timeNote": "Gates open at 6 am. For 1967 and earlier VW buses only (display or swap); enter off Faculty Ave. No pets, no overnight camping.",
+      "venue": "Long Beach Veterans Memorial Stadium",
+      "address": "5000 E. Lew Davis St, Long Beach, CA 90808",
+      "city": "Long Beach",
+      "region": "greater-la",
+      "lat": 33.818,
+      "lng": -118.137,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$15 per person for spectators and for buses showing or swapping; kids 12 and under free; other vendors $60 a space; free spectator parking",
+      "free": false,
+      "organizer": "Orange County Transporter Organization (OCTO)",
+      "organizerInstagram": "oc_transporter_organization",
+      "website": "https://octo.org/",
+      "ticketUrl": null,
+      "flyer": "https://img1.wsimg.com/isteam/ip/7f572174-a597-4321-9bbb-93c77adabd70/BD%20Poster%20001-29e92fb.png",
+      "instagramPost": null,
+      "summary": "OCTO's fall swap and display meet for VW buses from 1967 and earlier at Long Beach Veterans Stadium, with food trucks and a raffle.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://octo.org/",
+          "label": "OCTO website (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": null,
+      "flyerSource": "https://octo.org/",
+      "flyerVerified": "2026-12-11"
     },
     {
       "id": "vintage-bike-oc-2027-10-10",
