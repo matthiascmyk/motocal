@@ -168,6 +168,12 @@
           "url": "https://ftp.cyclefish.com/motorcycle_event/94315/cmc-6th-annual-1st-ride-of-the-year-to-san-diego",
           "details": "2026 ride: Jan 31, meet 8 am Buena Park, stops Irvine and San Clemente, lunch at Phil's BBQ San Diego. No 7th-annual (2027) listing yet.",
           "seen": "2026-12-07"
+        },
+        {
+          "source": "CycleFish (2026 edition)",
+          "url": "https://ftp.cyclefish.com/motorcycle_event/94315/cmc-6th-annual-1st-ride-of-the-year-to-san-diego",
+          "seen": "2026-12-11",
+          "details": "Only the 2026 ride turned up (Sat Jan 31, 2026, 8 am from Buena Park to San Diego). No 2027 date yet."
         }
       ],
       "venue": null,
@@ -370,26 +376,6 @@
       "firstSeen": "2026-12-07"
     },
     {
-      "id": "death-valley-noobs-2027",
-      "title": "Death Valley Noobs ADV gathering",
-      "type": "campout",
-      "start": null,
-      "end": null,
-      "city": "Panamint Springs",
-      "region": "inland-desert",
-      "venue": "Panamint Springs Resort",
-      "organizer": null,
-      "sightings": [
-        {
-          "source": "Moto Misadventures 2026 rally list",
-          "url": "https://payhip.com/motomisadventures/2026rallies",
-          "seen": "2026-12-07",
-          "details": "Late March (Mar 25-29, year unclear) at Panamint Springs. Watch for 2027."
-        }
-      ],
-      "firstSeen": "2026-12-07"
-    },
-    {
       "id": "yogis-hoedown-2026-12-12",
       "title": "Yogi's Hoedown",
       "type": "club-party",
@@ -486,46 +472,6 @@
           "url": "https://www.bayarearidersforum.com/forums/",
           "seen": "2026-12-10",
           "details": "Thread title says April or May 2027; off-road campout, no date yet."
-        }
-      ]
-    },
-    {
-      "id": "the-californian-2027",
-      "title": "The Californian vintage motorcycle show",
-      "type": "ride-in-show",
-      "start": "2027-03-06",
-      "end": null,
-      "city": "Arcadia",
-      "region": "greater-la",
-      "venue": "Santa Anita Park",
-      "organizer": null,
-      "firstSeen": "2026-12-10",
-      "sightings": [
-        {
-          "source": "Rippin listing",
-          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
-          "seen": "2026-12-10",
-          "details": "Rippin says it returns Mar 6, 2027; organizer site and Santa Anita still show May 2, 2026. Confirm on the organizer page."
-        }
-      ]
-    },
-    {
-      "id": "north-state-lighted-christmas-cruise-2026-12-12",
-      "title": "North State Lighted Christmas Cruise & Toy Drive",
-      "type": "charity-run",
-      "start": "2026-12-12",
-      "end": null,
-      "city": "Redding",
-      "region": "far-north",
-      "venue": "Walmart, Dana Dr (meetup)",
-      "organizer": null,
-      "firstSeen": "2026-12-10",
-      "sightings": [
-        {
-          "source": "Rippin listing",
-          "url": "https://live.rippin.app/meets/3rd-annual-north-state-lighted-christmas-cruise-toy-drive-walmart-supercenter-1515-dana-dr-5-30-pm-to-everything-medical-2376-athens-ave-redding-ca",
-          "seen": "2026-12-10",
-          "details": "Dated listing, but unclear whether it is a motorcycle ride or a mixed car cruise."
         }
       ]
     },

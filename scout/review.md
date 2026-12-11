@@ -156,3 +156,13 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 - Biker Babes (Jan 10): the Eventbrite text still says "Sunday, July 12th".
 - Folsom ride to the Nevada County Toy Run: the toy run's own flyer is in the Instagram cache (DgeTjSySheJ) but belongs to the main run, not this feeder ride, so it wasn't attached.
 - Myrtle Beach: myrtlebeachbikeweek.com/events/spring-rally/ would be a better website than the home page.
+
+## From the Dec 11 scout run
+
+- **Ducati club holiday parties left off, same open question as the Triumph dealer parties:** Ducati Riders of Orange County's holiday party (Sun Dec 13, noon to 4 pm, at Ducati Newport Beach; no street address on the listing) and the Ducati Official Club San Diego party (Sat Dec 12, 5 pm, GP Motorcycles, reservations on Eventbrite). Say if club parties held at dealers should go up. (2026-12-11)
+- **Shriners Toy Run (Dec 20):** our listing starts at the Sunland Recreation Center with kickstands up 9:30. Rippin's toy-run list gives 8274 Sunland Blvd (that's in Sun Valley) and 9:15. Left as listed; a look at the organizer's own post would settle it. (2026-12-11)
+- **Quaid H-D toy run (Dec 13):** the dealer's event page now shows 9 am to noon with no kickstands-up time. The listing keeps the 1 pm kickstands-up from Rippin' and past years, with the dealer's hours in the note. (2026-12-11)
+- **Misfits ADV Rally flyer flagged "mismatch" by the flyer check.** Its OCR shows no date and reads the title as "Adventure Rally Vol. 9", but the file is named LedZeppelin_V5 and sits on the Vol. 5 page, so it looks like an OCR slip. Kept attached. (2026-12-11)
+- **Frosty Balls flyer attached** from the flyer check's OCR text (registration 9 to 10 am at Las Vegas H-D, kickstands up 10, $35 or $40). The OCR shows no date, so a glance at the image would confirm it's the Jan 2, 2027 edition. (2026-12-11)
+- **Listing-only adds today (one source each, mostly Rippin'):** C&M Foreign parts swap (Dec 19, Upland; Rippin' took it from a flyer screenshot), Cali Bike Nights New Year ride (Jan 3), CCMA "Hangover" ride at Pozo (Jan 1, no time), The Californian at Santa Anita (Mar 6, 2027; organizer not named), Death Valley Noobs ADV rally (Mar 24-28, 2027). Delete any that look wrong. (2026-12-11)
+- **Bus City link:** the stored source points to the Bus City XVII page; the 2026 edition was XVIII, so 2027 should be XIX when it's posted. (2026-12-11)

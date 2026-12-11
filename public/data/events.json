@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:40:18Z",
+  "updated": "2026-12-11T23:13:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1531,7 +1531,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -1624,7 +1624,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -1671,7 +1671,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -1720,8 +1720,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's forum post (BARF)",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Forum thread (BARF)",
       "flyerPending": null,
       "flyerSource": "https://www.bayarearidersforum.com/forums/threads/%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87oak-monthly-night-ride-12-11-26%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87.568248/",
       "flyerVerified": "2026-12-10"
@@ -1775,8 +1775,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (StateRide)"
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "id": "bfmc101-toy-run-2026-12-12",
@@ -1822,9 +1822,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "barf-berryessa-group-ride-2026-12-12",
+      "series": "barf-berryessa-group-ride",
+      "title": "Berryessa Group Ride (BARF)",
+      "type": "run",
+      "tags": [
+        "free",
+        "beginner-friendly"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Meet 10:15 am, kickstands up 10:30 at the Arco station in Cordelia. Lunch at Perry's Deli in Middletown.",
+      "venue": "Arco station, Cordelia",
+      "address": "134 Pittman Rd, Fairfield, CA",
+      "city": "Fairfield",
+      "region": "bay-area",
+      "lat": 38.211,
+      "lng": -122.135,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bay Area Riders Forum member ride",
+      "organizerInstagram": null,
+      "website": "https://www.bayarearidersforum.com/forums/threads/berryessa-group-ride-12-12-26.568289/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A relaxed, newbie-friendly Bay Area Riders Forum day ride through Wooden Valley, Lake Berryessa and Pope Valley to lunch in Middletown.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/berryessa-group-ride-12-12-26.568289/",
+          "label": "BARF ride thread",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Forum thread (BARF)"
     },
     {
       "id": "bfc-ventura-county-toy-run-2026-12-12",
@@ -1886,7 +1934,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website",
       "flyerSource": "http://bikersforchrist.org/events",
       "flyerVerified": "2026-12-06"
@@ -1935,9 +1983,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (allevents)",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (AllEvents)",
       "flyerPending": null
+    },
+    {
+      "id": "roughbreed-mc-toy-giveaway-2026-12-12",
+      "series": "roughbreed-mc-toy-giveaway",
+      "title": "Christmas Toy Giveaway (Roughbreed MC)",
+      "type": "club-party",
+      "tags": [
+        "free",
+        "all-ages"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "One toy per child while supplies last; the child has to be there. Date from a listing site (Rippin').",
+      "venue": null,
+      "address": "2605 Highland Ave, National City, CA 91950",
+      "city": "National City",
+      "region": "san-diego",
+      "lat": 32.678,
+      "lng": -117.099,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Roughbreed MC with Sixteenth St. Barber Shop",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A holiday toy giveaway for local kids put on by Roughbreed MC and a neighborhood barber shop, with live performances.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/christmas-toy-giveaway-roughbreed-mc-national-city-2605-highland-ave-national-city-ca-91950",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "nevada-county-toy-run-folsom-ride-2026-12-12",
@@ -1981,8 +2077,55 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (allevents)"
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (AllEvents)"
+    },
+    {
+      "id": "bikers4fun-lake-elsinore-free-run-2026-12-12",
+      "series": "bikers4fun-lake-elsinore-free-run",
+      "title": "Lake Elsinore Open Free Run (Bikers4Fun)",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "09:15",
+      "endTime": "14:15",
+      "timeNote": "Meet 8:45 to 9:30 am at Curley's Cafe on E Willow St, Long Beach; second meet 9:50 to 10:15 am at Huntington Beach Harley-Davidson in Westminster; lunch at Jack's BBQ in Lake Elsinore. Date from a listing site (CycleFish), which says the group rides every Saturday and holiday.",
+      "venue": "Curley's Cafe (start)",
+      "address": null,
+      "city": "Long Beach",
+      "region": "greater-la",
+      "lat": 33.77,
+      "lng": -118.194,
+      "geo": "city",
+      "meetup": "Curley's Cafe, E Willow St, Long Beach",
+      "destination": "Jack's BBQ, 1604 Lakeshore Dr, Lake Elsinore",
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bikers4Fun Independent Riders",
+      "organizerInstagram": null,
+      "website": "http://www.bikers4fun.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An open, free group ride from Long Beach and Westminster out over the Ortega Highway to lunch in Lake Elsinore.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102882/the-lake-elsinore-open-free-run",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "tags": [],
@@ -2007,7 +2150,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "id": "lifestyle-cycles-french-dip-ride-2026-12-12",
       "series": "lifestyle-cycles-group-ride",
       "title": "Lifestyle Cycles Group Ride: French Dip at Philippe's",
@@ -2032,7 +2175,7 @@
           "kind": "organizer"
         }
       ],
-      "verifiedVia": "Organizer's Meetup page"
+      "verifiedVia": "Meetup event page"
     },
     {
       "id": "los-angeles-toy-run-2026-12-12",
@@ -2081,8 +2224,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin)",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Ticket page (Eventbrite)",
       "flyerSource": "https://www.eventbrite.com/e/39th-annual-los-angeles-toy-run-tickets-2005044141000",
       "flyerVerified": "2026-12-10"
     },
@@ -2100,7 +2243,7 @@
       "end": "2026-12-12",
       "startTime": "12:00",
       "endTime": "18:00",
-      "timeNote": "Riders gather at the Rood Center; kickstands up at noon, rain or shine. No rider registration. Toy drop-off at the fairgrounds Friday Dec 11, 9 am to 5 pm, and Saturday 9 am to noon.",
+      "timeNote": "Rider staging opens 9 am at the Rood Center; kickstands up at noon, rain or shine. No rider registration. Toy drop-off at the fairgrounds Friday Dec 11, 9 am to 5 pm, and Saturday 9 am to noon.",
       "venue": "Eric Rood Administrative Center (start)",
       "address": "950 Maidu Ave, Nevada City, CA",
       "city": "Nevada City",
@@ -2117,7 +2260,7 @@
       "website": "https://nevadacountytoyrun.com/events/toy-run/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgeTjSySheJ/",
+      "instagramPost": "https://www.instagram.com/p/Dgxo-A4CfVv/",
       "summary": "The 35th Nevada County Toy Run: thousands of bikes parade through Nevada City and Grass Valley to the fairgrounds, delivering toys and holiday dinners to local families.",
       "ageLimit": null,
       "rainPlan": "Rain or shine",
@@ -2157,10 +2300,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
-      "flyerVerified": "2026-12-06"
+      "flyerVerified": "2026-12-11"
+    },
+    {
+      "id": "north-state-lighted-christmas-cruise-2026-12-12",
+      "series": "north-state-lighted-christmas-cruise",
+      "title": "North State Lighted Christmas Cruise & Toy Drive",
+      "type": "charity-run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "17:30",
+      "endTime": null,
+      "timeNote": "Meet at the Walmart Supercenter on Dana Dr; the cruise leaves at 5:30 pm for the drop-off at Everything Medical, 2376 Athens Ave. Details from a listing site (Rippin').",
+      "venue": "Walmart Supercenter (start)",
+      "address": "1515 Dana Dr, Redding, CA",
+      "city": "Redding",
+      "region": "far-north",
+      "lat": 40.587,
+      "lng": -122.392,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Everything Medical, 2376 Athens Ave, Redding",
+      "admission": "Bring a toy",
+      "free": true,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The third yearly lighted Christmas cruise and toy drive in Redding, ending at a toy drop-off.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "label": "Rippin' toy-run list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "red-white-berdoo-toy-run-2026-12-12",
@@ -2206,8 +2396,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin)"
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "righteous-ones-high-desert-toy-run-2026-12-12",
@@ -2251,7 +2441,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -2302,7 +2492,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website",
       "flyerPending": null
     },
@@ -2360,8 +2550,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (StateRide)"
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "id": "ie-imrg-yucaipa-christmas-parade-ride-2026-12-12",
@@ -2410,8 +2600,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin')",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Meetup event page",
       "flyerPending": null,
       "flyerSource": "https://www.meetup.com/inland-empire-imrg/events/316380766/",
       "flyerVerified": "2026-12-10"
@@ -2458,8 +2648,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin)",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
     {
@@ -2474,7 +2664,7 @@
       "end": "2026-12-13",
       "startTime": "13:00",
       "endTime": null,
-      "timeNote": "Registration 10:30 am to 12:30 pm at the dealership; kickstands up 1 pm. Motorcycles and cars welcome. Date from a listing site (Rippin'); in 2025 the run ended at the children's hospital on Anderson St.",
+      "timeNote": "Registration 10:30 am to 12:30 pm at the dealership; kickstands up 1 pm. Motorcycles and cars welcome. Date from a listing site (Rippin'); in 2025 the run ended at the children's hospital on Anderson St. The dealer's event page now shows 9 am to noon with no kickstands-up time; the 1 pm start is from the run's listing and past years.",
       "venue": "Quaid Harley-Davidson",
       "address": "25160 Redlands Blvd, Loma Linda, CA 92354",
       "city": "Loma Linda",
@@ -2516,8 +2706,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin')",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerSource": "https://quaidharleydavidsonlomalinda.com/event/52452/lluch-toy-run",
       "flyerVerified": "2026-12-10"
@@ -2588,10 +2778,58 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://bakersfieldtoyrun.org/",
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "cali-bolts-toy-drive-2026-12-13",
+      "series": "cali-bolts-toy-drive",
+      "title": "Cali Bolts Toy Drive",
+      "type": "charity-run",
+      "tags": [
+        "free",
+        "rain-or-shine"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "Rain or shine. Bring a new unwrapped toy. Details from a listing site (Rippin').",
+      "venue": null,
+      "address": "11215 Mountain View Ave, Loma Linda, CA 92354",
+      "city": "Loma Linda",
+      "region": "inland-desert",
+      "lat": 34.048,
+      "lng": -117.261,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free; bring a new unwrapped toy",
+      "free": true,
+      "organizer": "Cali Bolts",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Cali Bolts riding group holds its yearly holiday toy drive in Loma Linda. All bikes and riders welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/cali-bolts-toy-drive-loma-linda-11215-mountain-view-ave-189-loma-linda-ca-92354",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "frank-rose-toy-run-2026-12-13",
@@ -2644,8 +2882,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (StateRide)"
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "id": "hells-angels-sfv-toy-run-2026-12-13",
@@ -2692,9 +2930,103 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "holiday-veterans-visit-ride-san-diego-2026-12-13",
+      "series": "holiday-veterans-visit-ride-san-diego",
+      "title": "Holiday Veterans Visit Ride (VA San Diego)",
+      "type": "charity-run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Gather in the main lot at Villa La Jolla Dr and South Hospital Rd. Bring donation items. Details from a listing site (Rippin').",
+      "venue": "VA Medical Center San Diego",
+      "address": "3350 La Jolla Village Dr, San Diego, CA 92161",
+      "city": "San Diego",
+      "region": "san-diego",
+      "lat": 32.716,
+      "lng": -117.161,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free; bring donation items",
+      "free": true,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Riders meet at the San Diego VA hospital to hand out donated items and thank veterans. All clubs and riders are welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/holiday-veterans-visit-va-medical-center-san-diego-3350-la-jolla-village-drive-san-diego-ca-92161",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "familia-viclera-ride-to-rolling-deep-2026-12-13",
+      "series": "familia-viclera-ride-to-rolling-deep",
+      "title": "Ride to the Rolling Deep 4 Charities Toy Drive (Familia Viclera)",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "08:15",
+      "endTime": null,
+      "timeNote": "Meet 8 am, kickstands up 8:15 at Por Vida Kustom Cycles. Second stop at the Chevron at 1515 Fairplex Dr, Pomona (meet 9, out at 9:15), then on to the toy drive in City of Industry. Details from a listing site (Rippin').",
+      "venue": "Por Vida Kustom Cycles",
+      "address": "357 S Arrowhead Ave, San Bernardino, CA 92408",
+      "city": "San Bernardino",
+      "region": "inland-desert",
+      "lat": 34.108,
+      "lng": -117.29,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Rolling Deep 4 Charities toy drive, City of Industry",
+      "admission": "Free; bring a toy",
+      "free": true,
+      "organizer": "Familia Viclera",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A feeder ride from a San Bernardino custom shop, through Pomona, to the Rolling Deep 4 Charities toy drive.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/ride-to-rolling-deep-4-charities-toy-drive-familia-viclera-357-s-arrowhead-ave-san-bernardino-ca",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "rolling-deep-4-charities-toy-drive-2026-12-13",
@@ -2738,7 +3070,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -2786,8 +3118,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin)",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
     {
@@ -2845,8 +3177,57 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (StateRide)"
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (CycleFish)"
+    },
+    {
+      "id": "tinta-rebelde-posada-toy-drive-2026-12-13",
+      "series": "tinta-rebelde-posada-toy-drive",
+      "title": "Tinta Rebelde Posada Toy Drive",
+      "type": "shop-party",
+      "tags": [
+        "free",
+        "live-music",
+        "food"
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "13:00",
+      "endTime": null,
+      "timeNote": "Details from a listing site (Rippin').",
+      "venue": "Tinta Rebelde",
+      "address": "133 E 3rd St, Los Angeles, CA 90013",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Bring a toy to donate",
+      "free": true,
+      "organizer": "Tinta Rebelde with L.A. Hardcore Cycles",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A downtown LA posada and toy drive at a tattoo shop, with punk bands, vinyl DJs, tacos and choppers from L.A. Hardcore Cycles.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/tinta-rebelde-la-toy-drive-133-e-3rd-st-los-angeles-ca",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "vintage-bike-oc-2026-12-13",
@@ -2900,7 +3281,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -2925,7 +3306,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "Bring one wrapped gift for the swap",
+      "admission": "Bring one wrapped gift for the white-elephant swap",
       "free": false,
       "organizer": "Bay Area Riders Forum members",
       "organizerInstagram": null,
@@ -2947,8 +3328,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Community forum post (BARF)",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Forum thread (BARF)",
       "flyerPending": null
     },
     {
@@ -2993,9 +3374,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "pacific-savagez-la-toy-drive-2026-12-18",
+      "series": "pacific-savagez-la-toy-drive",
+      "title": "Pacific Savagez Alaka'i LA Toy Drive",
+      "type": "club-party",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "startTime": "17:00",
+      "endTime": "20:00",
+      "timeNote": "The listing's header says 6 pm; its description says 5 to 8 pm. Details from a listing site (Rippin').",
+      "venue": "Moto United La Habra",
+      "address": "321 E Imperial Hwy, La Habra, CA 90631",
+      "city": "La Habra",
+      "region": "greater-la",
+      "lat": 33.932,
+      "lng": -117.946,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Bring a toy",
+      "free": true,
+      "organizer": "Pacific Savagez Alaka'i MC, LA chapter",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A club toy drive with games, food, giveaways and music at a La Habra motorcycle shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/toy-drive-pacific-savagez-alaka-i-la-chapter-321-e-imperial-hwy-la-habra-ca-90631",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "abate-38-los-ninos-toy-run-2026-12-19",
@@ -3005,9 +3434,9 @@
       "tags": [],
       "start": "2026-12-19",
       "end": "2026-12-19",
-      "startTime": null,
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Sign-in 8:30 to 10 am at Coyne Powersports; kickstands-up time not listed. Date from a listing site (Rippin'), which also links a Territorial Harley-Davidson event page.",
+      "timeNote": "Sign-in 8:30 to 10 am at Coyne Powersports with breakfast; the flyer gives 10 am as the event time and an auction at 10:15 am. Kickstands-up time not listed. Date from a listing site (Rippin'), which also links a Territorial Harley-Davidson event page.",
       "venue": "Coyne Powersports",
       "address": "2351 S 4th St, El Centro, CA",
       "city": "El Centro",
@@ -3049,6 +3478,53 @@
       "flyerPending": null,
       "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "c-m-foreign-parts-swap-2026-12-19",
+      "series": "c-m-foreign-parts-swap",
+      "title": "C&M Foreign Motorcycle Parts Swap Meet",
+      "type": "swap-meet",
+      "tags": [
+        "swap-area"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Date from a listing site (Rippin'), which took it from a flyer posted in a rider community group. Entry price not posted.",
+      "venue": "C&M Foreign Motorcycle Parts",
+      "address": "725 N Benson Ave, Upland, CA 91786",
+      "city": "Upland",
+      "region": "inland-desert",
+      "lat": 34.098,
+      "lng": -117.648,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "C&M Foreign Motorcycle Parts",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A parts swap meet at an Upland motorcycle parts shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/c-m-foreign-motorcycle-parts-swap-meet-725-n-benson-ave-upland-ca-91786",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "ec-riders-drop-into-the-desert-toy-ride-2026-12-19",
@@ -3197,6 +3673,55 @@
       "flyerPending": null
     },
     {
+      "id": "lama-toy-run-2026-12-19",
+      "series": "lama-toy-run",
+      "title": "LAMA Toy Run",
+      "type": "charity-run",
+      "tags": [
+        "raffle",
+        "food",
+        "live-music"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Bring a toy. Details from a listing site (Rippin').",
+      "venue": "Huntington Beach Harley-Davidson",
+      "address": "15080 Goldenwest Cir, Westminster, CA 92683",
+      "city": "Westminster",
+      "region": "greater-la",
+      "lat": 33.759,
+      "lng": -117.994,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "LAMA (Latin American Motorcycle Association)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Latin American Motorcycle Association's toy run from Huntington Beach Harley-Davidson, with games, music, raffles and food.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/lama-toy-run-huntington-beach-harley-davidson-huntington-beach-harley-davidson-15080-goldenwest-circle-westminster-ca-92683",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "godspeed-mc-miracle-at-the-mission-toy-run-2026-12-19",
       "series": "godspeed-mc-miracle-at-the-mission-toy-run",
       "title": "Miracle at the Mission Toy Run (Godspeed MC)",
@@ -3285,7 +3810,7 @@
         }
       ],
       "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin)",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
     {
@@ -3521,7 +4046,7 @@
         }
       ],
       "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (Rippin)"
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "hb-santa-charity-ride-2026-12-24",
@@ -3636,6 +4161,56 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "socal-norton-club-run-for-the-roses-2026-12-31",
+      "series": "socal-norton-club-run-for-the-roses",
+      "title": "New Year's Eve Run for the Roses (SoCal Norton Club)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Leaves at 10 am; if the weather allows, the ride heads up to Chilao. Ride maps handed out. Details from listing sites.",
+      "venue": "Lucky Baldwin's Trappiste Pub",
+      "address": "1770 E Colorado Blvd, Pasadena, CA",
+      "city": "Pasadena",
+      "region": "greater-la",
+      "lat": 34.148,
+      "lng": -118.144,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The SoCal Norton Club's last ride of the year leaves a Pasadena pub for the Angeles Crest, weather permitting. All bikes welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://allevents.in/pasadena/new-years-eve-run-for-the-roses/200029681294515",
+          "label": "allevents listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/new-year-s-eve-run-for-the-roses-lucky-baldwin-s-trappiste-pub-pasadena-ca",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (allevents)"
+    },
+    {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
       "series": "biggs-hog-new-years-day-ride",
       "title": "Biggs H.O.G. New Year's Day Ride",
@@ -3677,8 +4252,53 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "ccma-new-years-hangover-ride-2027-01-01",
+      "series": "ccma-new-years-hangover-ride",
+      "title": "CCMA New Year's Day \"Hangover\" Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Start time not posted. Off-road ride; dirt or dual-sport bikes. Date from a listing site (Rippin').",
+      "venue": "Pozo OHV area",
+      "address": null,
+      "city": "Pozo",
+      "region": "central-coast",
+      "lat": 35.302,
+      "lng": -120.375,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Central Coast Motorcycle Association",
+      "organizerInstagram": null,
+      "website": "https://www.pozoriders.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Central Coast Motorcycle Association's traditional New Year's Day dirt ride in the Pozo and La Panza OHV area.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/ccma-new-year-s-day-ride-aka-the-hangover-pozo-ohv-area-pozo-ca",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "gilroy-burrito-run-2027-01-01",
@@ -3725,7 +4345,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Event listing"
     },
     {
@@ -3780,6 +4400,53 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (StateRide)"
+    },
+    {
+      "id": "lomita-new-years-day-ride-2027-01-01",
+      "series": "lomita-new-years-day-ride",
+      "title": "New Year's Day Ride (Lomita)",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Meet 10 to 10:30 am. Route likely along the Palos Verdes coast with lunch in El Segundo or Hermosa Beach. Details from a listing site (Rippin').",
+      "venue": "Jack in the Box (start)",
+      "address": "1724 Pacific Coast Hwy, Lomita, CA 90717",
+      "city": "Lomita",
+      "region": "greater-la",
+      "lat": 33.792,
+      "lng": -118.315,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bikers4Fun",
+      "organizerInstagram": null,
+      "website": "https://www.bikers4fun.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A free New Year's Day ride for all brands from Lomita along the Palos Verdes coast to lunch in the beach cities.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/new-year-s-day-ride-lomita-jack-in-the-box-1724-pac-co-hwy-lomita-ca-90717",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "ridn-free-polar-bear-ride-2027-01-01",
@@ -3839,21 +4506,21 @@
         "live-music",
         "raffle"
       ],
-      "startTime": null,
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Five card stops out in the desert (past runs have stopped at Nipton, Searchlight and Railroad Pass). Food, music and raffles back at the dealership from noon. The listing doesn't give a start time or street address. Details from event listings.",
+      "timeNote": "Registration 9 to 10 am at Las Vegas Harley-Davidson; kickstands up 10 am, per the dealer's flyer. Five card stops out in the desert (past runs stopped at Nipton, Searchlight and Railroad Pass). Lunch and a raffle ticket come with registration; the first 150 riders get a pin.",
       "venue": "Las Vegas Harley-Davidson (start and finish)",
       "address": null,
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "$35 in advance, $40 on the day; extra hands $10 cash",
+      "admission": "$35 preregistered, $40 at the door; includes lunch and a raffle ticket",
       "free": false,
       "organizer": "Las Vegas Harley-Davidson",
       "organizerInstagram": null,
       "website": "https://www.lasvegasharleydavidson.com/About/Events",
       "ticketUrl": "https://share.hsforms.com/1XUlku0ewRWi2m_V0-GyCVw5ltbd",
-      "flyer": null,
+      "flyer": "https://cdpcdn.dx1app.com/products-private/prod/266f66e5-e33e-4008-9b4d-de982d1c54e7/c146f93f-1d36-4f18-868e-afcc014acc6e/Event/Campaign/e5c3cb28-390f-40f3-a593-b4f00137cfcc/F000000003_480px.jpg",
       "instagramPost": null,
       "ageLimit": null,
       "rainPlan": null,
@@ -3896,10 +4563,9 @@
         }
       ],
       "verifiedVia": "Listing site (StateRide)",
-      "flyerPending": {
-        "flyer": "https://cdpcdn.dx1app.com/products-private/prod/266f66e5-e33e-4008-9b4d-de982d1c54e7/c146f93f-1d36-4f18-868e-afcc014acc6e/Event/Campaign/e5c3cb28-390f-40f3-a593-b4f00137cfcc/F000000003_480px.jpg",
-        "flyerSource": "https://www.lasvegasharleydavidson.com/About/Events"
-      }
+      "flyerPending": null,
+      "flyerSource": "https://www.lasvegasharleydavidson.com/About/Events",
+      "flyerVerified": "2026-12-11"
     },
     {
       "tags": [],
@@ -3950,6 +4616,51 @@
         }
       ],
       "verifiedVia": "Listing site (StateRide)"
+    },
+    {
+      "id": "cali-bike-nights-new-year-ride-2027-01-03",
+      "series": "cali-bike-nights-new-year-ride",
+      "title": "New Year Ride (Cali Bike Nights)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "Details from a listing site (Rippin'); route not posted.",
+      "venue": null,
+      "address": "13131 Crossroads Pkwy S, City of Industry, CA",
+      "city": "City of Industry",
+      "region": "greater-la",
+      "lat": 34.02,
+      "lng": -117.959,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Cali Bike Nights",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A New Year group ride hosted by the Cali Bike Nights crew, starting in City of Industry.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/new-year-ride-calibikenights-13131-crossroads-pkwy-s-city-of-industry-ca",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "parts-labor-industry-shindig-2027-01-08",
@@ -4335,6 +5046,54 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "american-legion-palmdale-swap-2027-01-17",
+      "series": "american-legion-palmdale-swap",
+      "title": "Motorcycle Parts Swap Meet (American Legion Post 348)",
+      "type": "swap-meet",
+      "tags": [
+        "free",
+        "swap-area"
+      ],
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Vendor setup 6 to 8 am; 20x20 vendor spaces are $25. Details from a listing site (Rippin').",
+      "venue": "American Legion Post 348",
+      "address": "38260 10th St, Palmdale, CA 93550",
+      "city": "Palmdale",
+      "region": "inland-desert",
+      "lat": 34.579,
+      "lng": -118.116,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "American Legion Post 348",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A free swap meet for motorcycle, bicycle and minibike parts at Palmdale's American Legion post.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/motorcycle-parts-swap-meet-american-legion-palmdale-american-legion-post-348-38260-10th-st-palmdale-ca-93550",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "paradise-road-show-2027-01-23",
       "series": "paradise-road-show",
       "title": "Paradise Road Show",
@@ -4391,8 +5150,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
     },
@@ -5302,6 +6061,53 @@
       "flyerVerified": "2026-12-07"
     },
     {
+      "id": "the-californian-2027-03-06",
+      "series": "the-californian",
+      "title": "The Californian (Santa Anita Park)",
+      "type": "major-show",
+      "tags": [
+        "bike-show"
+      ],
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Hours and admission not posted. Organizer not named on the listing. Details from a listing site (Rippin').",
+      "venue": "Santa Anita Park",
+      "address": "285 W Huntington Dr, Arcadia, CA",
+      "city": "Arcadia",
+      "region": "greater-la",
+      "lat": 34.14,
+      "lng": -118.035,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A vintage motorcycle show at Santa Anita Park in Arcadia.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/the-californian-at-santa-anita-park-santa-anita-park-285-w-huntington-dr-arcadia-ca",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "cycle-gear-seaside-bike-night-2027-03-09",
       "series": "cycle-gear-seaside-bike-night",
       "title": "Cycle Gear Seaside Bike Night",
@@ -5529,6 +6335,54 @@
       "verifiedVia": "Ticket page",
       "flyerSource": "https://ticketstripe.com/mojaveexperience2027",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "death-valley-noobs-2027-03-24",
+      "series": "death-valley-noobs",
+      "title": "Death Valley Noobs ADV Rally",
+      "type": "rally",
+      "tags": [
+        "camping",
+        "beginner-friendly"
+      ],
+      "start": "2027-03-24",
+      "end": "2027-03-28",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Registration runs Jan 3 to Feb 15. Start time not posted. Details from a listing site (Rippin').",
+      "venue": "Panamint Springs Resort",
+      "address": null,
+      "city": "Panamint Springs",
+      "region": "inland-desert",
+      "lat": 36.34,
+      "lng": -117.468,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An adventure-bike camping rally at Panamint Springs on the edge of Death Valley, capped at 120 campers.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": "Camping at the resort; capped at 120 campers",
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/death-valley-noobs-rally-2027-panamint-springs-resort-camping-rally-120-camper-cap-registration-jan-3-feb-15-panamint-springs-ca",
+          "label": "Rippin listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "cave-creek-bike-week-2027-03-26",
@@ -6999,7 +7853,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -7230,7 +8084,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
       "grassroots": false,
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "id": "db-motorcycle-fun-run-2027-05-29",
       "title": "DB Motorcycle Fun Run",
       "type": "charity-run",
@@ -7645,7 +8499,7 @@
       "status": "expected",
       "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
       "grassroots": true,
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "id": "vampires-mc-santa-cruz-rally-2027-06-11",
       "title": "Vampires MC Santa Cruz Rally",
       "type": "campout",
@@ -8026,7 +8880,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -8177,7 +9031,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -8754,7 +9608,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9363,7 +10217,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -9718,7 +10572,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -10062,7 +10916,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
       "grassroots": true,
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "id": "west-marin-toy-run-2027-11-21",
       "title": "West Marin Toy Run",
       "type": "charity-run",
