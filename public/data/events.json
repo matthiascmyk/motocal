@@ -8193,7 +8193,7 @@
       "end": "2027-07-11",
       "startTime": null,
       "endTime": null,
-      "timeNote": "The flyer says July 7 to 11. Pre-registration is open on the organizer's site; gate times and prices aren't posted yet.",
+      "timeNote": "Runs July 7 to 11, with early entry on July 5 and 6. Gate times aren't posted. Pre-registration ends June 1, 2027.",
       "venue": "Jasper County Fairgrounds",
       "address": null,
       "city": "Rensselaer, IN",
@@ -8203,13 +8203,13 @@
       "geo": null,
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "Per van: $70 pre-registered or $90 at the gate; trailers $50 pre-reg or $60 at the gate; extra person $30; early entry $35 a day; Friday-Saturday-only van $50",
       "free": false,
       "organizer": "National Truck-in Board",
       "organizerInstagram": null,
       "website": "https://www.2027vannationals.com/",
       "ticketUrl": "https://www.2027vannationals.com/product-page/pre-reg-van-july-7-11",
-      "flyer": "https://static.wixstatic.com/media/6bf549_d2e732aa17b34504aea42d4a5bd34888~mv2.jpg",
+      "flyer": "https://static.wixstatic.com/media/6bf549_baa53c2c96d04a3aa37ec77a573fabd2~mv2.jpg/v1/fit/w_1200,h_1200,q_90/file.jpg",
       "instagramPost": null,
       "summary": "The National Truck-in Board's annual custom van gathering, the big one of the vanning scene, this year at the Jasper County Fairgrounds in Indiana.",
       "ageLimit": null,
@@ -8223,12 +8223,17 @@
           "url": "https://www.2027vannationals.com/home",
           "label": "2027 Van Nationals website",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.2027vannationals.com/product-page/pre-reg-van-july-7-11",
+          "label": "2027 Van Nationals pre-registration and pricing",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
-      "flyerSource": "https://www.2027vannationals.com/home",
+      "flyerSource": "https://www.2027vannationals.com/product-page/pre-reg-van-july-7-11",
       "flyerVerified": "2026-12-11"
     },
     {
