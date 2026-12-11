@@ -47,7 +47,7 @@ For every id in `removed`: delete that event from `events.json` and add the id t
 ## 3. What belongs on the calendar
 
 Keep:
-- California, places within about 2 hours of the state line (Reno and the Nevada side of Tahoe, Laughlin, Havasu, southern Oregon), and Baja runs.
+- California and Baja runs. Outside California, list only major events: the big shows and rallies people travel for. Never list a local toy run, poker run, bike night, club party or small swap outside the state, even right across the line (Matthias, 2026-12-11: "this is a CALIFORNIA calendar").
 - All 12 types in `meta.json`. One primary type per event, plus tags from the tag list only.
 - Racing only if it's hooligan, flat track or vintage.
 - ADV, dual-sport and sportbike meets are fine.

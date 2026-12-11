@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:13:00.000Z",
+  "updated": "2026-12-11T23:25:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2607,52 +2607,6 @@
       "flyerVerified": "2026-12-10"
     },
     {
-      "id": "yuma-hog-toy-run-2026-12-12",
-      "series": "yuma-hog-toy-run",
-      "title": "Yuma HOG Toy Run (38th annual)",
-      "type": "charity-run",
-      "tags": [],
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Date and place come from a listing site (Rippin, citing Yuma Informed's weekend events article); start time isn't posted.",
-      "venue": "Bobby's Territorial Harley-Davidson",
-      "address": null,
-      "city": "Yuma, AZ",
-      "region": "out-of-state",
-      "lat": 32.693,
-      "lng": -114.628,
-      "geo": "city",
-      "meetup": "Bobby's Territorial Harley-Davidson",
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Yuma H.O.G. chapter",
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "The Yuma H.O.G. chapter's 38th annual holiday toy run, starting at the Harley-Davidson dealer in Yuma.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://live.rippin.app/meets/38th-annual-yuma-hog-toy-run-bobby-s-territorial-harley-davidson-yuma-az",
-          "label": "Rippin listing",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')",
-      "flyerPending": null
-    },
-    {
       "id": "quaid-hd-toy-run-2026-12-13",
       "series": "quaid-hd-toy-run",
       "title": "31st Annual Loma Linda Children's Hospital Toy Run (Quaid Harley-Davidson)",
@@ -3573,56 +3527,6 @@
       "flyerPending": null
     },
     {
-      "id": "grunge-nation-bike-night-2026-12-19",
-      "series": "grunge-nation-bike-night",
-      "title": "Grunge Nation Bike Night at Neighborhood Bar",
-      "type": "bike-night",
-      "tags": [
-        "free",
-        "21-plus",
-        "live-music"
-      ],
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "startTime": "20:00",
-      "endTime": null,
-      "timeNote": "Listing says 8 pm but the description says 9 pm. No club colors. Date from a listing site (allevents).",
-      "venue": "Neighborhood Bar",
-      "address": "6138 W. Charleston Blvd, Las Vegas, NV 89146",
-      "city": "Las Vegas, NV",
-      "region": "out-of-state",
-      "lat": 36.17,
-      "lng": -115.14,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": "Free",
-      "free": true,
-      "organizer": "Neighborhood Noize Promotions",
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "A free 21-and-over bike night with a '90s grunge and alt-rock tribute show at a west Las Vegas bar.",
-      "ageLimit": "21+",
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://allevents.in/las-vegas/grunge-nation-bike-night-at-neighborhood-bar/200031207305729",
-          "label": "allevents listing",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (allevents)",
-      "flyerPending": null
-    },
-    {
       "id": "ghost-ryderz-kids-toy-run-2026-12-19",
       "series": "ghost-ryderz-kids-toy-run",
       "title": "Kids Toy Run (Ghost Ryderz Extreme MC)",
@@ -4499,73 +4403,6 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing sites (StateRide, CycleFish)"
-    },
-    {
-      "tags": [
-        "food",
-        "live-music",
-        "raffle"
-      ],
-      "startTime": "10:00",
-      "endTime": null,
-      "timeNote": "Registration 9 to 10 am at Las Vegas Harley-Davidson; kickstands up 10 am, per the dealer's flyer. Five card stops out in the desert (past runs stopped at Nipton, Searchlight and Railroad Pass). Lunch and a raffle ticket come with registration; the first 150 riders get a pin.",
-      "venue": "Las Vegas Harley-Davidson (start and finish)",
-      "address": null,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": "$35 preregistered, $40 at the door; includes lunch and a raffle ticket",
-      "free": false,
-      "organizer": "Las Vegas Harley-Davidson",
-      "organizerInstagram": null,
-      "website": "https://www.lasvegasharleydavidson.com/About/Events",
-      "ticketUrl": "https://share.hsforms.com/1XUlku0ewRWi2m_V0-GyCVw5ltbd",
-      "flyer": "https://cdpcdn.dx1app.com/products-private/prod/266f66e5-e33e-4008-9b4d-de982d1c54e7/c146f93f-1d36-4f18-868e-afcc014acc6e/Event/Campaign/e5c3cb28-390f-40f3-a593-b4f00137cfcc/F000000003_480px.jpg",
-      "instagramPost": null,
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "lastVerified": "2026-12-10",
-      "id": "frosty-balls-poker-run-2027-01-02",
-      "series": "frosty-balls-poker-run",
-      "title": "Frosty Balls Poker Run",
-      "type": "charity-run",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
-      "city": "Las Vegas, NV",
-      "region": "out-of-state",
-      "lat": 36.17,
-      "lng": -115.14,
-      "summary": "The 26th Frosty Balls Poker Run: a New Year poker run from Las Vegas Harley-Davidson through desert card stops, with $1,000, $500 and $250 pots for the best hands.",
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://stateride.info/events/26th-annual-frosty-balls-poker-run-las-vegas-nv-2027-01-02",
-          "label": "StateRide listing",
-          "kind": "aggregator"
-        },
-        {
-          "url": "https://www.cyclefish.com/motorcycle_event/101908/26th-annual-frosty-balls-poker-run",
-          "label": "CycleFish listing",
-          "kind": "aggregator"
-        },
-        {
-          "url": "https://www.lasvegasharleydavidson.com/About/Events",
-          "label": "Event page",
-          "kind": "organizer"
-        },
-        {
-          "url": "https://share.hsforms.com/1XUlku0ewRWi2m_V0-GyCVw5ltbd",
-          "label": "Ticket page",
-          "kind": "organizer"
-        }
-      ],
-      "verifiedVia": "Listing site (StateRide)",
-      "flyerPending": null,
-      "flyerSource": "https://www.lasvegasharleydavidson.com/About/Events",
-      "flyerVerified": "2026-12-11"
     },
     {
       "tags": [],
@@ -7700,57 +7537,6 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website",
-      "flyerPending": null
-    },
-    {
-      "id": "highway-thru-hell-poker-run-2027-05-15",
-      "series": "highway-thru-hell-poker-run",
-      "title": "Highway Thru Hell Poker Run",
-      "type": "charity-run",
-      "tags": [
-        "raffle",
-        "food",
-        "live-music",
-        "all-ages"
-      ],
-      "start": "2027-05-15",
-      "end": "2027-05-15",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Date, place and price come only from a listing site (LightningCustoms); start time isn't posted.",
-      "venue": "The Banc Club",
-      "address": "360 N Main St, Tonopah, NV 89049",
-      "city": "Tonopah, NV",
-      "region": "out-of-state",
-      "lat": 38.067,
-      "lng": -117.23,
-      "geo": "city",
-      "meetup": "The Banc Club",
-      "destination": null,
-      "admission": "$40 per bike, $20 per passenger",
-      "free": false,
-      "organizer": null,
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "A one-day poker run out of Tonopah on the Nevada highway, with prizes for the best and worst hands, raffles, games, food and music.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://www.lightningcustoms.com/events/highway-thru-hell-poker-run/",
-          "label": "LightningCustoms listing",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (LightningCustoms)",
       "flyerPending": null
     },
     {

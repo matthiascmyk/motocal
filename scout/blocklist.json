@@ -1,5 +1,12 @@
 {
   "note": "Never list these. removedEvents: ids taken down after a removal request (from /api/status). names: organizers, clubs or accounts to skip.",
-  "removedEvents": [],
-  "names": ["moto-tokers"]
+  "removedEvents": [
+    "frosty-balls-poker-run-2027-01-02",
+    "grunge-nation-bike-night-2026-12-19",
+    "highway-thru-hell-poker-run-2027-05-15",
+    "yuma-hog-toy-run-2026-12-12"
+  ],
+  "names": [
+    "moto-tokers"
+  ]
 }
