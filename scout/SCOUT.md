@@ -81,6 +81,8 @@ The cache also has `hashtags`: the last day of public posts under the hashtags i
 
 Read the Instagram cache (it lives on the `ig-cache` branch, refreshed daily at about 1:20 am, with a 2:20 am backup: `git fetch origin ig-cache && git show FETCH_HEAD:latest.json`), read every post from the last 30 days. Posts are recent captions, permalinks and image links from the watchlist accounts. Most posts carry `flyerText`, the words read off the flyer image by OCR (messy, but dates, times, towns and addresses usually survive). Use the caption plus `flyerText` together. Any post announcing a dated event in scope is a lead: an organizer posting its own event confirms it outright. Don't skip a post because it's vague; if the date or place is missing, record it as a candidate with what you have. A post by the organizer itself confirms its event.
 
+**Accounts Matthias follows** are listed in `scout/instagram-follows.md` (his list, Dec 11, 2026). Give them particular attention: read their cache posts first, and when one can't be read (no Cache mark), use web searches to look for events it announces. Add event-relevant ones to the watchlist; never fetch instagram.com.
+
 ### 4c. Sources in rotation
 
 Read sources in `sources.json` starting at `state.nextSource` (organizer and aggregator kinds), wrapping around, until about half the page budget is used. Skip any source read in the last 20 hours. Spend the rest on promising search results and on organizer pages for candidates, to confirm them. Then run the next 12 to 20 search queries starting at `state.nextSearch`, filling in `{month}` and `{year}` with this month and next month. Open only the most promising results.

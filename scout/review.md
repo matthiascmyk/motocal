@@ -62,6 +62,8 @@ Things the scout wants a human call on. Clear an item by deleting it (on github.
 
 ## New sources added this week (from Dec 7)
 
+- **Dec 11 late run: 38 accounts Matthias follows were added to the watchlist** (deathmetalcycle, goldenstatechoppers, chopperazzi_mag, golden.city.cycles, arrowchoppers, hansen_handmade, pokinbearschopperchillout, ridetothewarehouse, california_choppers, born.to.braise, sfmc1904, eightyfourbelow, whothefuckiseric, sugar_cycles, mammothfeelgood, industwetrustfest, henchmen_san_jose, 4q69, beware_choppers, hawgsupply, hollisterdirtbikeclub, bmcmotorcyclecompany, eastoaklandmotorcycles, onekickspeedshop, kmgoakland, santacruz_hellsangels, edscustomcycles, throttle_island_t.i, indianlarrymotorcycles, choppahead, easyriders, definitionofthechopper, illmanneredcustoms, rolandsandsdesign, arlennessmotorcycles, vampires_mc, old.bones.society, juniorshandmade), and the typo `bayareabike9t` became `bayareabikenight`. His full follow list is now in `scout/instagram-follows.md`. Any that fail with "Invalid user id" will show in the next cache. (2026-12-11)
+
 - `dual-sport-west`: http://www.dualsportwest.com/ (Hi Desert 250 and other SoCal dual-sport rides). Added 2026-12-07.
 - `advpulse-calendar`: https://www.advpulse.com/adv-calendar/ (aggregator; ADV rallies and dual-sport rides). Added 2026-12-07.
 - `lightning-nevada`: https://www.lightningcustoms.com/state/nevada (aggregator; Reno, Tahoe, Laughlin, Las Vegas). Added 2026-12-07.
@@ -165,3 +167,10 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 - **Misfits ADV Rally flyer flagged "mismatch" by the flyer check.** Its OCR shows no date and reads the title as "Adventure Rally Vol. 9", but the file is named LedZeppelin_V5 and sits on the Vol. 5 page, so it looks like an OCR slip. Kept attached. (2026-12-11)
 - **Listing-only adds today (one source each, mostly Rippin'):** C&M Foreign parts swap (Dec 19, Upland; Rippin' took it from a flyer screenshot), Cali Bike Nights New Year ride (Jan 3), CCMA "Hangover" ride at Pozo (Jan 1, no time), The Californian at Santa Anita (Mar 6, 2027; organizer not named), Death Valley Noobs ADV rally (Mar 24-28, 2027). Delete any that look wrong. (2026-12-11)
 - **Bus City link:** the stored source points to the Bus City XVII page; the 2026 edition was XVIII, so 2027 should be XIX when it's posted. (2026-12-11)
+
+## From the Dec 11 late run (with Matthias)
+
+- **Followed accounts the cache can't read** ("Invalid user id": private, personal or renamed): chopperbros2, chopperos_1, zenith_motoco, frmfchoppershow, gremlinwiring, markfkirkland, eastbayratsmotorcycleclub, exilecycles, friscochoppers, hells_angels_oakland, motocal6999, choppaheadtv, steady_rolling_motorcycles, vansandchoppers, greasykulture. Their events only reach the calendar through web search or you. (2026-12-11)
+- **Jacumba Breakdown added as `expected` for Sat Sept 25, 2027** (Jacumba Hot Springs Hotel): it ran Oct 2024, Oct 17 2025 and Sept 26 2026, but no 2027 date is out. Fix the date when it's announced. (2026-12-11)
+- **MoonEyes USA Xmas Party (Sat Dec 12)** came up again in the cache; still left off pending the car-and-bike scope call above. (2026-12-11)
+- **New candidates:** Donner Party Picnic (summer campout near Grass Valley; only the July 2025 edition found) and Ride to the Warehouse (women's moto art show in San Diego; last seen Sept 2024). (2026-12-11)

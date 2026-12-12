@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:25:00.000Z",
+  "updated": "2026-12-12T06:56:25.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2260,7 +2260,7 @@
       "website": "https://nevadacountytoyrun.com/events/toy-run/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/Dgxo-A4CfVv/",
+      "instagramPost": "https://www.instagram.com/p/Dg1LkSVgrhH/",
       "summary": "The 35th Nevada County Toy Run: thousands of bikes parade through Nevada City and Grass Valley to the fairgrounds, delivering toys and holiday dinners to local families.",
       "ageLimit": null,
       "rainPlan": "Rain or shine",
@@ -2298,10 +2298,15 @@
           "url": "https://stateride.info/events/35th-annual-nevada-county-toy-run-nevada-city-ca-2026-12-12",
           "label": "StateRide listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg1LkSVgrhH/",
+          "label": "Nevada County Toy Run on Instagram (Dec 11: rider checklist flyer)",
+          "kind": "instagram"
         }
       ],
       "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's website",
+      "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-11"
     },
@@ -4061,8 +4066,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "socal-norton-club-run-for-the-roses-2026-12-31",
@@ -6977,8 +6982,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's Instagram",
       "flyerSource": "https://www.babesrideout.com/pages/babes-in-borrego",
       "flyerVerified": "2026-12-07"
     },
@@ -8094,8 +8099,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-08",
       "flyerPending": null
     },
@@ -10007,6 +10012,65 @@
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
+      "id": "jacumba-breakdown-2027-09-25",
+      "series": "jacumba-breakdown",
+      "title": "Jacumba Breakdown",
+      "type": "ride-in-show",
+      "tags": [
+        "camping",
+        "live-music",
+        "ride-in"
+      ],
+      "start": "2027-09-25",
+      "end": "2027-09-25",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "In 2026 it ran 8 am to 10 pm, with free camping.",
+      "venue": "Jacumba Hot Springs Hotel",
+      "address": "44500 Old Highway 80, Jacumba Hot Springs, CA 91934",
+      "city": "Jacumba Hot Springs",
+      "region": "san-diego",
+      "lat": 32.617,
+      "lng": -116.188,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Jacumba Breakdown",
+      "organizerInstagram": "jacumbabreakdown",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A chopper weekend in the desert at the Jacumba Hot Springs Hotel: choppers, the hot springs, live music and free camping.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "expected",
+      "statusNote": "2027 date isn't announced. It ran in mid-October in 2024 and 2025, and on Saturday, Sept 26 in 2026.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.eventbrite.com/e/3rd-annual-jacumba-breakdown-tickets-1992454388712",
+          "label": "Eventbrite: 3rd annual (Sept 26, 2026)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.eventbrite.com/e/2nd-annual-jacumba-breakdown-tickets-1356021068519",
+          "label": "Eventbrite: 2nd annual (Oct 17, 2025)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.sandiegoreader.com/events/2024/oct/19/jacumba-breakdown/?et=328790",
+          "label": "San Diego Reader: 2024 listing",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-11",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
+    },
+    {
       "id": "socal-cycle-swap-2027-09-26",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -10624,7 +10688,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-11",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-08"
     },

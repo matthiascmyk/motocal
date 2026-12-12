@@ -734,6 +734,46 @@
           "details": "Location TBA; detail page not opened."
         }
       ]
+    },
+    {
+      "id": "donner-party-picnic-2027",
+      "title": "Donner Party Picnic (summer motorcycle campout)",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": "Grass Valley",
+      "region": "sacramento",
+      "venue": "Greenhorn Campground",
+      "organizer": "Donner Party Picnic",
+      "sightings": [
+        {
+          "source": "Superfan event page (2025)",
+          "url": "https://superfan.social/events/donner-party-picnic-i-summer-motorcycle-campout-in-the-sierra-nevada-2025",
+          "seen": "2026-12-11",
+          "details": "Summer motorcycle campout in the Sierra Nevada; the 2025 edition was Sat July 26 at Greenhorn Campground, Grass Valley. No 2026 or 2027 date found. Matthias follows @donnerpartypicnic."
+        }
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ride-to-the-warehouse-2027",
+      "title": "Ride to the Warehouse (women's moto art show, Keep A Breast benefit)",
+      "type": "art",
+      "start": null,
+      "end": null,
+      "city": "San Diego",
+      "region": "san-diego",
+      "venue": null,
+      "organizer": "Ride to the Warehouse",
+      "sightings": [
+        {
+          "source": "Keep A Breast events calendar",
+          "url": "https://www.keep-a-breast.org/events-calendar/2024/9/28/ride-to-the-warehouse",
+          "seen": "2026-12-11",
+          "details": "Last edition found: Sat Sep 28, 2024, Bread and Salt Gallery, San Diego (art, female-built bike show, live music). Earlier: Jan 2020, Nov 2021. No 2026 or 2027 date found. Matthias follows @ridetothewarehouse."
+        }
+      ],
+      "firstSeen": "2026-12-11"
     }
   ]
 }
