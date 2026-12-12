@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:56:25.000Z",
+  "updated": "2026-12-12T12:02:14.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1775,56 +1775,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (CycleFish)"
-    },
-    {
-      "id": "bfmc101-toy-run-2026-12-12",
-      "series": "bfmc101-toy-run",
-      "title": "BFMC 101 Toy Run & Pancake Breakfast",
-      "type": "charity-run",
-      "tags": [
-        "food"
-      ],
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "startTime": "12:00",
-      "endTime": null,
-      "timeNote": "Boy Scouts pancake breakfast fundraiser from 9 am at the Elks Lodge; kickstands up at noon for the ride to Hillsides in Pasadena. Date from a listing site (Rippin').",
-      "venue": "Elks Lodge (start)",
-      "address": "2322 N Hollywood Way, Burbank, CA 91505",
-      "city": "Burbank",
-      "region": "greater-la",
-      "lat": 34.181,
-      "lng": -118.309,
-      "geo": "city",
-      "meetup": "Elks Lodge, 2322 N Hollywood Way, Burbank",
-      "destination": "Hillsides, 940 Avenue 64, Pasadena",
-      "admission": null,
-      "free": false,
-      "organizer": "BFMC 101",
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "Pancake breakfast at the Burbank Elks Lodge, then a group toy ride to Hillsides, the Pasadena children's charity.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://live.rippin.app/meets/toy-run-bfmc101-2322-n-hollywood-way-burbank-ca-91505",
-          "label": "Rippin' listing",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')",
-      "flyerPending": null
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (StateRide, CycleFish)"
     },
     {
       "id": "barf-berryessa-group-ride-2026-12-12",
@@ -1873,6 +1825,54 @@
       ],
       "lastVerified": "2026-12-11",
       "verifiedVia": "Forum thread (BARF)"
+    },
+    {
+      "id": "bfmc101-toy-run-2026-12-12",
+      "series": "bfmc101-toy-run",
+      "title": "BFMC 101 Toy Run & Pancake Breakfast",
+      "type": "charity-run",
+      "tags": [
+        "food"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "Boy Scouts pancake breakfast fundraiser from 9 am at the Elks Lodge; kickstands up at noon for the ride to Hillsides in Pasadena. Date from a listing site (Rippin').",
+      "venue": "Elks Lodge (start)",
+      "address": "2322 N Hollywood Way, Burbank, CA 91505",
+      "city": "Burbank",
+      "region": "greater-la",
+      "lat": 34.181,
+      "lng": -118.309,
+      "geo": "city",
+      "meetup": "Elks Lodge, 2322 N Hollywood Way, Burbank",
+      "destination": "Hillsides, 940 Avenue 64, Pasadena",
+      "admission": null,
+      "free": false,
+      "organizer": "BFMC 101",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Pancake breakfast at the Burbank Elks Lodge, then a group toy ride to Hillsides, the Pasadena children's charity.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/toy-run-bfmc101-2322-n-hollywood-way-burbank-ca-91505",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')",
+      "flyerPending": null
     },
     {
       "id": "bfc-ventura-county-toy-run-2026-12-12",
@@ -1934,8 +1934,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (Rippin', StateRide, CycleFish)",
       "flyerSource": "http://bikersforchrist.org/events",
       "flyerVerified": "2026-12-06"
     },
@@ -2032,7 +2032,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "pacific-coast-cycles-car-bike-night-2026-12-12",
+      "series": "pacific-coast-cycles-car-bike-night",
+      "title": "Classic Car & Bike Night at Pacific Coast Cycles",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": null,
+      "timeNote": "From 4 pm. Details from a listing site (Rippin').",
+      "venue": "Pacific Coast Cycles",
+      "address": "2430-2451 Lewis Ave, Signal Hill, CA",
+      "city": "Signal Hill",
+      "region": "greater-la",
+      "lat": 33.804,
+      "lng": -118.168,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Pacific Coast Cycles",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An evening classic car and bike night at Pacific Coast Cycles, the Signal Hill motorcycle shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/classic-car-bike-night-pacific-coast-cycles-2430-2451-lewis-ave-signal-hill-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -2124,7 +2174,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (CycleFish)"
     },
     {
@@ -2150,7 +2200,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "id": "lifestyle-cycles-french-dip-ride-2026-12-12",
       "series": "lifestyle-cycles-group-ride",
       "title": "Lifestyle Cycles Group Ride: French Dip at Philippe's",
@@ -2175,7 +2225,7 @@
           "kind": "organizer"
         }
       ],
-      "verifiedVia": "Meetup event page"
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "los-angeles-toy-run-2026-12-12",
@@ -2224,10 +2274,60 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Ticket page (Eventbrite)",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerSource": "https://www.eventbrite.com/e/39th-annual-los-angeles-toy-run-tickets-2005044141000",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "oc-dgr-hosts-moto-meetup-2026-12-12",
+      "series": "oc-dgr-hosts-moto-meetup",
+      "title": "Moto Meetup with the OC Distinguished Gentleman's Ride Hosts",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "From noon. Details from a listing site (Rippin').",
+      "venue": "Green Cheek Beer Co",
+      "address": "2294 N Batavia St, Ste C, Orange, CA 92865",
+      "city": "Orange",
+      "region": "greater-la",
+      "lat": 33.788,
+      "lng": -117.853,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Distinguished Gentleman's Ride, Orange County hosts",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A midday motorcycle meetup at Green Cheek Beer Co in Orange, put on by the Orange County hosts of the Distinguished Gentleman's Ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/moto-meetup-oc-distinguished-gentleman-s-ride-hosts-green-cheek-beer-co-2294-n-batavia-st-ste-c-orange-ca-92865",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "nevada-county-toy-run-2026-12-12",
@@ -2305,7 +2405,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-11"
@@ -2354,7 +2454,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -2401,7 +2501,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -2446,7 +2546,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -2497,9 +2597,109 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "south-moto-ride-capistrano-2026-12-12",
+      "series": "south-moto-ride-capistrano",
+      "title": "South Moto Ride (San Juan Capistrano)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet at 9 am; the route isn't posted. Details from a listing site (Rippin').",
+      "venue": "Hidden House Coffee (start)",
+      "address": "31791 Los Rios St, San Juan Capistrano, CA 92675",
+      "city": "San Juan Capistrano",
+      "region": "greater-la",
+      "lat": 33.502,
+      "lng": -117.663,
+      "geo": "city",
+      "meetup": "Hidden House Coffee, 31791 Los Rios St",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "South Moto",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Saturday morning group ride that meets at Hidden House Coffee in San Juan Capistrano's Los Rios district.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/south-moto-ride-capistrano-hidden-house-coffee-31791-los-rios-st-san-juan-capistrano-ca-92675",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "bike-shed-la-sports-bike-day-2026-12-12",
+      "series": "bike-shed-la-sports-bike-day",
+      "title": "Sports Bike Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "From noon. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly sportbike day at its Arts District restaurant and shop: park up, eat and talk bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/sports-bike-day-bike-shed-moto-co-bike-shed-moto-co-los-angeles-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "hells-angels-nomads-turlock-toy-run-2026-12-12",
@@ -2555,8 +2755,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (CycleFish)"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (StateRide, CycleFish)"
     },
     {
       "id": "ie-imrg-yucaipa-christmas-parade-ride-2026-12-12",
@@ -2605,8 +2805,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Meetup event page",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://www.meetup.com/inland-empire-imrg/events/316380766/",
       "flyerVerified": "2026-12-10"
@@ -2665,8 +2865,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://quaidharleydavidsonlomalinda.com/event/52452/lluch-toy-run",
       "flyerVerified": "2026-12-10"
@@ -2737,8 +2937,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (StateRide, CycleFish, Rippin')",
       "flyerSource": "https://bakersfieldtoyrun.org/",
       "flyerVerified": "2026-12-06"
     },
@@ -2787,7 +2987,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -2841,8 +3041,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (CycleFish)"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (StateRide, CycleFish)"
     },
     {
       "id": "hells-angels-sfv-toy-run-2026-12-13",
@@ -2889,7 +3089,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -2937,7 +3137,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "oc-imrg-de-luz-to-cooks-ride-2026-12-13",
+      "series": "oc-imrg-second-sunday-ride",
+      "title": "OC IMRG 2nd Sunday Ride: De Luz to Cook's Corner",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at 8:30 am. Some of this group's rides are for chapter members only, so check its Meetup page before you go. Details from a listing site (Rippin').",
+      "venue": "Indian Motorcycle of Orange County (start)",
+      "address": "13031 Goldenwest St, Westminster, CA",
+      "city": "Westminster",
+      "region": "greater-la",
+      "lat": 33.759,
+      "lng": -117.994,
+      "geo": "city",
+      "meetup": "Indian Motorcycle of Orange County, 13031 Goldenwest St, Westminster",
+      "destination": "Cook's Corner, Trabuco Canyon",
+      "admission": null,
+      "free": false,
+      "organizer": "Orange County Indian Motorcycle Riders Group",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/ocimrg",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Orange County Indian riders group's second-Sunday ride, from the Westminster dealership through De Luz to Cook's Corner.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/2nd-sunday-ride-de-luz-to-cooks-oc-imrg-13031-goldenwest-st-westminster",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -2984,7 +3234,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "roadcats-ortega-highway-ride-2026-12-13",
+      "series": "roadcats-moto-club-ride",
+      "title": "Roadcats Moto Club Ortega Highway Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Meet at 8 am at the Chevron on Harbor Boulevard. Details from a listing site (Rippin').",
+      "venue": "Chevron (start)",
+      "address": "3190 Harbor Blvd, Costa Mesa, CA 92626",
+      "city": "Costa Mesa",
+      "region": "greater-la",
+      "lat": 33.641,
+      "lng": -117.919,
+      "geo": "city",
+      "meetup": "Chevron, 3190 Harbor Blvd, Costa Mesa",
+      "destination": "Ortega Highway",
+      "admission": null,
+      "free": false,
+      "organizer": "Roadcats Moto Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Roadcats Moto Club's Sunday morning ride from Costa Mesa out over the Ortega Highway.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/roadcats-moto-club-ortega-highway-ride-costa-mesa-chevron-3190-harbor-blvd-costa-mesa-ca-92626",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3029,7 +3329,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3077,7 +3377,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3136,8 +3436,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (CycleFish)"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (Rippin', StateRide, CycleFish)"
     },
     {
       "id": "tinta-rebelde-posada-toy-drive-2026-12-13",
@@ -3185,7 +3485,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3240,8 +3540,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (LightningCustoms, StateRide, CycleFish)"
     },
     {
       "id": "barf-skipsmas-2026-12-16",
@@ -3292,6 +3592,156 @@
       "flyerPending": null
     },
     {
+      "id": "pour-house-el-diablo-screening-2026-12-17",
+      "series": "pour-house-oceanside-bike-night",
+      "title": "Bike Night + El Diablo Film Screening (Pour House Oceanside)",
+      "type": "art",
+      "tags": [],
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "From 6 pm. Details from a listing site (Rippin').",
+      "venue": "Pour House Oceanside",
+      "address": "1903 S Coast Hwy, Oceanside, CA 92054",
+      "city": "Oceanside",
+      "region": "san-diego",
+      "lat": 33.196,
+      "lng": -117.379,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Pour House Oceanside",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A bike night at the Pour House in Oceanside with a screening of the El Diablo Run film.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/bike-night-el-diablo-film-screening-pour-house-oceanside-1903-s-coast-hwy-oceanside-ca-92054",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "ducati-little-italy-bike-night-2026-12-17",
+      "series": "ducati-little-italy-bike-night",
+      "title": "Ducati Little Italy Bike Night",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "From 5 pm. Rippin' lists it as monthly. Details from a listing site (Rippin').",
+      "venue": "Good Enough Cocktail Club",
+      "address": "555 W Date St, Suite B, San Diego, CA 92101",
+      "city": "San Diego",
+      "region": "san-diego",
+      "lat": 32.716,
+      "lng": -117.161,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Ducati bike night at the Good Enough Cocktail Club in San Diego's Little Italy.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/ducati-little-italy-bike-night-san-diego-good-enough-cocktail-club-555-w-date-st-suite-b-san-diego-ca-92101",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "wongs-bike-night-la-mesa-2026-12-17",
+      "series": "wongs-bike-night-la-mesa",
+      "title": "Gettin' Right at Wong's Bike Night",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "startTime": "19:00",
+      "endTime": null,
+      "timeNote": "From 7 pm. Rippin' lists it as monthly. Details from a listing site (Rippin').",
+      "venue": null,
+      "address": "7126 University Ave, La Mesa, CA",
+      "city": "La Mesa",
+      "region": "san-diego",
+      "lat": 32.768,
+      "lng": -117.023,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Thursday bike night on University Avenue in La Mesa.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/gettin-right-at-wongs-bike-night-7126-university-ave-la-mesa-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "cerberusontwo-christmas-ride-2026-12-18",
       "series": "cerberusontwo-christmas-ride",
       "title": "CerberusOnTwo Annual Christmas Ride",
@@ -3333,7 +3783,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3382,7 +3832,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3432,7 +3882,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
@@ -3482,7 +3932,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "coffeyshop-choppers-ride-out-2026-12-19",
+      "series": "coffeyshop-choppers-ride-out",
+      "title": "Coffeyshop Choppers Ride Out",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet at 9 am; the route isn't posted. Details from a listing site (Rippin').",
+      "venue": null,
+      "address": "27706 McBean Pkwy, Valencia, CA",
+      "city": "Valencia",
+      "region": "greater-la",
+      "lat": 34.443,
+      "lng": -118.609,
+      "geo": "city",
+      "meetup": "27706 McBean Pkwy, Valencia",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Coffeyshop Choppers",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Saturday chopper ride-out from Valencia put on by Coffeyshop Choppers.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/coffeyshop-choppers-ride-out-27706-mcbean-pkwy-valencia-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3527,7 +4027,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3577,7 +4077,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3627,7 +4127,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "lifestyle-cycles-julian-ride-2026-12-19",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Group Ride to Julian",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Rippin' lists 8 am at the shop; the group's Meetup page has the kickstands-up time. Details from a listing site (Rippin').",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Julian",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group heads from the Anaheim shop to the mountain town of Julian.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/ride-to-julian-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3672,7 +4222,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3718,7 +4268,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3764,9 +4314,109 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "national-city-hd-steel-horse-ride-2026-12-19",
+      "series": "national-city-hd-steel-horse-ride",
+      "title": "Steel Horse Community Ride (National City Harley-Davidson)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "9 am at the dealership; the route isn't posted. Details from a listing site (Rippin').",
+      "venue": "National City Harley-Davidson (start)",
+      "address": "3201 Hoover Ave, National City, CA 91950",
+      "city": "National City",
+      "region": "san-diego",
+      "lat": 32.678,
+      "lng": -117.099,
+      "geo": "city",
+      "meetup": "National City Harley-Davidson, 3201 Hoover Ave",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "National City Harley-Davidson",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A community group ride from National City Harley-Davidson.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/steel-horse-community-ride-national-city-harley-davidson-3201-hoover-ave-national-city-ca-91950",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "daygo-moto-supers-superbikes-meet-2026-12-19",
+      "series": "daygo-moto-supers-superbikes-meet",
+      "title": "Supers & Superbikes Meet (Daygo Moto)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "From 6 pm. Details from a listing site (Rippin').",
+      "venue": "San Diego Harley-Davidson lot",
+      "address": "4645 Morena Blvd, San Diego, CA 92117",
+      "city": "San Diego",
+      "region": "san-diego",
+      "lat": 32.716,
+      "lng": -117.161,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Daygo Moto",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Daygo Moto's evening meet for supermotos and superbikes in San Diego's Bay Park.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/supers-superbikes-meet-daygo-moto-san-diego-4645-morena-blvd-san-diego-ca-92117",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "lemon-grove-vfw-veterans-home-christmas-ride-2026-12-19",
@@ -3810,7 +4460,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3828,7 +4478,7 @@
       "end": "2026-12-20",
       "startTime": "11:00",
       "endTime": "15:00",
-      "timeNote": "Event runs 11 am to 3 pm; poker run start time and route not published. Date from a listing site (allevents).",
+      "timeNote": "Event runs 11 am to 3 pm. Rippin' lists the charity ride at noon and names the Messengers and Pioneers MCs as hosts. Details from listing sites (allevents, Rippin').",
       "venue": "San Diego Harley-Davidson",
       "address": "4645 Morena Blvd, San Diego, CA",
       "city": "San Diego",
@@ -3860,9 +4510,59 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (allevents)",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "bike-shed-la-american-v-twins-2026-12-20",
+      "series": "bike-shed-la-american-v-twins",
+      "title": "American V-Twins Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "From 8:30 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly morning meet for American V-twins at its Arts District restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/american-v-twins-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "old-sac-theater-of-lights-ride-2026-12-20",
@@ -3911,6 +4611,56 @@
       "flyerPending": null
     },
     {
+      "id": "pupusa-run-2026-12-20",
+      "series": "pupusa-run-city-of-industry",
+      "title": "Pupusa Run",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Meet at 10 am; the destination isn't posted. Details from a listing site (Rippin').",
+      "venue": null,
+      "address": "13131 Crossroads Pkwy S, City of Industry, CA",
+      "city": "City of Industry",
+      "region": "greater-la",
+      "lat": 34.02,
+      "lng": -117.959,
+      "geo": "city",
+      "meetup": "13131 Crossroads Pkwy S, City of Industry",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Rider @jayy_fxlrs",
+      "organizerInstagram": "jayy_fxlrs",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Sunday ride out for pupusas, leaving from City of Industry.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/pupusa-run-jayy-fxlrs-13131-crossroads-pkwy-s-city-of-industry-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "shriners-toy-run-2026-12-20",
       "series": "shriners-toy-run",
       "title": "Shriners Toy Run",
@@ -3954,7 +4704,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "vfw-1679-bike-night-2026-12-22",
+      "series": "vfw-1679-bike-night-ventura",
+      "title": "Bike Night at VFW Post 1679",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "startTime": "19:00",
+      "endTime": null,
+      "timeNote": "From 7 pm. Rippin' lists it as monthly. Details from a listing site (Rippin').",
+      "venue": "VFW Post 1679",
+      "address": "3801 Market St, Ventura, CA",
+      "city": "Ventura",
+      "region": "greater-la",
+      "lat": 34.2746,
+      "lng": -119.229,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "VFW Post 1679",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Tuesday bike night at Ventura's VFW Post 1679.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/bike-night-at-vfw-post-1679-vfw-post-1679-3801-market-st-ventura-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4007,8 +4807,158 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (StateRide)"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (Rippin', StateRide, CycleFish)"
+    },
+    {
+      "id": "bike-shed-la-british-bike-day-2026-12-26",
+      "series": "bike-shed-la-british-bike-day",
+      "title": "British Bike Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "From 8:30 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly morning meet for British bikes at its Arts District restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021-6c9290",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "speed-kings-kickstands-coffee-2026-12-27",
+      "series": "speed-kings-kickstands-coffee",
+      "title": "Kickstands and Coffee (Speed Kings)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "From 9 am. Details from a listing site (Rippin').",
+      "venue": "Carbon Canyon Coffee Co",
+      "address": "150 Olinda Pl, Brea, CA",
+      "city": "Brea",
+      "region": "greater-la",
+      "lat": 33.917,
+      "lng": -117.9,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Speed Kings",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Sunday morning motorcycle coffee meet at Carbon Canyon Coffee Co in Brea, hosted by the Speed Kings.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/kickstands-and-coffee-speed-kings-carbon-canyon-coffee-co-150-olinda-pl-brea-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "lifestyle-cycles-bike-shed-breakfast-ride-2026-12-27",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Breakfast Ride to Bike Shed LA",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "08:45",
+      "endTime": null,
+      "timeNote": "Rippin' lists 8:45 am at the shop. Details from a listing site (Rippin').",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Bike Shed Moto Co, Los Angeles",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group rides from the Anaheim shop to breakfast at Bike Shed Moto Co in downtown LA.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/bike-shed-breakfast-ride-lifestyle-cycles-anaheim-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "socal-cycle-swap-2026-12-27",
@@ -4066,8 +5016,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's Instagram"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (StateRide, CycleFish, LightningCustoms)"
     },
     {
       "id": "socal-norton-club-run-for-the-roses-2026-12-31",
@@ -4460,6 +5410,156 @@
       "verifiedVia": "Listing site (StateRide)"
     },
     {
+      "id": "bike-shed-la-italian-bikes-2027-01-02",
+      "series": "bike-shed-la-italian-bikes",
+      "title": "Italian Bikes Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "From 9 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly morning meet for Italian bikes at its Arts District restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/italian-bikes-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "lifestyle-cycles-josies-hideout-ride-2027-01-02",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Group Ride to Josie's Hideout",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Rippin' lists 9 am at the shop. Details from a listing site (Rippin').",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Josie's Hideout",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group heads from the Anaheim shop to Josie's Hideout.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/josie-s-hideout-ride-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "bike-shed-la-adv-sundays-2027-01-03",
+      "series": "bike-shed-la-adv-sundays",
+      "title": "ADV Sundays at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "From noon. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly meet for adventure and dual-sport bikes at its Arts District restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/adv-sundays-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "cali-bike-nights-new-year-ride-2027-01-03",
       "series": "cali-bike-nights-new-year-ride",
       "title": "New Year Ride (Cali Bike Nights)",
@@ -4502,6 +5602,156 @@
         }
       ],
       "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "sd-sportriders-campo-ride-2027-01-03",
+      "series": "sd-sportriders-campo-ride",
+      "title": "San Diego Sportriders Monthly Ride to Campo",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at 8:30 am at the Starbucks on Jamacha Road. Rippin' lists it as a monthly ride. Details from a listing site (Rippin').",
+      "venue": "Starbucks (start)",
+      "address": "2986 Jamacha Rd, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "Starbucks, 2986 Jamacha Rd, El Cajon",
+      "destination": "Campo",
+      "admission": null,
+      "free": false,
+      "organizer": "San Diego Sportriders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego Sportriders' monthly first-Sunday sportbike ride from El Cajon out the backroads to Campo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "westside-motorcycle-collective-hq-party-2027-01-03",
+      "series": "westside-motorcycle-collective-party",
+      "title": "Westside Motorcycle Collective New HQ Party",
+      "type": "shop-party",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "From noon. Details from a listing site (Rippin').",
+      "venue": "Westside Motorcycle Collective",
+      "address": "2710 S Broadway, Los Angeles, CA 90007",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Westside Motorcycle Collective",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Westside Motorcycle Collective throws a party to open its new headquarters on South Broadway in Los Angeles.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/new-hq-party-westside-motorcycle-collective-2710-s-broadway-los-angeles-ca-90007",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "ducati-north-county-bike-night-2027-01-05",
+      "series": "ducati-north-county-bike-night",
+      "title": "Ducati North County Bike Night (Solana Beach)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "From 5 pm. Rippin' lists it as monthly. Details from a listing site (Rippin').",
+      "venue": null,
+      "address": "135 N Highway 101, Solana Beach, CA 92075",
+      "city": "Solana Beach",
+      "region": "san-diego",
+      "lat": 32.991,
+      "lng": -117.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Ducati bike night on Highway 101 in Solana Beach.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/ducati-north-county-bike-night-solana-beach-135-n-highway-101-solana-beach-ca-92075",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4730,6 +5980,56 @@
       "verifiedVia": "Listing sites (StateRide, CycleFish index)"
     },
     {
+      "id": "lifestyle-cycles-flos-airport-cafe-ride-2027-01-10",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Breakfast Ride to Flo's Airport Cafe",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Rippin' lists 9 am at the shop. Details from a listing site (Rippin').",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Flo's Airport Cafe, Chino",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group rides from the Anaheim shop to breakfast at Flo's Airport Cafe at Chino Airport.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/breakfast-ride-to-flo-s-airport-cafe-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "vintage-bike-oc-2027-01-10",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -4833,6 +6133,106 @@
       "verifiedVia": "News article"
     },
     {
+      "id": "revzilla-newport-bike-night-2027-01-13",
+      "series": "revzilla-newport-bike-night",
+      "title": "RevZilla Bike Night (Newport Beach store)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "From 5 pm. Rippin' lists it as monthly (second Wednesday); in 2026 the store ran it March to October, so check before going in winter. Details from a listing site (Rippin').",
+      "venue": "RevZilla Newport Beach",
+      "address": "1812 Newport Blvd, Costa Mesa, CA 92627",
+      "city": "Costa Mesa",
+      "region": "greater-la",
+      "lat": 33.641,
+      "lng": -117.919,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "RevZilla",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly bike night at RevZilla's Newport Beach store on Newport Boulevard.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/bike-night-revzilla-newport-beach-revzilla-1812-newport-blvd-costa-mesa-ca-92627",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "lifestyle-cycles-rainbow-oaks-ride-2027-01-16",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Group Ride to Rainbow Oaks Restaurant",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Rippin' lists 8 am at the shop. Details from a listing site (Rippin').",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Rainbow Oaks Restaurant",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group heads from the Anaheim shop to lunch at the Rainbow Oaks Restaurant.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/rainbow-oaks-restaurant-ride-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "frisco-choppers-bike-show-2027-01-17",
       "series": "frisco-choppers-bike-show",
       "title": "Frisco Choppers Bike Show",
@@ -4933,6 +6333,56 @@
         }
       ],
       "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "bike-shed-la-british-bike-day-2027-01-23",
+      "series": "bike-shed-la-british-bike-day",
+      "title": "British Bike Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "From 8:30 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly morning meet for British bikes at its Arts District restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5260,6 +6710,56 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "imrg-sd-crew-descanso-ride-2027-02-06",
+      "series": "imrg-san-diego-group-ride",
+      "title": "Indian Motorcycle Riders Group SD Crew: Descanso Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "9 am at the dealership. Details from a listing site (Rippin').",
+      "venue": "Indian Motorcycle of El Cajon (start)",
+      "address": "345 N Magnolia Ave, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "Indian Motorcycle of El Cajon, 345 N Magnolia Ave",
+      "destination": "Descanso",
+      "admission": null,
+      "free": false,
+      "organizer": "Indian Motorcycle Riders Group, San Diego chapter",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The San Diego chapter of the Indian Motorcycle Riders Group rides from El Cajon up to Descanso in the Cuyamaca foothills.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/sd-crew-descanso-ride-imrg-2040-345-north-magnolia-ave-el-cajon-ca-united-states-92020",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "norcal-cycle-car-swap-2027-02-07",
       "series": "norcal-cycle-car-swap",
       "title": "NorCal Cycle & Car Swap",
@@ -5308,6 +6808,56 @@
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "sd-sportriders-campo-ride-2027-02-07",
+      "series": "sd-sportriders-campo-ride",
+      "title": "San Diego Sportriders Monthly Ride to Campo",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at 8:30 am at the Starbucks on Jamacha Road. Rippin' lists it as a monthly ride. Details from a listing site (Rippin').",
+      "venue": "Starbucks (start)",
+      "address": "2986 Jamacha Rd, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "Starbucks, 2986 Jamacha Rd, El Cajon",
+      "destination": "Campo",
+      "admission": null,
+      "free": false,
+      "organizer": "San Diego Sportriders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego Sportriders' monthly first-Sunday sportbike ride from El Cajon out the backroads to Campo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca-aa89e9",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "cycle-gear-seaside-bike-night-2027-02-09",
@@ -5947,6 +7497,56 @@
         }
       ],
       "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "sd-sportriders-campo-ride-2027-03-07",
+      "series": "sd-sportriders-campo-ride",
+      "title": "San Diego Sportriders Monthly Ride to Campo",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at 8:30 am at the Starbucks on Jamacha Road. Rippin' lists it as a monthly ride. Details from a listing site (Rippin').",
+      "venue": "Starbucks (start)",
+      "address": "2986 Jamacha Rd, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "Starbucks, 2986 Jamacha Rd, El Cajon",
+      "destination": "Campo",
+      "admission": null,
+      "free": false,
+      "organizer": "San Diego Sportriders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego Sportriders' monthly first-Sunday sportbike ride from El Cajon out the backroads to Campo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca-cb33bc",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
