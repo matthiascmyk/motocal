@@ -656,26 +656,6 @@
       ]
     },
     {
-      "id": "revzilla-newport-bike-night-2027",
-      "title": "RevZilla Bike Night (Newport Beach)",
-      "type": "bike-night",
-      "start": null,
-      "end": null,
-      "city": "Newport Beach",
-      "region": "greater-la",
-      "venue": "RevZilla Newport Beach",
-      "organizer": "RevZilla",
-      "firstSeen": "2026-12-10",
-      "sightings": [
-        {
-          "source": "revzilla.com events",
-          "url": null,
-          "seen": "2026-12-10",
-          "details": "Second Wednesday monthly, Mar-Oct in 2026; 2027 not posted."
-        }
-      ]
-    },
-    {
       "id": "san-pedro-car-motorcycle-show-2027-05-09",
       "title": "6th Annual Car & Motorcycle Show Fundraiser",
       "type": "ride-in-show",
@@ -712,6 +692,12 @@
           "url": null,
           "seen": "2026-12-10",
           "details": "Cross-country veterans ride leaves Ontario each May; 2027 date not found."
+        },
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "seen": "2026-12-12",
+          "details": "Lists 'Run For The Wall' leaving Ontario on Wed May 19, 2027, but the scout's read of that part of the page was a summary, not the page text. 2026 left Ontario on May 13. Confirm on the next read and list it."
         }
       ]
     },
@@ -774,6 +760,106 @@
         }
       ],
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "barf-moto-santa-ride-2026-12-19",
+      "title": "Holiday Toy Drive & Moto Santa Ride (with Zero demo rides)",
+      "type": "charity-run",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "city": null,
+      "region": "bay-area",
+      "venue": null,
+      "organizer": "SCC Ryder (BARF member)",
+      "firstSeen": "2026-12-12",
+      "sightings": [
+        {
+          "source": "BARF Social Gatherings thread",
+          "url": "https://bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/",
+          "seen": "2026-12-12",
+          "details": "Sat Dec 19: Toys for Tots drive, Zero Motorcycles demo rides 10 to 2, urban Santa ride leaving at noon. The post gives no place (poster is from Sunnyvale; the place may be in the attached images). List it once the place is known."
+        }
+      ]
+    },
+    {
+      "id": "chrome-divas-socal-december-ride-2026-12-13",
+      "title": "Chrome Divas of SoCal December Monthly Ride (ladies only)",
+      "type": "run",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "city": null,
+      "region": "greater-la",
+      "venue": null,
+      "organizer": "Chrome Divas of SoCal Motorcycle Riding Group",
+      "firstSeen": "2026-12-12",
+      "sightings": [
+        {
+          "source": "Meetup search (Inglewood, motorcycle riding)",
+          "url": "https://www.meetup.com/socal-chrome-divas-motorcycle-riding-group/events/315576886/",
+          "seen": "2026-12-12",
+          "details": "Sun Dec 13, 9:30 am, women only. The event page would not open, so the start place is unknown."
+        }
+      ]
+    },
+    {
+      "id": "dogtown-adventure-2027",
+      "title": "Dogtown Adventure (one-day ADV ride)",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "Manteca",
+      "region": "central-valley",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-12",
+      "sightings": [
+        {
+          "source": "BARF California ADV events thread (Dec 5 post)",
+          "url": "https://www.advrides.net/event-details-registration/dogtown-adventure-4",
+          "seen": "2026-12-12",
+          "details": "One-day ride from Manteca on March 20, $140; the post sits in a 2027 list but the year is not stated (Mar 20, 2027 is a Saturday)."
+        }
+      ]
+    },
+    {
+      "id": "call-out-meet-barstow-2027-03-13",
+      "title": "Call Out Meet in the Desert (Rare Breed MC & Undisputed MC)",
+      "type": "club-party",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "city": "Barstow",
+      "region": "inland-desert",
+      "venue": "Donald E. Stringham Park",
+      "organizer": "Rare Breed MC and Undisputed MC",
+      "firstSeen": "2026-12-12",
+      "sightings": [
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "seen": "2026-12-12",
+          "details": "Sat Mar 13, 2027, time TBA, at Donald E. Stringham Park, 1610 E Rimrock Rd, Barstow. Unclear what kind of event it is."
+        }
+      ]
+    },
+    {
+      "id": "la-habra-ts-burgers-toy-drive-2026-12-19",
+      "title": "La Habra Community Toy Drive (T&S Burgers)",
+      "type": "charity-run",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "city": "La Habra",
+      "region": "greater-la",
+      "venue": "T&S Burgers, 650 W La Habra Blvd",
+      "organizer": null,
+      "firstSeen": "2026-12-12",
+      "sightings": [
+        {
+          "source": "Rippin' toy-run list",
+          "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+          "seen": "2026-12-12",
+          "details": "Sat Dec 19, 3 pm. Not clear it is a motorcycle event (could be a car meet)."
+        }
+      ]
     }
   ]
 }

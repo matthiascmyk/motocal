@@ -826,6 +826,42 @@
       "addedBy": "scout",
       "addedOn": "2026-12-10",
       "active": true
+    },
+    {
+      "id": "rippin-california",
+      "kind": "aggregator",
+      "url": "https://rippin.app/motorcycle-meets/california/",
+      "label": "Rippin' California meets (all upcoming SoCal-heavy rides, bike nights and toy runs; 150+ entries)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-12",
+      "active": true
+    },
+    {
+      "id": "four-corners-mc",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/fourcornersmotorcycleclub/",
+      "label": "Four Corners Motorcycle Club (San Jose) rides on Meetup",
+      "addedBy": "scout",
+      "addedOn": "2026-12-12",
+      "active": true
+    },
+    {
+      "id": "barf-social-gatherings",
+      "kind": "community",
+      "url": "https://bayarearidersforum.com/forums/forums/social-gatherings-scheduled-w-date-in-the-title.33/",
+      "label": "BARF Social Gatherings (dated threads: bike nights, parties, toy drives)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-12",
+      "active": true
+    },
+    {
+      "id": "barf-group-rides",
+      "kind": "community",
+      "url": "https://www.bayarearidersforum.com/forums/forums/group-rides-scheduled-w-date-in-the-title.32/",
+      "label": "BARF Group Rides (dated threads)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-12",
+      "active": true
     }
   ],
   "instagram": [

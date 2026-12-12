@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:02:14.000Z",
+  "updated": "2026-12-12T12:12:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1823,8 +1823,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Forum thread (BARF)"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "BARF forum index (thread still listed)"
     },
     {
       "id": "bfmc101-toy-run-2026-12-12",
@@ -2127,7 +2127,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (AllEvents)"
     },
     {
@@ -3587,7 +3587,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Forum thread (BARF)",
       "flyerPending": null
     },
@@ -4030,6 +4030,56 @@
       "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "tags": [],
+      "endTime": null,
+      "geo": "city",
+      "meetup": "Shell, 5801 Silver Creek Valley Rd, San Jose",
+      "destination": "Zelda's on the Beach, Capitola (lunch)",
+      "admission": null,
+      "free": false,
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/fourcornersmotorcycleclub/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-12",
+      "id": "four-corners-mc-ride-to-capitola-2026-12-19",
+      "series": "four-corners-mc-group-ride",
+      "title": "Four Corners Motorcycle Club Ride to Capitola",
+      "type": "run",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "10:00",
+      "timeNote": "Meet 9:30 am at the Shell station, safety talk 9:50, kickstands up 10. About 88 miles: over Hecker Pass to lunch at Zelda's on the Beach in Capitola, back over the Santa Cruz mountains to Los Gatos.",
+      "venue": "Shell station (start)",
+      "address": "5801 Silver Creek Valley Rd, San Jose, CA 95138",
+      "city": "San Jose",
+      "region": "bay-area",
+      "lat": 37.338,
+      "lng": -121.886,
+      "organizer": "Four Corners Motorcycle Club",
+      "summary": "San Jose's Four Corners Motorcycle Club rides over Hecker Pass to lunch on the beach in Capitola and back through the Santa Cruz mountains.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/fourcornersmotorcycleclub/events/317793561/",
+          "label": "Ride page on Meetup",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.meetup.com/fourcornersmotorcycleclub/",
+          "label": "Four Corners Motorcycle Club on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "ghost-ryderz-kids-toy-run-2026-12-19",
@@ -4606,8 +4656,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Community forum post (BARF)",
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "BARF forum index (thread still listed)",
       "flyerPending": null
     },
     {
@@ -4987,7 +5037,7 @@
       "admission": "$15 per person, free parking (per event listings)",
       "free": false,
       "organizer": "Topping Events",
-      "organizerInstagram": null,
+      "organizerInstagram": "socalcycleswap",
       "website": "https://www.socalcycleswapmeet.com/",
       "ticketUrl": null,
       "flyer": null,
@@ -5014,10 +5064,19 @@
           "url": "https://stateride.info/events/so-cal-motorcycle-swap-meet-long-beach-ca-2026-12-27",
           "label": "StateRide listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgyPZtHTWaD/",
+          "label": "Organizer's Instagram: Dec 27 announcement",
+          "kind": "instagram"
         }
       ],
       "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing sites (StateRide, CycleFish, LightningCustoms)"
+      "verifiedVia": "Listing sites (StateRide, CycleFish, LightningCustoms)",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/reel/DgyPZtHTWaD/",
+        "flyerSource": "https://www.instagram.com/socalcycleswap/"
+      }
     },
     {
       "id": "socal-norton-club-run-for-the-roses-2026-12-31",
@@ -6546,7 +6605,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (ADV Pulse)"
     },
     {
@@ -7801,7 +7860,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "About $180 (per a forum post)",
       "free": false,
       "organizer": null,
       "organizerInstagram": null,
@@ -7821,10 +7880,20 @@
           "url": "https://live.rippin.app/meets/death-valley-noobs-rally-2027-panamint-springs-resort-camping-rally-120-camper-cap-registration-jan-3-feb-15-panamint-springs-ca",
           "label": "Rippin listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://advrider.com/f/threads/2027-death-valley-noobs-rally-march-24-28.1867763/",
+          "label": "ADVrider: 2027 Death Valley Noobs Rally thread",
+          "kind": "community"
+        },
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/california-adv-related-events-2026.566552/",
+          "label": "BARF: California ADV-related events thread",
+          "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "Listing sites (Rippin', BARF forum post)"
     },
     {
       "id": "cave-creek-bike-week-2027-03-26",
@@ -10163,6 +10232,56 @@
       "verifiedVia": "Listing site (CycleFish index)"
     },
     {
+      "tags": [],
+      "endTime": null,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-12",
+      "id": "barf-weaverville-rally-2027-06-18",
+      "series": "barf-weaverville-rally",
+      "title": "BARF Weaverville Rally (HoHo)",
+      "type": "rally",
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "startTime": null,
+      "timeNote": "Dates come from a Dec 5, 2026 post in the Bay Area Riders Forum's California events thread; the forum hadn't opened its 2027 rally thread yet. The 2026 rally ran June 19-21.",
+      "venue": null,
+      "address": null,
+      "city": "Weaverville",
+      "region": "far-north",
+      "lat": 40.731,
+      "lng": -122.941,
+      "organizer": "Bay Area Riders Forum",
+      "summary": "The Bay Area Riders Forum's yearly June ride-to weekend in Weaverville, the old gold-rush town under the Trinity Alps.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/california-adv-related-events-2026.566552/",
+          "label": "BARF: California ADV-related events thread (2027 dates post)",
+          "kind": "community"
+        },
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/barf-rallies-2026-ride-party-ride-party-ride.565973/",
+          "label": "BARF Rallies 2026 thread",
+          "kind": "community"
+        }
+      ],
+      "verifiedVia": "Community forum post (BARF)"
+    },
+    {
       "id": "born-free-2027-06-26",
       "series": "born-free",
       "title": "Born-Free Motorcycle Show",
@@ -12078,6 +12197,56 @@
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "tags": [],
+      "endTime": null,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$495",
+      "free": false,
+      "organizerInstagram": null,
+      "website": "https://rawhydeadventures.com/2027-wildcard-rally-zakar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "lastVerified": "2026-12-12",
+      "id": "rawhyde-wild-card-rally-2027-10-22",
+      "series": "rawhyde-wild-card-rally",
+      "title": "Wild Card Rally at Zakar (RawHyde Adventures)",
+      "type": "rally",
+      "start": "2027-10-22",
+      "end": "2027-10-24",
+      "startTime": null,
+      "timeNote": "Dates, place and price come from a Dec 5, 2026 post in the Bay Area Riders Forum's California ADV events thread, which links RawHyde's 2027 Wild Card Rally page; that page didn't open for the scout. The post places it in Mojave.",
+      "venue": "Zakar (RawHyde Adventures)",
+      "address": null,
+      "city": "Mojave",
+      "region": "inland-desert",
+      "lat": 35.052,
+      "lng": -118.174,
+      "organizer": "RawHyde Adventures",
+      "summary": "RawHyde Adventures' three-day adventure-bike rally at its Zakar off-road property in the Mojave desert.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/california-adv-related-events-2026.566552/",
+          "label": "BARF: California ADV-related events thread (2027 list)",
+          "kind": "community"
+        },
+        {
+          "url": "https://rawhydeadventures.com/2027-wildcard-rally-zakar",
+          "label": "RawHyde: 2027 Wild Card Rally (not opened)",
+          "kind": "organizer"
+        }
+      ],
+      "verifiedVia": "Community forum post (BARF)"
     },
     {
       "id": "road-to-roses-show-2027-10-23",
