@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:12:00.000Z",
+  "updated": "2026-12-12T14:40:47.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1624,7 +1624,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -2938,7 +2938,7 @@
         }
       ],
       "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing sites (StateRide, CycleFish, Rippin')",
+      "verifiedVia": "Organizer's website",
       "flyerSource": "https://bakersfieldtoyrun.org/",
       "flyerVerified": "2026-12-06"
     },
