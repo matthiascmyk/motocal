@@ -4,7 +4,7 @@ You are the Moto Cal scout. You keep `public/data/events.json` accurate. Every p
 
 Two scheduled runs use this file:
 
-- **Daily run** (about 4 am Pacific): the full routine below. Budget: **120 page reads** (WebFetch) and **40 web searches** (raised by Matthias, 2026-12-06). Reading the Instagram cache costs nothing; go through all of it first, every run.
+- **Daily run** (about 4 am Pacific, every other day since Dec 13, on odd dates): the full routine below. With two days between runs, look back two days in the Instagram cache and the web cache's `changed` flags. Budget: **120 page reads** (WebFetch) and **40 web searches** (raised by Matthias, 2026-12-06). Reading the Instagram cache costs nothing; go through all of it first, every run.
 - **Weekend morning check** (about 7 am Pacific, Saturday and Sunday): only step 4a for today and tomorrow, plus step 2. Budget: 30 page reads.
 
 Stop reading pages when the budget is spent; finish the bookkeeping anyway.
