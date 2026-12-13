@@ -71,6 +71,12 @@
           "url": "https://carcruisefinder.com/california-car-events/event/north-bay-bike-night/2026-05-06/",
           "seen": "2026-12-05",
           "details": "Listed for Wednesday May 6, 2026 (search result only); host still not named."
+        },
+        {
+          "source": "American Collectors and CarCruiseFinder listings",
+          "url": "https://event.americancollectors.com/events/north-bay-bike-night",
+          "seen": "2026-12-13",
+          "details": "Weekly, Wednesdays 5:30 to 8:30 pm at Maya Palenque, 349 Enfrente Rd, Novato; listed at no cost. Neither page shows a dated Dec 2026 or Jan 2027 night, so it's not clear it's still running. Weekly meets wait on Matthias's call."
         }
       ]
     },
@@ -376,26 +382,6 @@
       "firstSeen": "2026-12-07"
     },
     {
-      "id": "yogis-hoedown-2026-12-12",
-      "title": "Yogi's Hoedown",
-      "type": "club-party",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "city": null,
-      "region": null,
-      "venue": "Legacy Whiskey Tavern",
-      "organizer": null,
-      "firstSeen": "2026-12-09",
-      "sightings": [
-        {
-          "source": "Instagram cache: @chopperchrash",
-          "url": "https://www.instagram.com/p/Dgqzszfx7ve/",
-          "seen": "2026-12-09",
-          "details": "Dec 8 post invites people to Yogi's Hoedown at Legacy Whiskey Tavern \"this Saturday\" (Dec 12), with a chopper photo. No town, time or host; a web search found no Legacy Whiskey Tavern. Needs the town to list."
-        }
-      ]
-    },
-    {
       "id": "vfw-riders-toy-run-king-city-2026",
       "title": "VFW Riders Toy Run",
       "type": "charity-run",
@@ -492,6 +478,12 @@
           "url": null,
           "seen": "2026-12-10",
           "details": "Only a forum reply mentions Dec 20; no organizer page found."
+        },
+        {
+          "source": "Web search and page reads",
+          "url": null,
+          "seen": "2026-12-13",
+          "details": "Searched again; found only past Sacramento runs (Shriners Rally4Kids on Dec 7, 2025, and a 2021 edition). Nothing dated Dec 20, 2026."
         }
       ]
     },
@@ -676,32 +668,6 @@
       ]
     },
     {
-      "id": "run-for-the-wall-2027",
-      "title": "Run For The Wall (Ontario send-off)",
-      "type": "run",
-      "start": null,
-      "end": null,
-      "city": "Ontario",
-      "region": "inland-desert",
-      "venue": null,
-      "organizer": "Run For The Wall",
-      "firstSeen": "2026-12-10",
-      "sightings": [
-        {
-          "source": "Search results",
-          "url": null,
-          "seen": "2026-12-10",
-          "details": "Cross-country veterans ride leaves Ontario each May; 2027 date not found."
-        },
-        {
-          "source": "Rippin' California meets list",
-          "url": "https://rippin.app/motorcycle-meets/california/",
-          "seen": "2026-12-12",
-          "details": "Lists 'Run For The Wall' leaving Ontario on Wed May 19, 2027, but the scout's read of that part of the page was a summary, not the page text. 2026 left Ontario on May 13. Confirm on the next read and list it."
-        }
-      ]
-    },
-    {
       "id": "talelordz-mc-weekend-2027-02-19",
       "title": "TaleLordz MC Nation & Goddess of the Lordz weekend",
       "type": "club-party",
@@ -778,6 +744,12 @@
           "url": "https://bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/",
           "seen": "2026-12-12",
           "details": "Sat Dec 19: Toys for Tots drive, Zero Motorcycles demo rides 10 to 2, urban Santa ride leaving at noon. The post gives no place (poster is from Sunnyvale; the place may be in the attached images). List it once the place is known."
+        },
+        {
+          "source": "BARF Social Gatherings index",
+          "url": "https://bayarearidersforum.com/forums/forums/social-gatherings-scheduled-w-date-in-the-title.33/",
+          "seen": "2026-12-13",
+          "details": "Thread still up (1 reply); the index gives no place."
         }
       ]
     },
@@ -838,6 +810,12 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "seen": "2026-12-12",
           "details": "Sat Mar 13, 2027, time TBA, at Donald E. Stringham Park, 1610 E Rimrock Rd, Barstow. Unclear what kind of event it is."
+        },
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "seen": "2026-12-13",
+          "details": "Still listed for Sat Mar 13, 2027, time TBA, Stringham Park, Barstow. 'Call out' meets are often drag-race call-outs, so it stays a scope question."
         }
       ]
     },
@@ -858,6 +836,126 @@
           "url": "https://rippin.app/motorcycle-meets/toy-runs/",
           "seen": "2026-12-12",
           "details": "Sat Dec 19, 3 pm. Not clear it is a motorcycle event (could be a car meet)."
+        }
+      ]
+    },
+    {
+      "id": "homoto-ride-and-hike-2026-12-20",
+      "title": "Homoto Motorcycle Club Ride and Hike",
+      "type": "run",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "city": null,
+      "region": "bay-area",
+      "venue": null,
+      "organizer": "Homoto Motorcycle Club",
+      "firstSeen": "2026-12-13",
+      "sightings": [
+        {
+          "source": "Meetup search (San Mateo, motorcycle riding)",
+          "url": "https://www.meetup.com/homoto-motorcycle-club/events/316829057/",
+          "seen": "2026-12-13",
+          "details": "Sun Dec 20, 8:30 am. The search page (a Dec 7 copy) shows no start place. Homoto is an LGBTQ+ motorcycle club in the Bay Area; list it once the meeting place is known."
+        }
+      ]
+    },
+    {
+      "id": "homoto-holiday-party-2026-12-13",
+      "title": "Homoto Holiday Party and White Elephant Gift Exchange",
+      "type": "club-party",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "city": null,
+      "region": "bay-area",
+      "venue": null,
+      "organizer": "Homoto Motorcycle Club",
+      "firstSeen": "2026-12-13",
+      "sightings": [
+        {
+          "source": "Meetup search (San Mateo, motorcycle riding)",
+          "url": "https://www.meetup.com/homoto-motorcycle-club/events/316914899/",
+          "seen": "2026-12-13",
+          "details": "Sun Dec 13, 2 pm; no place shown, and it may be for members."
+        }
+      ]
+    },
+    {
+      "id": "real-riders-springing-into-action-2027-02-06",
+      "title": "REAL RIDERS: Springing Into Action ride",
+      "type": "run",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "city": null,
+      "region": "greater-la",
+      "venue": null,
+      "organizer": "REAL RIDERS - We Ride Everywhere!",
+      "firstSeen": "2026-12-13",
+      "sightings": [
+        {
+          "source": "Meetup search (Inglewood, motorcycle riding)",
+          "url": "https://www.meetup.com/real-riders-we-ride-everywhere/events/315605180/",
+          "seen": "2026-12-13",
+          "details": "Sat Feb 6, 2027, 8 am; no start place shown on the search page."
+        }
+      ]
+    },
+    {
+      "id": "barf-solstice-sunrise-2026-12-22",
+      "title": "BARF Solstice Sunrise meet",
+      "type": "run",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "city": null,
+      "region": "bay-area",
+      "venue": "Panorama Park",
+      "organizer": "Bay Area Riders Forum member (motoproponent)",
+      "firstSeen": "2026-12-13",
+      "sightings": [
+        {
+          "source": "BARF Social Gatherings index",
+          "url": "https://bayarearidersforum.com/forums/threads/solstice-sunrise-december-22-panorama-park-0630.568230/",
+          "seen": "2026-12-13",
+          "details": "Thread title: 'Solstice Sunrise December 22? Panorama Park 0630.' The question mark makes the date tentative, and the town isn't given."
+        }
+      ]
+    },
+    {
+      "id": "rosarito-beach-motorcycle-run-rd4c",
+      "title": "Rosarito Beach Motorcycle Run (Rolling Deep 4 Charities)",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "Rosarito",
+      "region": "baja",
+      "venue": "Papas & Beer Rosarito",
+      "organizer": "Rolling Deep 4 Charities",
+      "firstSeen": "2026-12-13",
+      "sightings": [
+        {
+          "source": "Eventbrite event page",
+          "url": "https://www.eventbrite.com/e/rosarito-beach-motorcycle-run-20th-year-anniversary-tickets-840821488707",
+          "seen": "2026-12-13",
+          "details": "'20th Year Anniversary' run, three days, based at Papas & Beer, 400 Coronado, Rosarito. The page shows no date or year."
+        }
+      ]
+    },
+    {
+      "id": "march-moto-madness-2027",
+      "title": "March Moto Madness (ADV rally)",
+      "type": "rally",
+      "start": "2027-03-18",
+      "end": "2027-03-21",
+      "city": null,
+      "region": null,
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-13",
+      "sightings": [
+        {
+          "source": "ADV Pulse calendar sidebar",
+          "url": "https://www.advpulse.com/adv-calendar/march-moto-madness-mar-18-21-2027/",
+          "seen": "2026-12-13",
+          "details": "Listed Mar 18-21, 2027 in ADV Pulse's upcoming events; the place wasn't shown and the page wasn't opened. Check whether it's in California."
         }
       ]
     }

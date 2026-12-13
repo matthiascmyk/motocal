@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:40:47.000Z",
+  "updated": "2026-12-13T12:03:55.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -2865,7 +2865,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://quaidharleydavidsonlomalinda.com/event/52452/lluch-toy-run",
@@ -2937,8 +2937,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing sites (Rippin', StateRide)",
       "flyerSource": "https://bakersfieldtoyrun.org/",
       "flyerVerified": "2026-12-06"
     },
@@ -2987,7 +2987,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3041,8 +3041,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing sites (StateRide, CycleFish)"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing site (StateRide)"
     },
     {
       "id": "hells-angels-sfv-toy-run-2026-12-13",
@@ -3089,7 +3089,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3137,20 +3137,20 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "oc-imrg-de-luz-to-cooks-ride-2026-12-13",
       "series": "oc-imrg-second-sunday-ride",
-      "title": "OC IMRG 2nd Sunday Ride: De Luz to Cook's Corner",
+      "title": "OC IMRG 2nd Sunday Ride: Orange County Loop",
       "type": "run",
       "tags": [],
       "start": "2026-12-13",
       "end": "2026-12-13",
-      "startTime": "08:30",
+      "startTime": "09:00",
       "endTime": null,
-      "timeNote": "Meet at 8:30 am. Some of this group's rides are for chapter members only, so check its Meetup page before you go. Details from a listing site (Rippin').",
+      "timeNote": "Meet at 8:30 am, kickstands up at 9. A long loop (about 160 miles) rated advanced. Some of this group's rides are for chapter members only, so check its Meetup page before you go.",
       "venue": "Indian Motorcycle of Orange County (start)",
       "address": "13031 Goldenwest St, Westminster, CA",
       "city": "Westminster",
@@ -3159,23 +3159,28 @@
       "lng": -117.994,
       "geo": "city",
       "meetup": "Indian Motorcycle of Orange County, 13031 Goldenwest St, Westminster",
-      "destination": "Cook's Corner, Trabuco Canyon",
+      "destination": null,
       "admission": null,
       "free": false,
       "organizer": "Orange County Indian Motorcycle Riders Group",
       "organizerInstagram": null,
-      "website": "https://www.meetup.com/ocimrg",
+      "website": "https://www.meetup.com/orange-county-indian-victory-motorcycle-riders-group/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "The Orange County Indian riders group's second-Sunday ride, from the Westminster dealership through De Luz to Cook's Corner.",
+      "summary": "The Orange County Indian riders group's second-Sunday ride from the Westminster dealership, a long loop through San Diego's North County.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "changed",
+      "statusNote": "New route: Ortega Highway (SR-74) is closed this weekend, so the ride no longer goes through De Luz to Cook's Corner. Meetup and kickstands-up times are unchanged.",
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://www.meetup.com/orange-county-indian-victory-motorcycle-riders-group/events/317609773/",
+          "label": "OC IMRG Meetup event (Dec 13 route change)",
+          "kind": "organizer"
+        },
         {
           "url": "https://live.rippin.app/meets/2nd-sunday-ride-de-luz-to-cooks-oc-imrg-13031-goldenwest-st-westminster",
           "label": "Rippin' listing",
@@ -3187,8 +3192,9 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Organizer's Meetup page",
+      "changedAt": "2026-12-13"
     },
     {
       "id": "familia-viclera-ride-to-rolling-deep-2026-12-13",
@@ -3234,7 +3240,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3247,7 +3253,7 @@
       "end": "2026-12-13",
       "startTime": "08:00",
       "endTime": null,
-      "timeNote": "Meet at 8 am at the Chevron on Harbor Boulevard. Details from a listing site (Rippin').",
+      "timeNote": "Meet at 8 am at the Chevron on Harbor Boulevard. Heads-up: another riders group's Dec 13 ride page says Ortega Highway (SR-74) is closed this weekend, so check with Roadcats for the route. Details from a listing site (Rippin').",
       "venue": "Chevron (start)",
       "address": "3190 Harbor Blvd, Costa Mesa, CA 92626",
       "city": "Costa Mesa",
@@ -3282,9 +3288,14 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.meetup.com/orange-county-indian-victory-motorcycle-riders-group/events/317609773/",
+          "label": "OC IMRG Meetup event noting the SR-74 closure",
+          "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3329,7 +3340,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3377,7 +3388,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3436,8 +3447,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing sites (Rippin', StateRide, CycleFish)"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing sites (Rippin', StateRide)"
     },
     {
       "id": "tinta-rebelde-posada-toy-drive-2026-12-13",
@@ -3485,7 +3496,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3540,8 +3551,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing sites (LightningCustoms, StateRide, CycleFish)"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing sites (StateRide, LightningCustoms)"
     },
     {
       "id": "barf-skipsmas-2026-12-16",
@@ -3587,8 +3598,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Forum thread (BARF)",
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
     {
@@ -3638,7 +3649,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3688,7 +3699,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3738,7 +3749,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3783,7 +3794,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3832,7 +3843,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3882,7 +3893,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
@@ -3932,7 +3943,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3982,7 +3993,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4027,7 +4038,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4127,7 +4138,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4177,7 +4188,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4227,8 +4238,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "godspeed-mc-miracle-at-the-mission-toy-run-2026-12-19",
@@ -4272,7 +4283,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4318,7 +4329,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4364,7 +4375,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4415,7 +4426,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4465,7 +4476,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4510,7 +4521,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4560,7 +4571,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4611,7 +4622,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4656,8 +4667,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "BARF forum index (thread still listed)",
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
     {
@@ -4707,7 +4718,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4754,8 +4765,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing sites (Rippin', allevents)"
     },
     {
       "id": "vfw-1679-bike-night-2026-12-22",
@@ -4857,8 +4868,53 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing sites (Rippin', StateRide, CycleFish)"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing sites (Rippin', StateRide)"
+    },
+    {
+      "id": "lifestyle-cycles-santa-ride-2026-12-24",
+      "series": "lifestyle-cycles-santa-ride",
+      "title": "Lifestyle Cycles Santa Ride to the HB Santa Claus Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "startTime": "07:30",
+      "endTime": null,
+      "timeNote": "Meet at 7 am, pre-ride talk 7:15, kickstands up 7:30. Riders bring a toy or gift for Orangewood Children's Home.",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Huntington Beach Santa Claus Ride",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group rolls from Anaheim to Huntington Beach on Christmas Eve to join the Santa Claus ride for Orangewood Children's Home.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317500456/",
+          "label": "Lifestyle Cycles Riding Group on Meetup: The Santa Ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "bike-shed-la-british-bike-day-2026-12-26",
@@ -5007,8 +5063,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "socal-cycle-swap-2026-12-27",
@@ -5071,7 +5127,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing sites (StateRide, CycleFish, LightningCustoms)",
       "flyerPending": {
         "instagramPost": "https://www.instagram.com/reel/DgyPZtHTWaD/",
@@ -5364,6 +5420,56 @@
         }
       ],
       "lastVerified": "2026-12-11",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "palmdale-elks-riders-bike-night-2027-01-01",
+      "series": "palmdale-elks-riders-bike-night",
+      "title": "Palmdale Elks Riders Bike Night",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "From 6 pm. Rippin' lists it as monthly; this one falls on New Year's Day, so check before you go. Details from a listing site (Rippin').",
+      "venue": "Palmdale Elks Lodge",
+      "address": null,
+      "city": "Palmdale",
+      "region": "inland-desert",
+      "lat": 34.579,
+      "lng": -118.116,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Palmdale Elks Riders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly bike night hosted by the Elks riders at the Palmdale Elks Lodge.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/palmdale-elks-riders-bike-night-palmdale-elks-lodge-palmdale-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5814,6 +5920,56 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "black-sheep-temecula-bike-night-2027-01-08",
+      "series": "black-sheep-temecula-bike-night",
+      "title": "Black Sheep Bike Night (Temecula Valley Chapter)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Rippin' lists it as monthly; no start time posted. Details from a listing site (Rippin').",
+      "venue": "Old Town Temecula Harley-Davidson",
+      "address": "28964 Old Town Front St, Temecula, CA",
+      "city": "Temecula",
+      "region": "inland-desert",
+      "lat": 33.494,
+      "lng": -117.148,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Black Sheep, Temecula Valley Chapter",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Temecula Valley Black Sheep chapter's monthly bike night at Old Town Temecula Harley-Davidson.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/black-sheep-bike-night-temecula-valley-chapter-old-town-temecula-harley-davidson-28964-old-town-front-st-temecula-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "parts-labor-industry-shindig-2027-01-08",
       "series": "parts-labor-industry-shindig",
       "title": "Parts & Labor Industry Shindig",
@@ -5932,7 +6088,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -6190,6 +6346,56 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "News article"
+    },
+    {
+      "id": "ftw-cycle-gear-huntington-beach-2027-01-12",
+      "series": "ftw-cycle-gear-huntington-beach",
+      "title": "FTW Bike Night at Cycle Gear Huntington Beach",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "From 5 pm. Rippin' lists it as monthly. Details from a listing site (Rippin').",
+      "venue": "Cycle Gear Huntington Beach",
+      "address": "15021 Goldenwest St, Huntington Beach, CA",
+      "city": "Huntington Beach",
+      "region": "greater-la",
+      "lat": 33.66,
+      "lng": -117.999,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly evening meet in the Cycle Gear lot on Goldenwest Street in Huntington Beach.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/ftw-huntington-beach-cycle-gear-15021-goldenwest-st-huntington-beach-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "revzilla-newport-bike-night-2027-01-13",
@@ -6605,7 +6811,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (ADV Pulse)"
     },
     {
@@ -6706,10 +6912,15 @@
           "url": "https://coloradomotorcycleexpo.com/",
           "label": "Colorado Motorcycle Expo website",
           "kind": "organizer"
+        },
+        {
+          "url": "https://festivalnet.com/Colorado-Motorcycle-Expo/calendar",
+          "label": "FestivalNet listing (Feb 6-7, 2027, National Western Complex)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing site (FestivalNet)",
       "flyerPending": null
     },
     {
@@ -9372,6 +9583,56 @@
       "flyerVerified": "2026-12-07"
     },
     {
+      "id": "run-for-the-wall-2027-05-19",
+      "series": "run-for-the-wall",
+      "title": "Run For The Wall (Ontario send-off)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-19",
+      "end": "2027-05-19",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from a listing site (Rippin'). The send-off time and gathering spot in Ontario aren't posted yet; the 2026 run left Ontario on May 13.",
+      "venue": null,
+      "address": null,
+      "city": "Ontario",
+      "region": "inland-desert",
+      "lat": 34.063,
+      "lng": -117.651,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Washington, D.C.",
+      "admission": null,
+      "free": false,
+      "organizer": "Run For The Wall",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Run For The Wall's yearly cross-country ride for veterans and POW/MIA awareness sets out from Ontario, bound for Washington, D.C., ahead of Memorial Day.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/run-for-the-wall-ontario-ca-to-washington-dc-ontario-ca",
+          "label": "Rippin' listing (May 19, 2027)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "bus-city-2027-05-20",
       "series": "bus-city",
       "title": "Bus City",
@@ -9774,6 +10035,51 @@
       "flyerPending": null
     },
     {
+      "id": "desert-brothers-mc-20th-anniversary-2027-06-04",
+      "series": "desert-brothers-mc-anniversary",
+      "title": "Desert Brother's MC 20th Anniversary",
+      "type": "club-party",
+      "tags": [],
+      "start": "2027-06-04",
+      "end": "2027-06-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Date from a listing site (Rippin'); no time or venue posted yet, so check with the club before you go.",
+      "venue": null,
+      "address": null,
+      "city": "Victorville",
+      "region": "inland-desert",
+      "lat": 34.536,
+      "lng": -117.291,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Desert Brother's MC",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Desert Brother's MC marks 20 years with a public anniversary party in Victorville.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-13",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "motherlode-motorcycle-show-2027-06-05",
       "series": "motherlode-motorcycle-show",
       "title": "Motherlode Motorcycle Show",
@@ -10079,7 +10385,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-13",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -11890,10 +12196,7 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://havtoroslfgvpxknzgnt.supabase.co/storage/v1/object/public/rally-images/f19cefd8-e3da-401f-827a-e3a60b686054/1780702736997-wy3gce.jpg",
-        "flyerSource": "https://www.lasvegasbikefest.com"
-      }
+      "flyerPending": null
     },
     {
       "id": "jersey-bike-run-show-2027-10-03",
