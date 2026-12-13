@@ -4,6 +4,7 @@
 //   /board?t=<id>             a thread or listing, with its replies
 //   /board?view=new | sell    write a post | post a listing
 //   /board?view=join | me     sign up or sign in | your profile
+//   /board?view=inbox         your private messages about listings (&l=<listing>&b=<buyer> opens one)
 //   /board?link=<token>       a one-time sign-in link from another device (or an email)
 // Talks to /api/board/* (src/board.js). Matthias, signed in to admin in this tab, gets mod buttons.
 import { $, $$, initChrome, toast, getEvents, theme } from "./ui.js";
@@ -12,7 +13,7 @@ import { esc, shortWhen, todayPacific } from "./render.js";
 initChrome();
 const params = new URLSearchParams(location.search);
 const main = $("#bd-main"), side = $("#bd-side"), headBtns = $("#bd-head-btns");
-let ME = null, PHOTOS = false, EMAIL = false, TAGS = [];
+let ME = null, PHOTOS = false, EMAIL = false, TAGS = [], UNREAD = 0;
 const adminPass = () => { try { return sessionStorage.getItem("motocal.admin") || ""; } catch { return ""; } };
 const KIND = { sell: "For sale", want: "Wanted", trade: "Trade", free: "Free" };
 const CATS = { parts: "Parts", bikes: "Bikes", gear: "Gear", tools: "Tools", other: "Other" };
@@ -223,7 +224,7 @@ function renderSide() {
         <div><strong>${esc(ME.handle)}</strong><br>${bike(ME.bike)}</div></div>
       <dl class="bd-stats"><div><dt>Posts</dt><dd>${kfmt(ME.posts || 0)}</dd></div><div><dt>Upvotes</dt><dd>${kfmt(ME.upvotes || 0)}</dd></div><div><dt>Joined</dt><dd>${month(ME.joined)}</dd></div></dl>
       ${ME.banned ? `<p class="form-msg err">You're off the board for now.</p>` : ""}
-      <p class="bd-row"><a class="btn" href="/board?view=me">Your profile</a> <button class="btn" type="button" id="bd-signout">Sign out</button></p>
+      <p class="bd-row"><a class="btn" href="/board?view=inbox">Messages${badge(UNREAD)}</a> <a class="btn" href="/board?view=me">Your profile</a> <button class="btn" type="button" id="bd-signout">Sign out</button></p>
     </section>` : params.get("view") === "join" ? "" : `<section class="bd-card"><h2 class="bd-h2">Join the board</h2>
       <p>A handle, an email and what you ride. No password.</p>
       <p class="bd-row"><a class="btn primary" href="/board?view=join">Sign up</a> <a class="btn" href="/board?view=join#signin">Sign in</a></p></section>`}
@@ -231,7 +232,13 @@ function renderSide() {
       <ol class="bd-rules"><li>Don't be a cunt.</li><li>No scams.</li><li>Spam and ragebaiters get banned.</li></ol></section>`;
   const so = $("#bd-signout");
   if (so) so.addEventListener("click", async () => { await api("signout", {}).catch(() => {}); location.href = "/board"; });
+  // a Messages tab next to Feed and Classifieds once you're signed in
+  const tabs = $(".bd-tabs");
+  let tab = $('[data-tab="inbox"]', tabs);
+  if (ME && !tab) { tabs.insertAdjacentHTML("beforeend", `<a href="/board?view=inbox" data-tab="inbox"></a>`); tab = $('[data-tab="inbox"]', tabs); }
+  if (tab) tab.innerHTML = `Messages${badge(UNREAD)}`;
 }
+const badge = (n) => (n ? ` <span class="bd-badge">${n > 99 ? "99+" : n}<span class="visually-hidden"> unread</span></span>` : "");
 function fail(err) {
   main.innerHTML = `<div class="bd-empty"><p>${esc(err.message || "Something broke. Try again.")}</p><p><a class="btn" href="/board">Back to the board</a></p></div>`;
 }
@@ -376,7 +383,8 @@ async function thread(id) {
         <span class="bd-small">${plural(t.replies, "reply")} · ${plural(t.views, "view")} · started ${ago(t.createdAt)}${t.locked ? " · locked" : ""}</span></p>
       ${listing ? `<div class="bd-lbox"><strong class="bd-lbig">${esc(priceText(t))}</strong>
         <span>${t.sold ? "Sold" : KIND[t.listingType]} · ${CATS[t.category] || ""} · ${esc(t.city || "")}</span>
-        ${d.mine ? `<button class="btn" type="button" data-sold="${t.sold ? 0 : 1}">${t.sold ? "Mark it available" : "Mark it sold"}</button>` : ""}</div>` : ""}
+        ${d.mine ? `<button class="btn" type="button" data-sold="${t.sold ? 0 : 1}">${t.sold ? "Mark it available" : "Mark it sold"}</button>` : ""}</div>
+        ${reachBox(d)}` : ""}
       ${isAdmin ? `<p class="bd-row bd-admbar"><span class="bd-eyebrow">Mod</span>
         <button class="btn" type="button" data-adm="${t.pinned ? "unpin" : "pin"}">${t.pinned ? "Unpin" : "Pin"}</button>
         <button class="btn" type="button" data-adm="${t.locked ? "unlock" : "lock"}">${t.locked ? "Unlock" : "Lock"}</button></p>` : ""}
@@ -390,6 +398,14 @@ async function thread(id) {
           <p class="form-msg" role="status"></p></form>`)
         : `<p><a class="btn primary" href="/board?view=join">Sign up to reply</a> <a class="btn" href="/board?view=join#signin">Sign in</a></p>`}
     </section>`;
+  const dm = $("#bd-dm");
+  if (dm) dm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(dm, async () => {
+      const r = await api("message", { listingId: id, body: dm.elements.body.value });
+      location.href = convoHref(id, r.buyerId);
+    });
+  });
   const f = $("#bd-reply");
   if (f) {
     const c = bindComposer(f);
@@ -458,7 +474,7 @@ async function editPost(d, postId) {
   const keep = box.innerHTML;
   box.innerHTML = `<form class="bd-form bd-editform">
     <h3 class="bd-h2 bd-full">Edit your ${p.op ? (listing ? "listing" : "post") : "reply"}</h3>
-    ${p.op ? metaFields(listing, { ...t, eventId: t.eventId }, events) : ""}
+    ${p.op ? metaFields(listing, { ...t, eventId: t.eventId, contact: d.contact }, events) : ""}
     ${composerFields({ bodyLabel: listing && p.op ? "Details" : "Your post", required: p.op && !listing, rows: 7, body: p.body, hasPhotos: p.photos.length > 0 })}
     <p class="bd-row bd-full"><button class="btn primary" type="submit">Save changes</button> <button class="btn" type="button" data-cancel>Cancel</button></p>
     <p class="form-msg bd-full" role="status"></p>
@@ -466,6 +482,7 @@ async function editPost(d, postId) {
   const f = $(".bd-editform", box);
   const c = bindComposer(f, { photos: p.photos, route: p.route });
   if (p.op && !listing) limitTags(f);
+  if (p.op && listing) bindContact(f);
   $("[data-cancel]", f).addEventListener("click", () => { box.innerHTML = keep; });
   f.elements.body.focus();
   f.addEventListener("submit", async (e) => {
@@ -590,6 +607,93 @@ async function send(form, fn) {
   } finally { btn.disabled = false; }
 }
 
+// ---------------------------------------------------------------- reaching a seller, and private messages
+const convoHref = (listingId, buyerId) => `/board?${new URLSearchParams({ view: "inbox", l: listingId, b: buyerId })}`;
+const telHref = (p) => p.replace(/[^\d+]/g, "");
+// Under a listing's price: the seller's phone, email or Instagram (signed-in members only), or a private
+// message box. Listings set to "ask on the listing" show nothing extra; the reply box does the job.
+function reachBox(d) {
+  const t = d.thread, c = d.contact || { mode: "board" };
+  if (c.mode === "show") {
+    if (c.signIn) return `<div class="bd-reach"><span class="bd-eyebrow">Contact the seller</span>
+      <p><a class="btn primary" href="/board?view=join">Sign up</a> or <a href="/board?view=join#signin">sign in</a> to see the seller's phone, email or Instagram.</p></div>`;
+    const items = [];
+    if (c.phone) {
+      items.push(`<li><span class="bd-small">${c.texts ? "Text only" : "Phone"}</span> <strong>${esc(c.phone)}</strong>
+        <span class="bd-row">${c.texts ? "" : `<a class="btn" href="tel:${esc(telHref(c.phone))}">Call</a>`}<a class="btn" href="sms:${esc(telHref(c.phone))}">Text</a></span></li>`);
+    }
+    if (c.email) items.push(`<li><span class="bd-small">Email</span> <a href="mailto:${esc(c.email)}?subject=${encodeURIComponent(`${t.title} (Moto Cal)`)}"><strong>${esc(c.email)}</strong></a></li>`);
+    if (c.instagram) items.push(`<li><span class="bd-small">Instagram</span> <a href="https://www.instagram.com/${encodeURIComponent(c.instagram)}/" rel="noopener nofollow" target="_blank"><strong>@${esc(c.instagram)}</strong></a></li>`);
+    return `<div class="bd-reach"><span class="bd-eyebrow">Contact the seller${d.mine ? " (shown to signed-in members)" : ""}</span><ul class="bd-contact">${items.join("")}</ul>
+      ${d.mine ? "" : `<p class="bd-small">Never pay before you've seen it. Meet somewhere public.</p>`}</div>`;
+  }
+  if (c.mode === "relay") {
+    if (d.mine) return `<div class="bd-reach"><span class="bd-eyebrow">Private messages on</span>
+      <p>Buyers can message you here without seeing your email. <a href="/board?view=inbox">Your messages${badge(UNREAD)}</a></p></div>`;
+    if (!ME) return `<div class="bd-reach"><span class="bd-eyebrow">Message the seller</span>
+      <p><a class="btn primary" href="/board?view=join">Sign up</a> or <a href="/board?view=join#signin">sign in</a> to message the seller privately.</p></div>`;
+    if (d.myConvo) return `<div class="bd-reach"><span class="bd-eyebrow">Message the seller</span>
+      <p><a class="btn primary" href="${convoHref(t.id, d.myConvo.buyerId)}">Open your conversation</a></p>
+      <p class="bd-small">${plural(d.myConvo.messages, "message")} so far, private between you and ${esc(t.author.handle)}.</p></div>`;
+    if (ME.banned) return "";
+    return `<form class="bd-reach bd-form" id="bd-dm"><span class="bd-eyebrow bd-full">Message the seller privately</span>
+      <label class="f bd-full"><span class="visually-hidden">Your message</span><textarea name="body" rows="3" maxlength="2000" required placeholder="Is it still around? Would you take $..."></textarea></label>
+      <p class="bd-row bd-send bd-full"><span class="bd-small">Only ${esc(t.author.handle)} sees this. Neither of you sees the other's email.</span><button class="btn primary" type="submit">Send</button></p>
+      <p class="form-msg bd-full" role="status"></p></form>`;
+  }
+  return "";
+}
+
+async function inbox() {
+  setTab("inbox");
+  headBtns.innerHTML = "";
+  if (!ME) { location.replace("/board?view=join"); return; }
+  const l = params.get("l"), b = params.get("b");
+  if (l && b) return conversation(l, b);
+  document.title = "Messages | The Board | Moto Cal";
+  const d = await api("inbox");
+  main.innerHTML = `<h2 class="bd-h2">Messages</h2>
+    <p class="bd-small">Private conversations about listings. Nobody sees anyone's email.${EMAIL ? " New messages also get you an email." : ""}</p>
+    ${d.convos.length ? `<ul class="bd-inbox">${d.convos.map((c) => `<li class="${c.unread ? "unread" : ""}">
+        <a href="${convoHref(c.listingId, c.buyerId)}">
+          <span class="bd-ithumb" aria-hidden="true">${c.cover ? `<img src="/bp/${esc(c.cover)}" alt="" loading="lazy">` : ""}</span>
+          <span class="bd-ibody">
+            <span class="bd-ititle">${esc(c.title)}${c.sold ? ` <span class="bd-kind">Sold</span>` : ""}${c.gone ? ` <span class="bd-kind">Taken down</span>` : ""}${badge(c.unread)}</span>
+            <span class="bd-small">${c.role === "selling" ? "Selling to" : "Buying from"} <strong>${esc(c.other.handle)}</strong> · ${ago(c.lastAt)}</span>
+            <span class="bd-isnip">${c.lastFromMe ? "You: " : ""}${esc(c.lastBody)}</span>
+          </span></a></li>`).join("")}</ul>`
+    : `<div class="bd-empty"><p>No messages yet. When a seller takes private messages, there's a box for it on their listing.</p><p><a class="btn" href="/board?view=classifieds">Browse the classifieds</a></p></div>`}`;
+}
+
+async function conversation(listingId, buyerId) {
+  const d = await api(`convo?${new URLSearchParams({ l: listingId, b: buyerId })}`);
+  if (d.cleared) { UNREAD = Math.max(0, UNREAD - d.cleared); renderSide(); setTab("inbox"); }
+  const t = d.listing;
+  document.title = `${d.other.handle}: ${t.title} | Messages | Moto Cal`;
+  const when = (iso) => new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  main.innerHTML = `<nav class="bd-crumb" aria-label="Breadcrumb"><a href="/board?view=inbox">Messages</a></nav>
+    <header class="bd-thead">
+      <h2 class="bd-ttl-big">${esc(d.other.handle)} ${bike(d.other.bike)}</h2>
+      <p class="bd-meta"><span class="bd-small">${d.role === "selling" ? "Wants your" : "About"}</span>
+        ${t.gone ? `<strong>${esc(t.title)}</strong> <span class="bd-kind">Taken down</span>` : `<a href="/board?t=${esc(t.id)}"><strong>${esc(t.title)}</strong></a>`}
+        <span class="bd-small">${esc(priceText(t))} · ${esc(t.city || "")}${t.sold ? " · sold" : ""}</span></p>
+    </header>
+    <ol class="bd-dms">${d.messages.map((m) => `<li class="${m.mine ? "mine" : ""}"><div class="bd-dm">${bodyHTML(m.body)}</div><span class="bd-small">${m.mine ? "You" : esc(d.other.handle)} · ${when(m.createdAt)}</span></li>`).join("")}</ol>
+    ${d.otherBanned ? `<p class="bd-empty">${esc(d.other.handle)} is off the board, so this conversation is closed.</p>`
+      : ME.banned ? `<p class="bd-empty">You're off the board for now.</p>`
+      : `<form class="bd-form bd-card" id="bd-dmreply">
+        <label class="f bd-full"><span>Reply to ${esc(d.other.handle)}</span><textarea name="body" rows="3" maxlength="2000" required></textarea></label>
+        <p class="bd-row bd-send bd-full"><span class="bd-small">Private between you two. Never pay before you've seen it, and meet somewhere public.</span><button class="btn primary" type="submit">Send</button></p>
+        <p class="form-msg bd-full" role="status"></p></form>`}`;
+  const last = $(".bd-dms li:last-child");
+  if (last) last.scrollIntoView({ block: "nearest" });
+  const f = $("#bd-dmreply");
+  if (f) f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(f, async () => { await api("message", { listingId, buyerId, body: f.elements.body.value }); location.reload(); });
+  });
+}
+
 // ---------------------------------------------------------------- new thread / new listing / edits
 async function upcomingEvents(keep) {
   try {
@@ -608,15 +712,44 @@ function metaFields(listing, v = {}, events = []) {
     <label class="f bd-full"><span>Title</span><input name="title" maxlength="120" required placeholder="What is it?" value="${esc(v.title || "")}"></label>
     <label class="f"><span>Price in dollars</span><input name="price" inputmode="numeric" maxlength="9" placeholder="$" value="${v.price != null && type !== "free" ? esc(v.price) : ""}"><small class="bd-small">Needed for a sale. For wanted or trade it's optional.</small></label>
     <label class="f"><span>Category</span><select name="category">${Object.entries(CATS).map(([k, l]) => `<option value="${k}"${k === v.category ? " selected" : ""}>${l}</option>`).join("")}</select></label>
-    <label class="f bd-full"><span>Where is it? A city or ZIP</span><input name="city" maxlength="60" required placeholder="Oakland" value="${esc(v.city || "")}"><small class="bd-small">Used for the distance sort. Don't put your street address.</small></label>`;
+    <label class="f bd-full"><span>Where is it? A city or ZIP</span><input name="city" maxlength="60" required placeholder="Oakland" value="${esc(v.city || "")}"><small class="bd-small">Used for the distance sort. Don't put your street address.</small></label>
+    ${contactFields(v.contact)}`;
   const tags = v.tags || [];
   return `<label class="f bd-full"><span>Title</span><input name="title" maxlength="120" required placeholder="What's it about?" value="${esc(v.title || "")}"></label>
     <fieldset class="bd-full bd-seg"><legend>Tags, up to 3</legend>${TAGS.map((t) => `<label><input type="checkbox" name="tags" value="${esc(t)}"${tags.includes(t) ? " checked" : ""}> #${esc(t)}</label>`).join("")}</fieldset>
     <label class="f bd-full"><span>About an event on the calendar? (optional)</span><select name="eventId"><option value="">No</option>${events.map((e) => `<option value="${esc(e.id)}"${e.id === v.eventId ? " selected" : ""}>${esc(shortWhen(e))}: ${esc(e.title)}</option>`).join("")}</select></label>`;
 }
+// How buyers reach the seller: ask on the listing, private messages, or contact info shown to members.
+const REACH = {
+  board: ["Questions on the listing", "Buyers ask in the replies under your listing, where everyone can see."],
+  relay: ["Private messages", "Buyers message you on the board. Your email and number stay hidden."],
+  show: ["Show my contact info", "Your phone, email or Instagram show on the listing, to people signed in to the board only."],
+};
+function contactFields(c = {}) {
+  const mode = REACH[c.mode] ? c.mode : "board";
+  return `<fieldset class="bd-full bd-seg" data-reach><legend>How buyers reach you</legend>${Object.entries(REACH).map(([k, [label]]) => `<label><input type="radio" name="contactMode" value="${k}"${k === mode ? " checked" : ""}> ${label}</label>`).join("")}</fieldset>
+    <p class="bd-small bd-full" data-reach-help>${REACH[mode][1]}${mode === "relay" && EMAIL ? " New messages also land in your email." : ""}</p>
+    <div class="bd-full bd-cfields" data-reach-show${mode === "show" ? "" : " hidden"}>
+      <label class="f"><span>Phone</span><input name="cPhone" type="tel" maxlength="30" autocomplete="tel" placeholder="(510) 555-0123" value="${esc(c.phone || "")}"></label>
+      <label class="bd-check"><input type="checkbox" name="cTexts"${c.texts ? " checked" : ""}> Texts only, no calls</label>
+      <label class="f"><span>Email</span><input name="cEmail" type="email" maxlength="200" autocomplete="email" value="${esc(c.email || "")}"></label>
+      <label class="f"><span>Instagram</span><input name="cIg" maxlength="80" placeholder="@handle" value="${esc(c.instagram ? `@${c.instagram}` : "")}"></label>
+      <small class="bd-small bd-full">Fill in at least one. Anyone signed in can see these, so only share what you'd put on a flyer.</small>
+    </div>`;
+}
+function bindContact(f) {
+  const box = $("[data-reach]", f);
+  if (!box) return;
+  box.addEventListener("change", () => {
+    const mode = f.elements.contactMode.value;
+    $("[data-reach-show]", f).hidden = mode !== "show";
+    $("[data-reach-help]", f).textContent = REACH[mode][1] + (mode === "relay" && EMAIL ? " New messages also land in your email." : "");
+  });
+}
 function metaValues(f, listing) {
   const el = f.elements;
-  if (listing) return { title: el.title.value, listingType: el.listingType.value, price: el.price.value, category: el.category.value, city: el.city.value };
+  if (listing) return { title: el.title.value, listingType: el.listingType.value, price: el.price.value, category: el.category.value, city: el.city.value,
+    contact: { mode: el.contactMode.value, phone: el.cPhone.value, texts: el.cTexts.checked, email: el.cEmail.value, instagram: el.cIg.value } };
   return { title: el.title.value, tags: $$('input[name="tags"]:checked', f).map((i) => i.value), eventId: el.eventId.value || null };
 }
 function limitTags(f) {
@@ -635,13 +768,13 @@ async function compose(kind) {
   main.innerHTML = `<form class="bd-form bd-card" id="bd-new">
     <h2 class="bd-h2">${listing ? "Post a listing" : "New post"}</h2>
     ${metaFields(listing, {}, events)}
-    ${composerFields({ bodyLabel: listing ? "Details: condition, what fits it, how to reach you on here" : "Your post", required: !listing, rows: 8 })}
+    ${composerFields({ bodyLabel: listing ? "Details: condition, what fits it, why you're selling" : "Your post", required: !listing, rows: 8 })}
     <p class="bd-row bd-send bd-full"><span class="bd-small">Posting as <strong>${esc(ME.handle)}</strong> ${bike(ME.bike)}${listing ? ". Listings run 30 days." : ""}</span><button class="btn primary bd-big" type="submit">${listing ? "Post listing" : "Post it"}</button></p>
     <p class="form-msg bd-full" role="status"></p>
   </form>`;
   const f = $("#bd-new");
   const c = bindComposer(f);
-  if (!listing) limitTags(f);
+  if (!listing) limitTags(f); else bindContact(f);
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
     await send(f, async () => {
@@ -760,7 +893,7 @@ async function start() {
   }
   try {
     const m = await api("me");
-    ME = m.me; PHOTOS = m.photos; EMAIL = m.email; TAGS = m.tags;
+    ME = m.me; PHOTOS = m.photos; EMAIL = m.email; TAGS = m.tags; UNREAD = (m.me && m.me.unread) || 0;
   } catch (err) { return fail(err); }
   renderSide();
   try {
@@ -771,6 +904,7 @@ async function start() {
     else if (view === "sell") await compose("listing");
     else if (view === "join") join();
     else if (view === "me") profile();
+    else if (view === "inbox") await inbox();
     else await feed();
   } catch (err) { fail(err); }
 }
