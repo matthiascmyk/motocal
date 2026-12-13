@@ -1,6 +1,11 @@
 // The Board: Moto Cal's message board (motocal.co/board).
 //   Feed         threads with tags; sorted Active (a reply bumps a thread), Hot (upvotes fading with age) or New
-//   Classifieds  for sale / wanted / trade / free listings, sortable by distance from you or a city/ZIP
+//   Classifieds  for sale / wanted / trade / free listings, sortable by distance from you or a city/ZIP.
+//                The seller picks how buyers reach them: questions in the listing's replies (the default),
+//                contact info shown to signed-in members (phone, email, Instagram), or private messages.
+//   Messages     private messages about a listing, relayed through the board so neither side sees the
+//                other's email or number. A new message also emails the recipient a heads-up (once per
+//                conversation until they read it), once RESEND_API_KEY and BOARD_EMAIL_FROM are set.
 //   Accounts     light: a handle, an email and the bike you ride. Signing up signs you in on that device;
 //                another device gets in with a one-time link from your profile (or an emailed link, once
 //                RESEND_API_KEY and BOARD_EMAIL_FROM are set on the Worker).
@@ -25,6 +30,9 @@ const RESERVED = /^(moto_?cal(69)?|admin(istrator)?|mods?|moderators?|staff|offi
 const MAX_TITLE = 120, MAX_BODY = 5000, MAX_STOPS = 10, MAX_PHOTOS = 8, MAX_PHOTO_BYTES = 1_500_000;
 const FLAGS_TO_HIDE = 3;
 const LISTING_DAYS = 30;
+const CONTACT_MODES = ["board", "relay", "show"];
+const MAX_MESSAGE = 2000, MESSAGE_DAYS = 180;
+const EMAIL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS board_users (id TEXT PRIMARY KEY, handle TEXT NOT NULL, handle_lc TEXT NOT NULL UNIQUE,
@@ -46,6 +54,12 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS board_flags (post_id TEXT NOT NULL, user_id TEXT NOT NULL, created_at TEXT NOT NULL, PRIMARY KEY (post_id, user_id))`,
   `CREATE TABLE IF NOT EXISTS board_photos (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, post_id TEXT, type TEXT NOT NULL, data BLOB NOT NULL, created_at TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS board_settings (k TEXT PRIMARY KEY, v TEXT)`,
+  // Private messages about a listing. A conversation is one listing plus one buyer; the seller is the listing's owner.
+  `CREATE TABLE IF NOT EXISTS board_messages (id TEXT PRIMARY KEY, listing_id TEXT NOT NULL, buyer_id TEXT NOT NULL,
+    from_id TEXT NOT NULL, to_id TEXT NOT NULL, body TEXT NOT NULL, created_at TEXT NOT NULL, read_at TEXT, hidden INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE INDEX IF NOT EXISTS idx_bm_convo ON board_messages(listing_id, buyer_id, created_at)`,
+  `CREATE INDEX IF NOT EXISTS idx_bm_to ON board_messages(to_id, read_at)`,
+  `CREATE INDEX IF NOT EXISTS idx_bm_from ON board_messages(from_id, created_at)`,
   `CREATE INDEX IF NOT EXISTS idx_bt_list ON board_threads(kind, hidden, pinned, last_at)`,
   `CREATE INDEX IF NOT EXISTS idx_bt_user ON board_threads(user_id, created_at)`,
   `CREATE INDEX IF NOT EXISTS idx_bp_thread ON board_posts(thread_id, created_at)`,
@@ -61,6 +75,9 @@ export async function ensureSchema(env) {
   const cols = (await env.DB.prepare("PRAGMA table_info(board_posts)").all()).results.map((c) => c.name);
   if (!cols.includes("edited_at")) await env.DB.prepare("ALTER TABLE board_posts ADD COLUMN edited_at TEXT").run().catch(() => {});
   if (!cols.includes("route_geo")) await env.DB.prepare("ALTER TABLE board_posts ADD COLUMN route_geo TEXT").run().catch(() => {});
+  // Dec 13: how a listing's seller wants to be reached (JSON: { mode, phone, texts, email, instagram }).
+  const tcols = (await env.DB.prepare("PRAGMA table_info(board_threads)").all()).results.map((c) => c.name);
+  if (!tcols.includes("contact")) await env.DB.prepare("ALTER TABLE board_threads ADD COLUMN contact TEXT").run().catch(() => {});
   schemaReady = true;
 }
 
@@ -108,6 +125,9 @@ async function startSession(env, userId) {
   return setCookie(t);
 }
 const banned = (u) => !!(u && u.banned_until && u.banned_until > now());
+function mustSignIn(u) {
+  if (!u) oops("Sign in first.", 401);
+}
 function mustPost(u) {
   if (!u) oops("Sign in first.", 401);
   if (banned(u)) oops("You're off the board for now.", 403);
@@ -133,10 +153,12 @@ async function filter(env) {
   filt = { at: Date.now(), f };
   return f;
 }
-async function checkText(env, text, what = "post") {
+async function checkText(env, text, what = "post", { emails = false } = {}) {
   if (!text) return;
   if (blocked(text, await filter(env))) oops(`Not that word. Change your ${what}.`);
-  for (const l of text.match(LINK) || []) {
+  // In a private message, trading email addresses is the point; other links still have to be on the list.
+  const scan = emails ? text.replace(/[^\s@<>"]+@[^\s@<>"]+\.[A-Za-z]{2,}/g, " ") : text;
+  for (const l of scan.match(LINK) || []) {
     if (!linkAllowed(l.replace(/[).,!?:;'"]+$/, ""))) oops("Links go to event sites, Instagram and known motorcycle sites only. For directions, add a route instead.");
   }
   if (/(.)\1{24,}/.test(text)) oops("Easy on the keyboard.");
@@ -204,7 +226,8 @@ function threadOut(t, who) {
     replies: t.replies, views: t.views, score: t.score, pinned: !!t.pinned, locked: !!t.locked, hidden: !!t.hidden,
     hasRoute: !!t.has_route, photos: t.photo_count, cover: t.cover_photo, opPostId: t.op_post_id,
     author: { handle: a.handle || "[gone]", bike: a.bike || "" }, lastBy: l.handle || a.handle || "",
-    ...(t.kind === "listing" ? { listingType: t.listing_type, price: t.price, category: t.category, city: t.city, sold: !!t.sold, expiresAt: t.expires_at } : {}),
+    ...(t.kind === "listing" ? { listingType: t.listing_type, price: t.price, category: t.category, city: t.city, sold: !!t.sold, expiresAt: t.expires_at,
+      contactMode: parse(t.contact, {}).mode || "board" } : {}),
   };
 }
 
@@ -223,7 +246,8 @@ export async function boardApi(request, env, ctx, action, h) {
     switch (`${request.method} ${action}`) {
       case "GET me": {
         const mine = u ? (await people(env, [u.id]))[u.id] || {} : null;
-        return h.json({ ok: true, me: u ? { ...self(u), posts: mine.posts || 0, upvotes: mine.upvotes || 0 } : null,
+        const unread = u ? (await env.DB.prepare("SELECT COUNT(*) AS n FROM board_messages WHERE to_id = ? AND read_at IS NULL AND hidden = 0").bind(u.id).first()).n : 0;
+        return h.json({ ok: true, me: u ? { ...self(u), posts: mine.posts || 0, upvotes: mine.upvotes || 0, unread } : null,
           photos: await photosOn(env), email: !!(env.RESEND_API_KEY && env.BOARD_EMAIL_FROM), tags: BOARD_TAGS });
       }
       case "GET threads": return h.json(await listThreads(env, url, u));
@@ -245,6 +269,9 @@ export async function boardApi(request, env, ctx, action, h) {
       case "POST vote": return h.json(await vote(env, u, b));
       case "POST flag": return h.json(await flag(env, u, b));
       case "POST sold": return h.json(await markSold(env, u, b));
+      case "POST message": return h.json(await sendMessage(env, ctx, u, b));
+      case "GET inbox": mustSignIn(u); return h.json(await inbox(env, u));
+      case "GET convo": mustSignIn(u); return h.json(await convo(env, url, u));
       case "POST photo": return h.json(await upload(env, u, request));
       case "GET geocode": {
         const q = line(url.searchParams.get("q"), 80);
@@ -454,9 +481,19 @@ async function getThread(env, ctx, url, u, h) {
   }
   let event = null;
   if (t.event_id) { const e = await h.eventsById(t.event_id); if (e) event = { id: e.id, title: e.title, start: e.start, end: e.end, startTime: e.startTime, city: e.city }; }
+  // How to reach the seller. Contact details only go to signed-in members (keeps them away from scrapers).
+  let contact = null, myConvo = null;
+  if (t.kind === "listing") {
+    const c = parse(t.contact, {}), mode = CONTACT_MODES.includes(c.mode) ? c.mode : "board";
+    contact = mode === "show" && !u ? { mode, signIn: true } : { ...c, mode };
+    if (u && t.user_id !== u.id) {
+      const m = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_messages WHERE listing_id = ? AND buyer_id = ? AND hidden = 0").bind(t.id, u.id).first();
+      if (m.n) myConvo = { buyerId: u.id, messages: m.n };
+    }
+  }
   return {
     ok: true, thread: threadOut(t, who), event, page, pages: Math.max(1, Math.ceil(count / per)), mine: u ? t.user_id === u.id : false,
-    lat: t.lat, lng: t.lng,
+    lat: t.lat, lng: t.lng, contact, myConvo,
     posts: posts.map((p) => ({
       id: p.id, op: !!p.is_op, body: p.body, createdAt: p.created_at, route: parse(p.route, null), photos: parse(p.photos, []),
       routeGeo: !p.route || redo.has(p.id) ? null : redo.has(`gas:${p.id}`) ? { ...parse(p.route_geo, {}), gas: null } : parse(p.route_geo, null),
@@ -553,7 +590,7 @@ async function newThread(env, ctx, u, b, h) {
     if (!e) oops("That event isn't on the calendar.");
     eventId = e.id;
   }
-  const L = { listing_type: null, price: null, category: null, city: null, lat: null, lng: null, expires_at: null };
+  const L = { listing_type: null, price: null, category: null, city: null, lat: null, lng: null, expires_at: null, contact: null };
   if (kind === "listing") {
     Object.assign(L, await listingFields(env, b));
     L.expires_at = ahead(LISTING_DAYS * 86400e3);
@@ -561,9 +598,9 @@ async function newThread(env, ctx, u, b, h) {
   const tid = rid(10), pid = rid(12), at = now();
   const stmts = [
     env.DB.prepare(`INSERT INTO board_threads (id, kind, user_id, op_post_id, title, tags, event_id, created_at, last_at, last_user_id, has_route, photo_count, cover_photo,
-      listing_type, price, category, city, lat, lng, expires_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
+      listing_type, price, category, city, lat, lng, expires_at, contact) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
       .bind(tid, kind, u.id, pid, title, JSON.stringify(tags), eventId, at, at, u.id, route ? 1 : 0, photos.length, photos[0] || null,
-        L.listing_type, L.price, L.category, L.city, L.lat, L.lng, L.expires_at),
+        L.listing_type, L.price, L.category, L.city, L.lat, L.lng, L.expires_at, L.contact),
     env.DB.prepare("INSERT INTO board_posts (id, thread_id, user_id, body, route, photos, created_at, is_op) VALUES (?, ?, ?, ?, ?, ?, ?, 1)")
       .bind(pid, tid, u.id, body, route ? JSON.stringify(route) : null, JSON.stringify(photos), at),
   ];
@@ -589,7 +626,38 @@ async function listingFields(env, b, prev = null) {
   await checkText(env, L.city, "city");
   if (prev && prev.city === L.city) { L.lat = prev.lat; L.lng = prev.lng; }
   else { const g = await geocode(L.city); L.lat = g ? g.lat : null; L.lng = g ? g.lng : null; }
+  // An edit from a page loaded before contact options existed sends none: keep what the listing had.
+  L.contact = b.contact === undefined && prev ? prev.contact ?? null : JSON.stringify(await cleanContact(env, b.contact));
   return L;
+}
+
+// How buyers reach the seller: "board" (ask in the replies), "relay" (private messages on the board)
+// or "show" (phone, email and/or Instagram, shown to signed-in members only).
+async function cleanContact(env, raw) {
+  const c = raw && typeof raw === "object" ? raw : {};
+  const mode = CONTACT_MODES.includes(c.mode) ? c.mode : "board";
+  if (mode !== "show") return { mode };
+  const out = { mode };
+  const phone = line(c.phone, 30);
+  if (phone) {
+    const digits = phone.replace(/\D/g, "");
+    if (!/^[+()\d\s.-]+$/.test(phone) || digits.length < 10 || digits.length > 15) oops("That phone number doesn't look right. Include the area code.");
+    out.phone = phone;
+    if (c.texts) out.texts = true;
+  }
+  const email = line(c.email, 200).toLowerCase();
+  if (email) {
+    if (!EMAIL_OK.test(email)) oops("That contact email doesn't look right.");
+    out.email = email;
+  }
+  const ig = line(c.instagram, 80).replace(/^@+/, "").replace(/^(?:https?:\/\/)?(?:www\.)?instagram\.com\//i, "").replace(/[/?#].*$/, "");
+  if (ig) {
+    if (!/^[A-Za-z0-9._]{1,30}$/.test(ig)) oops("That Instagram handle doesn't look right.");
+    if (blocked(ig, await filter(env))) oops("Pick something else.");
+    out.instagram = ig;
+  }
+  if (!out.phone && !out.email && !out.instagram) oops("Add a phone number, an email or an Instagram handle, or pick another way for buyers to reach you.");
+  return out;
 }
 
 // Editing your own post. The first post of a thread also carries the thread's title and tags
@@ -639,8 +707,8 @@ async function edit(env, ctx, u, b, h) {
     } else {
       const L = await listingFields(env, b, t);
       stmts.push(env.DB.prepare(`UPDATE board_threads SET title = ?, listing_type = ?, price = ?, category = ?, city = ?, lat = ?, lng = ?,
-          has_route = ?, photo_count = ?, cover_photo = ? WHERE id = ?`)
-        .bind(title, L.listing_type, L.price, L.category, L.city, L.lat, L.lng, route ? 1 : 0, photos.length, photos[0] || null, t.id));
+          has_route = ?, photo_count = ?, cover_photo = ?, contact = ? WHERE id = ?`)
+        .bind(title, L.listing_type, L.price, L.category, L.city, L.lat, L.lng, route ? 1 : 0, photos.length, photos[0] || null, L.contact, t.id));
     }
   }
   await env.DB.batch(stmts);
@@ -726,6 +794,109 @@ async function markSold(env, u, b) {
   return { ok: true, sold: !!b.sold };
 }
 
+// ---------------------------------------------------------------- private messages (the relay)
+// A buyer starts a conversation on a listing whose seller chose private messages; after that either
+// side can write. Nobody sees the other's email. The recipient gets one email heads-up per conversation
+// until they read it, so a quick back-and-forth doesn't flood their inbox.
+async function sendMessage(env, ctx, u, b) {
+  mustPost(u);
+  const t = await env.DB.prepare("SELECT id, user_id, kind, title, hidden, contact, expires_at FROM board_threads WHERE id = ?").bind(String(b.listingId || "")).first();
+  if (!t || t.kind !== "listing" || t.hidden) oops("That listing's gone.", 404);
+  const selling = t.user_id === u.id;
+  const buyer = selling ? String(b.buyerId || "") : u.id;
+  const to = selling ? buyer : t.user_id;
+  const started = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_messages WHERE listing_id = ? AND buyer_id = ?").bind(t.id, buyer).first();
+  if (selling && !started.n) oops("Nobody's messaged you about this one yet.", 404);
+  if (!started.n) {
+    if (parse(t.contact, {}).mode !== "relay") oops("This seller isn't taking private messages. Ask on the listing instead.");
+    if (t.expires_at < now()) oops("This listing has run out.");
+    const fresh = await env.DB.prepare("SELECT COUNT(DISTINCT listing_id) AS n FROM board_messages WHERE buyer_id = ? AND from_id = ? AND created_at > ?").bind(u.id, u.id, ago(86400e3)).first();
+    if (fresh.n >= 15) oops("That's a lot of new conversations for one day. Try again tomorrow.", 429);
+  }
+  const body = para(b.body, MAX_MESSAGE + 1);
+  if (!body) oops("Say something first.");
+  if (body.length > MAX_MESSAGE) oops(`Keep it under ${MAX_MESSAGE} characters.`);
+  await checkText(env, body, "message", { emails: true });
+  const last = await env.DB.prepare("SELECT created_at FROM board_messages WHERE from_id = ? ORDER BY created_at DESC LIMIT 1").bind(u.id).first();
+  if (last && Date.now() - Date.parse(last.created_at) < 4_000) oops("Slow down a little.", 429);
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_messages WHERE from_id = ? AND created_at > ?").bind(u.id, ago(3600e3)).first();
+  if (n.n >= 60) oops("That's a lot of messages for one hour. Take a break.", 429);
+  const id = rid(12), at = now();
+  await env.DB.prepare("INSERT INTO board_messages (id, listing_id, buyer_id, from_id, to_id, body, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)")
+    .bind(id, t.id, buyer, u.id, to, body, at).run();
+  // email heads-up: only when this is the first unread message to them in this conversation
+  if (env.RESEND_API_KEY && env.BOARD_EMAIL_FROM) {
+    const unread = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_messages WHERE listing_id = ? AND buyer_id = ? AND to_id = ? AND read_at IS NULL AND hidden = 0")
+      .bind(t.id, buyer, to).first();
+    const r = unread.n === 1 && await env.DB.prepare("SELECT handle, email, banned_until FROM board_users WHERE id = ?").bind(to).first();
+    if (r && !banned(r)) {
+      const link = `https://motocal.co/board?view=inbox&l=${encodeURIComponent(t.id)}&b=${encodeURIComponent(buyer)}`;
+      const about = selling ? `the ${t.title} listing` : `your listing "${t.title}"`;
+      ctx.waitUntil(fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
+        body: JSON.stringify({
+          from: env.BOARD_EMAIL_FROM, to: r.email, subject: `${u.handle} sent you a message on the Moto Cal board`,
+          text: `Hey ${r.handle},\n\n${u.handle} sent you a message about ${about}:\n\n${body}\n\n`
+            + `Reply on the board (your email stays private; replying to this email won't reach them):\n${link}\n\n`
+            + `You get one email per conversation until you read it. Never send money before you've seen the part, and meet somewhere public.\n`,
+        }),
+      }).catch((err) => console.error("message email", err)));
+    }
+  }
+  return { ok: true, id, buyerId: buyer };
+}
+
+// Your conversations, newest first, with the other person's handle and how many you haven't read.
+async function inbox(env, u) {
+  const rows = (await env.DB.prepare(`SELECT m.listing_id, m.buyer_id, MAX(m.created_at) AS last_at, COUNT(*) AS n,
+      SUM(CASE WHEN m.to_id = ? AND m.read_at IS NULL THEN 1 ELSE 0 END) AS unread,
+      (SELECT x.body FROM board_messages x WHERE x.listing_id = m.listing_id AND x.buyer_id = m.buyer_id AND x.hidden = 0 ORDER BY x.created_at DESC LIMIT 1) AS last_body,
+      (SELECT x.from_id FROM board_messages x WHERE x.listing_id = m.listing_id AND x.buyer_id = m.buyer_id AND x.hidden = 0 ORDER BY x.created_at DESC LIMIT 1) AS last_from
+    FROM board_messages m WHERE (m.from_id = ? OR m.to_id = ?) AND m.hidden = 0
+    GROUP BY m.listing_id, m.buyer_id ORDER BY last_at DESC LIMIT 100`).bind(u.id, u.id, u.id).all()).results;
+  if (!rows.length) return { ok: true, convos: [] };
+  const ids = [...new Set(rows.map((r) => r.listing_id))];
+  const listings = Object.fromEntries((await env.DB.prepare(`SELECT id, user_id, title, sold, hidden, cover_photo FROM board_threads WHERE id IN (${ids.map(() => "?").join(",")})`)
+    .bind(...ids).all()).results.map((t) => [t.id, t]));
+  const otherOf = (r) => { const t = listings[r.listing_id]; return !t ? null : t.user_id === u.id ? r.buyer_id : t.user_id; };
+  const who = await people(env, rows.map(otherOf));
+  return {
+    ok: true,
+    convos: rows.filter((r) => listings[r.listing_id]).map((r) => {
+      const t = listings[r.listing_id], other = who[otherOf(r)] || {};
+      return {
+        listingId: r.listing_id, buyerId: r.buyer_id, title: t.title, sold: !!t.sold, gone: !!t.hidden, cover: t.hidden ? null : t.cover_photo,
+        role: t.user_id === u.id ? "selling" : "buying", other: { handle: other.handle || "[gone]", bike: other.bike || "" },
+        lastAt: r.last_at, lastBody: String(r.last_body || "").slice(0, 160), lastFromMe: r.last_from === u.id, unread: r.unread, messages: r.n,
+      };
+    }),
+  };
+}
+
+// One conversation. Opening it marks what was sent to you as read.
+async function convo(env, url, u) {
+  const lid = String(url.searchParams.get("l") || ""), buyer = String(url.searchParams.get("b") || "");
+  const t = await env.DB.prepare("SELECT * FROM board_threads WHERE id = ? AND kind = 'listing'").bind(lid).first();
+  if (!t) oops("That conversation's gone.", 404);
+  const selling = t.user_id === u.id;
+  if (!selling && buyer !== u.id) oops("That conversation isn't yours.", 403);
+  const msgs = (await env.DB.prepare("SELECT id, from_id, body, created_at FROM board_messages WHERE listing_id = ? AND buyer_id = ? AND hidden = 0 ORDER BY created_at ASC LIMIT 300")
+    .bind(lid, buyer).all()).results;
+  if (!msgs.length) oops("That conversation's gone.", 404);
+  const read = await env.DB.prepare("UPDATE board_messages SET read_at = ? WHERE listing_id = ? AND buyer_id = ? AND to_id = ? AND read_at IS NULL")
+    .bind(now(), lid, buyer, u.id).run();
+  const otherId = selling ? buyer : t.user_id;
+  const who = await people(env, [t.user_id, otherId]);
+  return {
+    ok: true, role: selling ? "selling" : "buying", buyerId: buyer, cleared: (read.meta && read.meta.changes) || 0,
+    listing: { ...threadOut(t, who), gone: !!t.hidden },
+    other: who[otherId] || { handle: "[gone]" },
+    otherBanned: !!(who[otherId] && who[otherId].banned),
+    messages: msgs.map((m) => ({ id: m.id, mine: m.from_id === u.id, body: m.body, createdAt: m.created_at })),
+  };
+}
+
 // Photos: the browser resizes to 1600 px and re-encodes as JPEG (which drops GPS and camera data)
 // before sending. Here we only check it really is an image, not too big, and not too many a day.
 async function upload(env, u, request) {
@@ -769,6 +940,8 @@ export async function boardDaily(env) {
     env.DB.prepare("DELETE FROM board_photos WHERE post_id IS NULL AND created_at < ?").bind(ago(86400e3)),
     env.DB.prepare("DELETE FROM board_sessions WHERE expires_at < ?").bind(now()),
     env.DB.prepare("DELETE FROM board_links WHERE expires_at < ?").bind(ago(86400e3)),
+    // private messages don't hang around forever
+    env.DB.prepare("DELETE FROM board_messages WHERE created_at < ?").bind(ago(MESSAGE_DAYS * 86400e3)),
   ]);
 }
 
@@ -822,9 +995,11 @@ export async function boardAdmin(request, env, url) {
       const ps = (await env.DB.prepare("SELECT id, thread_id, user_id, is_op FROM board_posts WHERE user_id = ? AND hidden = 0").bind(uid).all()).results;
       for (const p of ps) await hidePost(env, p, true);
     }
+    // a banned account's private messages disappear from everyone's inbox (a scammer's pitch with them)
+    await env.DB.prepare("UPDATE board_messages SET hidden = ? WHERE from_id = ?").bind(a === "ban" ? 1 : 0, uid).run();
     return { ok: true };
   }
   return { ok: false, error: "Not found." };
 }
 
-export const BOARD_BACKUP_TABLES = ["board_users", "board_threads", "board_posts", "board_votes", "board_flags", "board_settings"];
+export const BOARD_BACKUP_TABLES = ["board_users", "board_threads", "board_posts", "board_votes", "board_flags", "board_settings", "board_messages"];
