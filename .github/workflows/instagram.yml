@@ -19,6 +19,13 @@ on:
       - .github/workflows/instagram.yml
 permissions:
   contents: write
+# Runs that read Instagram (schedule, Run workflow, or a push saying [read instagram]) wait for each other.
+# On Dec 13 GitHub fired both schedule times 45 minutes apart, the second started before the first had
+# saved, both read every account, and Meta cut the second read off ("Application request limit reached").
+# Queued, the second run sees the fresh cache and skips. Push runs that only re-check flyers don't queue.
+concurrency:
+  group: ${{ (github.event_name != 'push' || contains(github.event.head_commit.message, '[read instagram]')) && 'instagram-read' || format('instagram-check-{0}', github.run_id) }}
+  cancel-in-progress: false
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -52,6 +59,14 @@ jobs:
         run: |
           [ -f /tmp/ig/latest.json ] || cp /tmp/previous-cache.json /tmp/ig/latest.json 2>/dev/null || true
           ls /tmp/ig/*.json >/dev/null 2>&1 || exit 0
+          # If another run saved a newer Instagram read while this one worked, build on it instead of overwriting it.
+          if git fetch -q origin ig-cache && git show FETCH_HEAD:latest.json > /tmp/remote-latest.json 2>/dev/null \
+             && node -e 'const f=(p)=>{try{return Date.parse(JSON.parse(require("fs").readFileSync(p)).fetched)||0}catch{return 0}}; process.exit(f("/tmp/remote-latest.json")>f("/tmp/ig/latest.json")?0:1)'; then
+            echo "A newer Instagram read was saved meanwhile; re-checking flyers against it."
+            cp /tmp/remote-latest.json /tmp/ig/latest.json
+            node scripts/check-flyers.mjs /tmp/ig
+            node scripts/find-flyers.mjs /tmp/ig
+          fi
           cd /tmp/ig
           git init -q -b ig-cache
           git add *.json

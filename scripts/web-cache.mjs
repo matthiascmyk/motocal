@@ -11,6 +11,7 @@
 // Never fetches instagram.com or facebook.com, and honors each site's robots.txt (except motocal.co's own).
 //
 // Usage: node scripts/web-cache.mjs <outDir> [previousCacheDir]
+//        node scripts/web-cache.mjs --convert <saved.html> <url>   (prints one saved page as text)
 // A page that fails today keeps yesterday's copy, marked stale, so one bad night doesn't blank it.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, unlinkSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -34,8 +35,8 @@ const sha1 = (s) => createHash("sha1").update(s).digest("hex").slice(0, 12);
 
 // ------------------------------------------------------------------ what to fetch
 const today = todayPacific();
-const sources = JSON.parse(readFileSync("scout/sources.json", "utf8"));
-const events = JSON.parse(readFileSync("public/data/events.json", "utf8")).events || [];
+const sources = JSON.parse(readFileSync(new URL("../scout/sources.json", import.meta.url), "utf8"));
+const events = JSON.parse(readFileSync(new URL("../public/data/events.json", import.meta.url), "utf8")).events || [];
 const targets = new Map(); // url -> reasons
 function add(url, why) {
   if (!url || typeof url !== "string") return;
@@ -175,6 +176,17 @@ function htmlToText(html, base) {
   if (ld.length) parts.push("== Structured event data (JSON-LD) ==\n" + ld.join("\n\n"));
   parts.push("== Page text ==\n" + body);
   return { title, text: parts.join("\n\n") };
+}
+
+// The scout can use the same converter on a page it fetched itself with curl:
+//   node scripts/web-cache.mjs --convert <saved.html> <url the page came from>
+if (process.argv[2] === "--convert") {
+  const [file, url] = process.argv.slice(3);
+  const raw = readFileSync(file, "utf8");
+  if (/^\s*[[{]/.test(raw) && !/<html/i.test(raw.slice(0, 500))) { try { console.log(JSON.stringify(JSON.parse(raw), null, 2)); process.exit(0); } catch {} }
+  const { title, text } = htmlToText(raw, url || "https://example.invalid/");
+  console.log(`${title ? `Title: ${title}\n\n` : ""}${text}`);
+  process.exit(0);
 }
 
 // ------------------------------------------------------------------ fetch one page
