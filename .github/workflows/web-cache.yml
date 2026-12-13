@@ -1,0 +1,50 @@
+# Nightly page cache for the scout, saved on the web-cache branch (scripts/web-cache.mjs).
+# The scout's page reader only opens pages a web search returned in the same run, so the status page,
+# the edits page and most organizer sites were out of reach. GitHub's runners can open them; this job
+# saves their text so the scout reads them with git, at no cost in page reads or searches.
+# Times are UTC: before the 3:42 am Pacific daily scout (twice, since GitHub sometimes skips a
+# scheduled run) and before the weekend morning check.
+name: Web page cache
+on:
+  schedule:
+    - cron: "50 9 * * *"
+    - cron: "25 10 * * *"
+    - cron: "25 13 * * 0,6"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scout/sources.json
+      - scripts/web-cache.mjs
+      - .github/workflows/web-cache.yml
+permissions:
+  contents: write
+concurrency:
+  group: web-cache
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the PDF reader (organizer flyers are sometimes PDFs)
+        run: sudo apt-get install -y -qq poppler-utils > /dev/null || true
+      - name: Keep the last cache (a page that fails tonight falls back to its last good copy)
+        run: |
+          mkdir -p /tmp/prev
+          git fetch -q origin web-cache && git archive FETCH_HEAD | tar -x -C /tmp/prev || true
+      - name: Fetch the pages
+        run: node scripts/web-cache.mjs /tmp/web /tmp/prev
+      - name: Replace the web-cache branch
+        run: |
+          cd /tmp/web
+          git init -q -b web-cache
+          git add -A
+          git -c user.name="motocal-bot" -c user.email="bot@motocal.co" commit -q -m "Web cache $(date -u +%FT%H:%MZ)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" web-cache
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
