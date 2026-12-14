@@ -470,6 +470,12 @@
           "url": null,
           "seen": "2026-12-13",
           "details": "Searched again; found only past Sacramento runs (Shriners Rally4Kids on Dec 7, 2025, and a 2021 edition). Nothing dated Dec 20, 2026."
+        },
+        {
+          "source": "BARF Old Sac Theater of Lights thread",
+          "url": "https://www.bayarearidersforum.com/forums/threads/old-sac-theater-of-lights-12-20-26-from-livermore.568249/",
+          "seen": "2026-12-14",
+          "details": "A Dec 3 reply calls Dec 20 'the day of the Sacto Toy run'. Still no organizer page, place or time."
         }
       ]
     },
@@ -766,32 +772,6 @@
       ]
     },
     {
-      "id": "call-out-meet-barstow-2027-03-13",
-      "title": "Call Out Meet in the Desert (Rare Breed MC & Undisputed MC)",
-      "type": "club-party",
-      "start": "2027-03-13",
-      "end": "2027-03-13",
-      "city": "Barstow",
-      "region": "inland-desert",
-      "venue": "Donald E. Stringham Park",
-      "organizer": "Rare Breed MC and Undisputed MC",
-      "firstSeen": "2026-12-12",
-      "sightings": [
-        {
-          "source": "Rippin' California meets list",
-          "url": "https://rippin.app/motorcycle-meets/california/",
-          "seen": "2026-12-12",
-          "details": "Sat Mar 13, 2027, time TBA, at Donald E. Stringham Park, 1610 E Rimrock Rd, Barstow. Unclear what kind of event it is."
-        },
-        {
-          "source": "Rippin' California meets list",
-          "url": "https://rippin.app/motorcycle-meets/california/",
-          "seen": "2026-12-13",
-          "details": "Still listed for Sat Mar 13, 2027, time TBA, Stringham Park, Barstow. 'Call out' meets are often drag-race call-outs, so it stays a scope question."
-        }
-      ]
-    },
-    {
       "id": "la-habra-ts-burgers-toy-drive-2026-12-19",
       "title": "La Habra Community Toy Drive (T&S Burgers)",
       "type": "charity-run",
@@ -914,6 +894,26 @@
           "url": "https://pokinbears.com/info",
           "seen": "2026-12-14",
           "details": "Three-day chopper campout near Salida, Colorado, Memorial Day weekend (Fri May 28 to Sun May 30, 2027); gate 3 pm Friday; ride-in $20 ahead, $30 at the gate; pack rides, chopper drags, music; proceeds to BikerDown Colorado. Held as a scope call: out of state and probably smaller than the majors list."
+        }
+      ]
+    },
+    {
+      "id": "litas-oc-holiday-ride-2026-12-19",
+      "title": "The Litas OC Holiday Ride",
+      "type": "run",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "city": null,
+      "region": "greater-la",
+      "venue": null,
+      "organizer": "The Litas Orange County",
+      "firstSeen": "2026-12-14",
+      "sightings": [
+        {
+          "source": "Adam's SoCal Moto Calendar (Teamup)",
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "seen": "2026-12-14",
+          "details": "Sat Dec 19, noon. Women's holiday parade ride through Orange County, beginner/intermediate, surface streets only; 'more details coming soon' on @thelitasorangecounty. No meetup spot yet."
         }
       ]
     }

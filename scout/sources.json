@@ -871,6 +871,24 @@
       "addedBy": "scout",
       "addedOn": "2026-12-13",
       "active": true
+    },
+    {
+      "id": "adams-socal-moto-calendar",
+      "kind": "aggregator",
+      "url": "https://ics.teamup.com/feed/ksit1tbasszz1rc1t7/0.ics",
+      "label": "Adam's SoCal Moto Calendar (Teamup iCal feed, the calendar behind most of Rippin's SoCal meets; web page teamup.com/ksit1tbasszz1rc1t7)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-14",
+      "active": true
+    },
+    {
+      "id": "pasadena-mc",
+      "kind": "organizer",
+      "url": "https://www.pasadenamotorcycleclub.com/",
+      "label": "Pasadena Motorcycle Club (Gift Run, Greenhorn, Poker Run dates)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-14",
+      "active": true
     }
   ],
   "instagram": [
@@ -1035,7 +1053,10 @@
     "arlennessmotorcycles",
     "vampires_mc",
     "old.bones.society",
-    "juniorshandmade"
+    "juniorshandmade",
+    "pmc1907",
+    "thelitas_inlandempire",
+    "thelitasorangecounty"
   ],
   "hashtags": [
     "motorcycleswapmeet",
