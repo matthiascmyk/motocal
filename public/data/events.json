@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:55:43.000Z",
+  "updated": "2026-12-14T17:57:23.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -5073,7 +5073,11 @@
         }
       ],
       "lastVerified": "2026-12-13",
-      "verifiedVia": "Listing sites (Rippin', StateRide)"
+      "verifiedVia": "Listing sites (Rippin', StateRide)",
+      "flyerPending": {
+        "flyer": "https://img1.wsimg.com/isteam/ip/dda5a3cd-8e34-48f0-b84a-ec97099839c8/93fd4b0a-fe75-416c-aa1e-35b0e1bdf9bd.jpg",
+        "flyerSource": "http://hbsantaclausride.com/"
+      }
     },
     {
       "id": "lifestyle-cycles-santa-ride-2026-12-24",

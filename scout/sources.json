@@ -889,6 +889,33 @@
       "addedBy": "scout",
       "addedOn": "2026-12-14",
       "active": true
+    },
+    {
+      "id": "superhooligan-schedule",
+      "kind": "organizer",
+      "url": "https://www.superhooligan.com/schedule",
+      "label": "Super Hooligan National Championship schedule (Laguna Seca round)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-14",
+      "active": true
+    },
+    {
+      "id": "soul-fire-dyke-mc",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/east-bay-female-bikers-meetup/",
+      "label": "Soul Fire Dyke Motorcycle - East Bay Meetup (queer women's group rides)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-14",
+      "active": true
+    },
+    {
+      "id": "la-scooter-group",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/lascootergroup/",
+      "label": "LA Scooter Group Meetup (scooter rides and rallies)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-14",
+      "active": true
     }
   ],
   "instagram": [
@@ -1056,7 +1083,8 @@
     "juniorshandmade",
     "pmc1907",
     "thelitas_inlandempire",
-    "thelitasorangecounty"
+    "thelitasorangecounty",
+    "superhooligans"
   ],
   "hashtags": [
     "motorcycleswapmeet",
