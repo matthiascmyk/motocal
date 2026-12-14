@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:35:51.000Z",
+  "updated": "2026-12-14T17:52:30.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1779,54 +1779,6 @@
       "verifiedVia": "Listing sites (StateRide, CycleFish)"
     },
     {
-      "id": "barf-berryessa-group-ride-2026-12-12",
-      "series": "barf-berryessa-group-ride",
-      "title": "Berryessa Group Ride (BARF)",
-      "type": "run",
-      "tags": [
-        "free",
-        "beginner-friendly"
-      ],
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "startTime": "10:30",
-      "endTime": null,
-      "timeNote": "Meet 10:15 am, kickstands up 10:30 at the Arco station in Cordelia. Lunch at Perry's Deli in Middletown.",
-      "venue": "Arco station, Cordelia",
-      "address": "134 Pittman Rd, Fairfield, CA",
-      "city": "Fairfield",
-      "region": "bay-area",
-      "lat": 38.211,
-      "lng": -122.135,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": "Free",
-      "free": true,
-      "organizer": "Bay Area Riders Forum member ride",
-      "organizerInstagram": null,
-      "website": "https://www.bayarearidersforum.com/forums/threads/berryessa-group-ride-12-12-26.568289/",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "A relaxed, newbie-friendly Bay Area Riders Forum day ride through Wooden Valley, Lake Berryessa and Pope Valley to lunch in Middletown.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://www.bayarearidersforum.com/forums/threads/berryessa-group-ride-12-12-26.568289/",
-          "label": "BARF ride thread",
-          "kind": "community"
-        }
-      ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "BARF forum index (thread still listed)"
-    },
-    {
       "id": "bfmc101-toy-run-2026-12-12",
       "series": "bfmc101-toy-run",
       "title": "BFMC 101 Toy Run & Pancake Breakfast",
@@ -1873,6 +1825,54 @@
       "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "barf-berryessa-group-ride-2026-12-12",
+      "series": "barf-berryessa-group-ride",
+      "title": "Berryessa Group Ride (BARF)",
+      "type": "run",
+      "tags": [
+        "free",
+        "beginner-friendly"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Meet 10:15 am, kickstands up 10:30 at the Arco station in Cordelia. Lunch at Perry's Deli in Middletown.",
+      "venue": "Arco station, Cordelia",
+      "address": "134 Pittman Rd, Fairfield, CA",
+      "city": "Fairfield",
+      "region": "bay-area",
+      "lat": 38.211,
+      "lng": -122.135,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bay Area Riders Forum member ride",
+      "organizerInstagram": null,
+      "website": "https://www.bayarearidersforum.com/forums/threads/berryessa-group-ride-12-12-26.568289/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A relaxed, newbie-friendly Bay Area Riders Forum day ride through Wooden Valley, Lake Berryessa and Pope Valley to lunch in Middletown.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/berryessa-group-ride-12-12-26.568289/",
+          "label": "BARF ride thread",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-12",
+      "verifiedVia": "BARF forum index (thread still listed)"
     },
     {
       "id": "bfc-ventura-county-toy-run-2026-12-12",
@@ -3598,7 +3598,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
@@ -3649,7 +3649,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3699,7 +3699,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3749,7 +3749,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3794,7 +3794,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3843,7 +3843,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3893,7 +3893,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
@@ -3943,7 +3943,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3993,7 +3993,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4038,7 +4038,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4060,7 +4060,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-14",
       "id": "four-corners-mc-ride-to-capitola-2026-12-19",
       "series": "four-corners-mc-group-ride",
       "title": "Four Corners Motorcycle Club Ride to Capitola",
@@ -4091,6 +4091,55 @@
         }
       ],
       "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "hdbc-holiday-meetup-2026-12-19",
+      "series": "hdbc-holiday-meetup",
+      "title": "Hollister Dirt Bike Club Holiday Meetup",
+      "type": "club-party",
+      "tags": [
+        "all-ages",
+        "beginner-friendly"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "10:00",
+      "endTime": "14:00",
+      "timeNote": "The club asks first-timers to stop by the Vintage Lot and say hi.",
+      "venue": "Hollister Hills SVRA, Vintage Lot",
+      "address": "7800 Cienega Rd, Hollister, CA",
+      "city": "Hollister",
+      "region": "central-coast",
+      "lat": 36.853,
+      "lng": -121.402,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free meetup; $5 park entry",
+      "free": false,
+      "organizer": "Hollister Dirt Bike Club",
+      "organizerInstagram": "hollisterdirtbikeclub",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DgbVXs0v53u/",
+      "summary": "The Hollister Dirt Bike Club's Saturday-before-Christmas meetup at Hollister Hills: bring the family, meet the club and ride dirt bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgbVXs0v53u/",
+          "label": "Hollister Dirt Bike Club's Instagram: Dec 19 meetup flyer",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-14"
     },
     {
       "id": "ghost-ryderz-kids-toy-run-2026-12-19",
@@ -4138,7 +4187,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4188,7 +4237,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4238,7 +4287,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -4283,7 +4332,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4329,7 +4378,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4375,7 +4424,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4426,7 +4475,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4476,7 +4525,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4521,7 +4570,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4571,7 +4620,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4622,7 +4671,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4667,7 +4716,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
@@ -4718,7 +4767,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4765,7 +4814,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing sites (Rippin', allevents)"
     },
     {
@@ -5097,7 +5146,7 @@
       "website": "https://www.socalcycleswapmeet.com/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/reel/DgyPZtHTWaD/",
       "summary": "Southern California's big monthly swap: hundreds of vendors, a corral for buying and selling whole bikes, and every make welcome.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5129,10 +5178,8 @@
       ],
       "lastVerified": "2026-12-13",
       "verifiedVia": "Listing sites (StateRide, CycleFish, LightningCustoms)",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/reel/DgyPZtHTWaD/",
-        "flyerSource": "https://www.instagram.com/socalcycleswap/"
-      }
+      "flyerSource": "https://www.instagram.com/socalcycleswap/",
+      "flyerVerified": "2026-12-14"
     },
     {
       "id": "socal-norton-club-run-for-the-roses-2026-12-31",
@@ -5226,7 +5273,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5319,7 +5366,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Event listing"
     },
     {
@@ -6094,6 +6141,56 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "bike-shed-la-sports-bike-day-2027-01-09",
+      "series": "bike-shed-la-sports-bike-day",
+      "title": "Sports Bike Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "From noon. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly sportbike day at its Arts District restaurant and shop: park up, eat and talk bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/sports-bike-day-bike-shed-moto-co-bike-shed-moto-co-los-angeles-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "biker-babes-workshop-2027-01-10",
       "series": "biker-babes-workshop",
       "title": "Biker Babes Motorcycle Workshop for Women",
@@ -6764,12 +6861,14 @@
       "series": "hi-desert-250",
       "title": "Hi Desert 250 (dual-sport ride)",
       "type": "run",
-      "tags": [],
+      "tags": [
+        "beginner-friendly"
+      ],
       "start": "2027-01-30",
       "end": "2027-01-31",
       "startTime": null,
       "endTime": null,
-      "timeNote": "ADV Pulse's 2027 calendar entry, which links Dual Sport West's 2027 flyer (27-HD.pdf), gives Jan 30-31, 2027 (Sat-Sun), with the Heritage Inn in Ridgecrest as the base. RiderPlanet's undated '32nd Annual' page says Jan 29-30 with Thursday/Friday night and Friday/Saturday morning sign-in at the Rodeway-Heritage; its pages carry no year and repeat the same sign-in text every edition, so it doesn't settle 2027. Check the flyer before you go.",
+      "timeNote": "Start and finish each day at the Heritage Inn, Ridgecrest. Sign-in Friday 7-10 pm or Saturday 7:30-8 am at the Heritage/Red Roof. Riders pick two all-day loops: moderate ones open to solo and first-time riders, very long expert ones. Walk-up entries welcome (cash or check).",
       "venue": "Heritage Inn",
       "address": null,
       "city": "Ridgecrest",
@@ -6779,15 +6878,15 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "$130 mail-in entry (received by Jan 18), $140 reservation paid at the ride, $160 walk-up",
       "free": false,
-      "organizer": "Dual Sport West",
+      "organizer": "Countdown (Dual Sport West)",
       "organizerInstagram": null,
       "website": "http://www.dualsportwest.com/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "Dual Sport West's long-running two-day ride on desert loops around Ridgecrest, for quiet, street-legal dual-sport bikes.",
+      "summary": "The 37th Hi Desert 250, Countdown's two-day winter ride on desert loops around Ridgecrest, for quiet, street-legal dual-sport bikes.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -6795,6 +6894,16 @@
       "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "http://www.dualsportwest.com/eventFlyers/27-HD.pdf",
+          "label": "Dual Sport West: 2027 Hi Desert 250 flyer and entry form",
+          "kind": "organizer"
+        },
+        {
+          "url": "http://www.dualsportwest.com/",
+          "label": "Dual Sport West: upcoming rides",
+          "kind": "organizer"
+        },
         {
           "url": "https://www.advpulse.com/?p=127941",
           "label": "ADV Pulse: Hi Desert 250 2027",
@@ -6811,8 +6920,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-13",
-      "verifiedVia": "Listing site (ADV Pulse)"
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's flyer (Dual Sport West)"
     },
     {
       "id": "socal-cycle-swap-2027-01-31",
@@ -6919,8 +7028,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
-      "verifiedVia": "Listing site (FestivalNet)",
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website",
       "flyerPending": null
     },
     {
@@ -7614,6 +7723,56 @@
       "series": "bmw-norcal-february-campout"
     },
     {
+      "id": "death-valley-rally-2027-02-27",
+      "series": "countdown-death-valley-rally",
+      "title": "Death Valley Rally (dual-sport ride)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-27",
+      "end": "2027-03-01",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Three days, point to point: Ridgecrest to Pahrump, then Beatty, then back. Sign-in Friday 7-10 pm or Saturday 7-7:30 am in the Quality Inn lobby, Ridgecrest. No solo riders: enter with at least one buddy. A small overnight bag is carried to each stop. Rain or snow, it goes.",
+      "venue": "Quality Inn (sign-in)",
+      "address": null,
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "lat": 35.623,
+      "lng": -117.671,
+      "geo": "city",
+      "meetup": "Quality Inn lobby, Ridgecrest (sign-in)",
+      "destination": "Pahrump and Beatty, NV, and back",
+      "admission": "$150 mail-in entry (received by Feb 15), $160 reservation paid at the ride, $180 walk-up",
+      "free": false,
+      "organizer": "Countdown (Dual Sport West)",
+      "organizerInstagram": null,
+      "website": "http://www.dualsportwest.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Countdown's three-day dual-sport ride, nicknamed the Cat House Crawl, from Ridgecrest through Death Valley to overnights in Pahrump and Beatty, Nevada, and back.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "http://www.dualsportwest.com/eventFlyers/27-Rally.pdf",
+          "label": "Dual Sport West: 2027 Death Valley Rally flyer and entry form",
+          "kind": "organizer"
+        },
+        {
+          "url": "http://www.dualsportwest.com/",
+          "label": "Dual Sport West: upcoming rides (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's flyer (Dual Sport West)"
+    },
+    {
       "id": "socal-cycle-swap-2027-02-28",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -7871,6 +8030,56 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "News article"
+    },
+    {
+      "id": "death-valley-350-2027-03-13",
+      "series": "countdown-death-valley-350",
+      "title": "Death Valley 350 (dual-sport ride)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Two days, point to point: Ridgecrest through Death Valley to Beatty, NV, and back. Sign-in Friday 7-10 pm or Saturday 7-7:30 am in the Quality Inn lobby, Ridgecrest. No solo riders: enter with at least one buddy. Rain or snow, it goes.",
+      "venue": "Quality Inn (sign-in)",
+      "address": null,
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "lat": 35.623,
+      "lng": -117.671,
+      "geo": "city",
+      "meetup": "Quality Inn lobby, Ridgecrest (sign-in)",
+      "destination": "Beatty, NV, and back",
+      "admission": "$140 mail-in entry (received by Feb 15), $150 reservation paid at the ride, $170 walk-up",
+      "free": false,
+      "organizer": "Countdown (Dual Sport West)",
+      "organizerInstagram": null,
+      "website": "http://www.dualsportwest.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Countdown's two-day dual-sport ride from Ridgecrest over the Panamints and through Death Valley to Beatty, Nevada, and back, with harder single-track options.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "http://www.dualsportwest.com/eventFlyers/27-DV-350.pdf",
+          "label": "Dual Sport West: 2027 Death Valley 350 flyer and entry form",
+          "kind": "organizer"
+        },
+        {
+          "url": "http://www.dualsportwest.com/",
+          "label": "Dual Sport West: upcoming rides (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's flyer (Dual Sport West)"
     },
     {
       "id": "halal-harleys-show-2027-03-14",
@@ -8251,8 +8460,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
-      "statusNote": "Ends Apr 3, not Apr 4 (organizer's site).",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -8709,6 +8918,61 @@
       "flyerVerified": "2026-12-10"
     },
     {
+      "id": "biltwell-100-2027-04-24",
+      "series": "biltwell-100",
+      "title": "Biltwell 100",
+      "type": "race",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-04-17",
+      "end": "2027-04-18",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Two-day desert race with classes from one to four laps. Riders must be 18 or older. Dispersed camping on BLM land.",
+      "venue": "Football Field OHV area, off Hwy 395",
+      "address": null,
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "lat": 35.623,
+      "lng": -117.671,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Biltwell",
+      "organizerInstagram": "biltwell",
+      "website": "https://www.biltwellinc.com/pages/biltwell-100",
+      "ticketUrl": null,
+      "flyer": "https://www.biltwellinc.com/cdn/shop/files/2027-Biltwell-100-Square-Flyer_1.jpg?v=1797268603",
+      "instagramPost": null,
+      "summary": "Biltwell's annual desert race in the Mojave foothills south of Ridgecrest, open to old bikes, new bikes and first-timers, with spectating and camping.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "changed",
+      "statusNote": "Moved from April 24-25 to April 17-18, 2027 (organizer's site).",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-100",
+          "label": "Biltwell 100 page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-events",
+          "label": "Biltwell events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.biltwellinc.com/pages/biltwell-100",
+      "flyerVerified": "2026-12-14",
+      "changedAt": "2026-12-14"
+    },
+    {
       "tags": [],
       "startTime": null,
       "endTime": null,
@@ -8923,61 +9187,6 @@
       "flyerPending": null,
       "flyerSource": "https://www.leesburgbikefest.com",
       "flyerVerified": "2026-12-10"
-    },
-    {
-      "id": "biltwell-100-2027-04-24",
-      "series": "biltwell-100",
-      "title": "Biltwell 100",
-      "type": "race",
-      "tags": [
-        "camping"
-      ],
-      "start": "2027-04-24",
-      "end": "2027-04-25",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Two-day desert race with classes from one to four laps. Riders must be 18 or older. Dispersed camping on BLM land.",
-      "venue": "Football Field OHV area, off Hwy 395",
-      "address": null,
-      "city": "Ridgecrest",
-      "region": "inland-desert",
-      "lat": 35.623,
-      "lng": -117.671,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Biltwell",
-      "organizerInstagram": "biltwell",
-      "website": "https://www.biltwellinc.com/pages/biltwell-100",
-      "ticketUrl": null,
-      "flyer": "https://www.biltwellinc.com/cdn/shop/files/2027-Biltwell-100-Square-Flyer.jpg?v=1793637744",
-      "instagramPost": null,
-      "summary": "Biltwell's annual desert race in the Mojave foothills south of Ridgecrest, open to old bikes, new bikes and first-timers, with spectating and camping.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": false,
-      "sources": [
-        {
-          "url": "https://www.biltwellinc.com/pages/biltwell-100",
-          "label": "Biltwell 100 page",
-          "kind": "organizer"
-        },
-        {
-          "url": "https://www.biltwellinc.com/pages/biltwell-events",
-          "label": "Biltwell events",
-          "kind": "organizer"
-        }
-      ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's website",
-      "flyerSource": "https://www.biltwellinc.com/pages/biltwell-100",
-      "flyerVerified": "2026-12-06",
-      "changedAt": null
     },
     {
       "id": "socal-cycle-swap-2027-04-25",
@@ -9524,7 +9733,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9681,7 +9890,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Community event page (2025)",
       "flyerPending": null
     },
@@ -9805,7 +10014,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
       "grassroots": false,
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "id": "db-motorcycle-fun-run-2027-05-29",
       "title": "DB Motorcycle Fun Run",
       "type": "charity-run",
@@ -10265,7 +10474,7 @@
       "status": "expected",
       "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
       "grassroots": true,
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "id": "vampires-mc-santa-cruz-rally-2027-06-11",
       "title": "Vampires MC Santa Cruz Rally",
       "type": "campout",
@@ -10588,6 +10797,58 @@
       "verifiedVia": "Community forum post (BARF)"
     },
     {
+      "id": "peoples-champ-cooks-corner-2027-06-25",
+      "series": "peoples-champ-party",
+      "title": "People's Champ Party at Cook's Corner (Biltwell)",
+      "type": "shop-party",
+      "tags": [],
+      "start": "2027-06-25",
+      "end": "2027-06-25",
+      "startTime": "15:00",
+      "endTime": null,
+      "timeNote": "Party from about 3 pm; the Champ is crowned around 9 pm in the upper bar. That morning the six finalists ride their bikes about 50 miles from Lake Elsinore to Cook's. It's the Friday of Born-Free weekend.",
+      "venue": "Cook's Corner",
+      "address": "19152 Santiago Canyon Rd, Trabuco Canyon, CA",
+      "city": "Trabuco Canyon",
+      "region": "greater-la",
+      "lat": 33.662,
+      "lng": -117.59,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Biltwell",
+      "organizerInstagram": "biltwell",
+      "website": "https://www.biltwellinc.com/pages/peoples-champ-about",
+      "ticketUrl": null,
+      "flyer": "https://www.biltwellinc.com/cdn/shop/files/People_sChamp-2027-profile-img.jpg?v=1785513313",
+      "instagramPost": null,
+      "summary": "Biltwell's People's Champ finale: the six finalist builders ride in to Cook's Corner for a party where the 2027 Champ is crowned.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biltwellinc.com/pages/peoples-champ-about",
+          "label": "Biltwell: People's Champ 2027 schedule",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.biltwellinc.com/pages/biltwell-events",
+          "label": "Biltwell events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.biltwellinc.com/pages/peoples-champ-about",
+      "flyerVerified": "2026-12-14"
+    },
+    {
       "id": "born-free-2027-06-26",
       "series": "born-free",
       "title": "Born-Free Motorcycle Show",
@@ -10696,7 +10957,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -10847,7 +11108,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -10905,6 +11166,57 @@
       "flyerPending": null,
       "flyerSource": "https://www.2027vannationals.com/product-page/pre-reg-van-july-7-11",
       "flyerVerified": "2026-12-11"
+    },
+    {
+      "id": "super-hooligan-laguna-seca-2027-07-09",
+      "series": "super-hooligan-laguna-seca",
+      "title": "Super Hooligan National Championship at Laguna Seca",
+      "type": "race",
+      "tags": [],
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Round 4 of the 2027 Mission Super Hooligan National Championship, run at the MotoAmerica Superbike Speedfest. Race times and ticket prices aren't posted yet.",
+      "venue": "WeatherTech Raceway Laguna Seca",
+      "address": null,
+      "city": "Monterey",
+      "region": "central-coast",
+      "lat": 36.6,
+      "lng": -121.894,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Super Hooligan National Championship (Roland Sands Design and MotoAmerica)",
+      "organizerInstagram": "rolandsandsdesign",
+      "website": "https://www.superhooligan.com/schedule",
+      "ticketUrl": "https://www.motoamerica.com/event-details/motoamerica-superbike-speedfest-at-monterey-presented-by-law-tigers-2027/",
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DginPWfh47h/",
+      "summary": "Hooligan racing on production-based big twins at Laguna Seca, part of MotoAmerica's Monterey weekend.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.superhooligan.com/schedule",
+          "label": "Super Hooligan: 2027 schedule",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DginPWfh47h/",
+          "label": "Roland Sands Design's Instagram: 2027 Super Hooligan calendar",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website",
+      "flyerVerified": "2026-12-14"
     },
     {
       "id": "idle-hands-show-2027-07-10",
@@ -11424,7 +11736,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -11619,7 +11931,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (allevents)",
       "flyerPending": null
     },
@@ -11979,6 +12291,51 @@
       "flyerVerified": "2026-12-10"
     },
     {
+      "id": "mammoth-300-2027-09-18",
+      "series": "countdown-mammoth-300",
+      "title": "Mammoth 300 (dual-sport ride)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-09-18",
+      "end": "2027-09-19",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Dates from Dual Sport West's 2027 schedule. The entry flyer with sign-in times and fees isn't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "Mammoth Lakes",
+      "region": "inland-desert",
+      "lat": 37.649,
+      "lng": -118.972,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Countdown (Dual Sport West)",
+      "organizerInstagram": null,
+      "website": "http://www.dualsportwest.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Countdown's two-day dual-sport ride on day loops out of Mammoth Lakes in the Eastern Sierra, for street-legal dual-sport bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "http://www.dualsportwest.com/",
+          "label": "Dual Sport West: upcoming rides (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website (Dual Sport West)"
+    },
+    {
       "id": "street-vibrations-fall-rally-2027-09-23",
       "series": "street-vibrations-fall-rally",
       "title": "Street Vibrations Fall Rally",
@@ -12033,7 +12390,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -12092,7 +12449,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -12399,6 +12756,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "bishop-200-2027-10-16",
+      "series": "countdown-bishop-200",
+      "title": "Bishop 200 (dual-sport ride)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-10-16",
+      "end": "2027-10-17",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Dates from Dual Sport West's 2027 schedule. The entry flyer with sign-in times and fees isn't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "Bishop",
+      "region": "inland-desert",
+      "lat": 37.364,
+      "lng": -118.395,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Countdown (Dual Sport West)",
+      "organizerInstagram": null,
+      "website": "http://www.dualsportwest.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Countdown's two-day dual-sport ride on day loops out of Bishop in the Owens Valley, for street-legal dual-sport bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "http://www.dualsportwest.com/",
+          "label": "Dual Sport West: upcoming rides (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website (Dual Sport West)"
+    },
+    {
       "id": "moto-beach-classic-2027-10-16",
       "series": "moto-beach-classic",
       "title": "Moto Beach Classic",
@@ -12444,7 +12846,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -12511,7 +12913,7 @@
       "free": false,
       "organizerInstagram": null,
       "website": "https://rawhydeadventures.com/2027-wildcard-rally-zakar",
-      "ticketUrl": null,
+      "ticketUrl": "https://rawhydeadventures.rezdy.com/788989/2027-wildcard-rally-at-zakar",
       "flyer": null,
       "instagramPost": null,
       "ageLimit": null,
@@ -12519,7 +12921,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-14",
       "id": "rawhyde-wild-card-rally-2027-10-22",
       "series": "rawhyde-wild-card-rally",
       "title": "Wild Card Rally at Zakar (RawHyde Adventures)",
@@ -12527,8 +12929,8 @@
       "start": "2027-10-22",
       "end": "2027-10-24",
       "startTime": null,
-      "timeNote": "Dates, place and price come from a Dec 5, 2026 post in the Bay Area Riders Forum's California ADV events thread, which links RawHyde's 2027 Wild Card Rally page; that page didn't open for the scout. The post places it in Mojave.",
-      "venue": "Zakar (RawHyde Adventures)",
+      "timeNote": "Organizer's page: Oct 22-24, 2027 at ZAKAR, RawHyde's private Mojave Desert facility, $495. Includes GPS tracks for self-guided rides, meals, a Saturday casino night and campfires; half-day beginner and intermediate riding clinics cost extra.",
+      "venue": "ZAKAR (RawHyde Adventures)",
       "address": null,
       "city": "Mojave",
       "region": "inland-desert",
@@ -12545,11 +12947,20 @@
         },
         {
           "url": "https://rawhydeadventures.com/2027-wildcard-rally-zakar",
-          "label": "RawHyde: 2027 Wild Card Rally (not opened)",
+          "label": "RawHyde: 2027 Wild Card Rally at ZAKAR",
           "kind": "organizer"
+        },
+        {
+          "url": "https://ridebdr.com/news/rawhyde-wildcard/",
+          "label": "Backcountry Discovery Routes: Wild Card Rally (2026 edition)",
+          "kind": "news"
         }
       ],
-      "verifiedVia": "Community forum post (BARF)"
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://rawhydeadventures.com/wp-content/uploads/2026/06/wild-card-rally-2.png",
+        "flyerSource": "https://rawhydeadventures.com/2027-wildcard-rally-zakar"
+      }
     },
     {
       "id": "road-to-roses-show-2027-10-23",
@@ -12765,6 +13176,51 @@
       "flyerVerified": "2026-12-08"
     },
     {
+      "id": "lone-pine-300-2027-11-06",
+      "series": "countdown-lone-pine-300",
+      "title": "Lone Pine 300 (dual-sport ride)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-11-06",
+      "end": "2027-11-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Dates from Dual Sport West's 2027 schedule. The entry flyer with sign-in times and fees isn't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "Lone Pine",
+      "region": "inland-desert",
+      "lat": 36.606,
+      "lng": -118.063,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Countdown (Dual Sport West)",
+      "organizerInstagram": null,
+      "website": "http://www.dualsportwest.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Countdown's two-day dual-sport ride on day loops out of Lone Pine below Mount Whitney, for street-legal dual-sport bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "http://www.dualsportwest.com/",
+          "label": "Dual Sport West: upcoming rides (2027 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website (Dual Sport West)"
+    },
+    {
       "id": "vintage-bike-oc-2027-11-14",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -12838,7 +13294,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
       "grassroots": true,
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-14",
       "id": "west-marin-toy-run-2027-11-21",
       "title": "West Marin Toy Run",
       "type": "charity-run",
