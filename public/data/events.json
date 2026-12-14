@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:52:30.000Z",
+  "updated": "2026-12-14T17:54:57.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -9238,6 +9238,60 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "thunder-beach-spring-rally-2027-04-28",
+      "series": "thunder-beach-spring-rally",
+      "title": "Thunder Beach Spring Rally",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors",
+        "bike-show"
+      ],
+      "start": "2027-04-28",
+      "end": "2027-05-02",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Dates from the organizer's site; the 2027 schedule isn't posted yet.",
+      "venue": "Panama City Beach (Frank Brown Park and other rally sites)",
+      "address": null,
+      "city": "Panama City Beach, FL",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Thunder Beach Productions",
+      "organizerInstagram": null,
+      "website": "https://thunderbeachproductions.com/spring-rally/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Panama City Beach's big spring motorcycle rally: national vendors, bike shows, concerts and Gulf Coast riding across several rally sites.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://thunderbeachproductions.com/spring-rally/",
+          "label": "Thunder Beach (organizer): spring rally",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/100759/thunder-beach-motorcycle-rally-spring-2027",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "hanford-swap-flat-track-2027-04-30",
       "series": "hanford-swap-flat-track",
       "title": "Flat Track Racing at the Hanford Swap",
@@ -9245,9 +9299,9 @@
       "tags": [],
       "start": "2027-04-30",
       "end": "2027-04-30",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Friday night. Race classes to be announced.",
+      "startTime": "18:00",
+      "endTime": "22:00",
+      "timeNote": "Races start at 6 pm Friday; gates open at 5:15 pm for race-only spectators, front gates close at 10 pm (organizer's 2027 schedule, subject to change). Classes to be announced.",
       "venue": "Kings Speedway (Kings County Fairgrounds)",
       "address": "801 S 10th Ave, Hanford, CA 93230",
       "city": "Hanford",
@@ -9274,12 +9328,17 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.hanfordcycleswap.com/new-page",
+          "label": "Hanford Cycle Swap: 2027 schedule",
+          "kind": "organizer"
+        },
+        {
           "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
           "kind": "organizer"
         },
         {
           "url": "https://hanfordcycleswap.com/",
-          "label": "Hanford Cycle Swap website (still shows 2026 info as of Dec 6, 2026)",
+          "label": "Hanford Cycle Swap website",
           "kind": "organizer"
         },
         {
@@ -9288,8 +9347,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-08",
-      "verifiedVia": "Organizer's Instagram",
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website",
       "flyerVerified": "2026-12-08",
       "flyerPending": null
     },
@@ -9305,9 +9364,9 @@
       ],
       "start": "2027-04-30",
       "end": "2027-05-01",
-      "startTime": null,
+      "startTime": "11:00",
       "endTime": null,
-      "timeNote": "2026 hours: Friday vendor and early-bird load-in from 11 am; Saturday general admission 8 am to 3 pm, bike show winners at 1 pm. 2027 hours not posted yet.",
+      "timeNote": "Organizer's 2027 schedule (subject to change): Friday Apr 30 gates open 11 am for vendors, swap admission and ride-in campers; flat track races at 6 pm; front gates close 10 pm (be inside by then if camping). Saturday May 1 gates open 6 am, bike show load-in 6 to 9 am, awards at 1 pm.",
       "venue": "Kings County Fairgrounds",
       "address": "801 S 10th Ave, Hanford, CA 93230",
       "city": "Hanford",
@@ -9317,14 +9376,14 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "2026 prices: $15 a day, kids under 12 free. Bike show entry $25 with one day's admission.",
+      "admission": "Ride-in camping passes from $10 (organizer's site). 2026 day admission was $15, kids under 12 free; bike show entry was $25 with a day's admission.",
       "free": false,
       "organizer": "The Cycle Swap (Mike \"Otto\" Deutsch)",
       "organizerInstagram": "thecycleswap",
       "website": "https://hanfordcycleswap.com/",
       "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgHFmH9vlEW/",
+      "flyer": "https://static1.squarespace.com/static/6af25cb85f0e53440e23c575/t/6b1f3b81516c9940b5319564/1797208961501/APRIL+30+%2B+MAY+1+2027.png?format=1500w",
+      "instagramPost": null,
       "summary": "The Hanford Cycle Swap, a two-day spring motorcycle swap meet and bike show at the Kings County Fairgrounds, now in its sixth decade. For 2027 it adds Friday-night flat track racing at Kings Speedway on the fairgrounds.",
       "ageLimit": null,
       "rainPlan": null,
@@ -9334,12 +9393,17 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.hanfordcycleswap.com/new-page",
+          "label": "Hanford Cycle Swap: 2027 schedule",
+          "kind": "organizer"
+        },
+        {
           "label": "Event flyer (Flat Track Racing at the Hanford Swap), sent in by Moto Cal, Dec 6, 2026",
           "kind": "organizer"
         },
         {
           "url": "https://hanfordcycleswap.com/",
-          "label": "Hanford Cycle Swap website (still shows 2026 info as of Dec 6, 2026)",
+          "label": "Hanford Cycle Swap website (2027 dates graphic)",
           "kind": "organizer"
         },
         {
@@ -9358,9 +9422,10 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Event flyer",
-      "flyerVerified": "2026-12-10"
+      "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website",
+      "flyerVerified": "2026-12-14",
+      "flyerSource": "https://hanfordcycleswap.com/"
     },
     {
       "id": "vintage-torque-fest-2027-04-30",
