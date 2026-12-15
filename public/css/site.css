@@ -927,3 +927,17 @@ html.pg-bar .pg-title { font-size: 1.7rem; }
   .bd-tabs { gap: 4px; }
   .bd-tabs a { padding: 9px 11px; font-size: 1.02rem; }
 }
+
+/* Signing in: password, emailed link, texted code (Dec 15) */
+.bd-form .f { display: grid; gap: 5px; align-content: start; font-weight: 650; }
+.bd-one { grid-template-columns: minmax(0, 1fr); max-width: 460px; }
+.bd-one[hidden], .bd-forgot[hidden] { display: none; }
+.bd-one .form-msg:empty { display: none; }
+.bd-pw { display: flex; gap: 6px; }
+.bd-pw input { flex: 1 1 auto; min-width: 0; }
+.bd-pw .btn { flex: none; min-width: 72px; }
+.bd-textbtn { border: 0; padding: 10px 4px; background: none; color: var(--accent-text); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.bd-or { display: flex; align-items: center; gap: 12px; max-width: 460px; margin: 18px 0 12px; color: var(--ink-2); font-size: 0.88rem; }
+.bd-or::before, .bd-or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+.bd-newhere { margin: 20px 0 0; }
+#bd-code, #bd-phone-code { margin-top: 14px; }
