@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:58:52.000Z",
+  "updated": "2026-12-15T12:03:54.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -3557,6 +3557,51 @@
       "verifiedVia": "Listing sites (StateRide, LightningCustoms)"
     },
     {
+      "id": "ccmc-white-elephant-2026-12-16",
+      "series": "ccmc-white-elephant",
+      "title": "Capital City MC White Elephant Gift Exchange",
+      "type": "club-party",
+      "tags": [],
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "startTime": "19:00",
+      "endTime": null,
+      "timeNote": "7 pm at the club. RSVP on Meetup, which has the address. Gifts up to $25, no alcohol.",
+      "venue": "Capital City Motorcycle Club",
+      "address": null,
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.582,
+      "lng": -121.494,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Bring a wrapped gift up to $25",
+      "free": false,
+      "organizer": "Capital City Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754205/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Sacramento's Capital City Motorcycle Club opens its holiday gift swap to riders who sign up on Meetup.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754205/",
+          "label": "Capital City Motorcycle Club on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's Meetup page"
+    },
+    {
       "id": "barf-skipsmas-2026-12-16",
       "series": "barf-skipsmas",
       "title": "Skipsmas Meet and Gift Exchange",
@@ -3600,7 +3645,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
@@ -3651,7 +3696,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3701,7 +3746,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3751,7 +3796,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3796,7 +3841,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3845,7 +3890,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3895,7 +3940,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
@@ -3904,7 +3949,7 @@
     {
       "id": "c-m-foreign-parts-swap-2026-12-19",
       "series": "c-m-foreign-parts-swap",
-      "title": "C&M Foreign Motorcycle Parts Swap Meet",
+      "title": "C&F Foreign Motorcycle Parts Swap Meet (last one)",
       "type": "swap-meet",
       "tags": [
         "swap-area"
@@ -3912,9 +3957,9 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "startTime": "09:00",
-      "endTime": null,
-      "timeNote": "Date from a listing site (Rippin'), which took it from a flyer posted in a rider community group. Entry price not posted.",
-      "venue": "C&M Foreign Motorcycle Parts",
+      "endTime": "13:00",
+      "timeNote": "9 am to 1 pm. Billed as the final one: the shop is selling parts at more than half off, and bikes too. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "C&F Foreign Motorcycle Parts",
       "address": "725 N Benson Ave, Upland, CA 91786",
       "city": "Upland",
       "region": "inland-desert",
@@ -3925,13 +3970,13 @@
       "destination": null,
       "admission": null,
       "free": false,
-      "organizer": "C&M Foreign Motorcycle Parts",
+      "organizer": "C&F Foreign Motorcycle Parts",
       "organizerInstagram": null,
       "website": null,
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "A parts swap meet at an Upland motorcycle parts shop.",
+      "summary": "The last in a run of parking-lot swaps at an Upland foreign-bike parts shop that's clearing out its inventory.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -3940,13 +3985,18 @@
       "grassroots": true,
       "sources": [
         {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
           "url": "https://live.rippin.app/meets/c-m-foreign-motorcycle-parts-swap-meet-725-n-benson-ave-upland-ca-91786",
           "label": "Rippin listing",
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "coffeyshop-choppers-ride-out-2026-12-19",
@@ -3995,7 +4045,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4040,7 +4090,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4062,7 +4112,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "id": "four-corners-mc-ride-to-capitola-2026-12-19",
       "series": "four-corners-mc-group-ride",
       "title": "Four Corners Motorcycle Club Ride to Capitola",
@@ -4192,7 +4242,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-14"
     },
@@ -4243,7 +4293,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -4292,7 +4342,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4342,7 +4392,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4408,9 +4458,9 @@
       "tags": [],
       "start": "2026-12-19",
       "end": "2026-12-19",
-      "startTime": "08:00",
+      "startTime": "08:30",
       "endTime": null,
-      "timeNote": "Rippin' lists 8 am at the shop; the group's Meetup page has the kickstands-up time. Details from a listing site (Rippin').",
+      "timeNote": "Meet 8 am, pre-ride talk 8:15, kickstands up 8:30. Intermediate riders: long distance and twisties. Lunch in Julian, then back toward Temecula.",
       "venue": "Lifestyle Cycles (start)",
       "address": "1510 N State College Blvd, Anaheim, CA",
       "city": "Anaheim",
@@ -4437,6 +4487,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317375374/",
+          "label": "Lifestyle Cycles Riding Group on Meetup",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/ride-to-julian-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806",
           "label": "Rippin' listing",
           "kind": "aggregator"
@@ -4447,7 +4502,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -4492,7 +4547,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4538,7 +4593,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4591,7 +4646,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "flyerSource": "https://www.pasadenamotorcycleclub.com/",
       "flyerVerified": "2026-12-14"
@@ -4638,7 +4693,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4689,7 +4744,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4739,7 +4794,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4784,7 +4839,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4881,7 +4936,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4988,6 +5043,54 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "cycle-gear-rancho-cordova-toy-drive-2026-12-20",
+      "series": "cycle-gear-rancho-cordova-toy-drive",
+      "title": "Cycle Gear Toy Drive for Shriners Children's (Rancho Cordova)",
+      "type": "charity-run",
+      "tags": [
+        "all-ages",
+        "food"
+      ],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "From 11 am, with coffee, hot chocolate and desserts. A meetup at the store, not a group ride.",
+      "venue": "Cycle Gear Rancho Cordova",
+      "address": "10910 Olson Dr, Rancho Cordova, CA 95670",
+      "city": "Rancho Cordova",
+      "region": "sacramento",
+      "lat": 38.589,
+      "lng": -121.303,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Bring a toy",
+      "free": false,
+      "organizer": "Capital City Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763410/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Riders drop off toys for Shriners Children's Hospital at the Rancho Cordova Cycle Gear, joined by the Capital City Motorcycle Club.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763410/",
+          "label": "Capital City Motorcycle Club on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's Meetup page"
+    },
+    {
       "id": "moto-girly-pops-sunset-ride-2026-12-20",
       "series": "moto-girly-pops-ride",
       "title": "Moto Girly Pops Sunset Ride (Oceanside)",
@@ -5081,7 +5184,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
@@ -5132,7 +5235,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5192,7 +5295,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "changedAt": "2026-12-14"
     },
@@ -5240,7 +5343,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing sites (Rippin', allevents)"
     },
     {
@@ -5335,7 +5438,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5723,7 +5826,7 @@
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "The chapter's day-after-Christmas ride through North County, ending the way the movie does: at a Chinese restaurant.",
+      "summary": "The chapter's day-after-Christmas ride through North County, finishing at a Chinese restaurant in Escondido.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -5798,9 +5901,9 @@
       "tags": [],
       "start": "2026-12-27",
       "end": "2026-12-27",
-      "startTime": "08:45",
+      "startTime": "09:00",
       "endTime": null,
-      "timeNote": "Rippin' lists 8:45 am at the shop. Details from a listing site (Rippin').",
+      "timeNote": "Meet 8:30 am, pre-ride talk 8:45, kickstands up 9 sharp.",
       "venue": "Lifestyle Cycles (start)",
       "address": "1510 N State College Blvd, Anaheim, CA",
       "city": "Anaheim",
@@ -5827,6 +5930,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317328490/",
+          "label": "Lifestyle Cycles Riding Group on Meetup",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/bike-shed-breakfast-ride-lifestyle-cycles-anaheim-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca",
           "label": "Rippin' listing",
           "kind": "aggregator"
@@ -5837,7 +5945,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -6014,11 +6122,11 @@
       "tags": [],
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "startTime": null,
+      "startTime": "11:00",
       "endTime": null,
-      "timeNote": "Start time not posted. Off-road ride; dirt or dual-sport bikes. Date from a listing site (Rippin').",
-      "venue": "Pozo OHV area",
-      "address": null,
+      "timeNote": "From 11 am at the campground staging area. Off-road and dual-sport riding. Time and place from a listing (The Biker Nation).",
+      "venue": "Navajo Flat Campground (Pozo riding area)",
+      "address": "11156 Red Hill Rd, Santa Margarita, CA",
       "city": "Pozo",
       "region": "central-coast",
       "lat": 35.302,
@@ -6046,10 +6154,62 @@
           "url": "https://live.rippin.app/meets/ccma-new-year-s-day-ride-aka-the-hangover-pozo-ohv-area-pozo-ca",
           "label": "Rippin listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.bikernation.biz/pages/motorcycle-event/ccma-cctra-new-years-day-hangover-ride",
+          "label": "The Biker Nation: CCMA / CCTRA Hangover Ride 2027",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (The Biker Nation)"
+    },
+    {
+      "id": "ccmc-new-year-ride-2027-01-01",
+      "series": "ccmc-new-year-ride",
+      "title": "Capital City MC New Year's Day Breakfast Ride",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Kickstands up at 9 am. RSVP on Meetup, which has the meeting address.",
+      "venue": "Capital City Motorcycle Club (start)",
+      "address": null,
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.582,
+      "lng": -121.494,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Breakfast at a local historic restaurant",
+      "admission": null,
+      "free": false,
+      "organizer": "Capital City Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Sacramento club's first ride of the year, out to breakfast at a historic local restaurant. New riders are welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/",
+          "label": "Capital City Motorcycle Club on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "gilroy-burrito-run-2027-01-01",
@@ -6096,8 +6256,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Event listing"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "new-year-good-vibes-ride-2027-01-01",
@@ -6414,9 +6574,9 @@
       "tags": [],
       "start": "2027-01-02",
       "end": "2027-01-02",
-      "startTime": "09:00",
+      "startTime": "09:30",
       "endTime": null,
-      "timeNote": "Rippin' lists 9 am at the shop. Details from a listing site (Rippin').",
+      "timeNote": "Meet 9 am, pre-ride talk 9:15, kickstands up 9:30. Intermediate riders: freeway, then back roads. The ride ends at Josie's.",
       "venue": "Lifestyle Cycles (start)",
       "address": "1510 N State College Blvd, Anaheim, CA",
       "city": "Anaheim",
@@ -6443,6 +6603,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317328934/",
+          "label": "Lifestyle Cycles Riding Group on Meetup",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/josie-s-hideout-ride-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806",
           "label": "Rippin' listing",
           "kind": "aggregator"
@@ -6453,8 +6618,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "bike-shed-la-adv-sundays-2027-01-03",
@@ -8963,6 +9128,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "lifestyle-cycles-chopper-fest-ride-2027-02-06",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Ride to David Mann Chopper Fest",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Meet 7:30 am, pre-ride talk 7:45, kickstands up 8. All freeway, open to all riders. Chopper Fest admission is separate.",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "Ventura County Fairgrounds (David Mann Chopper Fest)",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group rolls up the freeway from Anaheim to Chopper Fest in Ventura.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317329091/",
+          "label": "Lifestyle Cycles Riding Group on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's Meetup page"
+    },
+    {
       "id": "socal-norton-club-bike-shed-2027-02-06",
       "series": "socal-norton-club-ride",
       "title": "SoCal Norton Club at Bike Shed LA",
@@ -10131,7 +10341,7 @@
       "organizerInstagram": "t.r.o.g._official",
       "website": "https://www.theraceofgentlemen.com/",
       "ticketUrl": "https://www.theraceofgentlemen.com/payment-and-event-info-1",
-      "flyer": null,
+      "flyer": "https://images.squarespace-cdn.com/content/v1/6288c9eae41b241b627881cf/99c07a1a-5323-4d76-bf8a-76416cf0e86f/MECH.trog_speed.revised%2B%283%29.png?format=1500w",
       "instagramPost": null,
       "summary": "TROG brings its antique motorcycle and hot rod beach races to the Texas coast, with an exhibition, bands and drinks.",
       "ageLimit": null,
@@ -10153,7 +10363,9 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.theraceofgentlemen.com/",
+      "flyerVerified": "2026-12-15"
     },
     {
       "id": "the-californian-2027-03-06",
@@ -11886,7 +12098,7 @@
       "organizerInstagram": null,
       "website": "https://www.alrdoc.org/eventView.php?event_id=5729",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://alrdoc.org/sites/alrdoc/uploads/legacy_run/legacy_run_2027_logo.png",
       "instagramPost": null,
       "summary": "A multi-day statewide ride by the American Legion Riders that raises money for the Legion's scholarships for children of fallen and disabled veterans.",
       "ageLimit": null,
@@ -11903,7 +12115,9 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.alrdoc.org/eventView.php?event_id=5729",
+      "flyerVerified": "2026-12-15"
     },
     {
       "id": "hanford-swap-flat-track-2027-04-30",
@@ -12076,7 +12290,7 @@
       "organizerInstagram": null,
       "website": "https://the1moto.com/",
       "ticketUrl": "https://www.tixr.com/groups/1moto/events/the-one-motorcycle-show-portland-217238",
-      "flyer": null,
+      "flyer": "https://images.squarespace-cdn.com/content/623bdf4be2fc8d2b4187a218/201e1336-34b9-4e82-a1e4-09c9e111247f/logo-wordmark-yellow.png",
       "instagramPost": null,
       "summary": "Portland's big custom show, now in its 18th year: more than 300 builds inside the Zidell Yards barge building, with bands and stunt shows.",
       "ageLimit": null,
@@ -12098,7 +12312,9 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://the1moto.com/",
+      "flyerVerified": "2026-12-15"
     },
     {
       "id": "vintage-torque-fest-2027-04-30",
@@ -12308,7 +12524,11 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "AMA District 36 schedule"
+      "verifiedVia": "AMA District 36 schedule",
+      "flyerPending": {
+        "flyer": "https://ama-d36.org/wp-content/uploads/2026/12/DS-Promo-2027rev.png",
+        "flyerSource": "https://ama-d36.org/dual-sport-adventure-rides/"
+      }
     },
     {
       "id": "vintage-bike-oc-2027-05-09",
@@ -12822,8 +13042,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Community event page (2025)",
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Searched for 2027 dates (not posted)",
       "flyerPending": null
     },
     {
@@ -13004,7 +13224,7 @@
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "A holiday-weekend rally in Long Beach for vintage Vespas and Lambrettas, metal bodies only.",
+      "summary": "A holiday-weekend rally in Long Beach for vintage Vespas and Lambrettas.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -13045,7 +13265,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
       "grassroots": false,
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "id": "db-motorcycle-fun-run-2027-05-29",
       "title": "DB Motorcycle Fun Run",
       "type": "charity-run",
@@ -13550,7 +13770,7 @@
       "status": "expected",
       "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
       "grassroots": true,
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "id": "vampires-mc-santa-cruz-rally-2027-06-11",
       "title": "Vampires MC Santa Cruz Rally",
       "type": "campout",
@@ -13910,7 +14130,7 @@
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "Northern California's big antique motorcycle meet: two days of old-bike swap spaces, a judged show and plenty of machines from before your grandfather.",
+      "summary": "Northern California's antique motorcycle meet: two days of old-bike swap spaces, a judged show and vintage machines on the Dixon fairgrounds, free to the public.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -14235,7 +14455,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -15174,8 +15394,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "socal-norton-club-chilao-night-ride-2027-08-21",
@@ -15416,8 +15636,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (allevents)",
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Searched for 2027 dates (not posted)",
       "flyerPending": null
     },
     {
@@ -16029,7 +16249,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -16473,8 +16693,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
       "id": "biltwell-150-2027-10-22",
@@ -16960,9 +17180,9 @@
       ],
       "start": "2027-11-07",
       "end": "2027-11-07",
-      "startTime": null,
+      "startTime": "08:00",
       "endTime": null,
-      "timeNote": "A Sunday morning. People's-choice ballots are counted at 9:30 am, awards at 10.",
+      "timeNote": "A Sunday morning. In past years bikes roll in from 8 am for coffee and donuts and a 75-mile group ride follows the show. People's-choice ballots are counted at 9:30, awards at 10.",
       "venue": "Hansen Dam Recreation Area",
       "address": null,
       "city": "Lake View Terrace",
@@ -16992,6 +17212,11 @@
           "url": "https://socalnorton.com/calender/",
           "label": "SoCal Norton Club calendar",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.motorcycleclassics.com/classic-motorcycle-touring/classic-motorcycle-events/winter-calendar-zm0z26ndmgos/",
+          "label": "Motorcycle Classics calendar (2026 rally details)",
+          "kind": "news"
         }
       ],
       "lastVerified": "2026-12-15",
@@ -17126,7 +17351,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
       "grassroots": true,
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "id": "west-marin-toy-run-2027-11-21",
       "title": "West Marin Toy Run",
       "type": "charity-run",
