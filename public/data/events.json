@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:53:43.000Z",
+  "updated": "2026-12-15T11:55:41.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -4848,7 +4848,7 @@
       "end": "2026-12-20",
       "startTime": "08:30",
       "endTime": null,
-      "timeNote": "From 8:30 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "timeNote": "From 8:30 am. Third Sunday of the month.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -4862,7 +4862,7 @@
       "free": false,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -4875,6 +4875,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://bikeshedmotoclub.com/events/sunday-thunder-american-v-twins/2026-12-20/",
+          "label": "Bike Shed calendar: Sunday Thunder American V-Twins",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/american-v-twins-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
           "label": "Rippin' listing",
           "kind": "aggregator"
@@ -4885,8 +4890,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "moto-girly-pops-sunset-ride-2026-12-20",
@@ -5502,7 +5507,7 @@
       "end": "2026-12-26",
       "startTime": "08:30",
       "endTime": null,
-      "timeNote": "From 8:30 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "timeNote": "From 8:30 am. Fourth Saturday of the month.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -5516,7 +5521,7 @@
       "free": false,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -5529,6 +5534,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://bikeshedmotoclub.com/events/british-bike-day/2026-12-26/",
+          "label": "Bike Shed calendar: British Bike Day",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021-6c9290",
           "label": "Rippin' listing",
           "kind": "aggregator"
@@ -5539,8 +5549,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "speed-kings-kickstands-coffee-2026-12-27",
@@ -5718,7 +5728,7 @@
       "end": "2026-12-31",
       "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Leaves at 10 am; if the weather allows, the ride heads up to Chilao. Ride maps handed out. Details from listing sites.",
+      "timeNote": "Meet at the pub; listing sites give a 10 am departure. Weather permitting, the ride goes up to Chilao School. Ride maps handed out before you leave.",
       "venue": "Lucky Baldwin's Trappiste Pub",
       "address": "1770 E Colorado Blvd, Pasadena, CA",
       "city": "Pasadena",
@@ -5727,12 +5737,12 @@
       "lng": -118.144,
       "geo": "city",
       "meetup": null,
-      "destination": null,
+      "destination": "Chilao School, Angeles Crest Highway (weather permitting)",
       "admission": null,
       "free": false,
       "organizer": "SoCal Norton Club",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://socalnorton.com/calender/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -5745,6 +5755,11 @@
       "grassroots": true,
       "sources": [
         {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        },
+        {
           "url": "https://allevents.in/pasadena/new-years-eve-run-for-the-roses/200029681294515",
           "label": "allevents listing",
           "kind": "aggregator"
@@ -5755,8 +5770,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (allevents)"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
@@ -6156,9 +6171,9 @@
       "tags": [],
       "start": "2027-01-02",
       "end": "2027-01-02",
-      "startTime": "09:00",
+      "startTime": "08:30",
       "endTime": null,
-      "timeNote": "From 9 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "timeNote": "Gates open 8:30 am, restaurant at 9. First Saturday of the month. Ducati Riders of Orange County usually ride up as a group.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -6172,11 +6187,11 @@
       "free": false,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "Bike Shed Moto Co's monthly morning meet for Italian bikes at its Arts District restaurant and shop.",
+      "summary": "Bike Shed Moto Co's monthly morning meet for Italian bikes, Ducati to Vespa, at its Arts District restaurant and shop.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -6184,6 +6199,11 @@
       "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://bikeshedmotoclub.com/events/italian-motorcycle-gathering-day/2027-01-02/",
+          "label": "Bike Shed calendar: Italian Motorcycle Gathering Day",
+          "kind": "organizer"
+        },
         {
           "url": "https://live.rippin.app/meets/italian-bikes-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
           "label": "Rippin' listing",
@@ -6195,8 +6215,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "lifestyle-cycles-josies-hideout-ride-2027-01-02",
@@ -6251,14 +6271,14 @@
     {
       "id": "bike-shed-la-adv-sundays-2027-01-03",
       "series": "bike-shed-la-adv-sundays",
-      "title": "ADV Sundays at Bike Shed LA",
-      "type": "bike-night",
+      "title": "Adventure Bike Ride from Bike Shed LA",
+      "type": "run",
       "tags": [],
       "start": "2027-01-03",
       "end": "2027-01-03",
-      "startTime": "12:00",
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "From noon. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "timeNote": "Meet 9 am for coffee, kickstands up 10 am. First Sunday of the month. Off-road tires required; all skill levels. Back at the Shed for lunch.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -6266,24 +6286,29 @@
       "lat": 34.052,
       "lng": -118.244,
       "geo": "city",
-      "meetup": null,
+      "meetup": "Bike Shed Moto Co, 1580 Industrial St, Los Angeles",
       "destination": null,
       "admission": null,
       "free": false,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "Bike Shed Moto Co's monthly meet for adventure and dual-sport bikes at its Arts District restaurant and shop.",
+      "summary": "A hosted monthly trail ride for adventure bikes that starts and ends at Bike Shed Moto Co in the Arts District.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "changed",
+      "statusNote": "It's a morning ride: meet at 9 am, not a noon meet (Bike Shed's own calendar).",
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://bikeshedmotoclub.com/events/adventure-bike-ride-morning/2027-01-03/",
+          "label": "Bike Shed calendar: Adventure Bike Ride",
+          "kind": "organizer"
+        },
         {
           "url": "https://live.rippin.app/meets/adv-sundays-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
           "label": "Rippin' listing",
@@ -6295,8 +6320,9 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website",
+      "changedAt": "2026-12-15"
     },
     {
       "id": "ie-litas-first-ride-2027-01-03",
@@ -6719,12 +6745,14 @@
       "series": "bike-shed-la-sports-bike-day",
       "title": "Sports Bike Day at Bike Shed LA",
       "type": "bike-night",
-      "tags": [],
+      "tags": [
+        "free"
+      ],
       "start": "2027-01-09",
       "end": "2027-01-09",
-      "startTime": "12:00",
-      "endTime": null,
-      "timeNote": "From noon. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "timeNote": "9 am to 5 pm. Second Saturday of the month. Open to the public.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -6734,11 +6762,11 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
-      "free": false,
+      "admission": "Free",
+      "free": true,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -6746,10 +6774,15 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "changed",
+      "statusNote": "Starts at 9 am, not noon (Bike Shed's own calendar).",
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://bikeshedmotoclub.com/events/sports-bike-day/",
+          "label": "Bike Shed calendar: Sports Bike Day, 9 am to 5 pm",
+          "kind": "organizer"
+        },
         {
           "url": "https://live.rippin.app/meets/sports-bike-day-bike-shed-moto-co-bike-shed-moto-co-los-angeles-ca",
           "label": "Rippin' listing",
@@ -6761,8 +6794,9 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website",
+      "changedAt": "2026-12-15"
     },
     {
       "id": "biker-babes-workshop-2027-01-10",
@@ -6914,6 +6948,51 @@
       ],
       "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "socal-norton-club-old-place-2027-01-10",
+      "series": "socal-norton-club-ride",
+      "title": "SoCal Norton Club Ride to the Old Place",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Leaves at 10 am sharp.",
+      "venue": "Cafe 50's (start)",
+      "address": "11623 Santa Monica Blvd, Los Angeles, CA",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.045,
+      "lng": -118.459,
+      "geo": "city",
+      "meetup": "Cafe 50's, 11623 Santa Monica Blvd, Los Angeles",
+      "destination": "The Old Place, Cornell",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The SoCal Norton Club opens its year with a ride from West LA into the Santa Monica Mountains for lunch at the Old Place.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "vintage-bike-oc-2027-01-10",
@@ -7577,7 +7656,7 @@
       "end": "2027-01-17",
       "startTime": "08:30",
       "endTime": null,
-      "timeNote": "From 8:30 am. Monthly. Details from a listing site (Adam's SoCal Moto Calendar).",
+      "timeNote": "From 8:30 am. Third Sunday of the month.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -7591,7 +7670,7 @@
       "free": false,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -7604,13 +7683,18 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://bikeshedmotoclub.com/events/sunday-thunder-american-v-twins/",
+          "label": "Bike Shed calendar: Sunday Thunder American V-Twins",
+          "kind": "organizer"
+        },
+        {
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "label": "Adam's SoCal Moto Calendar (Teamup)",
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "frisco-choppers-bike-show-2027-01-17",
@@ -7910,7 +7994,7 @@
       "end": "2027-01-23",
       "startTime": "08:30",
       "endTime": null,
-      "timeNote": "From 8:30 am. Rippin' lists it as a monthly meet. Details from a listing site (Rippin').",
+      "timeNote": "From 8:30 am. Fourth Saturday of the month.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -7924,7 +8008,7 @@
       "free": false,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -7937,6 +8021,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://bikeshedmotoclub.com/events/british-bike-day/",
+          "label": "Bike Shed calendar: British Bike Day",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021",
           "label": "Rippin' listing",
           "kind": "aggregator"
@@ -7947,8 +8036,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "fire-group-805-poker-run-2027-01-23",
@@ -8056,6 +8145,51 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "socal-norton-club-schoenwald-2027-01-24",
+      "series": "socal-norton-club-ride",
+      "title": "SoCal Norton Club: Schoenwald Motorcycle Collection",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Leaves at 9 am sharp. Maps handed out beforehand.",
+      "venue": "Cafe 50's (start)",
+      "address": "11623 Santa Monica Blvd, Los Angeles, CA",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.045,
+      "lng": -118.459,
+      "geo": "city",
+      "meetup": "Cafe 50's, 11623 Santa Monica Blvd, Los Angeles",
+      "destination": "Schoenwald Motorcycle Collection, Camarillo",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A club ride to Camarillo to see one of Southern California's best private collections of British motorcycles, opened for the day by the family.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "vfw-1679-bike-night-2027-01-26",
@@ -8593,9 +8727,9 @@
       "tags": [],
       "start": "2027-02-06",
       "end": "2027-02-06",
-      "startTime": "09:00",
+      "startTime": "08:30",
       "endTime": null,
-      "timeNote": "First Saturday of the month. Ducati Riders of Orange County ride in: meet 9 am at 17966 Brookhurst St, Fountain Valley (kickstands up 9:15), or 9:45 am at the Bike Shed. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "timeNote": "Gates open 8:30 am, restaurant at 9. First Saturday of the month. Ducati Riders of Orange County usually ride up as a group.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -8609,11 +8743,11 @@
       "free": false,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "Bike Shed Moto Co's monthly morning meet for Italian bikes at its Arts District restaurant and shop.",
+      "summary": "Bike Shed Moto Co's monthly morning meet for Italian bikes, Ducati to Vespa, at its Arts District restaurant and shop.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -8621,6 +8755,11 @@
       "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://bikeshedmotoclub.com/events/italian-motorcycle-gathering-day/2027-02-06/",
+          "label": "Bike Shed calendar: Italian Motorcycle Gathering Day",
+          "kind": "organizer"
+        },
         {
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "label": "Adam's SoCal Moto Calendar (Teamup)",
@@ -8633,19 +8772,19 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "verifiedVia": "Organizer's website"
     },
     {
-      "id": "bike-shed-la-adv-sundays-2027-02-07",
-      "series": "bike-shed-la-adv-sundays",
-      "title": "ADV Sundays at Bike Shed LA",
+      "id": "socal-norton-club-bike-shed-2027-02-06",
+      "series": "socal-norton-club-ride",
+      "title": "SoCal Norton Club at Bike Shed LA",
       "type": "bike-night",
       "tags": [],
-      "start": "2027-02-07",
-      "end": "2027-02-07",
-      "startTime": "12:00",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "startTime": "13:00",
       "endTime": null,
-      "timeNote": "From noon, first Sunday of the month. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "timeNote": "From 1 pm. No group ride; just show up, on a bike if you can.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -8657,13 +8796,58 @@
       "destination": null,
       "admission": null,
       "free": false,
-      "organizer": "Bike Shed Moto Co",
+      "organizer": "SoCal Norton Club",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://socalnorton.com/calender/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "Bike Shed Moto Co's monthly meet for adventure and dual-sport bikes at its Arts District restaurant and shop.",
+      "summary": "An afternoon hang with the SoCal Norton Club at Bike Shed's downtown LA restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "bike-shed-la-adv-sundays-2027-02-07",
+      "series": "bike-shed-la-adv-sundays",
+      "title": "Adventure Bike Ride from Bike Shed LA",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Meet 9 am for coffee, kickstands up 10 am. First Sunday of the month. Off-road tires required; all skill levels. Back at the Shed for lunch.",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": "Bike Shed Moto Co, 1580 Industrial St, Los Angeles",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": "https://bikeshedmotoclub.com/events/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A hosted monthly trail ride for adventure bikes that starts and ends at Bike Shed Moto Co in the Arts District.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -8671,6 +8855,11 @@
       "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://bikeshedmotoclub.com/events/adventure-bike-ride-morning/2027-02-07/",
+          "label": "Bike Shed calendar: Adventure Bike Ride",
+          "kind": "organizer"
+        },
         {
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "label": "Adam's SoCal Moto Calendar (Teamup)",
@@ -8683,7 +8872,7 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "norcal-cycle-car-swap-2027-02-07",
@@ -9058,9 +9247,9 @@
       ],
       "start": "2027-02-13",
       "end": "2027-02-13",
-      "startTime": "12:00",
-      "endTime": null,
-      "timeNote": "From noon, second Saturday of the month. Free entry, any sportbike. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "timeNote": "9 am to 5 pm. Second Saturday of the month. Open to the public.",
       "venue": "Bike Shed Moto Co",
       "address": "1580 Industrial St, Los Angeles, CA 90021",
       "city": "Los Angeles",
@@ -9074,7 +9263,7 @@
       "free": true,
       "organizer": "Bike Shed Moto Co",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://bikeshedmotoclub.com/events/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -9087,6 +9276,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://bikeshedmotoclub.com/events/sports-bike-day/",
+          "label": "Bike Shed calendar: Sports Bike Day, 9 am to 5 pm",
+          "kind": "organizer"
+        },
+        {
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "label": "Adam's SoCal Moto Calendar (Teamup)",
           "kind": "aggregator"
@@ -9098,7 +9292,7 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "modesto-swap-pancake-breakfast-2027-02-13",
@@ -9726,16 +9920,17 @@
     {
       "id": "the-californian-2027-03-06",
       "series": "the-californian",
-      "title": "The Californian (Santa Anita Park)",
+      "title": "The Californian Classic Motorcycle Show",
       "type": "major-show",
       "tags": [
-        "bike-show"
+        "bike-show",
+        "vintage-only"
       ],
       "start": "2027-03-06",
       "end": "2027-03-06",
       "startTime": null,
       "endTime": null,
-      "timeNote": "Hours and admission not posted. Organizer not named on the listing. Details from a listing site (Rippin').",
+      "timeNote": "Hours, classes and entry fees for 2027 aren't posted; the show's own site still shows the May 2026 edition. Date from the SoCal Norton Club's calendar and Rippin'.",
       "venue": "Santa Anita Park",
       "address": "285 W Huntington Dr, Arcadia, CA",
       "city": "Arcadia",
@@ -9747,13 +9942,13 @@
       "destination": null,
       "admission": null,
       "free": false,
-      "organizer": null,
+      "organizer": "Brady Walker",
       "organizerInstagram": null,
-      "website": null,
+      "website": "https://www.thecalifornian.us/",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "A vintage motorcycle show at Santa Anita Park in Arcadia.",
+      "summary": "A one-day classic motorcycle show at Santa Anita Park, held alongside the Big Cap horse races, with music and food.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -9762,13 +9957,70 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.thecalifornian.us/",
+          "label": "The Californian website (2026 edition)",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/the-californian-at-santa-anita-park-santa-anita-park-285-w-huntington-dr-arcadia-ca",
           "label": "Rippin listing",
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Club calendar (SoCal Norton Club)"
+    },
+    {
+      "id": "socal-norton-club-ojai-pilgrimage-2027-03-07",
+      "series": "socal-norton-club-ride",
+      "title": "Ojai Pilgrimage (Norton, Vincent & BSA Clubs)",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Leaves at 10 am sharp; come early for breakfast.",
+      "venue": "Cactus Patch Cafe (start)",
+      "address": "197 E High St, Moorpark, CA",
+      "city": "Moorpark",
+      "region": "greater-la",
+      "lat": 34.286,
+      "lng": -118.882,
+      "geo": "city",
+      "meetup": "Cactus Patch Cafe, Moorpark",
+      "destination": "Boccali's, Ojai",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Three British bike clubs take the back roads from Moorpark through Santa Paula to lunch in Ojai.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "sd-sportriders-campo-ride-2027-03-07",
@@ -10143,6 +10395,51 @@
       "verifiedVia": "Ticket page",
       "flyerSource": "https://ticketstripe.com/mojaveexperience2027",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "socal-norton-club-rock-inn-loop-2027-03-21",
+      "series": "socal-norton-club-ride",
+      "title": "SoCal Norton Club Rock Inn Loop",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Leaves at 10 am sharp.",
+      "venue": "Hansen Dam parking lot, Foothill Blvd entrance (start)",
+      "address": null,
+      "city": "Lake View Terrace",
+      "region": "greater-la",
+      "lat": 34.274,
+      "lng": -118.37,
+      "geo": "city",
+      "meetup": "Hansen Dam parking lot, Foothill Blvd entrance",
+      "destination": "The Rock Inn, Lake Hughes",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A one-day club loop by way of Green Valley to lunch at the Rock Inn.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "death-valley-noobs-2027-03-24",
@@ -10907,6 +11204,51 @@
           "kind": "news"
         }
       ],
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "socal-norton-club-big-bear-2027-04-18",
+      "series": "socal-norton-club-ride",
+      "title": "SoCal Norton Club Ride to Big Bear",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-18",
+      "end": "2027-04-18",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Leaves at 9 am sharp. Maps provided; no freeway miles.",
+      "venue": "Shell station, Hwy 2 at the 210 (start)",
+      "address": "4530 Angeles Crest Hwy, La Canada Flintridge, CA",
+      "city": "La Canada Flintridge",
+      "region": "greater-la",
+      "lat": 34.2,
+      "lng": -118.2,
+      "geo": "city",
+      "meetup": "Shell station, 4530 Angeles Crest Hwy",
+      "destination": "Big Bear Lake, via Valyermo and Rim of the World",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A long one-day ride over the San Gabriels and the Rim of the World Highway to lunch in Big Bear.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -11749,6 +12091,51 @@
       }
     },
     {
+      "id": "socal-norton-club-frazier-park-2027-05-15",
+      "series": "socal-norton-club-ride",
+      "title": "Frazier Park Ride (Norton, Vincent & BSA Clubs)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Leaves at 10 am sharp; come early for breakfast.",
+      "venue": "Flying J plaza (start)",
+      "address": null,
+      "city": "Frazier Park",
+      "region": "central-valley",
+      "lat": 34.823,
+      "lng": -118.945,
+      "geo": "city",
+      "meetup": "Flying J plaza off I-5, Frazier Park",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Three British bike clubs share a one-day ride through the mountains around Frazier Park.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "fire-hogs-memorial-ride-2027-05-15",
       "series": "fire-hogs-memorial-ride",
       "title": "LA County Fire Hogs Memorial Ride",
@@ -12504,6 +12891,51 @@
       ],
       "lastVerified": "2026-12-13",
       "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "socal-norton-club-high-sierra-2027-06-04",
+      "series": "socal-norton-club-high-sierra",
+      "title": "SoCal Norton Club High Sierra Weekend",
+      "type": "run",
+      "tags": [],
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday to Sunday. The club is still working out the routes and the base.",
+      "venue": null,
+      "address": null,
+      "city": "Eastern Sierra (base TBA)",
+      "region": "central-valley",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The SoCal Norton Club's three-day summer trip to the High Sierra.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "motherlode-motorcycle-show-2027-06-05",
@@ -13282,6 +13714,58 @@
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
+      "id": "dykes-on-bikes-sf-pride-2027-06-27",
+      "series": "dykes-on-bikes-sf-pride",
+      "title": "Dykes on Bikes at SF Pride",
+      "type": "run",
+      "tags": [
+        "women-femme"
+      ],
+      "start": "2027-06-27",
+      "end": "2027-06-27",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "SF Pride Parade, Market Street",
+      "address": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "San Francisco Dykes on Bikes",
+      "organizerInstagram": null,
+      "website": "https://www.dykesonbikes.org/sf-pride-parade-registration",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The women's motorcycle contingent that leads the San Francisco Pride Parade every June. Riders register ahead of time.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "SF Pride has set its 2027 dates (June 26-27, parade on Sunday). Dykes on Bikes hasn't opened its 2027 registration yet.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sfpride.org/",
+          "label": "SF Pride: June 26-27, 2027",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.dykesonbikes.org/sf-pride-parade-registration",
+          "label": "Dykes on Bikes: SF Pride parade page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "SF Pride website (parade dates)"
+    },
+    {
       "id": "socal-cycle-swap-2027-06-27",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -13650,6 +14134,51 @@
         "flyer": "https://mosswoodmeltdown.com/wp-content/uploads/2026/12/images-1.jpg",
         "flyerSource": "https://mosswoodmeltdown.com/"
       }
+    },
+    {
+      "id": "socal-norton-club-prince-of-darkness-2027-07-10",
+      "series": "socal-norton-club-prince-of-darkness",
+      "title": "Prince of Darkness Night Ride (SoCal Norton Club)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-07-10",
+      "end": "2027-07-10",
+      "startTime": "19:30",
+      "endTime": null,
+      "timeNote": "Leaves at 7:30 pm sharp. Charge your battery.",
+      "venue": "Los Feliz Cafe (start)",
+      "address": "3207 Los Feliz Blvd, Los Angeles, CA",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.123,
+      "lng": -118.268,
+      "geo": "city",
+      "meetup": "Los Feliz Cafe, 3207 Los Feliz Blvd",
+      "destination": "Bob's Big Boy, Toluca Lake, over Mulholland",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The club's yearly night ride over Mulholland to Bob's Big Boy, named for the patron saint of British electrics.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "vintage-bike-oc-2027-07-11",
@@ -14114,6 +14643,53 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "socal-norton-club-chilao-night-ride-2027-08-21",
+      "series": "socal-norton-club-chilao-night-ride",
+      "title": "SoCal Norton Club Night Ride to Chilao",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-08-21",
+      "end": "2027-08-21",
+      "startTime": "18:30",
+      "endTime": null,
+      "timeNote": "Leaves at 6:30 pm sharp; heads back down around 9 pm.",
+      "venue": "Shell station, Hwy 2 at the 210 (start)",
+      "address": "4530 Angeles Crest Hwy, La Canada Flintridge, CA",
+      "city": "La Canada Flintridge",
+      "region": "greater-la",
+      "lat": 34.2,
+      "lng": -118.2,
+      "geo": "city",
+      "meetup": "Shell station, 4530 Angeles Crest Hwy",
+      "destination": "Chilao School, Angeles Crest Highway",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A twilight ride up Angeles Crest to a free dinner at Chilao School, then back down under a near-full moon.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "socal-cycle-swap-2027-08-22",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -14452,6 +15028,51 @@
         }
       ],
       "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "central-coast-rally-norton-vincent-2027-09-15",
+      "series": "central-coast-rally-norton-vincent",
+      "title": "Central Coast Rally (Norton & Vincent Clubs)",
+      "type": "rally",
+      "tags": [],
+      "start": "2027-09-15",
+      "end": "2027-09-19",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Wednesday to Sunday; come for all of it or part of it. Base and routes are still to be announced.",
+      "venue": null,
+      "address": null,
+      "city": "Central Coast (base TBA)",
+      "region": "central-coast",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A long weekend of wine-country and coastal routes put on by the SoCal Norton Club with the Vincent club.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -15085,6 +15706,53 @@
       "flyerVerified": "2026-12-11"
     },
     {
+      "id": "socal-norton-club-mt-baldy-2027-10-10",
+      "series": "socal-norton-club-ride",
+      "title": "Mt. Baldy Run (Norton, Vincent & BSA Clubs)",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-10-10",
+      "end": "2027-10-10",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Leaves at 10 am sharp. Coffee and donuts in the Buchanan's shop beforehand.",
+      "venue": "Buchanan's Spoke & Rim (start)",
+      "address": "805 W 8th St, Azusa, CA 91702",
+      "city": "Azusa",
+      "region": "greater-la",
+      "lat": 34.134,
+      "lng": -117.908,
+      "geo": "city",
+      "meetup": "Buchanan's Spoke & Rim, Azusa",
+      "destination": "Mt. Baldy Lodge",
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Three British bike clubs start with a look inside the Buchanan's wheel shop, then ride up to lunch at Mt. Baldy Lodge.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "vintage-bike-oc-2027-10-10",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -15701,6 +16369,55 @@
       "verifiedVia": "Organizer's website (Dual Sport West)"
     },
     {
+      "id": "hansen-dam-rally-2027-11-07",
+      "series": "hansen-dam-rally",
+      "title": "Hansen Dam Rally (48th Annual)",
+      "type": "ride-in-show",
+      "tags": [
+        "ride-in",
+        "triumph",
+        "bike-show"
+      ],
+      "start": "2027-11-07",
+      "end": "2027-11-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "A Sunday morning. People's-choice ballots are counted at 9:30 am, awards at 10.",
+      "venue": "Hansen Dam Recreation Area",
+      "address": null,
+      "city": "Lake View Terrace",
+      "region": "greater-la",
+      "lat": 34.274,
+      "lng": -118.37,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The SoCal Norton Club's big fall gathering of classic bikes at Hansen Dam, with a people's-choice show for British, custom and non-British machines.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "vintage-bike-oc-2027-11-14",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -15992,6 +16709,51 @@
         }
       ],
       "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "socal-norton-club-run-for-the-roses-2027-12-31",
+      "series": "socal-norton-club-run-for-the-roses",
+      "title": "New Year's Eve Run for the Roses (SoCal Norton Club)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-12-31",
+      "end": "2027-12-31",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "The old meeting spot, Lucky Baldwin's Trappiste, is being torn down; the club is working on a new one.",
+      "venue": null,
+      "address": null,
+      "city": "Pasadena",
+      "region": "greater-la",
+      "lat": 34.148,
+      "lng": -118.144,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Norton Club",
+      "organizerInstagram": null,
+      "website": "https://socalnorton.com/calender/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The SoCal Norton Club's last ride of the year, from Pasadena toward the Angeles Crest.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://socalnorton.com/calender/",
+          "label": "SoCal Norton Club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
     }
   ]
