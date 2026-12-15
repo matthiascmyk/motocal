@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:50:04.000Z",
+  "updated": "2026-12-15T11:53:43.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -5145,6 +5145,51 @@
       "verifiedVia": "Listing sites (Rippin', allevents)"
     },
     {
+      "id": "vvmc-3rd-sunday-ride-2026-12-20",
+      "series": "vvmc-3rd-sunday-ride",
+      "title": "Venice Vintage MC 3rd Sunday Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Meet 9 am, kickstands up 10 am. Every third Sunday. All years, makes and models welcome.",
+      "venue": "The Stronghold (start)",
+      "address": "1625 Abbot Kinney Blvd, Venice, CA 90291",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 33.991,
+      "lng": -118.467,
+      "geo": "city",
+      "meetup": "The Stronghold, 1625 Abbot Kinney Blvd, Venice",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Venice Vintage Motorcycle Club",
+      "organizerInstagram": "venicevintagemotoclub",
+      "website": "https://venicevintagemotorcycleclub.com/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Venice Vintage Motorcycle Club's monthly group ride from Abbot Kinney Boulevard. Vintage bikes are the club's thing, but anything that runs can come.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://venicevintagemotorcycleclub.com/",
+          "label": "Venice Vintage Motorcycle Club: 3rd Sunday ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "vfw-1679-bike-night-2026-12-22",
       "series": "vfw-1679-bike-night-ventura",
       "title": "Bike Night at VFW Post 1679",
@@ -7721,6 +7766,51 @@
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
+      "id": "vvmc-3rd-sunday-ride-2027-01-17",
+      "series": "vvmc-3rd-sunday-ride",
+      "title": "Venice Vintage MC 3rd Sunday Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Meet 9 am, kickstands up 10 am. Every third Sunday. All years, makes and models welcome.",
+      "venue": "The Stronghold (start)",
+      "address": "1625 Abbot Kinney Blvd, Venice, CA 90291",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 33.991,
+      "lng": -118.467,
+      "geo": "city",
+      "meetup": "The Stronghold, 1625 Abbot Kinney Blvd, Venice",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Venice Vintage Motorcycle Club",
+      "organizerInstagram": "venicevintagemotoclub",
+      "website": "https://venicevintagemotorcycleclub.com/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Venice Vintage Motorcycle Club's monthly group ride from Abbot Kinney Boulevard. Vintage bikes are the club's thing, but anything that runs can come.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://venicevintagemotorcycleclub.com/",
+          "label": "Venice Vintage Motorcycle Club: 3rd Sunday ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "ducati-little-italy-bike-night-2027-01-21",
       "series": "ducati-little-italy-bike-night",
       "title": "Ducati Little Italy Bike Night",
@@ -8130,6 +8220,55 @@
       ],
       "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's flyer (Dual Sport West)"
+    },
+    {
+      "id": "perris-flat-track-2027-01-31",
+      "series": "perris-flat-track",
+      "title": "Flat Track Points Race at Perris Raceway",
+      "type": "race",
+      "tags": [],
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "timeNote": "8 am to 4 pm.",
+      "venue": "Perris Raceway",
+      "address": "1205 Burton Rd, Perris, CA 92570",
+      "city": "Perris",
+      "region": "inland-desert",
+      "lat": 33.783,
+      "lng": -117.229,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Spectators $20 (13 and up), $10 ages 8-12, free under 8",
+      "free": false,
+      "organizer": "JC Racing Productions",
+      "organizerInstagram": "jcracingproductions",
+      "website": "https://www.jcracingproductions.com/event-details/flat-track-points-race-series",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Flat track racing on one of Southern California's oldest dirt ovals, with vintage (AHRMA), hooligan and two-stroke challenge classes alongside the regular series.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.jcracingproductions.com/event-details/flat-track-points-race-series",
+          "label": "JC Racing Productions event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://static.wixstatic.com/media/c581a4_08cb31b0494040f9bc879f8202d3c26b~mv2.jpeg",
+        "flyerSource": "https://www.jcracingproductions.com/2026-flat-track-points-race-series"
+      }
     },
     {
       "id": "socal-cycle-swap-2027-01-31",
@@ -9236,6 +9375,51 @@
       "flyerPending": null
     },
     {
+      "id": "vvmc-3rd-sunday-ride-2027-02-21",
+      "series": "vvmc-3rd-sunday-ride",
+      "title": "Venice Vintage MC 3rd Sunday Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Meet 9 am, kickstands up 10 am. Every third Sunday. All years, makes and models welcome.",
+      "venue": "The Stronghold (start)",
+      "address": "1625 Abbot Kinney Blvd, Venice, CA 90291",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 33.991,
+      "lng": -118.467,
+      "geo": "city",
+      "meetup": "The Stronghold, 1625 Abbot Kinney Blvd, Venice",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Venice Vintage Motorcycle Club",
+      "organizerInstagram": "venicevintagemotoclub",
+      "website": "https://venicevintagemotorcycleclub.com/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Venice Vintage Motorcycle Club's monthly group ride from Abbot Kinney Boulevard. Vintage bikes are the club's thing, but anything that runs can come.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://venicevintagemotorcycleclub.com/",
+          "label": "Venice Vintage Motorcycle Club: 3rd Sunday ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "tags": [
         "camping"
       ],
@@ -9382,6 +9566,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "gpskevin-baja-on-any-sunday-2027-03-05",
+      "series": "gpskevin-baja-on-any-sunday",
+      "title": "Baja On Any Sunday (GPSKevin Adventure Rides)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-05",
+      "end": "2027-03-14",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Meet at the border near San Diego. Seven riding days for intermediate and advanced dirt riders; 24-rider limit.",
+      "venue": null,
+      "address": null,
+      "city": "Tijuana to Cabo San Lucas",
+      "region": "baja",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": "Cabo San Lucas",
+      "admission": "$2,595, including nine nights' lodging, a luggage van, bike transport back to Tijuana and the return flight",
+      "free": false,
+      "organizer": "GPSKevin Adventure Rides",
+      "organizerInstagram": null,
+      "website": "https://sites.google.com/a/gpskevinadventurerides.com/gpskevin-adventure-rides/upcoming-rides/baja-on-any-sunday-27",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A week-long dirt bike ride down the Baja peninsula from the border to Cabo, on GPS routes with hotels and a luggage van.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sites.google.com/a/gpskevinadventurerides.com/gpskevin-adventure-rides/upcoming-rides/baja-on-any-sunday-27",
+          "label": "GPSKevin Adventure Rides: Baja On Any Sunday 27",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "daytona-bike-week-2027-03-05",
       "series": "daytona-bike-week",
       "title": "Daytona Bike Week",
@@ -9440,6 +9669,59 @@
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://www.daytonabeach.com/bike-week/",
       "flyerVerified": "2026-12-07"
+    },
+    {
+      "id": "trog-texas-2027-03-05",
+      "series": "trog-texas",
+      "title": "The Race of Gentlemen: Galveston",
+      "type": "race",
+      "tags": [
+        "vintage-only",
+        "live-music"
+      ],
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday to Sunday. Day and weekend tickets are on sale; the exact beach and hours aren't on the organizer's page.",
+      "venue": null,
+      "address": null,
+      "city": "Galveston, TX",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "The Race of Gentlemen",
+      "organizerInstagram": "t.r.o.g._official",
+      "website": "https://www.theraceofgentlemen.com/",
+      "ticketUrl": "https://www.theraceofgentlemen.com/payment-and-event-info-1",
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "TROG brings its antique motorcycle and hot rod beach races to the Texas coast, with an exhibition, bands and drinks.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.theraceofgentlemen.com/payment-and-event-info-1",
+          "label": "The Race of Gentlemen: Texas tickets and info",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.theraceofgentlemen.com/",
+          "label": "The Race of Gentlemen home page (March 5-7, 2027)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "the-californian-2027-03-06",
@@ -11262,6 +11544,51 @@
       "flyerPending": null
     },
     {
+      "id": "dual-sport-unlimited-lake-tahoe-2027-05-08",
+      "series": "dual-sport-unlimited-lake-tahoe",
+      "title": "Dual Sport Unlimited: Lake Tahoe Dual Sport",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-08",
+      "end": "2027-05-09",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "New for 2027. The start location and entry details aren't posted yet; the schedule is subject to change.",
+      "venue": null,
+      "address": null,
+      "city": "Lake Tahoe",
+      "region": "sacramento",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Dual Sport Unlimited",
+      "organizerInstagram": null,
+      "website": "https://ama-d36.org/dual-sport-adventure-rides/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A new two-day dual-sport ride at Lake Tahoe on AMA District 36's 2027 calendar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://ama-d36.org/wp-content/uploads/2026/11/2027_Meets_Events.pdf",
+          "label": "AMA District 36: 2027 schedule of meets and events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "AMA District 36 schedule"
+    },
+    {
       "id": "vintage-bike-oc-2027-05-09",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -11368,6 +11695,60 @@
       "flyerPending": null
     },
     {
+      "id": "perris-flat-track-2027-05-15",
+      "series": "perris-flat-track",
+      "title": "Flat Track Points Race at Perris Raceway",
+      "type": "race",
+      "tags": [],
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "From 8 am. Also a round of AHRMA's 2027 national flat track series.",
+      "venue": "Perris Raceway",
+      "address": "1205 Burton Rd, Perris, CA 92570",
+      "city": "Perris",
+      "region": "inland-desert",
+      "lat": 33.783,
+      "lng": -117.229,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Spectators $20 (13 and up), $10 ages 8-12, free under 8",
+      "free": false,
+      "organizer": "JC Racing Productions",
+      "organizerInstagram": "jcracingproductions",
+      "website": "https://www.jcracingproductions.com/event-details/2027-flat-track-points-race-series",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Flat track racing on one of Southern California's oldest dirt ovals, with vintage (AHRMA), hooligan and two-stroke challenge classes alongside the regular series.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.jcracingproductions.com/event-details/2027-flat-track-points-race-series",
+          "label": "JC Racing Productions event page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.ahrma.org/schedules-results/",
+          "label": "AHRMA 2027 national schedules (flat track)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://static.wixstatic.com/media/c581a4_08cb31b0494040f9bc879f8202d3c26b~mv2.jpeg",
+        "flyerSource": "https://www.jcracingproductions.com/2026-flat-track-points-race-series"
+      }
+    },
+    {
       "id": "fire-hogs-memorial-ride-2027-05-15",
       "series": "fire-hogs-memorial-ride",
       "title": "LA County Fire Hogs Memorial Ride",
@@ -11416,6 +11797,51 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (StateRide)"
+    },
+    {
+      "id": "gpskevin-sierra-passes-2027-05-15",
+      "series": "gpskevin-sierra-passes",
+      "title": "Sierra Passes Adventure Ride (GPSKevin)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-15",
+      "end": "2027-05-21",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "A six-day loop that starts and ends in Oakhurst.",
+      "venue": "Oakhurst (start and finish)",
+      "address": null,
+      "city": "Oakhurst",
+      "region": "central-valley",
+      "lat": 37.328,
+      "lng": -119.649,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$1,295, including six nights' lodging and GPS maps",
+      "free": false,
+      "organizer": "GPSKevin Adventure Rides",
+      "organizerInstagram": null,
+      "website": "https://sites.google.com/a/gpskevinadventurerides.com/gpskevin-adventure-rides/upcoming-rides/sierra-passes-27",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A six-day adventure-bike loop over Ebbetts, Carson, Donner, Sonora, Tioga and Sherman passes, sleeping in hotels along the way.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sites.google.com/a/gpskevinadventurerides.com/gpskevin-adventure-rides/upcoming-rides/sierra-passes-27",
+          "label": "GPSKevin Adventure Rides: Sierra Passes 27",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "quail-motofest-2027-05-15",
@@ -11679,6 +12105,58 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (StateRide)"
+    },
+    {
+      "id": "sheetiron-300-2027-05-22",
+      "series": "sheetiron-300",
+      "title": "Sheetiron 300 Dual Sport",
+      "type": "run",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-05-22",
+      "end": "2027-05-23",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Two days, about 300 miles of trail, dirt road and pavement, Stonyford to Fort Bragg and back. Street-legal bikes only, 500-rider limit; it sells out fast (2026 entries opened April 1).",
+      "venue": "Stonyford Rodeo Grounds (start and finish)",
+      "address": null,
+      "city": "Stonyford",
+      "region": "sacramento",
+      "lat": 39.375,
+      "lng": -122.544,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Fort Bragg (Saturday night)",
+      "admission": null,
+      "free": false,
+      "organizer": "Oakland Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://oaklandmc.org/sheetiron-300",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Northern California's big organized dual-sport ride, run by the Oakland Motorcycle Club from Stonyford through the Mendocino National Forest to the coast and back.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": "At the Stonyford Rodeo Grounds all weekend",
+      "status": "expected",
+      "statusNote": "The club says May 2027 but hasn't posted the exact dates. It always runs the weekend before Memorial Day weekend, which would be May 22-23.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club events (May 2027)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://oaklandmc.org/sheetiron-300",
+          "label": "Oakland MC: Sheetiron 300",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "socal-cycle-swap-2027-05-23",
@@ -12642,6 +13120,56 @@
       "flyerVerified": "2026-12-14"
     },
     {
+      "id": "big-bear-run-2027-06-26",
+      "series": "big-bear-run",
+      "title": "Big Bear Run Dual Sport",
+      "type": "run",
+      "tags": [],
+      "start": "2027-06-26",
+      "end": "2027-06-27",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Big Bear Lake",
+      "region": "inland-desert",
+      "lat": 34.244,
+      "lng": -116.911,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Big Bear Trail Riders",
+      "organizerInstagram": null,
+      "website": "https://bigbeartrailriders.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Big Bear Trail Riders' annual two-day dual-sport and adventure ride in the San Bernardino Mountains, part of the AMA national series.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 dates aren't announced. The 2026 run was June 27-28, the last weekend of June.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://americanmotorcyclist.com/riding/off-road-riding/dual-sport-riding/beta-ama-national-dual-sport-series/",
+          "label": "AMA National Dual Sport Series (2026 schedule)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://bigbeartrailriders.com/",
+          "label": "Big Bear Trail Riders",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "AMA series page (2026 schedule)"
+    },
+    {
       "id": "born-free-2027-06-26",
       "series": "born-free",
       "title": "Born-Free Motorcycle Show",
@@ -13171,6 +13699,59 @@
         }
       ],
       "lastVerified": "2026-12-07",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "omc-three-bridge-run-2027-07-17",
+      "series": "omc-three-bridge-run",
+      "title": "OMC Three Bridge Run",
+      "type": "charity-run",
+      "tags": [
+        "food",
+        "live-music"
+      ],
+      "start": "2027-07-17",
+      "end": "2027-07-17",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "A poker run. Hot breakfast before the morning ride, live music when you get back. The 2027 start time isn't posted yet.",
+      "venue": "Oakland Motorcycle Club clubhall (start and finish)",
+      "address": null,
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.804,
+      "lng": -122.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Bay Bridge, Golden Gate Bridge, Sausalito and the Richmond-San Rafael Bridge",
+      "admission": null,
+      "free": false,
+      "organizer": "Oakland Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://oaklandmc.org/three-bridge-run",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 1907-founded Oakland Motorcycle Club's yearly poker run over the Bay, Golden Gate and Richmond-San Rafael bridges.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club events (July 17, 2027)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://oaklandmc.org/three-bridge-run",
+          "label": "Oakland MC: Three Bridge Run",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -14141,7 +14722,7 @@
       "end": "2027-09-25",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "Thursday to Saturday across Reno, Carson City and Virginia City. The organizer's home page gives the 2027 dates; the schedule isn't posted yet.",
       "venue": null,
       "address": null,
       "city": "Reno, NV",
@@ -14163,10 +14744,15 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't announced. The 2026 rally ran Thursday to Saturday, Sept 24–26, so this entry sits on Sept 23–25, 2027.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://roadshowsreno.com/",
+          "label": "Roadshows Inc.: 2027 Fall Rally dates, September 23-25",
+          "kind": "organizer"
+        },
         {
           "url": "https://travelnevada.com/event/street-vibrations-fall-rally/",
           "label": "Travel Nevada (2025 dates)",
@@ -14183,8 +14769,8 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Searched for 2027 dates (not posted)"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "jacumba-breakdown-2027-09-25",
@@ -15016,6 +15602,60 @@
       "flyerVerified": "2026-12-08"
     },
     {
+      "id": "perris-flat-track-2027-11-06",
+      "series": "perris-flat-track",
+      "title": "Flat Track Points Race at Perris Raceway",
+      "type": "race",
+      "tags": [],
+      "start": "2027-11-06",
+      "end": "2027-11-06",
+      "startTime": "07:00",
+      "endTime": null,
+      "timeNote": "From 7 am. Also a round of AHRMA's 2027 national flat track series.",
+      "venue": "Perris Raceway",
+      "address": "1205 Burton Rd, Perris, CA 92570",
+      "city": "Perris",
+      "region": "inland-desert",
+      "lat": 33.783,
+      "lng": -117.229,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Spectators $20 (13 and up), $10 ages 8-12, free under 8",
+      "free": false,
+      "organizer": "JC Racing Productions",
+      "organizerInstagram": "jcracingproductions",
+      "website": "https://www.jcracingproductions.com/event-details/2027-flat-track-points-race-series-1",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Flat track racing on one of Southern California's oldest dirt ovals, with vintage (AHRMA), hooligan and two-stroke challenge classes alongside the regular series.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.jcracingproductions.com/event-details/2027-flat-track-points-race-series-1",
+          "label": "JC Racing Productions event page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.ahrma.org/schedules-results/",
+          "label": "AHRMA 2027 national schedules (flat track)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://static.wixstatic.com/media/c581a4_08cb31b0494040f9bc879f8202d3c26b~mv2.jpeg",
+        "flyerSource": "https://www.jcracingproductions.com/2026-flat-track-points-race-series"
+      }
+    },
+    {
       "id": "lone-pine-300-2027-11-06",
       "series": "countdown-lone-pine-300",
       "title": "Lone Pine 300 (dual-sport ride)",
@@ -15154,6 +15794,56 @@
       "verifiedVia": "Searched for 2027 dates (not posted)",
       "end": "2027-11-21",
       "series": "west-marin-toy-run"
+    },
+    {
+      "id": "la-barstow-to-vegas-2027-11-26",
+      "series": "la-barstow-to-vegas",
+      "title": "LA-Barstow to Vegas Dual Sport Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-11-26",
+      "end": "2027-11-27",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Two days and 400-plus miles, starting in Palmdale with an overnight in Barstow.",
+      "venue": null,
+      "address": null,
+      "city": "Palmdale",
+      "region": "inland-desert",
+      "lat": 34.579,
+      "lng": -118.116,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Las Vegas, via Barstow",
+      "admission": null,
+      "free": false,
+      "organizer": "AMA District 37 Dual Sport",
+      "organizerInstagram": null,
+      "website": "https://americanmotorcyclist.com/riding/off-road-riding/dual-sport-riding/beta-ama-national-dual-sport-series/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "One of the best-known dual-sport rides in the country: two days across the Mojave from Palmdale to Las Vegas over Thanksgiving weekend, with adventure-bike routes too.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 dates aren't announced. It starts the day after Thanksgiving every year, which would be Nov 26 (2026 ran Nov 27-28).",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.advpulse.com/adv-calendar/la-barstow-to-vegas-ride-nov-27-28-2026/",
+          "label": "ADV Pulse: LA-Barstow to Vegas, Nov 27-28, 2026",
+          "kind": "news"
+        },
+        {
+          "url": "https://americanmotorcyclist.com/riding/off-road-riding/dual-sport-riding/beta-ama-national-dual-sport-series/",
+          "label": "AMA National Dual Sport Series (2026 schedule)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "AMA series page (2026 schedule)"
     },
     {
       "id": "socal-cycle-swap-2027-11-28",
