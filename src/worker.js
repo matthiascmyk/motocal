@@ -16,6 +16,7 @@ import {
 } from "../public/js/render.js";
 import { head, masthead, footer, ASSET_V } from "./chrome.js";
 export { PeanutGallery } from "./gallery.js";
+export { Passwords } from "./auth.js";
 import { boardApi, boardAdmin, boardDaily, servePhoto, ensureSchema, BOARD_BACKUP_TABLES } from "./board.js";
 
 const SITE = "https://motocal.co";
@@ -68,7 +69,7 @@ export default {
       if (p.startsWith("/api/chat/")) return await chat(request, env, p.slice("/api/chat/".length));
       if (p.startsWith("/api/board/")) {
         return await boardApi(request, env, ctx, p.slice("/api/board/".length), {
-          json, bad, ipHash, sameOrigin, eventsById: async (id) => (await loadEvents(env, url)).events.find((e) => e.id === id) || null,
+          json, bad, ipHash, who: (r) => chatWho(r, env), sameOrigin, eventsById: async (id) => (await loadEvents(env, url)).events.find((e) => e.id === id) || null,
           events: async () => (await loadEvents(env, url)).events,
         });
       }
@@ -592,7 +593,7 @@ async function chat(request, env, action) {
   return bad("Not found.", 404);
 }
 
-// Who's who in the chat, for rate limits and bans: a salted hash of the IP (the /64 block for IPv6,
+// Who's who in the chat, for rate limits and bans (and the board's sign-in limits): a salted hash of the IP (the /64 block for IPv6,
 // so a ban can't be dodged by hopping addresses inside one connection). Never shown or stored anywhere else.
 async function chatWho(request, env) {
   let ip = request.headers.get("cf-connecting-ip") || "0.0.0.0";

@@ -3,9 +3,10 @@
 //   /board?view=classifieds   Classifieds (filters live in the URL too)
 //   /board?t=<id>             a thread or listing, with its replies
 //   /board?view=new | sell    write a post | post a listing
-//   /board?view=join | me     sign up or sign in | your profile
+//   /board?view=join | signin sign up | sign in (password, emailed link or texted code)
+//   /board?view=me            your profile, password and sign-in phone number
 //   /board?view=inbox         your private messages about listings (&l=<listing>&b=<buyer> opens one)
-//   /board?link=<token>       a one-time sign-in link from another device (or an email)
+//   /board?link=<token>       a one-time sign-in link from another device (or an email; &next=password to reset)
 // Talks to /api/board/* (src/board.js). Matthias, signed in to admin in this tab, gets mod buttons.
 import { $, $$, initChrome, toast, getEvents, theme } from "./ui.js";
 import { esc, shortWhen, todayPacific } from "./render.js";
@@ -13,7 +14,7 @@ import { esc, shortWhen, todayPacific } from "./render.js";
 initChrome();
 const params = new URLSearchParams(location.search);
 const main = $("#bd-main"), side = $("#bd-side"), headBtns = $("#bd-head-btns");
-let ME = null, PHOTOS = false, EMAIL = false, TAGS = [], UNREAD = 0;
+let ME = null, PHOTOS = false, EMAIL = false, SMS = false, TAGS = [], UNREAD = 0;
 const adminPass = () => { try { return sessionStorage.getItem("motocal.admin") || ""; } catch { return ""; } };
 const KIND = { sell: "For sale", want: "Wanted", trade: "Trade", free: "Free" };
 const CATS = { parts: "Parts", bikes: "Bikes", gear: "Gear", tools: "Tools", other: "Other" };
@@ -224,10 +225,11 @@ function renderSide() {
         <div><strong>${esc(ME.handle)}</strong><br>${bike(ME.bike)}</div></div>
       <dl class="bd-stats"><div><dt>Posts</dt><dd>${kfmt(ME.posts || 0)}</dd></div><div><dt>Upvotes</dt><dd>${kfmt(ME.upvotes || 0)}</dd></div><div><dt>Joined</dt><dd>${month(ME.joined)}</dd></div></dl>
       ${ME.banned ? `<p class="form-msg err">You're off the board for now.</p>` : ""}
+      ${ME.hasPassword ? "" : `<p class="bd-nudge">You don't have a password yet. <a href="/board?view=me#password">Set one</a> so you can sign in on any device.</p>`}
       <p class="bd-row"><a class="btn" href="/board?view=inbox">Messages${badge(UNREAD)}</a> <a class="btn" href="/board?view=me">Your profile</a> <button class="btn" type="button" id="bd-signout">Sign out</button></p>
-    </section>` : params.get("view") === "join" ? "" : `<section class="bd-card"><h2 class="bd-h2">Join the board</h2>
-      <p>A handle, an email and what you ride. No password.</p>
-      <p class="bd-row"><a class="btn primary" href="/board?view=join">Sign up</a> <a class="btn" href="/board?view=join#signin">Sign in</a></p></section>`}
+    </section>` : ["join", "signin"].includes(params.get("view")) ? "" : `<section class="bd-card"><h2 class="bd-h2">Join the board</h2>
+      <p>A handle, an email, a password and what you ride.</p>
+      <p class="bd-row"><a class="btn primary" href="/board?view=join">Sign up</a> <a class="btn" href="/board?view=signin">Sign in</a></p></section>`}
     <section class="bd-card"><h2 class="bd-h2">House rules</h2>
       <ol class="bd-rules"><li>Don't be a cunt.</li><li>No scams.</li><li>Spam and ragebaiters get banned.</li></ol></section>`;
   const so = $("#bd-signout");
@@ -396,7 +398,7 @@ async function thread(id) {
         <form id="bd-reply" class="bd-form">${composerFields({ bodyLabel: "Your reply", required: false })}
           <p class="bd-row bd-send"><span class="bd-small">Posting as <strong>${esc(ME.handle)}</strong> ${bike(ME.bike)}</span><button class="btn primary bd-big" type="submit">Post reply</button></p>
           <p class="form-msg" role="status"></p></form>`)
-        : `<p><a class="btn primary" href="/board?view=join">Sign up to reply</a> <a class="btn" href="/board?view=join#signin">Sign in</a></p>`}
+        : `<p><a class="btn primary" href="/board?view=join">Sign up to reply</a> <a class="btn" href="/board?view=signin">Sign in</a></p>`}
     </section>`;
   const dm = $("#bd-dm");
   if (dm) dm.addEventListener("submit", async (e) => {
@@ -603,7 +605,7 @@ async function send(form, fn) {
   btn.disabled = true; msg.textContent = ""; msg.classList.remove("err");
   try { await fn(); } catch (err) {
     msg.textContent = err.message; msg.classList.add("err");
-    if (err.status === 401) msg.innerHTML = `${esc(err.message)} <a href="/board?view=join">Sign in</a>`;
+    if (err.status === 401) msg.innerHTML = `${esc(err.message)} <a href="/board?view=signin">Sign in</a>`;
   } finally { btn.disabled = false; }
 }
 
@@ -616,7 +618,7 @@ function reachBox(d) {
   const t = d.thread, c = d.contact || { mode: "board" };
   if (c.mode === "show") {
     if (c.signIn) return `<div class="bd-reach"><span class="bd-eyebrow">Contact the seller</span>
-      <p><a class="btn primary" href="/board?view=join">Sign up</a> or <a href="/board?view=join#signin">sign in</a> to see the seller's phone, email or Instagram.</p></div>`;
+      <p><a class="btn primary" href="/board?view=join">Sign up</a> or <a href="/board?view=signin">sign in</a> to see the seller's phone, email or Instagram.</p></div>`;
     const items = [];
     if (c.phone) {
       items.push(`<li><span class="bd-small">${c.texts ? "Text only" : "Phone"}</span> <strong>${esc(c.phone)}</strong>
@@ -631,7 +633,7 @@ function reachBox(d) {
     if (d.mine) return `<div class="bd-reach"><span class="bd-eyebrow">Private messages on</span>
       <p>Buyers can message you here without seeing your email. <a href="/board?view=inbox">Your messages${badge(UNREAD)}</a></p></div>`;
     if (!ME) return `<div class="bd-reach"><span class="bd-eyebrow">Message the seller</span>
-      <p><a class="btn primary" href="/board?view=join">Sign up</a> or <a href="/board?view=join#signin">sign in</a> to message the seller privately.</p></div>`;
+      <p><a class="btn primary" href="/board?view=join">Sign up</a> or <a href="/board?view=signin">sign in</a> to message the seller privately.</p></div>`;
     if (d.myConvo) return `<div class="bd-reach"><span class="bd-eyebrow">Message the seller</span>
       <p><a class="btn primary" href="${convoHref(t.id, d.myConvo.buyerId)}">Open your conversation</a></p>
       <p class="bd-small">${plural(d.myConvo.messages, "message")} so far, private between you and ${esc(t.author.handle)}.</p></div>`;
@@ -785,26 +787,42 @@ async function compose(kind) {
 }
 
 // ---------------------------------------------------------------- sign up, sign in, profile
+// Signing in drops you back where you were on the board (the listing you wanted to ask about, say).
+const BACK = "motocal.back";
+function rememberPlace() { try { sessionStorage.setItem(BACK, location.pathname + location.search); } catch {} }
+function goBack() {
+  let to = "/board";
+  try { const b = sessionStorage.getItem(BACK); sessionStorage.removeItem(BACK); if (b && /^\/board(\?|$)/.test(b)) to = b; } catch {}
+  location.href = to;
+}
+// Password boxes: the name and autocomplete values are what make browsers and phones offer to save and fill them.
+const passwordField = ({ id, name, label, auto, help = "" }) => `<div class="f"><label for="${id}">${label}</label>
+  <span class="bd-pw"><input id="${id}" name="${name}" type="password" required maxlength="128"${auto === "new-password" ? ' minlength="8" passwordrules="minlength: 8;"' : ""} autocomplete="${auto}" autocapitalize="none" spellcheck="false"><button class="btn" type="button" data-showpw="${id}" aria-label="Show password" aria-pressed="false">Show</button></span>
+  ${help ? `<small class="bd-small">${help}</small>` : ""}</div>`;
+// Chrome and Edge can be asked outright to save it; the others notice on their own when the page moves on.
+async function offerToSave(form) {
+  if (!("PasswordCredential" in window)) return;
+  try { await Promise.race([navigator.credentials.store(new PasswordCredential(form)), new Promise((r) => setTimeout(r, 800))]); } catch {}
+}
+const OTHER_DEVICE = `On a phone or computer where you're already signed in, open <strong>Your profile</strong> and tap <strong>Sign in another device</strong>. Open that link here and you're in.`;
+
 function join() {
   setTab(null);
   headBtns.innerHTML = "";
+  if (location.hash === "#signin") { location.replace("/board?view=signin"); return; } // old links
   document.title = "Join the board | Moto Cal";
   if (ME) { location.replace("/board?view=me"); return; }
   main.innerHTML = `<form class="bd-form bd-card" id="bd-join">
       <h2 class="bd-h2">Sign up</h2>
-      <p class="bd-full">No password. You're signed in on this device right away.</p>
-      <label class="f"><span>Handle</span><input name="handle" maxlength="20" required pattern="[A-Za-z0-9_]{3,20}" autocomplete="username" placeholder="kickstart_kat"><small class="bd-small">Shows on everything you post. 3 to 20 letters, numbers or underscores.</small></label>
-      <label class="f"><span>Email</span><input name="email" type="email" maxlength="200" required autocomplete="email"><small class="bd-small">Only for signing in. Never shown.</small></label>
-      <label class="f bd-full"><span>Your current bike</span><input name="bike" maxlength="40" required placeholder="'79 Shovelhead"><small class="bd-small">Type whatever you ride. It shows next to your name, and you can change it any time.</small></label>
+      <p class="bd-full">Already on the board? <a href="/board?view=signin">Sign in</a></p>
+      <label class="f"><span>Handle</span><input name="handle" maxlength="20" required pattern="[A-Za-z0-9_]{3,20}" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="kickstart_kat"><small class="bd-small">Shows on everything you post. 3 to 20 letters, numbers or underscores.</small></label>
+      <label class="f"><span>Email</span><input name="email" type="email" maxlength="200" required autocomplete="email"><small class="bd-small">Only for signing in and message alerts. Never shown.</small></label>
+      ${passwordField({ id: "jn-pass", name: "password", label: "Password", auto: "new-password", help: "At least 8 characters. Let your phone or browser save it." })}
+      <label class="f"><span>Your current bike</span><input name="bike" maxlength="40" required placeholder="'79 Shovelhead"><small class="bd-small">Type whatever you ride. It shows next to your name, and you can change it any time.</small></label>
       <div class="bd-full bd-preview"><span class="bd-eyebrow">How it shows on your posts</span><span>by <strong data-pv="handle">your_handle</strong> <span class="bd-bike" data-pv="bike">'79 Shovelhead</span> · just now</span></div>
       <p class="bd-row bd-send bd-full"><span class="bd-small">You're agreeing to the house rules: don't be a cunt, no scams, no spam or ragebait.</span><button class="btn primary bd-big" type="submit">Join the board</button></p>
       <p class="form-msg bd-full" role="status"></p>
-    </form>
-    <section class="bd-card" id="signin">
-      <h2 class="bd-h2">Already on the board?</h2>
-      ${EMAIL ? `<form id="bd-signin" class="bd-row"><label class="visually-hidden" for="si-email">Email</label><input id="si-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn primary" type="submit">Email me a sign-in link</button><span class="form-msg" role="status"></span></form>`
-      : `<p>On a phone or computer where you're already signed in, open <strong>Your profile</strong> and tap <strong>Sign in another device</strong>. Open that link here and you're in.</p>`}
-    </section>`;
+    </form>`;
   const f = $("#bd-join");
   f.addEventListener("input", () => {
     $('[data-pv="handle"]', f).textContent = f.elements.handle.value.replace(/[^A-Za-z0-9_]/g, "") || "your_handle";
@@ -813,21 +831,101 @@ function join() {
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
     await send(f, async () => {
-      await api("signup", { handle: f.elements.handle.value, email: f.elements.email.value, bike: f.elements.bike.value });
+      await api("signup", { handle: f.elements.handle.value, email: f.elements.email.value, password: f.elements.password.value, bike: f.elements.bike.value });
+      await offerToSave(f);
       toast("Welcome to the board.");
-      location.href = "/board";
+      goBack();
     });
   });
-  const si = $("#bd-signin");
-  if (si) si.addEventListener("submit", async (e) => {
+}
+
+function signin() {
+  setTab(null);
+  headBtns.innerHTML = "";
+  document.title = "Sign in | The Board | Moto Cal";
+  if (ME) { location.replace("/board?view=me"); return; }
+  main.innerHTML = `<section class="bd-card bd-signin">
+      <h2 class="bd-h2">Sign in</h2>
+      <form class="bd-form bd-one" id="bd-login">
+        <label class="f"><span>Email or handle</span><input name="login" maxlength="200" required autocomplete="username" autocapitalize="none" spellcheck="false"></label>
+        ${passwordField({ id: "si-pass", name: "password", label: "Password", auto: "current-password" })}
+        <p class="form-msg" role="status"></p>
+        <p class="bd-row"><button class="btn primary bd-big" type="submit">Sign in</button> <button class="bd-textbtn" type="button" id="bd-forgot">Forgot your password?</button></p>
+      </form>
+      <p class="bd-forgot" id="bd-forgot-help" hidden></p>
+      ${EMAIL ? `<p class="bd-or"><span>or</span></p>
+      <form class="bd-form bd-one" id="bd-link">
+        <label class="f"><span>Get a link by email instead</span><input name="email" type="email" maxlength="200" required autocomplete="email" placeholder="you@example.com"></label>
+        <p class="form-msg" role="status"></p>
+        <p class="bd-row"><button class="btn" type="submit">Email me a sign-in link</button></p>
+      </form>` : ""}
+      ${SMS ? `<p class="bd-or"><span>or</span></p>
+      <form class="bd-form bd-one" id="bd-text">
+        <label class="f"><span>Get a code by text instead</span><input name="phone" type="tel" maxlength="20" required autocomplete="tel-national" placeholder="(510) 555-0123"><small class="bd-small">Only works if you've added this number to your profile.</small></label>
+        <p class="form-msg" role="status"></p>
+        <p class="bd-row"><button class="btn" type="submit">Text me a code</button></p>
+      </form>
+      ${codeForm("bd-code", "Sign in")}` : ""}
+      <p class="bd-newhere">New here? <a href="/board?view=join">Join the board</a></p>
+    </section>`;
+
+  const f = $("#bd-login"), lf = $("#bd-link"), help = $("#bd-forgot-help");
+  const typedEmail = () => (f.elements.login.value.includes("@") ? f.elements.login.value.trim() : "");
+  f.addEventListener("submit", async (e) => {
     e.preventDefault();
-    await send(si, async () => { await api("signin", { email: si.elements.email.value }); $(".form-msg", si).textContent = "If that email has an account, a link is on its way. Check spam too."; });
+    await send(f, async () => {
+      await api("login", { login: f.elements.login.value, password: f.elements.password.value });
+      await offerToSave(f);
+      goBack();
+    });
+  });
+  // Forgot it: an emailed link that lands on "pick a new password". Without email switched on, the other ways in.
+  let reset = false;
+  $("#bd-forgot").addEventListener("click", () => {
+    if (!lf) { help.innerHTML = `${SMS ? "Sign in with a code by text, below, then set a new password on your profile. Or: " : ""}${OTHER_DEVICE}`; help.hidden = false; return; }
+    reset = true;
+    $("label > span", lf).textContent = "Your email, so we can send a link to set a new password";
+    $('button[type="submit"]', lf).textContent = "Email me a reset link";
+    if (!lf.elements.email.value) lf.elements.email.value = typedEmail();
+    lf.elements.email.focus();
+  });
+  if (lf) lf.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(lf, async () => {
+      await api("signin", { email: lf.elements.email.value, reset });
+      $(".form-msg", lf).textContent = "If that email has an account, a link is on its way. It works for 30 minutes. Check spam too.";
+    });
+  });
+  if (SMS) bindCode($("#bd-text"), $("#bd-code"), {
+    start: "text-code", finish: "use-code", sent: "If that number's on an account, a code is on its way.", done: goBack,
   });
 }
+
+// A phone number form followed by a "type the code" form: signing in, and adding a number on the profile.
+const codeForm = (id, label) => `<form class="bd-form bd-one" id="${id}" hidden>
+    <label class="f"><span>Code from the text</span><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required></label>
+    <p class="form-msg" role="status"></p>
+    <p class="bd-row"><button class="btn primary" type="submit">${label}</button></p>
+  </form>`;
+function bindCode(pf, cf, { start, finish, sent, done }) {
+  pf.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(pf, async () => {
+      await api(start, { phone: pf.elements.phone.value });
+      $(".form-msg", pf).textContent = sent;
+      cf.hidden = false; cf.elements.code.value = ""; cf.elements.code.focus();
+    });
+  });
+  cf.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(cf, async () => done(await api(finish, { phone: pf.elements.phone.value, code: cf.elements.code.value })));
+  });
+}
+
 function profile() {
   setTab(null);
   headBtns.innerHTML = "";
-  if (!ME) { location.replace("/board?view=join"); return; }
+  if (!ME) { location.replace("/board?view=signin"); return; }
   document.title = "Your profile | The Board | Moto Cal";
   main.innerHTML = `<form class="bd-form bd-card" id="bd-me">
       <h2 class="bd-h2">${esc(ME.handle)}</h2>
@@ -837,6 +935,8 @@ function profile() {
       <p class="bd-row bd-full"><button class="btn primary" type="submit">Save</button></p>
       <p class="form-msg bd-full" role="status"></p>
     </form>
+    <section class="bd-card" id="password"></section>
+    ${SMS ? `<section class="bd-card" id="phone"></section>` : ""}
     <section class="bd-card">
       <h2 class="bd-h2">Sign in another device</h2>
       <p>Get a one-time link, then open it on your other phone or computer. It works once, for 15 minutes.</p>
@@ -848,6 +948,8 @@ function profile() {
     e.preventDefault();
     await send(f, async () => { const r = await api("profile", { bike: f.elements.bike.value, signature: f.elements.signature.value }); ME = { ...ME, ...r.me }; renderSide(); toast("Saved."); });
   });
+  passwordCard();
+  if (SMS) phoneCard();
   $("#bd-devlink").addEventListener("click", async () => {
     try {
       const r = await api("device-link", {});
@@ -856,10 +958,65 @@ function profile() {
       $("input", out).select();
     } catch (err) { toast(err.message); }
   });
+  if (location.hash === "#password") {
+    $("#password").scrollIntoView();
+    $("#password input:not(.visually-hidden)").focus({ preventScroll: true });
+  }
+}
+// The handle rides along, out of sight, so a password manager knows which login it's saving.
+function passwordCard() {
+  const el = $("#password");
+  el.innerHTML = `<h2 class="bd-h2">${ME.hasPassword ? ME.needsCurrent ? "Change your password" : "Set a new password" : "Set a password"}</h2>
+    ${ME.hasPassword ? "" : `<p>Then you can sign in on any phone or computer with your handle or email.</p>`}
+    <form class="bd-form bd-one" id="bd-pass">
+      <input class="visually-hidden" name="username" autocomplete="username" value="${esc(ME.handle)}" readonly tabindex="-1" aria-hidden="true">
+      ${ME.needsCurrent ? passwordField({ id: "pw-current", name: "current", label: "Current password", auto: "current-password" }) : ""}
+      ${passwordField({ id: "pw-new", name: "password", label: "New password", auto: "new-password", help: `At least 8 characters.${ME.hasPassword ? " Changing it signs you out everywhere else." : ""}` })}
+      <p class="form-msg" role="status"></p>
+      <p class="bd-row"><button class="btn primary" type="submit">Save password</button></p>
+    </form>`;
+  const f = $("#bd-pass");
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    await send(f, async () => {
+      await api("password", { current: f.elements.current ? f.elements.current.value : undefined, password: f.elements.password.value });
+      await offerToSave(f);
+      ME = { ...ME, hasPassword: true, needsCurrent: true };
+      renderSide(); passwordCard();
+      $("#bd-pass .form-msg").textContent = "Password saved.";
+    });
+  });
+}
+function phoneCard() {
+  const el = $("#phone");
+  el.innerHTML = `<h2 class="bd-h2">Sign in by text</h2>
+    ${ME.phoneEnd ? `<p>Codes go to the number ending in <strong>${esc(ME.phoneEnd)}</strong>.</p><p class="bd-row"><button class="btn" type="button" id="bd-nophone">Remove it</button></p>`
+    : `<p>Add your cell number and you can sign in with a code by text. It's never shown on the board.</p>
+      <form class="bd-form bd-one" id="bd-phone">
+        <label class="f"><span>Cell number (US)</span><input name="phone" type="tel" maxlength="20" required autocomplete="tel-national" placeholder="(510) 555-0123"></label>
+        <p class="form-msg" role="status"></p>
+        <p class="bd-row"><button class="btn" type="submit">Text me a code</button> <span class="bd-small">Your carrier's message rates apply.</span></p>
+      </form>
+      ${codeForm("bd-phone-code", "Add this number")}`}`;
+  const rm = $("#bd-nophone");
+  if (rm) rm.addEventListener("click", async () => {
+    try { await api("phone-remove", {}); ME = { ...ME, phoneEnd: null }; phoneCard(); toast("Number removed."); } catch (err) { toast(err.message); }
+  });
+  else bindCode($("#bd-phone"), $("#bd-phone-code"), {
+    start: "phone", finish: "phone-confirm", sent: "Code sent. It works for 10 minutes.",
+    done: (r) => { ME = { ...ME, phoneEnd: r.phoneEnd }; phoneCard(); toast("Number added."); },
+  });
 }
 
 // ---------------------------------------------------------------- clicks that work on every view
 document.addEventListener("click", async (e) => {
+  const eye = e.target.closest("[data-showpw]");
+  if (eye) {
+    const box = document.getElementById(eye.dataset.showpw), on = box.type === "password";
+    box.type = on ? "text" : "password";
+    eye.textContent = on ? "Hide" : "Show"; eye.setAttribute("aria-label", on ? "Hide password" : "Show password"); eye.setAttribute("aria-pressed", String(on));
+    return;
+  }
   const copy = e.target.closest("[data-copy]");
   if (copy && copy.dataset.copy) {
     try { await navigator.clipboard.writeText(copy.dataset.copy); toast("Copied."); } catch { window.prompt("Copy this:", copy.dataset.copy); }
@@ -887,22 +1044,29 @@ document.addEventListener("click", async (e) => {
 // ---------------------------------------------------------------- start
 async function start() {
   const link = params.get("link");
+  let landOn = null;
   if (link) {
+    const reset = params.get("next") === "password";
     history.replaceState(null, "", "/board");
-    try { await api("use-link", { token: link }); toast("You're signed in."); } catch (err) { toast(err.message); }
+    try {
+      await api("use-link", { token: link }); toast("You're signed in.");
+      if (reset) { landOn = "me"; history.replaceState(null, "", "/board?view=me#password"); }
+    } catch (err) { toast(err.message); }
   }
   try {
     const m = await api("me");
-    ME = m.me; PHOTOS = m.photos; EMAIL = m.email; TAGS = m.tags; UNREAD = (m.me && m.me.unread) || 0;
+    ME = m.me; PHOTOS = m.photos; EMAIL = m.email; SMS = m.sms; TAGS = m.tags; UNREAD = (m.me && m.me.unread) || 0;
   } catch (err) { return fail(err); }
   renderSide();
   try {
-    const t = params.get("t"), view = link ? null : params.get("view");
+    const t = params.get("t"), view = link ? landOn : params.get("view");
+    if (!ME && !["join", "signin", "me"].includes(view)) rememberPlace();
     if (t) await thread(t);
     else if (view === "classifieds") await classifieds();
     else if (view === "new") await compose("post");
     else if (view === "sell") await compose("listing");
     else if (view === "join") join();
+    else if (view === "signin") signin();
     else if (view === "me") profile();
     else if (view === "inbox") await inbox();
     else await feed();

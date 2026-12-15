@@ -6,9 +6,10 @@
 //   Messages     private messages about a listing, relayed through the board so neither side sees the
 //                other's email or number. A new message also emails the recipient a heads-up (once per
 //                conversation until they read it), once RESEND_API_KEY and BOARD_EMAIL_FROM are set.
-//   Accounts     light: a handle, an email and the bike you ride. Signing up signs you in on that device;
-//                another device gets in with a one-time link from your profile (or an emailed link, once
-//                RESEND_API_KEY and BOARD_EMAIL_FROM are set on the Worker).
+//   Accounts     light: a handle, an email, a password and the bike you ride. Signing up signs you in on that
+//                device. Other ways in: the password (with your handle or email), an emailed one-time link (once
+//                RESEND_API_KEY and BOARD_EMAIL_FROM are set on the Worker), a texted code (once the TWILIO_*
+//                secrets are set and you've added your number), or a one-time link from your profile.
 //   Routes       any post can carry a list of stops that opens in Google Maps (the whole route) or Waze (the start)
 //   Photos       stored in D1, resized and stripped of location data in the browser before upload.
 //                Off until Matthias switches them on in admin.
@@ -16,6 +17,7 @@
 import { blocked, compileWords, LINK } from "./gallery.js";
 import { linkAllowed } from "./links.js";
 import { buildRouteGeo, gasAlong, GEO_V } from "./routegeo.js";
+import { hashPassword, checkPassword, passwordProblem, MAX_PASSWORD, smsOn, usPhone, sendCode, codeOk } from "./auth.js";
 
 const COOKIE = "mc_board";
 const SESSION_DAYS = 365;
@@ -33,12 +35,21 @@ const LISTING_DAYS = 30;
 const CONTACT_MODES = ["board", "relay", "show"];
 const MAX_MESSAGE = 2000, MESSAGE_DAYS = 180;
 const EMAIL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const MINUTE = 60e3, HOUR = 3600e3, DAY = 86400e3;
+const FRESH = 30 * MINUTE;   // after an emailed link or a texted code, how long you can set a new password without the old one
+const TEXTS_A_DAY = 60;      // for the whole site: each one costs money
 
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS board_users (id TEXT PRIMARY KEY, handle TEXT NOT NULL, handle_lc TEXT NOT NULL UNIQUE,
     email TEXT NOT NULL, email_lc TEXT NOT NULL UNIQUE, bike TEXT, signature TEXT, created_at TEXT NOT NULL, banned_until TEXT, ip_hash TEXT)`,
-  `CREATE TABLE IF NOT EXISTS board_sessions (token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL)`,
-  `CREATE TABLE IF NOT EXISTS board_links (token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS board_sessions (token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, via TEXT)`,
+  `CREATE TABLE IF NOT EXISTS board_links (token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, used INTEGER NOT NULL DEFAULT 0, kind TEXT)`,
+  // Password hashes and sign-in phone numbers. Their own table, so no "SELECT *" of an account ever carries them,
+  // and left out of the weekly backup (BOARD_BACKUP_TABLES).
+  `CREATE TABLE IF NOT EXISTS board_auth (user_id TEXT PRIMARY KEY, pass TEXT, pass_at TEXT, phone TEXT UNIQUE, phone_at TEXT)`,
+  // Sign-in attempts and codes sent, for the limits. Keys are hashes; rows go after a day.
+  `CREATE TABLE IF NOT EXISTS board_tries (k TEXT NOT NULL, at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS idx_btr ON board_tries(k, at)`,
   `CREATE TABLE IF NOT EXISTS board_threads (id TEXT PRIMARY KEY, kind TEXT NOT NULL DEFAULT 'post', user_id TEXT NOT NULL,
     op_post_id TEXT, title TEXT NOT NULL, tags TEXT NOT NULL DEFAULT '[]', event_id TEXT, created_at TEXT NOT NULL,
     last_at TEXT NOT NULL, last_user_id TEXT, replies INTEGER NOT NULL DEFAULT 0, views INTEGER NOT NULL DEFAULT 0,
@@ -78,6 +89,11 @@ export async function ensureSchema(env) {
   // Dec 13: how a listing's seller wants to be reached (JSON: { mode, phone, texts, email, instagram }).
   const tcols = (await env.DB.prepare("PRAGMA table_info(board_threads)").all()).results.map((c) => c.name);
   if (!tcols.includes("contact")) await env.DB.prepare("ALTER TABLE board_threads ADD COLUMN contact TEXT").run().catch(() => {});
+  // Dec 15: how a session was started, and what a one-time link is for (see migrations/0004_auth.sql).
+  const scols = (await env.DB.prepare("PRAGMA table_info(board_sessions)").all()).results.map((c) => c.name);
+  if (!scols.includes("via")) await env.DB.prepare("ALTER TABLE board_sessions ADD COLUMN via TEXT").run().catch(() => {});
+  const lcols = (await env.DB.prepare("PRAGMA table_info(board_links)").all()).results.map((c) => c.name);
+  if (!lcols.includes("kind")) await env.DB.prepare("ALTER TABLE board_links ADD COLUMN kind TEXT").run().catch(() => {});
   schemaReady = true;
 }
 
@@ -115,15 +131,29 @@ const clearCookie = () => `${COOKIE}=; Path=/; Max-Age=0; HttpOnly; Secure; Same
 async function me(env, request) {
   const t = cookieToken(request);
   if (!t) return null;
-  return await env.DB.prepare("SELECT u.* FROM board_sessions s JOIN board_users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.expires_at > ?")
+  return await env.DB.prepare("SELECT u.*, s.token_hash AS s_hash, s.via AS s_via, s.created_at AS s_at FROM board_sessions s JOIN board_users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.expires_at > ?")
     .bind(await sha(t), now()).first();
 }
-async function startSession(env, userId) {
+async function startSession(env, userId, via) {
   const t = token();
-  await env.DB.prepare("INSERT INTO board_sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)")
-    .bind(await sha(t), userId, now(), ahead(SESSION_DAYS * 86400e3)).run();
+  await env.DB.prepare("INSERT INTO board_sessions (token_hash, user_id, created_at, expires_at, via) VALUES (?, ?, ?, ?, ?)")
+    .bind(await sha(t), userId, now(), ahead(SESSION_DAYS * 86400e3), via).run();
   return setCookie(t);
 }
+const emailOn = (env) => !!(env.RESEND_API_KEY && env.BOARD_EMAIL_FROM);
+
+// Counts this attempt, or says no if there have been max already. One statement, run before the work it
+// guards, so a burst of requests at once can't slip under. clearTries forgets them after a sign-in that worked.
+const tryKey = async (what, who) => `${what}:${(await sha(`${what}|${who}`)).slice(0, 32)}`;
+async function limit(env, what, who, max, ms, msg = "Too many tries. Give it a few minutes.") {
+  const r = await env.DB.prepare("INSERT INTO board_tries (k, at) SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM board_tries WHERE k = ?1 AND at > ?3) < ?4")
+    .bind(await tryKey(what, who), now(), ago(ms), max).run();
+  if (!r.meta.changes) oops(msg, 429);
+}
+const clearTries = async (env, what, who) => env.DB.prepare("DELETE FROM board_tries WHERE k = ?").bind(await tryKey(what, who)).run();
+const authOf = async (env, userId) => (await env.DB.prepare("SELECT * FROM board_auth WHERE user_id = ?").bind(userId).first()) || {};
+// Just signed in by email or text? Then they've shown the account is theirs, and can replace a forgotten password.
+const fresh = (u) => ["email", "sms"].includes(u.s_via) && u.s_at > ago(FRESH);
 const banned = (u) => !!(u && u.banned_until && u.banned_until > now());
 function mustSignIn(u) {
   if (!u) oops("Sign in first.", 401);
@@ -232,7 +262,7 @@ function threadOut(t, who) {
 }
 
 // ---------------------------------------------------------------- the API
-// h = helpers from the Worker: { json, bad, ipHash, sameOrigin, eventsById }
+// h = helpers from the Worker: { json, bad, ipHash, who, sameOrigin, eventsById }
 export async function boardApi(request, env, ctx, action, h) {
   if (!env.DB) return h.bad("The board is offline right now.", 503);
   await ensureSchema(env);
@@ -246,15 +276,26 @@ export async function boardApi(request, env, ctx, action, h) {
     switch (`${request.method} ${action}`) {
       case "GET me": {
         const mine = u ? (await people(env, [u.id]))[u.id] || {} : null;
+        const auth = u ? await authOf(env, u.id) : {};
         const unread = u ? (await env.DB.prepare("SELECT COUNT(*) AS n FROM board_messages WHERE to_id = ? AND read_at IS NULL AND hidden = 0").bind(u.id).first()).n : 0;
-        return h.json({ ok: true, me: u ? { ...self(u), posts: mine.posts || 0, upvotes: mine.upvotes || 0, unread } : null,
-          photos: await photosOn(env), email: !!(env.RESEND_API_KEY && env.BOARD_EMAIL_FROM), tags: BOARD_TAGS });
+        return h.json({ ok: true, me: u ? { ...self(u), posts: mine.posts || 0, upvotes: mine.upvotes || 0, unread,
+            hasPassword: !!auth.pass, needsCurrent: !!auth.pass && !fresh(u), phoneEnd: auth.phone ? auth.phone.slice(-4) : null } : null,
+          photos: await photosOn(env), email: emailOn(env), sms: smsOn(env), tags: BOARD_TAGS });
       }
       case "GET threads": return h.json(await listThreads(env, url, u));
       case "GET listings": return h.json(await listListings(env, url, u));
       case "GET thread": return h.json(await getThread(env, ctx, url, u, h));
       case "POST signup": return await signup(env, request, b, h);
-      case "POST signin": return await signin(env, b, h);
+      case "POST login": return await login(env, request, b, h);
+      case "POST signin": return await signin(env, ctx, request, b, h);
+      case "POST text-code": return await textCode(env, ctx, request, b, h);
+      case "POST use-code": return await useCode(env, request, b, h);
+      case "POST password": mustSignIn(u); return h.json(await setPassword(env, u, b));
+      case "POST phone": mustSignIn(u); return h.json(await addPhone(env, request, u, b, h));
+      case "POST phone-confirm": mustSignIn(u); return h.json(await confirmPhone(env, u, b));
+      case "POST phone-remove": mustSignIn(u);
+        await env.DB.prepare("UPDATE board_auth SET phone = NULL, phone_at = NULL WHERE user_id = ?").bind(u.id).run();
+        return h.json({ ok: true });
       case "POST use-link": return await useLink(env, b, h);
       case "POST device-link": mustPost(u); return await deviceLink(env, u, h);
       case "POST signout": {
@@ -294,7 +335,9 @@ async function signup(env, request, b, h) {
   const bike = line(b.bike, 40);
   if (!HANDLE_OK.test(handle)) oops("Handles are 3 to 20 letters, numbers or underscores.");
   if (RESERVED.test(handle)) oops("That handle's taken. Pick another.");
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) oops("That email doesn't look right.");
+  if (!EMAIL_OK.test(email)) oops("That email doesn't look right.");
+  const weak = passwordProblem(b.password, { handle, email });
+  if (weak) oops(weak);
   if (!bike) oops("Tell us what you ride.");
   const f = await filter(env);
   if (blocked(handle, f) || blocked(bike, f)) oops("Pick something else.");
@@ -305,47 +348,156 @@ async function signup(env, request, b, h) {
   const taken = await env.DB.prepare("SELECT handle_lc, email_lc FROM board_users WHERE handle_lc = ? OR email_lc = ?").bind(handle.toLowerCase(), email).first();
   if (taken && taken.handle_lc === handle.toLowerCase()) oops("That handle's taken. Pick another.");
   if (taken) oops("That email already has an account. Sign in instead.");
-  const id = rid(12);
-  await env.DB.prepare("INSERT INTO board_users (id, handle, handle_lc, email, email_lc, bike, created_at, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
-    .bind(id, handle, handle.toLowerCase(), email, email, bike, now(), ip).run();
-  const cookie = await startSession(env, id);
+  const id = rid(12), pass = await hashPassword(env, b.password);
+  await env.DB.batch([
+    env.DB.prepare("INSERT INTO board_users (id, handle, handle_lc, email, email_lc, bike, created_at, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(id, handle, handle.toLowerCase(), email, email, bike, now(), ip),
+    env.DB.prepare("INSERT INTO board_auth (user_id, pass, pass_at) VALUES (?, ?, ?)").bind(id, pass, now()),
+  ]);
+  const cookie = await startSession(env, id, "signup");
   const u = await env.DB.prepare("SELECT * FROM board_users WHERE id = ?").bind(id).first();
   return h.json({ ok: true, me: self(u) }, 200, { "set-cookie": cookie });
 }
 
-async function newLink(env, userId, minutes) {
+async function newLink(env, userId, minutes, kind) {
   const t = token();
-  await env.DB.prepare("INSERT INTO board_links (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)")
-    .bind(await sha(t), userId, now(), ahead(minutes * 60e3)).run();
+  await env.DB.prepare("INSERT INTO board_links (token_hash, user_id, created_at, expires_at, kind) VALUES (?, ?, ?, ?, ?)")
+    .bind(await sha(t), userId, now(), ahead(minutes * MINUTE), kind).run();
   return `https://motocal.co/board?link=${t}`;
 }
 async function deviceLink(env, u, h) {
   const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_links WHERE user_id = ? AND created_at > ?").bind(u.id, ago(3600e3)).first();
   if (n.n >= 10) oops("That's a lot of links. Try again in an hour.", 429);
-  return h.json({ ok: true, link: await newLink(env, u.id, 15), minutes: 15 });
+  return h.json({ ok: true, link: await newLink(env, u.id, 15, "device"), minutes: 15 });
 }
-async function signin(env, b, h) {
+// Handle or email, plus the password. Wrong tries are limited three ways: one network on one account, one network
+// on any account, and everybody on one account.
+async function login(env, request, b, h) {
+  const name = line(b.login, 200).toLowerCase().replace(/^@+/, "");
+  const password = typeof b.password === "string" ? b.password : "";
+  if (!name || !password) oops("Type your handle or email, and your password.");
+  const who = await h.who(request);
+  await limit(env, "login-net", who, 40, 15 * MINUTE);
+  const u = await env.DB.prepare(`SELECT * FROM board_users WHERE ${name.includes("@") ? "email_lc" : "handle_lc"} = ?`).bind(name).first();
+  const account = u ? u.id : name;
+  await limit(env, "login-one", `${account}|${who}`, 8, 15 * MINUTE);
+  await limit(env, "login-acct", account, 60, HOUR);
+  const auth = u ? await authOf(env, u.id) : {};
+  const ok = password.length <= MAX_PASSWORD * 2 && await checkPassword(env, password, auth.pass);
+  if (!ok) oops("That doesn't match. Check your handle or email, and your password.", 403);
+  await clearTries(env, "login-one", `${account}|${who}`);
+  return h.json({ ok: true, me: self(u) }, 200, { "set-cookie": await startSession(env, u.id, "password") });
+}
+
+// Email me a link. reset: they forgot their password, so the link lands on the spot to pick a new one.
+async function signin(env, ctx, request, b, h) {
   const email = line(b.email, 200).toLowerCase();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) oops("That email doesn't look right.");
-  if (!(env.RESEND_API_KEY && env.BOARD_EMAIL_FROM)) {
+  if (!EMAIL_OK.test(email)) oops("That email doesn't look right.");
+  if (!emailOn(env)) {
     oops("Email sign-in links aren't switched on yet. On a phone or computer where you're signed in, open your profile and tap \"Sign in another device\".", 503);
   }
+  await limit(env, "link-net", await h.who(request), 12, HOUR, "That's a lot of links. Try again in an hour.");
+  // same answer, just as fast, either way: don't tell strangers who has an account
+  ctx.waitUntil(emailLink(env, email, !!b.reset).catch((err) => console.error("sign-in email", err)));
+  return h.json({ ok: true });
+}
+async function emailLink(env, email, reset) {
   const u = await env.DB.prepare("SELECT id, handle FROM board_users WHERE email_lc = ?").bind(email).first();
-  if (u) {
-    const recent = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_links WHERE user_id = ? AND created_at > ?").bind(u.id, ago(3600e3)).first();
-    if (recent.n < 5) {
-      const link = await newLink(env, u.id, 30);
-      await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
-        body: JSON.stringify({
-          from: env.BOARD_EMAIL_FROM, to: email, subject: "Your Moto Cal sign-in link",
-          text: `Hey ${u.handle},\n\nTap this to sign in to the Moto Cal board. It works once, for 30 minutes:\n\n${link}\n\nDidn't ask for this? Ignore it.\n`,
-        }),
-      }).catch(() => {});
-    }
+  if (!u) return;
+  const recent = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_links WHERE user_id = ? AND kind = 'email' AND created_at > ?").bind(u.id, ago(HOUR)).first();
+  if (recent.n >= 5) return;
+  const link = `${await newLink(env, u.id, 30, "email")}${reset ? "&next=password" : ""}`;
+  const r = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
+    body: JSON.stringify({
+      from: env.BOARD_EMAIL_FROM, to: email, subject: reset ? "Set a new Moto Cal password" : "Your Moto Cal sign-in link",
+      text: `Hey ${u.handle},\n\nTap this to sign in to the Moto Cal board${reset ? " and pick a new password" : ""}. It works once, for 30 minutes:\n\n${link}\n\nDidn't ask for this? Ignore it.\n`,
+    }),
+  });
+  if (!r.ok) console.error("sign-in email", r.status, (await r.text()).slice(0, 300));
+}
+
+// Text me a code. Only goes to a number somebody already confirmed on their profile; same answer either way.
+async function textCode(env, ctx, request, b, h) {
+  if (!smsOn(env)) oops("Text codes aren't switched on yet.", 503);
+  const phone = usPhone(b.phone);
+  if (!phone) oops("Type a US phone number with the area code.");
+  await limit(env, "text-net", await h.who(request), 10, HOUR, "That's a lot of codes. Try again in an hour.");
+  ctx.waitUntil((async () => {
+    const a = await env.DB.prepare("SELECT user_id FROM board_auth WHERE phone = ?").bind(phone).first();
+    if (a) await textTo(env, phone);
+  })().catch((err) => { if (!(err instanceof Oops)) console.error("text code", err); }));
+  return h.json({ ok: true });
+}
+async function textTo(env, phone) {
+  await limit(env, "text-num", phone, 5, HOUR, "That's a lot of codes. Try again in an hour.");
+  await limit(env, "text-all", "site", TEXTS_A_DAY, DAY, "Text codes are maxed out for today. Try again tomorrow.");
+  return await sendCode(env, phone);
+}
+// Guesses are limited here as well as at Twilio.
+async function checkCode(env, phone, b) {
+  const code = String(b.code ?? "").replace(/\D/g, "");
+  if (!/^\d{4,10}$/.test(code)) oops("Type the code from the text.");
+  await limit(env, "code", phone, 10, 15 * MINUTE);
+  let ok;
+  try { ok = await codeOk(env, phone, code); } catch { oops("Couldn't check that code. Try again in a minute.", 502); }
+  if (!ok) oops("That code's wrong or too old. Check it, or get a new one.", 403);
+}
+async function useCode(env, request, b, h) {
+  if (!smsOn(env)) oops("Text codes aren't switched on yet.", 503);
+  const phone = usPhone(b.phone);
+  if (!phone) oops("Type a US phone number with the area code.");
+  await limit(env, "code-net", await h.who(request), 30, 15 * MINUTE);
+  const u = await env.DB.prepare("SELECT u.* FROM board_auth a JOIN board_users u ON u.id = a.user_id WHERE a.phone = ?").bind(phone).first();
+  if (!u) oops("That code's wrong or too old. Check it, or get a new one.", 403);
+  await checkCode(env, phone, b);
+  return h.json({ ok: true, me: self(u) }, 200, { "set-cookie": await startSession(env, u.id, "sms") });
+}
+
+// Set, change or replace a password. Changing it takes the current one, unless they just came in through an
+// emailed link or a texted code (that's how "forgot it" works). Every other device gets signed out.
+async function setPassword(env, u, b) {
+  await limit(env, "set-pass", u.id, 12, HOUR);
+  const auth = await authOf(env, u.id);
+  if (auth.pass && !fresh(u)) {
+    if (typeof b.current !== "string" || !b.current) oops("Type your current password too.");
+    if (b.current.length > MAX_PASSWORD * 2 || !(await checkPassword(env, b.current, auth.pass))) oops("That isn't your current password.", 403);
   }
-  return h.json({ ok: true }); // same answer either way: don't tell strangers who has an account
+  const weak = passwordProblem(b.password, { handle: u.handle, email: u.email });
+  if (weak) oops(weak);
+  const pass = await hashPassword(env, b.password);
+  await env.DB.batch([
+    env.DB.prepare("INSERT INTO board_auth (user_id, pass, pass_at) VALUES (?, ?, ?) ON CONFLICT(user_id) DO UPDATE SET pass = excluded.pass, pass_at = excluded.pass_at").bind(u.id, pass, now()),
+    env.DB.prepare("DELETE FROM board_sessions WHERE user_id = ? AND token_hash != ?").bind(u.id, u.s_hash),
+    env.DB.prepare("DELETE FROM board_links WHERE user_id = ? AND used = 0").bind(u.id),
+    // the emailed link or code has done its job: changing it again takes the new password
+    env.DB.prepare("UPDATE board_sessions SET via = 'password' WHERE token_hash = ?").bind(u.s_hash),
+  ]);
+  return { ok: true, changed: !!auth.pass };
+}
+
+// Add a phone number for text codes: send a code to it, then save it once they've typed the code back.
+async function addPhone(env, request, u, b, h) {
+  if (!smsOn(env)) oops("Text codes aren't switched on yet.", 503);
+  mustPost(u);
+  const phone = usPhone(b.phone);
+  if (!phone) oops("Type a US phone number with the area code.");
+  await limit(env, "text-net", await h.who(request), 10, HOUR, "That's a lot of codes. Try again in an hour.");
+  await limit(env, "text-user", u.id, 5, DAY, "That's a lot of codes for one day. Try again tomorrow.");
+  if (!(await textTo(env, phone))) oops("Couldn't text that number. Check it, and make sure it's a cell phone.");
+  return { ok: true };
+}
+async function confirmPhone(env, u, b) {
+  if (!smsOn(env)) oops("Text codes aren't switched on yet.", 503);
+  const phone = usPhone(b.phone);
+  if (!phone) oops("Type a US phone number with the area code.");
+  await checkCode(env, phone, b);
+  const other = await env.DB.prepare("SELECT user_id FROM board_auth WHERE phone = ? AND user_id != ?").bind(phone, u.id).first();
+  if (other) oops("That number's already on another account.");
+  await env.DB.prepare("INSERT INTO board_auth (user_id, phone, phone_at) VALUES (?, ?, ?) ON CONFLICT(user_id) DO UPDATE SET phone = excluded.phone, phone_at = excluded.phone_at")
+    .bind(u.id, phone, now()).run();
+  return { ok: true, phoneEnd: phone.slice(-4) };
 }
 async function useLink(env, b, h) {
   const t = String(b.token || "");
@@ -353,8 +505,10 @@ async function useLink(env, b, h) {
   const th = await sha(t);
   const row = await env.DB.prepare("SELECT * FROM board_links WHERE token_hash = ?").bind(th).first();
   if (!row || row.used || row.expires_at < now()) oops("That link has expired or was already used. Get a new one.");
-  await env.DB.prepare("UPDATE board_links SET used = 1 WHERE token_hash = ?").bind(th).run();
-  const cookie = await startSession(env, row.user_id);
+  // only the first of two taps at once gets in
+  const claim = await env.DB.prepare("UPDATE board_links SET used = 1 WHERE token_hash = ? AND used = 0").bind(th).run();
+  if (!claim.meta.changes) oops("That link has expired or was already used. Get a new one.");
+  const cookie = await startSession(env, row.user_id, row.kind === "email" ? "email" : "device");
   const u = await env.DB.prepare("SELECT * FROM board_users WHERE id = ?").bind(row.user_id).first();
   return h.json({ ok: true, me: self(u) }, 200, { "set-cookie": cookie });
 }
@@ -825,7 +979,7 @@ async function sendMessage(env, ctx, u, b) {
   await env.DB.prepare("INSERT INTO board_messages (id, listing_id, buyer_id, from_id, to_id, body, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)")
     .bind(id, t.id, buyer, u.id, to, body, at).run();
   // email heads-up: only when this is the first unread message to them in this conversation
-  if (env.RESEND_API_KEY && env.BOARD_EMAIL_FROM) {
+  if (emailOn(env)) {
     const unread = await env.DB.prepare("SELECT COUNT(*) AS n FROM board_messages WHERE listing_id = ? AND buyer_id = ? AND to_id = ? AND read_at IS NULL AND hidden = 0")
       .bind(t.id, buyer, to).first();
     const r = unread.n === 1 && await env.DB.prepare("SELECT handle, email, banned_until FROM board_users WHERE id = ?").bind(to).first();
@@ -940,6 +1094,7 @@ export async function boardDaily(env) {
     env.DB.prepare("DELETE FROM board_photos WHERE post_id IS NULL AND created_at < ?").bind(ago(86400e3)),
     env.DB.prepare("DELETE FROM board_sessions WHERE expires_at < ?").bind(now()),
     env.DB.prepare("DELETE FROM board_links WHERE expires_at < ?").bind(ago(86400e3)),
+    env.DB.prepare("DELETE FROM board_tries WHERE at < ?").bind(ago(86400e3)),
     // private messages don't hang around forever
     env.DB.prepare("DELETE FROM board_messages WHERE created_at < ?").bind(ago(MESSAGE_DAYS * 86400e3)),
   ]);
@@ -1002,4 +1157,6 @@ export async function boardAdmin(request, env, url) {
   return { ok: false, error: "Not found." };
 }
 
+// board_auth (password hashes, phone numbers) is left out on purpose: after a restore people sign in with an
+// emailed link and set a new password.
 export const BOARD_BACKUP_TABLES = ["board_users", "board_threads", "board_posts", "board_votes", "board_flags", "board_settings", "board_messages"];
