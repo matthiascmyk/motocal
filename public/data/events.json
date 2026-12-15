@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:57:23.000Z",
+  "updated": "2026-12-15T11:50:04.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1674,6 +1674,63 @@
       "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
+    },
+    {
+      "id": "in-dust-we-trust-2026-12-11",
+      "series": "in-dust-we-trust",
+      "title": "In Dust We Trust Fest & the Mojave Classic",
+      "type": "race",
+      "tags": [
+        "camping",
+        "live-music",
+        "food",
+        "vendors",
+        "bike-show"
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Desert racing Saturday and Sunday from 10:30 am, with vintage, hooligan, adventure and run-what-you-brung classes; a TT race Saturday evening.",
+      "venue": "Mojave Ranch",
+      "address": null,
+      "city": "Johnson Valley",
+      "region": "inland-desert",
+      "lat": 34.4,
+      "lng": -116.61,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "In Dust We Trust",
+      "organizerInstagram": "industwetrustfest",
+      "website": "https://industwetrustfest.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Dg01do6t-QR/",
+      "summary": "The first running of a three-day desert racing and music festival in Johnson Valley, with a Born-Free bike show, film screenings and bands.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": "On site",
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://industwetrustfest.com/",
+          "label": "In Dust We Trust website",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg01do6t-QR/",
+          "label": "In Dust We Trust on Instagram: the schedule",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website",
+      "flyerVerified": "2026-12-15"
     },
     {
       "id": "oak-monthly-night-ride-2026-12-11",
@@ -4038,6 +4095,59 @@
       "verifiedVia": "Organizer's Meetup page"
     },
     {
+      "id": "santa-clara-cycle-moto-santa-ride-2026-12-19",
+      "series": "santa-clara-cycle-moto-santa-ride",
+      "title": "Holiday Toy Drive & Moto Santa Ride (Santa Clara Cycle)",
+      "type": "charity-run",
+      "tags": [
+        "all-ages",
+        "food"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "The ride leaves at noon. Toy drive, snacks and Zero electric demo rides run 10 am to 2 pm. Wear a Santa hat and bring an unwrapped toy for Toys for Tots.",
+      "venue": "Santa Clara Cycle (start)",
+      "address": "993 E El Camino Real, Sunnyvale, CA 94087",
+      "city": "Sunnyvale",
+      "region": "bay-area",
+      "lat": 37.369,
+      "lng": -122.036,
+      "geo": "city",
+      "meetup": "Santa Clara Cycle, Sunnyvale",
+      "destination": null,
+      "admission": "Bring an unwrapped toy",
+      "free": false,
+      "organizer": "Santa Clara Cycle",
+      "organizerInstagram": null,
+      "website": "https://santaclaracycle.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A family-run Sunnyvale shop collects toys for Toys for Tots, then leads a Santa-hat ride through town.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/",
+          "label": "Shop's post on the Bay Area Riders Forum",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://santaclaracycle.com/",
+          "label": "Santa Clara Cycle (address)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's forum thread (BARF)"
+    },
+    {
       "id": "hdbc-holiday-meetup-2026-12-19",
       "series": "hdbc-holiday-meetup",
       "title": "Hollister Dirt Bike Club Holiday Meetup",
@@ -4234,6 +4344,61 @@
       ],
       "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "la-habra-ts-burgers-toy-drive-2026-12-19",
+      "series": "la-habra-ts-burgers-toy-drive",
+      "title": "La Habra Toy Drive with Fast Life Racing Crew",
+      "type": "shop-party",
+      "tags": [
+        "all-ages",
+        "free",
+        "food",
+        "vendors"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "15:00",
+      "endTime": "20:00",
+      "timeNote": "3 to 8 pm. Cars and bikes; not a group ride. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "T&S Burgers",
+      "address": "650 W La Habra Blvd, La Habra, CA 90631",
+      "city": "La Habra",
+      "region": "greater-la",
+      "lat": 33.932,
+      "lng": -117.946,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Duke's One Stop Shop and Fast Life Racing Crew",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Fast Life Racing Crew and a local shop hand out free toys to kids at a La Habra burger stand, with cars, bikes, music and vendors.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/la-habra-community-toy-drive-t-s-burgers-t-s-burgers-650-w-la-habra-blvd-la-habra-ca-90631",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "lifestyle-cycles-julian-ride-2026-12-19",
@@ -4724,6 +4889,58 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "moto-girly-pops-sunset-ride-2026-12-20",
+      "series": "moto-girly-pops-ride",
+      "title": "Moto Girly Pops Sunset Ride (Oceanside)",
+      "type": "run",
+      "tags": [
+        "women-femme"
+      ],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "15:45",
+      "endTime": null,
+      "timeNote": "Meet 3:30 pm, kickstands up 3:45 pm. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Chevron (start)",
+      "address": "785 College Blvd, Oceanside, CA 92057",
+      "city": "Oceanside",
+      "region": "san-diego",
+      "lat": 33.196,
+      "lng": -117.379,
+      "geo": "city",
+      "meetup": "Chevron, 785 College Blvd, Oceanside",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Girly Pops",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A short late-afternoon group ride out of Oceanside timed for the sunset, put on by the Moto Girly Pops riding crew.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg9A1V-odMp/",
+          "label": "Organizer's Instagram post (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "old-sac-theater-of-lights-ride-2026-12-20",
       "series": "old-sac-theater-of-lights-ride",
       "title": "Old Sac Theater of Lights Ride from Livermore",
@@ -4978,6 +5195,107 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "tacos-and-harleys-2026-12-22",
+      "series": "tacos-and-harleys",
+      "title": "Tacos & Harleys: The Last One",
+      "type": "bike-night",
+      "tags": [
+        "harley",
+        "food",
+        "vendors"
+      ],
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "startTime": "19:00",
+      "endTime": null,
+      "timeNote": "From 7 pm. The hosts say this is the final one. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Taco Land",
+      "address": "2235 W Lincoln Ave, Anaheim, CA 92801",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Tacos & Harleys",
+      "organizerInstagram": "tacosandharleys",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The last edition of this Anaheim taco-shop bike night for Harley riders, with vendors.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dg0KPJTBsSM/",
+          "label": "Tacos & Harleys on Instagram (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "barf-solstice-sunrise-2026-12-22",
+      "series": "barf-solstice-sunrise",
+      "title": "Winter Solstice Sunrise Meet (BARF)",
+      "type": "bike-night",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "startTime": "06:30",
+      "endTime": "08:30",
+      "timeNote": "Tuesday morning. The host is there from about 6:30 am with coffee and pastries; sunrise is around 7:20 am. Runs until about 8:30 am.",
+      "venue": "Panorama Park, Treasure Island / Yerba Buena Island",
+      "address": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bay Area Riders Forum members",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bay Area Riders Forum members meet before work for coffee and the first sunrise after the longest night, at the hilltop park halfway across the Bay Bridge.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/solstice-sunrise-december-22-panorama-park-0630.568230/",
+          "label": "Bay Area Riders Forum thread",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's forum thread (BARF)"
+    },
+    {
       "id": "daygo-moto-senor-grubbys-bike-meet-2026-12-23",
       "series": "daygo-moto-senor-grubbys-bike-meet",
       "title": "Señor Grubby's Bike Meet (Daygo Moto)",
@@ -5029,38 +5347,44 @@
       "type": "charity-run",
       "tags": [
         "all-ages",
-        "food"
+        "food",
+        "rain-or-shine"
       ],
       "start": "2026-12-24",
       "end": "2026-12-24",
-      "startTime": "07:00",
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Santa suits and holiday gear encouraged. Date from event listings (cyclefish.com, stateride.info).",
+      "timeNote": "Breakfast and ride pins 7 to 8:30 am at the Elks Lodge, group photo at 8:45, staging at 9:15, kickstands up at 10 am. Passengers: bring wrapped candy to hand out along the route.",
       "venue": "Huntington Beach Elks Lodge #1959",
-      "address": "7711 Talbert Ave, Huntington Beach, CA",
+      "address": "7711 Talbert Ave, Huntington Beach, CA 92647",
       "city": "Huntington Beach",
       "region": "greater-la",
       "lat": 33.66,
       "lng": -117.999,
       "geo": "city",
-      "meetup": null,
-      "destination": null,
+      "meetup": "Huntington Beach Elks Lodge #1959",
+      "destination": "Orangewood Children's Home, then Orange Circle, Balboa Island and Main Street, Huntington Beach",
       "admission": "$20 with ride pin and breakfast; bring an unwrapped toy or gift card for Orangewood Children's Home.",
       "free": false,
       "organizer": "Huntington Beach Santa Claus Ride",
       "organizerInstagram": null,
       "website": "http://hbsantaclausride.com",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://img1.wsimg.com/isteam/ip/dda5a3cd-8e34-48f0-b84a-ec97099839c8/93fd4b0a-fe75-416c-aa1e-35b0e1bdf9bd.jpg",
       "instagramPost": null,
       "summary": "A Christmas Eve ride of motorcycle Santas from the Huntington Beach Elks Lodge, with breakfast, raising gifts for Orangewood Children's Home.",
       "ageLimit": null,
-      "rainPlan": null,
+      "rainPlan": "Rain or shine",
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://hbsantaclausride.com/schedule%2Fmap",
+          "label": "HB Santa Claus Ride: schedule and map",
+          "kind": "organizer"
+        },
         {
           "url": "https://www.cyclefish.com/motorcycle_event/101678/2027-huntington-beach-santa-charity-ride",
           "label": "CycleFish listing",
@@ -5072,12 +5396,11 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
-      "verifiedVia": "Listing sites (Rippin', StateRide)",
-      "flyerPending": {
-        "flyer": "https://img1.wsimg.com/isteam/ip/dda5a3cd-8e34-48f0-b84a-ec97099839c8/93fd4b0a-fe75-416c-aa1e-35b0e1bdf9bd.jpg",
-        "flyerSource": "http://hbsantaclausride.com/"
-      }
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": null,
+      "flyerSource": "https://hbsantaclausride.com/",
+      "flyerVerified": "2026-12-15"
     },
     {
       "id": "lifestyle-cycles-santa-ride-2026-12-24",
@@ -6598,6 +6921,390 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "cycle-gear-bike-night-inland-desert-2027-01-12",
+      "series": "cycle-gear-bike-night-inland-desert",
+      "title": "Cycle Gear Bike Night (5 Inland Empire & desert stores)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm at each store, second Tuesday of the month. Store addresses are at cyclegear.com/stores.",
+      "venue": null,
+      "address": null,
+      "city": "Inland Empire and desert (5 stores)",
+      "region": "inland-desert",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Fontana, Murrieta, Palm Desert, Palmdale and Victorville stores.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-bike-night-greater-la-2027-01-12",
+      "series": "cycle-gear-bike-night-greater-la",
+      "title": "Cycle Gear Bike Night (5 LA-area stores)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm at each store, second Tuesday of the month. Store addresses are at cyclegear.com/stores. Huntington Beach has its own listing.",
+      "venue": null,
+      "address": null,
+      "city": "LA area (5 stores)",
+      "region": "greater-la",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Azusa, Fullerton, Oxnard, Pasadena and Santa Fe Springs stores.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-bike-night-bay-area-2027-01-12",
+      "series": "cycle-gear-bike-night-bay-area",
+      "title": "Cycle Gear Bike Night (7 Bay Area stores)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm at each store, second Tuesday of the month. Store addresses are at cyclegear.com/stores.",
+      "venue": null,
+      "address": null,
+      "city": "Bay Area (7 stores)",
+      "region": "bay-area",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Fairfield, Gilroy, Hayward, Pacheco, Pleasanton, Redwood City and Santa Rosa stores.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-bike-night-far-north-2027-01-12",
+      "series": "cycle-gear-bike-night-far-north",
+      "title": "Cycle Gear Bike Night (Chico & Redding)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm at each store, second Tuesday of the month. Store addresses are at cyclegear.com/stores.",
+      "venue": null,
+      "address": null,
+      "city": "Chico and Redding",
+      "region": "far-north",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Chico and Redding stores.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-bike-night-central-valley-2027-01-12",
+      "series": "cycle-gear-bike-night-central-valley",
+      "title": "Cycle Gear Bike Night (Fresno & Modesto)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm at each store, second Tuesday of the month. Store addresses are at cyclegear.com/stores.",
+      "venue": null,
+      "address": null,
+      "city": "Fresno and Modesto",
+      "region": "central-valley",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Fresno and Modesto stores.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-bike-night-sacramento-2027-01-12",
+      "series": "cycle-gear-bike-night-sacramento",
+      "title": "Cycle Gear Bike Night (Sacramento & Rancho Cordova)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm at each store, second Tuesday of the month. Store addresses are at cyclegear.com/stores.",
+      "venue": null,
+      "address": null,
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.582,
+      "lng": -121.494,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Sacramento and Rancho Cordova stores.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-bike-night-san-luis-obispo-2027-01-12",
+      "series": "cycle-gear-bike-night-san-luis-obispo",
+      "title": "Cycle Gear Bike Night (San Luis Obispo)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm, second Tuesday of the month.",
+      "venue": "Cycle Gear San Luis Obispo",
+      "address": "445 B Madonna Rd, San Luis Obispo, CA 93405",
+      "city": "San Luis Obispo",
+      "region": "central-coast",
+      "lat": 35.283,
+      "lng": -120.66,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at its San Luis Obispo store.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "cycle-gear-bike-night-san-marcos-2027-01-12",
+      "series": "cycle-gear-bike-night-san-marcos",
+      "title": "Cycle Gear Bike Night (San Marcos)",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm, second Tuesday of the month.",
+      "venue": "Cycle Gear San Marcos",
+      "address": "630 Nordahl Rd, San Marcos, CA 92069",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "lat": 33.143,
+      "lng": -117.166,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Cycle Gear",
+      "organizerInstagram": null,
+      "website": "https://www.cyclegear.com/bike-night",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at its San Marcos store.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "cycle-gear-seaside-bike-night-2027-01-12",
       "series": "cycle-gear-seaside-bike-night",
       "title": "Cycle Gear Seaside Bike Night",
@@ -6609,8 +7316,8 @@
       "start": "2027-01-12",
       "end": "2027-01-12",
       "startTime": "17:00",
-      "endTime": null,
-      "timeNote": "Second Tuesday of every month. Crowds thin out in winter.",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm, second Tuesday of every month. Crowds thin out in winter.",
       "venue": "Cycle Gear Seaside",
       "address": "2001 Fremont Blvd, Seaside, CA",
       "city": "Seaside",
@@ -6637,6 +7344,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        },
+        {
           "url": "https://www.montereycountynow.com/people/831/a-monthly-gathering-at-a-motorcycle-shop-in-seaside-brings-diverse-riders-together/article_c961d992-4671-42b9-b004-d0f3be2175a3.html",
           "label": "Monterey County Now",
           "kind": "news"
@@ -6647,8 +7359,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "News article"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "ftw-cycle-gear-huntington-beach-2027-01-12",
@@ -6659,8 +7371,8 @@
       "start": "2027-01-12",
       "end": "2027-01-12",
       "startTime": "17:00",
-      "endTime": null,
-      "timeNote": "From 5 pm. Rippin' lists it as monthly. Details from a listing site (Rippin').",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm. Cycle Gear's own page lists the Huntington Beach store for this date.",
       "venue": "Cycle Gear Huntington Beach",
       "address": "15021 Goldenwest St, Huntington Beach, CA",
       "city": "Huntington Beach",
@@ -6687,6 +7399,11 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
+          "kind": "organizer"
+        },
+        {
           "url": "https://live.rippin.app/meets/ftw-huntington-beach-cycle-gear-15021-goldenwest-st-huntington-beach-ca",
           "label": "Rippin' listing",
           "kind": "aggregator"
@@ -6697,8 +7414,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "revzilla-newport-bike-night-2027-01-13",
@@ -6709,8 +7426,8 @@
       "start": "2027-01-13",
       "end": "2027-01-13",
       "startTime": "17:00",
-      "endTime": null,
-      "timeNote": "From 5 pm. Rippin' lists it as monthly (second Wednesday); in 2026 the store ran it March to October, so check before going in winter. Details from a listing site (Rippin').",
+      "endTime": "20:00",
+      "timeNote": "5 to 8 pm, second Wednesday of the month. The chain lists this store among its November to February bike nights.",
       "venue": "RevZilla Newport Beach",
       "address": "1812 Newport Blvd, Costa Mesa, CA 92627",
       "city": "Costa Mesa",
@@ -6745,10 +7462,15 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear / RevZilla bike nights (store list)",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "lifestyle-cycles-rainbow-oaks-ride-2027-01-16",
@@ -7246,6 +7968,56 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "vfw-1679-bike-night-2027-01-26",
+      "series": "vfw-1679-bike-night-ventura",
+      "title": "Bike Night at VFW Post 1679",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "startTime": "19:00",
+      "endTime": null,
+      "timeNote": "From 7 pm, fourth Tuesday of the month. Rippin' lists it as a standing monthly meet.",
+      "venue": "VFW Post 1679",
+      "address": "3801 Market St, Ventura, CA",
+      "city": "Ventura",
+      "region": "greater-la",
+      "lat": 34.2746,
+      "lng": -119.229,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "VFW Post 1679",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Tuesday bike night at Ventura's VFW Post 1679.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/bike-night-at-vfw-post-1679-vfw-post-1679-3801-market-st-ventura-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "tags": [
         "camping"
       ],
@@ -7407,6 +8179,106 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "ducati-north-county-bike-night-2027-02-02",
+      "series": "ducati-north-county-bike-night",
+      "title": "Ducati North County Bike Night (Solana Beach)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "startTime": "17:00",
+      "endTime": null,
+      "timeNote": "From 5 pm, first Tuesday of the month. Ducati-focused; no revving. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "venue": "Pizza Port Solana Beach",
+      "address": "135 N Highway 101, Solana Beach, CA 92075",
+      "city": "Solana Beach",
+      "region": "san-diego",
+      "lat": 32.991,
+      "lng": -117.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Ducati Official Club San Diego",
+      "organizerInstagram": null,
+      "website": "https://www.docsandiego.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly Ducati bike night on Highway 101 in Solana Beach.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/ducati-north-county-bike-night-solana-beach-135-n-highway-101-solana-beach-ca-92075",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "palmdale-elks-riders-bike-night-2027-02-05",
+      "series": "palmdale-elks-riders-bike-night",
+      "title": "Palmdale Elks Riders Bike Night",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "From 6 pm, first Friday of the month. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "venue": "Palmdale Elks Lodge",
+      "address": null,
+      "city": "Palmdale",
+      "region": "inland-desert",
+      "lat": 34.579,
+      "lng": -118.116,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Palmdale Elks Riders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly bike night hosted by the Elks riders at the Palmdale Elks Lodge.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/palmdale-elks-riders-bike-night-palmdale-elks-lodge-palmdale-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "colorado-motorcycle-expo-2027-02-06",
@@ -7575,6 +8447,106 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "bike-shed-la-italian-bikes-2027-02-06",
+      "series": "bike-shed-la-italian-bikes",
+      "title": "Italian Bikes Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "First Saturday of the month. Ducati Riders of Orange County ride in: meet 9 am at 17966 Brookhurst St, Fountain Valley (kickstands up 9:15), or 9:45 am at the Bike Shed. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly morning meet for Italian bikes at its Arts District restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/italian-bikes-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "bike-shed-la-adv-sundays-2027-02-07",
+      "series": "bike-shed-la-adv-sundays",
+      "title": "ADV Sundays at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "From noon, first Sunday of the month. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly meet for adventure and dual-sport bikes at its Arts District restaurant and shop.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/adv-sundays-bike-shed-moto-co-bike-shed-moto-co-los-angeles",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "norcal-cycle-car-swap-2027-02-07",
       "series": "norcal-cycle-car-swap",
       "title": "NorCal Cycle & Car Swap",
@@ -7728,6 +8700,106 @@
       "verifiedVia": "News article"
     },
     {
+      "id": "ftw-cycle-gear-huntington-beach-2027-02-09",
+      "series": "ftw-cycle-gear-huntington-beach",
+      "title": "FTW Bike Night at Cycle Gear Huntington Beach",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "timeNote": "5 to 7 pm, second Tuesday of the month. Cycle Gear lists the Huntington Beach store among its November to February bike nights.",
+      "venue": "Cycle Gear Huntington Beach",
+      "address": "15021 Goldenwest St, Huntington Beach, CA",
+      "city": "Huntington Beach",
+      "region": "greater-la",
+      "lat": 33.66,
+      "lng": -117.999,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly evening meet in the Cycle Gear lot on Goldenwest Street in Huntington Beach.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear bike nights (November to February store list)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "revzilla-newport-bike-night-2027-02-10",
+      "series": "revzilla-newport-bike-night",
+      "title": "RevZilla Bike Night (Newport Beach store)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "startTime": "17:00",
+      "endTime": "20:00",
+      "timeNote": "5 to 8 pm, second Wednesday of the month. The chain lists this store among its November to February bike nights.",
+      "venue": "RevZilla Newport Beach",
+      "address": "1812 Newport Blvd, Costa Mesa, CA 92627",
+      "city": "Costa Mesa",
+      "region": "greater-la",
+      "lat": 33.641,
+      "lng": -117.919,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "RevZilla",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly bike night at RevZilla's Newport Beach store on Newport Boulevard.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclegear.com/bike-night",
+          "label": "Cycle Gear / RevZilla bike nights (store list)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "cycle-showcase-stl-2027-02-13",
       "series": "cycle-showcase-stl",
       "title": "Cycle Showcase St. Louis",
@@ -7836,6 +8908,58 @@
       "flyerPending": null,
       "flyerSource": "https://octo.org/",
       "flyerVerified": "2026-12-11"
+    },
+    {
+      "id": "bike-shed-la-sports-bike-day-2027-02-13",
+      "series": "bike-shed-la-sports-bike-day",
+      "title": "Sports Bike Day at Bike Shed LA",
+      "type": "bike-night",
+      "tags": [
+        "free"
+      ],
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "From noon, second Saturday of the month. Free entry, any sportbike. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
+      "venue": "Bike Shed Moto Co",
+      "address": "1580 Industrial St, Los Angeles, CA 90021",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bike Shed Moto Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bike Shed Moto Co's monthly sportbike day at its Arts District restaurant and shop: park up, eat and talk bikes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/sports-bike-day-bike-shed-moto-co-bike-shed-moto-co-los-angeles-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "modesto-swap-pancake-breakfast-2027-02-13",
@@ -9410,7 +10534,7 @@
       "end": "2027-04-18",
       "startTime": null,
       "endTime": null,
-      "timeNote": "Two-day desert race with classes from one to four laps. Riders must be 18 or older. Dispersed camping on BLM land.",
+      "timeNote": "Two-day desert race with classes from one to four laps. New for 2027: an XR100 class on Saturday and Super Legends 70+ on Sunday. Online registration opens Monday, Jan 11 at 9 am and sells out fast. Riders must be 18 or older. Dispersed camping on BLM land.",
       "venue": "Football Field OHV area, off Hwy 395",
       "address": null,
       "city": "Ridgecrest",
@@ -9433,7 +10557,7 @@
       "rainPlan": null,
       "camping": null,
       "status": "changed",
-      "statusNote": "Moved from April 24-25 to April 17-18, 2027 (organizer's site).",
+      "statusNote": "Moved from April 24-25 to April 17-18, 2027 (organizer's announcement).",
       "grassroots": false,
       "sources": [
         {
@@ -9445,10 +10569,15 @@
           "url": "https://www.biltwellinc.com/pages/biltwell-events",
           "label": "Biltwell events",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dg7-__VSckM/",
+          "label": "Biltwell on Instagram: date change and new flyer (Dec 14)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's Instagram",
       "flyerSource": "https://www.biltwellinc.com/pages/biltwell-100",
       "flyerVerified": "2026-12-14",
       "changedAt": "2026-12-14"
@@ -9860,11 +10989,11 @@
       "admission": "Ride-in camping passes from $10 (organizer's site). 2026 day admission was $15, kids under 12 free; bike show entry was $25 with a day's admission.",
       "free": false,
       "organizer": "The Cycle Swap (Mike \"Otto\" Deutsch)",
-      "organizerInstagram": "thecycleswap",
+      "organizerInstagram": "hanfordcycleswap",
       "website": "https://hanfordcycleswap.com/",
       "ticketUrl": null,
-      "flyer": "https://static1.squarespace.com/static/6af25cb85f0e53440e23c575/t/6b1f3b81516c9940b5319564/1797208961501/APRIL+30+%2B+MAY+1+2027.png?format=1500w",
-      "instagramPost": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/Dg9N3ZBSFEN/",
       "summary": "The Hanford Cycle Swap, a two-day spring motorcycle swap meet and bike show at the Kings County Fairgrounds, now in its sixth decade. For 2027 it adds Friday-night flat track racing at Kings Speedway on the fairgrounds.",
       "ageLimit": null,
       "rainPlan": null,
@@ -9901,12 +11030,71 @@
           "url": "https://www.instagram.com/p/DgHFmH9vlEW/",
           "label": "Hanford Cycle Swap on Instagram: Friday night flat track at this year's swap (Nov 24)",
           "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg9N3ZBSFEN/",
+          "label": "Hanford Cycle Swap on Instagram: 2027 flyer (Dec 14)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's website",
-      "flyerVerified": "2026-12-14",
-      "flyerSource": "https://hanfordcycleswap.com/"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-15",
+      "flyerSource": null
+    },
+    {
+      "id": "one-moto-show-2027-04-30",
+      "series": "one-moto-show",
+      "title": "The One Motorcycle Show",
+      "type": "major-show",
+      "tags": [
+        "bike-show",
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-04-30",
+      "end": "2027-05-02",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday to Sunday. Session passes cover a three-hour slot; day and weekend passes have no time limit. Music lineup and hours aren't posted yet.",
+      "venue": "Zidell Yards",
+      "address": "3121 S Moody Ave, Portland, OR",
+      "city": "Portland, OR",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": "Early bird: three-hour session pass from $19, day pass from $29, weekend pass $144 (fees included)",
+      "free": false,
+      "organizer": "See See Motorcycles",
+      "organizerInstagram": null,
+      "website": "https://the1moto.com/",
+      "ticketUrl": "https://www.tixr.com/groups/1moto/events/the-one-motorcycle-show-portland-217238",
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Portland's big custom show, now in its 18th year: more than 300 builds inside the Zidell Yards barge building, with bands and stunt shows.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://the1moto.com/",
+          "label": "The One Moto Show website (2027 dates)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://live.rippin.app/meets/the-one-motorcycle-show-2027-1642-ne-sandy-blvd-portland-or",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "vintage-torque-fest-2027-04-30",
@@ -10264,10 +11452,15 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "The Quail MotoFest now runs every other year and returns in 2027 for its 16th edition (organizer announcement, Sept 2025). The exact date isn't announced.",
+      "status": "cancelled",
+      "statusNote": "Retired. A statement quoted on the Bay Area Riders Forum on Dec 14, 2026 says the organizer is ending both The Quail MotoFest and The Quail Ride. The organizer's own page hasn't been updated and still mentions a 2027 return.",
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/the-quail-motofest-and-the-quail-ride-are-over-no-more.568313/",
+          "label": "Bay Area Riders Forum: the Quail events are retired (Dec 14, 2026)",
+          "kind": "community"
+        },
         {
           "url": "https://www.cycleworld.com/the-wire/the-quail-motofest-adopts-biennial-format/",
           "label": "Organizer press release via Cycle World",
@@ -10279,8 +11472,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Bay Area Riders Forum (organizer's statement quoted)"
     },
     {
       "id": "vtwin-takeover-2027-05-15",
