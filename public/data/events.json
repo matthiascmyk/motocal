@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:55:41.000Z",
+  "updated": "2026-12-15T11:58:52.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -4789,6 +4789,53 @@
       "flyerPending": null
     },
     {
+      "id": "biggs-hog-wreaths-across-america-2026-12-19",
+      "series": "biggs-hog-wreaths-across-america",
+      "title": "Wreaths Across America Ride (Biggs H.O.G.)",
+      "type": "run",
+      "tags": [
+        "harley"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Meet 8 am for the short ride to the cemetery. Guests are welcome and sign a release.",
+      "venue": "Starbucks, 126 Knoll Rd (start)",
+      "address": "126 Knoll Rd, San Marcos, CA 92069",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "lat": 33.143,
+      "lng": -117.166,
+      "geo": "city",
+      "meetup": "Starbucks, 126 Knoll Rd, San Marcos",
+      "destination": "San Marcos Cemetery",
+      "admission": null,
+      "free": true,
+      "organizer": "Biggs H.O.G. Chapter #0270",
+      "organizerInstagram": null,
+      "website": "https://www.biggshog.com/events/wreaths-across-america-ceremony-san-marcos-cemetery",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Biggs H.O.G. chapter rides together to the Wreaths Across America ceremony at the San Marcos Cemetery.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biggshog.com/events/wreaths-across-america-ceremony-san-marcos-cemetery",
+          "label": "Biggs H.O.G. chapter calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "big-cover-up-2026-12-20",
       "series": "big-cover-up",
       "title": "31st Annual Big Cover Up",
@@ -4888,6 +4935,53 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "biggs-hog-motte-museum-ride-2026-12-20",
+      "series": "biggs-hog-ride",
+      "title": "Biggs H.O.G. Ride to the Motte Car Museum",
+      "type": "run",
+      "tags": [
+        "harley"
+      ],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Leaves at 10:30 am; about 65 miles. Guests are welcome and sign a release.",
+      "venue": "Biggs Harley-Davidson (start)",
+      "address": "1040 Los Vallecitos Blvd, San Marcos, CA 92069",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "lat": 33.143,
+      "lng": -117.166,
+      "geo": "city",
+      "meetup": "Biggs Harley-Davidson, San Marcos",
+      "destination": "Motte Historical Car Museum, Menifee",
+      "admission": null,
+      "free": true,
+      "organizer": "Biggs H.O.G. Chapter #0270",
+      "organizerInstagram": null,
+      "website": "https://www.biggshog.com/events/motte-historical-car-museum",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An open chapter ride from San Marcos up to the Motte family's classic car museum off Highway 74.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biggshog.com/events/motte-historical-car-museum",
+          "label": "Biggs H.O.G. chapter calendar",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-15",
@@ -5391,6 +5485,53 @@
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
+      "id": "biggs-hog-christmas-eve-ride-2026-12-24",
+      "series": "biggs-hog-christmas-eve-ride",
+      "title": "Biggs H.O.G. Christmas Eve Breakfast Ride",
+      "type": "run",
+      "tags": [
+        "harley"
+      ],
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Meet 8 am; about 25 miles. Guests are welcome and sign a release.",
+      "venue": "Starbucks, 126 Knoll Rd (start)",
+      "address": "126 Knoll Rd, San Marcos, CA 92069",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "lat": 33.143,
+      "lng": -117.166,
+      "geo": "city",
+      "meetup": "Starbucks, 126 Knoll Rd, San Marcos",
+      "destination": "The Original Pancake House, Vista",
+      "admission": null,
+      "free": true,
+      "organizer": "Biggs H.O.G. Chapter #0270",
+      "organizerInstagram": null,
+      "website": "https://www.biggshog.com/events/christmas-ride-original-pancake-house-vista",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An easy Christmas Eve morning ride from San Marcos to pancakes in Vista with the Biggs H.O.G. chapter.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biggshog.com/events/christmas-ride-original-pancake-house-vista",
+          "label": "Biggs H.O.G. chapter calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "hb-santa-charity-ride-2026-12-24",
       "series": "hb-santa-charity-ride",
       "title": "Huntington Beach Santa Charity Ride",
@@ -5547,6 +5688,53 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "biggs-hog-christmas-story-ride-2026-12-26",
+      "series": "biggs-hog-christmas-story-ride",
+      "title": "Christmas Story Ride to China Fun (Biggs H.O.G.)",
+      "type": "run",
+      "tags": [
+        "harley"
+      ],
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Leaves at 9 am; about 67 miles. Guests are welcome and sign a release.",
+      "venue": "Biggs Harley-Davidson (start)",
+      "address": "1040 Los Vallecitos Blvd, San Marcos, CA 92069",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "lat": 33.143,
+      "lng": -117.166,
+      "geo": "city",
+      "meetup": "Biggs Harley-Davidson, San Marcos",
+      "destination": "China Fun, Escondido",
+      "admission": null,
+      "free": true,
+      "organizer": "Biggs H.O.G. Chapter #0270",
+      "organizerInstagram": null,
+      "website": "https://www.biggshog.com/events/christmas-story-ride-china-fun",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The chapter's day-after-Christmas ride through North County, ending the way the movie does: at a Chinese restaurant.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.biggshog.com/events/christmas-story-ride-china-fun",
+          "label": "Biggs H.O.G. chapter calendar",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-15",
@@ -5781,9 +5969,9 @@
       "tags": [],
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "startTime": "09:00",
+      "startTime": "07:00",
       "endTime": null,
-      "timeNote": "Ride briefing at 9 am; about 34 miles to Richie's in Murrieta. Guests are welcome and sign a release.",
+      "timeNote": "Meet 7 am; about 34 miles, at Richie's around 8. Guests are welcome and sign a release.",
       "venue": "Starbucks, 126 Knoll Rd (start)",
       "address": "126 Knoll Rd, San Marcos, CA 92069",
       "city": "San Marcos",
@@ -5797,7 +5985,7 @@
       "free": true,
       "organizer": "Biggs H.O.G. Chapter #0270",
       "organizerInstagram": null,
-      "website": "https://0270.hogscan.com/node/1220",
+      "website": "https://www.biggshog.com/events/new-years-day-ride-richies-murrieta",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -5805,17 +5993,17 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "The chapter's posted New Year's Day ride page is for Jan 1, 2025; the 2027 ride isn't posted yet.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
-          "url": "https://0270.hogscan.com/node/1220",
-          "label": "Biggs H.O.G. chapter ride page",
+          "url": "https://www.biggshog.com/events/new-years-day-ride-richies-murrieta",
+          "label": "Biggs H.O.G. chapter calendar",
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9614,6 +9802,56 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "high-rollers-scooter-rally-2027-02-25",
+      "series": "high-rollers-scooter-rally",
+      "title": "High Rollers Las Vegas Scooter Rally",
+      "type": "rally",
+      "tags": [],
+      "start": "2027-02-25",
+      "end": "2027-02-28",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Thursday to Sunday. The organizer's hotel block closes Jan 25, 2027; the itinerary isn't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "Las Vegas, NV",
+      "region": "out-of-state",
+      "lat": 36.171,
+      "lng": -115.139,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "High Rollers Las Vegas Scooter Rally",
+      "organizerInstagram": null,
+      "website": "https://sites.google.com/view/las-vegas-scooter-rally/about",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The big western scooter weekend: riders from across the country bring vintage and modern scooters to Las Vegas.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sites.google.com/view/las-vegas-scooter-rally/book-now",
+          "label": "High Rollers: booking page (Feb 25-28, 2027)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://scooter-speed.com/scooter-events/",
+          "label": "Scooter Speed (Azusa scooter shop): upcoming scooter events",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "tags": [
         "camping"
       ],
@@ -10681,6 +10919,58 @@
       "flyerVerified": "2026-12-10"
     },
     {
+      "id": "rides-of-march-2027-04-02",
+      "series": "rides-of-march",
+      "title": "Rides of March Scooter Rally",
+      "type": "rally",
+      "tags": [
+        "vintage-only"
+      ],
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday to Sunday. Date from a scooter shop's event list; the meeting spot and schedule aren't posted there.",
+      "venue": null,
+      "address": null,
+      "city": "San Luis Obispo",
+      "region": "central-coast",
+      "lat": 35.283,
+      "lng": -120.66,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Rides of March",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The vintage Vespa and Lambretta weekend that opens California's scooter rally season, with long group rides around San Luis Obispo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://scooter-speed.com/scooter-events/",
+          "label": "Scooter Speed (Azusa scooter shop): upcoming scooter events",
+          "kind": "community"
+        },
+        {
+          "url": "https://cocameca.com/rides-of-march-everything-you-need-to-know/",
+          "label": "Coca Meca: what the Rides of March is",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Community listing (Scooter Speed)"
+    },
+    {
       "id": "texas-vintage-motorcycle-fandango-2027-04-02",
       "series": "texas-vintage-motorcycle-fandango",
       "title": "Texas Vintage Motorcycle Fandango",
@@ -11366,6 +11656,51 @@
       "flyerVerified": "2026-12-07"
     },
     {
+      "id": "hedonism-scooter-rally-2027-04-23",
+      "series": "hedonism-scooter-rally",
+      "title": "Hedonism Scooter Rally",
+      "type": "rally",
+      "tags": [],
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday to Sunday. Date from a scooter shop's event list; the meeting spot and schedule aren't posted there.",
+      "venue": null,
+      "address": null,
+      "city": "Bakersfield",
+      "region": "central-valley",
+      "lat": 35.373,
+      "lng": -119.019,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Hedonism Scooter Rally",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A three-day Bakersfield rally open to every kind of scooter, old or new.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://scooter-speed.com/scooter-events/",
+          "label": "Scooter Speed (Azusa scooter shop): upcoming scooter events",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Community listing (Scooter Speed)"
+    },
+    {
       "id": "leesburg-bikefest-2027-04-23",
       "series": "leesburg-bikefest",
       "title": "Leesburg Bikefest",
@@ -11523,6 +11858,51 @@
         }
       ],
       "lastVerified": "2026-12-14",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "california-legacy-run-2027-04-29",
+      "series": "california-legacy-run",
+      "title": "California Legacy Run (American Legion Riders)",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-04-29",
+      "end": "2027-05-02",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Kickoff Thursday, Apr 29; the run itself is Friday to Sunday, Apr 30 to May 2. The route isn't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "California (route TBA)",
+      "region": "central-valley",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "American Legion Riders, Department of California",
+      "organizerInstagram": null,
+      "website": "https://www.alrdoc.org/eventView.php?event_id=5729",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A multi-day statewide ride by the American Legion Riders that raises money for the Legion's scholarships for children of fallen and disabled veterans.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.alrdoc.org/eventView.php?event_id=5729",
+          "label": "American Legion Riders, Dept. of California: 2027 California Legacy Run",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -12595,6 +12975,53 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "classic-not-plastic-2027-05-28",
+      "series": "classic-not-plastic",
+      "title": "Classic Not Plastic Scooter Rally",
+      "type": "rally",
+      "tags": [
+        "vintage-only"
+      ],
+      "start": "2027-05-28",
+      "end": "2027-05-31",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Memorial Day weekend. Date from a scooter shop's event list; the meeting spot and schedule aren't posted there.",
+      "venue": null,
+      "address": null,
+      "city": "Long Beach",
+      "region": "greater-la",
+      "lat": 33.77,
+      "lng": -118.194,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Classic Not Plastic",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A holiday-weekend rally in Long Beach for vintage Vespas and Lambrettas, metal bodies only.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://scooter-speed.com/scooter-events/",
+          "label": "Scooter Speed (Azusa scooter shop): upcoming scooter events",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Community listing (Scooter Speed)"
+    },
+    {
       "tags": [],
       "startTime": "08:30",
       "endTime": null,
@@ -13450,6 +13877,57 @@
       "verifiedVia": "Listing site (CycleFish index)"
     },
     {
+      "id": "amca-fort-sutter-national-meet-2027-06-18",
+      "series": "amca-fort-sutter-national-meet",
+      "title": "AMCA Fort Sutter National Meet",
+      "type": "swap-meet",
+      "tags": [
+        "free",
+        "vintage-only",
+        "swap-area",
+        "bike-show",
+        "vendors"
+      ],
+      "start": "2027-06-18",
+      "end": "2027-06-19",
+      "startTime": "07:00",
+      "endTime": null,
+      "timeNote": "Vendors from 7 am both days, Friday until 5 pm. National judging starts at 9 am Saturday; judged bikes line up on the South Lawn at 10.",
+      "venue": "Dixon Fairgrounds",
+      "address": "655 S 1st St, Dixon, CA 95620",
+      "city": "Dixon",
+      "region": "sacramento",
+      "lat": 38.445,
+      "lng": -121.823,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free admission and parking",
+      "free": true,
+      "organizer": "Antique Motorcycle Club of America, Fort Sutter Chapter",
+      "organizerInstagram": null,
+      "website": "https://antiquemotorcycle.org/content.aspx?page_id=4002&club_id=327323&item_id=3117967",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Northern California's big antique motorcycle meet: two days of old-bike swap spaces, a judged show and plenty of machines from before your grandfather.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://antiquemotorcycle.org/content.aspx?page_id=4002&club_id=327323&item_id=3117967",
+          "label": "AMCA: 2027 Fort Sutter Chapter National Meet",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "tags": [],
       "endTime": null,
       "geo": "city",
@@ -13498,6 +13976,53 @@
         }
       ],
       "verifiedVia": "Community forum post (BARF)"
+    },
+    {
+      "id": "lambretta-80th-anniversary-2027-06-18",
+      "series": "lambretta-80th-anniversary",
+      "title": "Lambretta 80th Anniversary Rally",
+      "type": "rally",
+      "tags": [
+        "vintage-only"
+      ],
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday to Sunday. Date from a scooter shop's event list; the meeting spot and schedule aren't posted there.",
+      "venue": null,
+      "address": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Francisco scooterists mark 80 years of Lambretta with a weekend rally.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://scooter-speed.com/scooter-events/",
+          "label": "Scooter Speed (Azusa scooter shop): upcoming scooter events",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Community listing (Scooter Speed)"
     },
     {
       "id": "peoples-champ-cooks-corner-2027-06-25",
@@ -13899,7 +14424,7 @@
       "rainPlan": null,
       "camping": null,
       "status": "expected",
-      "statusNote": "2027 dates aren't announced. After the 2026 rally the city said it would seek proposals for the 2027 rally and possibly a new promoter. The rally has run over the July 4th weekend.",
+      "statusNote": "A 2027 rally isn't confirmed. In August 2026 Hollister's city manager proposed skipping 2027 and coming back in 2028, while the city's business commission backed keeping it. Check with the city before you plan around it.",
       "grassroots": false,
       "sources": [
         {
@@ -13908,13 +14433,23 @@
           "kind": "organizer"
         },
         {
+          "url": "https://benitolink.com/city-manager-calls-for-skipping-motorcycle-rally-in-2027/",
+          "label": "BenitoLink: city manager calls for skipping the 2027 rally",
+          "kind": "news"
+        },
+        {
+          "url": "https://benitolink.com/city-business-commission-supports-extending-biker-rally/",
+          "label": "BenitoLink: business commission backs the rally",
+          "kind": "news"
+        },
+        {
           "url": "https://benitolink.com/2026-motorcycle-rally-attendance-dips-in-second-year/",
           "label": "BenitoLink: 2026 rally attendance and 2027 plans",
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Searched for 2027 dates (not posted)"
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Local news (BenitoLink)"
     },
     {
       "id": "van-nationals-2027-07-07",
@@ -14884,6 +15419,51 @@
       "lastVerified": "2026-12-14",
       "verifiedVia": "Listing site (allevents)",
       "flyerPending": null
+    },
+    {
+      "id": "scoot-invasion-2027-09-04",
+      "series": "scoot-invasion",
+      "title": "Scoot Invasion",
+      "type": "rally",
+      "tags": [],
+      "start": "2027-09-04",
+      "end": "2027-09-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Saturday of Labor Day weekend. Date from a scooter shop's event list; the venue and hours aren't posted there.",
+      "venue": null,
+      "address": null,
+      "city": "Lakewood",
+      "region": "greater-la",
+      "lat": 33.847,
+      "lng": -118.133,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Scoot Invasion",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A one-day scooter gathering in Lakewood over Labor Day weekend.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://scooter-speed.com/scooter-events/",
+          "label": "Scooter Speed (Azusa scooter shop): upcoming scooter events",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Community listing (Scooter Speed)"
     },
     {
       "tags": [],
@@ -16416,6 +16996,61 @@
       ],
       "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "ramona-motorcycle-rally-2027-11-07",
+      "series": "ramona-motorcycle-rally",
+      "title": "Ramona Motorcycle Rally",
+      "type": "rally",
+      "tags": [
+        "bike-show",
+        "vendors",
+        "live-music",
+        "food"
+      ],
+      "start": "2027-11-07",
+      "end": "2027-11-07",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "timeNote": null,
+      "venue": "Ramona Outdoor Community Center",
+      "address": "421 Aqua Ln, Ramona, CA 92065",
+      "city": "Ramona",
+      "region": "san-diego",
+      "lat": 33.042,
+      "lng": -116.868,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Ramona Chamber of Commerce",
+      "organizerInstagram": null,
+      "website": "https://www.ramonachamber.com/motorcyclerally",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A small-town rally with a bike show, bike games, bands and vendors that pays for local school scholarships.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "The 2027 date isn't announced. The 10th rally ran Sunday, Nov 1, 2026, 10 am to 5 pm; this entry sits on the first Sunday of November.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.ramonachamber.com/motorcyclerally",
+          "label": "Ramona Chamber: motorcycle rally (2026)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.kpbs.org/events/2026/11/01/10th-annual-ramona-motorcycle-rally",
+          "label": "KPBS events: 10th Annual Ramona Motorcycle Rally",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website (2026 edition)"
     },
     {
       "id": "vintage-bike-oc-2027-11-14",
