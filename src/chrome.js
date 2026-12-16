@@ -3,7 +3,7 @@
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
 
-export const ASSET_V = "20261215a"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261216a"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "Moto Cal: the California motorcycle event calendar";
@@ -61,6 +61,9 @@ export function masthead(active) {
         <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
       </button>
       <a class="chopper" href="https://totse.co/#ride" title="Outlaw Chopper: take it for a ride" aria-label="Play Outlaw Chopper on totse.co">
+        <span class="sprite" aria-hidden="true"></span>
+      </a>
+      <a class="chopper chopper64" href="/ride64/" title="Outlaw Chopper 64: the 3D one" aria-label="Play Outlaw Chopper 64">
         <span class="sprite" aria-hidden="true"></span>
       </a>
     </div>

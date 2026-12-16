@@ -47,6 +47,8 @@ npx wrangler dev
 
 The little chopper in the header is the bike from Outlaw Chopper, the game on totse.co. Clicking it opens `https://totse.co/#ride`, which starts the game. Regenerate the sprite with `node scripts/make-sprite.mjs`.
 
+Next to it, the 3D chopper opens Outlaw Chopper 64, which is hosted on this site at `/ride64/` (`public/ride64/`: the page, `three.min.js` and `game.js`, kept as separate files so the site's script policy allows them). The picture is `public/img/chopper64.png`, rendered from the game.
+
 ## Credits
 
 Fonts: Grenze Gotisch and Archivo (SIL Open Font License). Map: Leaflet, with map data and tiles from OpenStreetMap contributors. QR codes: qrcode-generator (MIT).

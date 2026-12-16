@@ -187,8 +187,7 @@ export function initChrome() {
     toggle.addEventListener("click", () => setTheme(theme() === "dark" ? "light" : "dark"));
   }
   // The chopper rolls off before the game opens (unless motion is reduced or it's a new-tab click).
-  const chopper = $(".chopper");
-  if (chopper) {
+  for (const chopper of document.querySelectorAll(".chopper")) {
     chopper.addEventListener("click", (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
       if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;

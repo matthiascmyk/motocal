@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Outlaw Chopper 64</title>
+<meta name="claude:search" content="Outlaw Chopper 64 is a low-poly 3D motorcycle riding game in the style of late-90s home consoles. You ride a chopper down desert highways across 18 levels, dodging traffic, tumbleweeds, potholes and fireballs, stopping for gas and parts between levels and picking up stranded riders who join your pack. It plays with arrow keys or on-screen touch buttons and saves after every level.">
+<style>
+:root{color-scheme:dark;--ink:#fff4dc;--hot:#ff6a2a;--gold:#ffd040;--dim:#c8b8a0}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#0c0806;color:var(--ink);overflow:hidden;font:16px/1.4 "Chakra Petch",system-ui,sans-serif;-webkit-user-select:none;user-select:none;touch-action:none}
+#wrap{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#rot{display:none;margin-top:14px;color:var(--dim);font-size:14px;text-align:center;padding:0 16px}
+/* phone held sideways with rotation lock on (or an app that won't turn): lay the game on its side so it fills the screen */
+@media (orientation:portrait) and (pointer:coarse){
+ #wrap #stage{width:min(100vh,177.78vw);height:min(100vw,56.25vh);width:min(100dvh,177.78vw);height:min(100vw,56.25dvh);max-width:none;max-height:none;flex:none;transform:rotate(90deg)}
+ #wrap.flip #stage{transform:rotate(-90deg)}
+ #rot{display:block;position:fixed;right:0;top:0;margin:0;padding:6px 8px;font-size:12px;z-index:5;background:#0009;border-radius:0 0 0 8px;pointer-events:auto}
+ #rot button{font:inherit;color:var(--gold);background:none;border:1px solid #fff5;border-radius:6px;padding:2px 8px;margin-left:6px}
+}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 58%,rgba(0,0,0,.38) 100%)}
+#stage{position:relative;width:100vw;height:56.25vw;max-height:100vh;max-width:177.78vh;max-height:100dvh;max-width:177.78dvh;overflow:hidden;background:#000;container-type:size}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#hud,#ov{position:absolute;inset:0;pointer-events:none}
+#hud{font-size:clamp(6px,3.1cqh,22px)}
+.tl{position:absolute;left:2%;top:3%;text-shadow:0 2px 0 #000}
+.tl b{font-family:Bungee,Impact,sans-serif;font-weight:400;color:var(--gold);display:block;font-size:1.15em}
+.tr{position:absolute;right:2%;top:3%;text-align:right;font-family:Bungee,Impact,sans-serif;font-size:1.5em;color:#8cff8c;text-shadow:0 2px 0 #000}
+.tr small{display:block;font-family:"Chakra Petch",sans-serif;font-size:.55em;color:var(--ink)}
+.bl{position:absolute;left:2%;bottom:4%;text-shadow:0 2px 0 #000}
+.touchon .bl{bottom:auto;top:15%}
+.touchon .bl .mph{font-size:1.8em}
+.touchon .br{bottom:auto;top:31%;right:2%}
+.mph{font-family:Bungee,Impact,sans-serif;font-size:2.6em;line-height:1;color:var(--ink)}
+.mph small{font-size:.35em;color:var(--dim)}
+.inv{display:flex;gap:.6em;margin-top:.3em;font-weight:700}
+.inv span{background:#0008;padding:.1em .45em;border-radius:.3em}
+.br{position:absolute;right:2%;bottom:4%;width:28%;text-shadow:0 2px 0 #000;text-align:right}
+.bar{height:.55em;background:#0008;border:2px solid #fff6;border-radius:.4em;overflow:hidden;margin-top:.25em}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--hot),var(--gold));width:0}
+#combo{font-family:Bungee,Impact,sans-serif;color:var(--gold)}
+#banner{position:absolute;left:50%;top:15%;transform:translateX(-50%);background:#1a0a04e0;border:3px solid var(--gold);color:var(--gold);font-family:Bungee,Impact,sans-serif;padding:.35em .9em;border-radius:.4em;text-align:center;display:none;white-space:nowrap;font-size:1.05em}
+#banner small{display:block;font-family:"Chakra Petch",sans-serif;color:var(--ink);font-size:.7em}
+#chase{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);display:none;width:30%;text-align:center;font-weight:700;color:#ff8080;text-shadow:0 2px 0 #000}
+#chase .bar i{background:linear-gradient(90deg,#3050ff,#ff3030)}
+#pops{position:absolute;inset:0;overflow:hidden}
+.pop{position:absolute;left:50%;transform:translate(-50%,0);font-family:Bungee,Impact,sans-serif;white-space:nowrap;text-shadow:0 3px 0 #000;animation:up 1.3s ease-out forwards}
+@keyframes up{0%{opacity:0;transform:translate(-50%,10px) scale(.7)}15%{opacity:1;transform:translate(-50%,0) scale(1.08)}100%{opacity:0;transform:translate(-50%,-60px) scale(1)}}
+#card{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;background:linear-gradient(#0000,#000a 40%,#000a 60%,#0000);pointer-events:none}
+#card .n{font-family:Bungee,Impact,sans-serif;color:var(--hot);font-size:clamp(8px,4.5cqh,30px)}
+#card h1{font-family:Bungee,Impact,sans-serif;font-weight:400;margin:.1em .5em;font-size:clamp(12px,8cqh,58px);line-height:1.05;color:var(--gold);text-shadow:0 4px 0 #000}
+#card p{margin:0;letter-spacing:.04em;font-weight:700;font-size:clamp(7px,3.4cqh,22px)}
+#ov{pointer-events:none}
+.panel{position:absolute;inset:0;display:none;align-items:center;justify-content:center;pointer-events:auto;background:#000a;font-size:clamp(8px,3.2cqh,20px)}
+.box{background:linear-gradient(#2a1408,#120804);border:3px solid var(--gold);border-radius:.8em;padding:1em 1.4em;max-width:min(92%,46em);max-height:94%;overflow:auto;box-shadow:0 .6em 0 #000a}
+.box h2{font-family:Bungee,Impact,sans-serif;font-weight:400;color:var(--gold);margin:0 0 .3em;font-size:1.6em;line-height:1.1}
+.box p{margin:.3em 0}
+.box .k{color:var(--dim);font-size:.85em}
+.opts{display:flex;flex-direction:column;gap:.35em;margin-top:.7em}
+.opt{display:flex;justify-content:space-between;gap:1em;align-items:center;background:#0006;border:2px solid #fff2;border-radius:.45em;padding:.35em .7em;cursor:pointer;font-weight:700;color:var(--ink);font:inherit;font-weight:700;text-align:left;min-height:2.4em}
+.opt.sel{border-color:var(--gold);background:#5a2a0aaa;color:#fff}
+.opt.off{opacity:.45}
+.opt em{font-style:normal;color:#8cff8c;white-space:nowrap}
+#title .box{text-align:center;background:none;border:0;box-shadow:none}
+#title h1{font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:clamp(18px,13cqh,96px);line-height:.95;margin:0;color:var(--gold);text-shadow:0 .06em 0 #a02a08,0 .12em 0 #000}
+#title h1 span{color:var(--hot);display:block;font-size:.6em}
+#title .opts{max-width:18em;margin:1em auto 0}
+#title .opt{justify-content:center}
+.paper{background:#efe6cc;color:#1a1208;border-radius:.3em;padding:.6em .8em;margin:.4em 0;font-family:Georgia,serif}
+.paper b{display:block;font-size:1.3em;line-height:1.1}
+table.st{border-collapse:collapse;width:100%;margin:.4em 0}
+table.st td{padding:.15em .4em;border-bottom:1px solid #fff2}
+table.st td:last-child{text-align:right}
+#touch{position:absolute;inset:0;display:none;pointer-events:none}
+#touch button{position:absolute;pointer-events:auto;border:3px solid #fff5;background:#0006;color:#fff;border-radius:50%;font:700 clamp(8px,3.5cqh,20px) "Chakra Petch",sans-serif;width:15%;aspect-ratio:1;touch-action:none}
+#touch button.on{background:#ff6a2a88}
+#tL{left:2%;bottom:6%}#tR{left:19%;bottom:6%}#tG{right:2%;bottom:20%}#tB{right:19%;bottom:6%}
+#tP{right:2%;top:14%;width:8%!important;border-radius:.5em!important}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Bungee,Impact,sans-serif;color:var(--gold);font-size:28px;background:#0c0806}
+@media (prefers-reduced-motion:reduce){.pop{animation-duration:.01s}}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+<div id="loading">OUTLAW CHOPPER 64 · loading…</div>
+<canvas id="gl" width="640" height="360"></canvas>
+<div id="vig"></div>
+<div id="hud" style="display:none">
+ <div class="tl"><b id="hLvl">LEVEL 1</b><span id="hName"></span></div>
+ <div class="tr"><span id="hMoney">$0.00</span><small id="hCombo"></small></div>
+ <div class="bl"><div class="mph"><span id="hMph">0</span> <small>MPH</small></div>
+  <div class="inv"><span id="hLoc">LOCTITE 3</span><span id="hLives">SPILLS LEFT 3</span><span id="hPack" style="display:none"></span></div></div>
+ <div class="br"><span id="hNext">GAS STOP</span><div class="bar"><i id="hProg"></i></div></div>
+ <div id="banner"></div>
+ <div id="chase">PIG BEHIND YOU<div class="bar"><i id="hChase"></i></div></div>
+ <div id="pops"></div>
+</div>
+<div id="card"><div class="n" id="cN"></div><h1 id="cT"></h1><p id="cS"></p></div>
+<div id="ov">
+ <div class="panel" id="title"><div class="box"><h1>OUTLAW<br>CHOPPER<span>64</span></h1><div class="opts" id="tOpts"></div><p class="k" id="tHint" style="margin-top:1em"></p></div></div>
+ <div class="panel" id="menu"><div class="box"><h2 id="mH"></h2><div id="mB"></div><div class="opts" id="mOpts"></div><p class="k" id="mK"></p></div></div>
+</div>
+<div id="touch"><button id="tL">◀</button><button id="tR">▶</button><button id="tG">GAS</button><button id="tB">BRAKE</button><button id="tP">II</button></div>
+</div><div id="rot">Hold your phone sideways.<button id="rotFlip" type="button">Flip ⟲</button></div></div>
+<script src="three.min.js?v=20261216a"></script>
+<script src="game.js?v=20261216a"></script>
+</body>
+</html>

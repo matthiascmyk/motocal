@@ -117,6 +117,12 @@ h1, h2, h3 { line-height: 1.1; margin: 0 0 0.4em; }
 :root[data-theme="light"] .chopper .sprite { filter: none; }
 .chopper:hover .sprite, .chopper:focus-visible .sprite { animation: wheels 0.16s steps(1) infinite; }
 .chopper.ride-off { transition: transform 0.75s cubic-bezier(.55,0,.9,.4); transform: translateX(110vw); }
+.chopper64 { width: 72px; }
+.chopper64 .sprite { width: 72px; background: url("/img/chopper64.png") 0 100% / 72px auto no-repeat; image-rendering: auto; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .55)); }
+:root[data-theme="light"] .chopper64 .sprite { filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .25)); }
+.chopper64:hover .sprite, .chopper64:focus-visible .sprite { animation: bob64 0.32s ease-in-out infinite alternate; }
+@keyframes bob64 { from { transform: translateY(0) rotate(0); } to { transform: translateY(-2px) rotate(-2deg); } }
+@media (max-width: 520px) { .mast-tools { gap: 6px; } .chopper64, .chopper64 .sprite { width: 60px; } .chopper64 .sprite { background-size: 60px auto; } }
 @keyframes wheels { 0% { background-position: 0 0; } 50% { background-position: -90px 0; } }
 .halftone {
   height: 10px;
