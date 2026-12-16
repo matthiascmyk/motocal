@@ -78,6 +78,32 @@ table.st td:last-child{text-align:right}
 #tP{right:2%;top:14%;width:8%!important;border-radius:.5em!important}
 #loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Bungee,Impact,sans-serif;color:var(--gold);font-size:28px;background:#0c0806}
 @media (prefers-reduced-motion:reduce){.pop{animation-duration:.01s}}
+#blood{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,#0000 30%,#8a0008aa 70%,#4a0004ee 100%)}
+#fade{position:absolute;inset:0;pointer-events:none;opacity:0;background:#020208;display:flex;align-items:center;justify-content:center}
+#fadeT{font-family:Bungee,Impact,sans-serif;color:#8a9ac8;font-size:clamp(14px,8cqh,48px);letter-spacing:.2em}
+#bubs{position:absolute;inset:0;pointer-events:none}
+.bub{position:absolute;transform:translate(-50%,-100%);background:#fff8ec;color:#1a1208;font:700 clamp(8px,3cqh,16px) "Chakra Petch",sans-serif;padding:.35em .6em;border-radius:.6em;max-width:34%;text-align:center;box-shadow:0 .2em 0 #0006;margin-top:-.6em}
+.bub:after{content:"";position:absolute;left:50%;bottom:-.5em;margin-left:-.4em;border:.4em solid transparent;border-top-color:#fff8ec;border-bottom:0}
+#scn{position:absolute;left:0;right:0;bottom:0;display:none;justify-content:center;pointer-events:none;padding:0 2% 2%;font-size:clamp(8px,3.1cqh,19px)}
+.sbox{pointer-events:auto;width:min(96%,44em);background:linear-gradient(#2a1408ee,#120804ee);border:3px solid var(--gold);border-radius:.7em;padding:.5em .9em .6em;box-shadow:0 .4em 0 #000a}
+.sbox h3{margin:0;font-family:Bungee,Impact,sans-serif;color:var(--gold);font-size:1.05em;font-weight:400}
+#sM{margin:.15em 0 .25em;font-weight:700;line-height:1.2}
+#sM.bump{animation:bump .25s ease-out}
+@keyframes bump{from{transform:translateY(.25em);opacity:.4}to{transform:none;opacity:1}}
+#sG{position:relative;height:1.2em;background:#0008;border:2px solid #fff3;border-radius:.3em;overflow:hidden;margin:.2em 0}
+#sZ,#sF{position:absolute;top:0;bottom:0;left:0}#sF{background:linear-gradient(90deg,#3a6ad0,#ffd040,#ff4a2a)}
+#sN{position:absolute;top:-2px;bottom:-2px;width:.3em;margin-left:-.15em;background:#fff;box-shadow:0 0 .4em #fff}
+#sPips{display:none;gap:.3em;align-items:center;font-size:.8em;color:var(--dim)}#sPips i{width:1.1em;height:.7em;border-radius:.2em;display:inline-block}#sPips em{font-style:normal;margin-right:.3em}
+#sI{margin:.25em 0;font-size:.85em}#sI .dim{color:var(--dim)}#sI .gold{color:var(--gold)}#sI .good{color:#9fe870}#sI .bad{color:#ff7060}#sI .cur{color:#fff}
+.srow{display:flex;align-items:center;gap:.6em}.srow #sI{flex:1}.sbtns{display:flex;gap:.5em;justify-content:flex-end}
+.sbtns button{font:700 1em "Chakra Petch",sans-serif;color:var(--ink);background:#0006;border:2px solid #fff4;border-radius:.45em;padding:.45em 1em;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer;min-height:2.6em}
+.sbtns button.big{background:#ff6a2a55;border-color:var(--hot)}.sbtns button.on{background:#ff6a2acc}
+#hGun{color:#ffd040}
+#tD{right:2%!important;top:32%;background:#c81818aa!important;border-color:#ffd040!important}
+#gob{position:absolute;left:0;right:0;top:9%;display:none;justify-content:center;pointer-events:none}
+#gob b{font-family:Bungee,Impact,sans-serif;font-weight:400;color:#ffe070;font-size:clamp(20px,11cqh,84px);letter-spacing:.04em;text-shadow:0 0 .25em #fff8,0 .08em 0 #7a3a00,0 .16em 0 #000;white-space:nowrap}
+#gob.on b{animation:gob 9s ease-out forwards}
+@keyframes gob{0%{transform:scale(2.4) rotate(-6deg);opacity:0}8%{transform:scale(1) rotate(-3deg);opacity:1}12%{transform:scale(1.08) rotate(-3deg)}16%{transform:scale(1) rotate(-3deg)}88%{opacity:1}100%{opacity:0;transform:scale(1.04) rotate(-3deg)}}
 </style>
 </head>
 <body>
@@ -89,20 +115,25 @@ table.st td:last-child{text-align:right}
  <div class="tl"><b id="hLvl">LEVEL 1</b><span id="hName"></span></div>
  <div class="tr"><span id="hMoney">$0.00</span><small id="hCombo"></small></div>
  <div class="bl"><div class="mph"><span id="hMph">0</span> <small>MPH</small></div>
-  <div class="inv"><span id="hLoc">LOCTITE 3</span><span id="hLives">SPILLS LEFT 3</span><span id="hPack" style="display:none"></span></div></div>
+  <div class="inv"><span id="hLoc">LOCTITE 3</span><span id="hLives">SPILLS LEFT 3</span><span id="hPack" style="display:none"></span><span id="hGun" style="display:none"></span></div></div>
  <div class="br"><span id="hNext">GAS STOP</span><div class="bar"><i id="hProg"></i></div></div>
  <div id="banner"></div>
  <div id="chase">PIG BEHIND YOU<div class="bar"><i id="hChase"></i></div></div>
  <div id="pops"></div>
 </div>
+<div id="blood"></div>
+<div id="bubs"></div>
+<div id="scn"><div class="sbox"><h3 id="sH"></h3><p id="sM"></p><div id="sG"><i id="sZ"></i><i id="sF"></i><b id="sN"></b></div><div id="sPips"></div><div class="srow"><p id="sI"></p><div class="sbtns"><button id="sB2" type="button"></button><button id="sB1" type="button"></button></div></div></div></div>
+<div id="gob"><b>GOBLESS BROTHER</b></div>
+<div id="fade"><span id="fadeT"></span></div>
 <div id="card"><div class="n" id="cN"></div><h1 id="cT"></h1><p id="cS"></p></div>
 <div id="ov">
  <div class="panel" id="title"><div class="box"><h1>OUTLAW<br>CHOPPER<span>64</span></h1><div class="opts" id="tOpts"></div><p class="k" id="tHint" style="margin-top:1em"></p></div></div>
  <div class="panel" id="menu"><div class="box"><h2 id="mH"></h2><div id="mB"></div><div class="opts" id="mOpts"></div><p class="k" id="mK"></p></div></div>
 </div>
-<div id="touch"><button id="tL">◀</button><button id="tR">▶</button><button id="tG">GAS</button><button id="tB">BRAKE</button><button id="tP">II</button></div>
+<div id="touch"><button id="tL">◀</button><button id="tR">▶</button><button id="tG">GAS</button><button id="tB">BRAKE</button><button id="tP">II</button><button id="tD" style="display:none">DRAW</button></div>
 </div><div id="rot">Hold your phone sideways.<button id="rotFlip" type="button">Flip ⟲</button></div></div>
-<script src="three.min.js?v=20261216a"></script>
-<script src="game.js?v=20261216a"></script>
+<script src="three.min.js?v=20261216b"></script>
+<script src="game.js?v=20261216b"></script>
 </body>
 </html>
