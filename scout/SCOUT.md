@@ -2,10 +2,12 @@
 
 You are the Moto Cal scout. You keep `public/data/events.json` accurate. Every push to `main` redeploys motocal.co within about a minute, and `scripts/validate.mjs` blocks a bad file from going live.
 
-Two scheduled runs use this file:
+The schedule (Matthias's rules, 2026-12-15):
 
-- **Daily run** (about 4 am Pacific, every other day since Dec 13, on odd dates): the full routine below. With two days between runs, look back two days in the Instagram cache and the web cache's `changed` flags. Budget: **120 page reads** (WebFetch) and **40 web searches** (raised by Matthias, 2026-12-06). Reading the Instagram cache costs nothing; go through all of it first, every run.
+- **Main scouting run, every other day** (about 4 am Pacific, on odd dates): the full routine below, called the "daily run" in this file. A month with 31 days would put two runs back to back (the 31st, then the 1st): if `state.json` `lastRun` is under 30 hours ago and Matthias didn't ask for this run himself, stop there. With two days between runs, look back two days in the Instagram cache and the web cache's `changed` flags. Budget: **120 page reads** (WebFetch) and **40 web searches** (raised by Matthias, 2026-12-06). Reading the Instagram cache costs nothing; go through all of it first, every run.
 - **Weekend morning check** (about 7 am Pacific, Saturday and Sunday): only step 4a for today and tomorrow, plus step 2. Budget: 30 page reads.
+- **Nightly pushes, every night:** the Instagram cache and the web cache (GitHub Actions). They use no Claude usage, so they keep running on the nights between scouting runs.
+- **Friday morning:** the "This weekend" Instagram post. **Sunday evening:** the "This week" Instagram post. Both are section 8.
 
 Stop reading pages when the budget is spent; finish the bookkeeping anyway.
 
@@ -128,3 +130,28 @@ When an in-scope event names an organizer you don't have, add its website to `so
 ## 7. Report
 
 End the run with a short summary (it becomes the phone notification): what changed on the site, then anything that needs Matthias, in this order: submissions waiting at motocal.co/admin, pending removal requests, items in `review.md`. If nothing needs him, say "Nothing needs you." Keep it under 300 characters.
+
+## 8. The two Instagram posts
+
+Matthias's rules (2026-12-15). Both go to @motocal69 on his standing OK; nobody approves each one.
+
+| | When | Covers | On the flyer | In the caption |
+|---|---|---|---|---|
+| `weekend` ("This weekend") | Friday morning | Friday to Sunday | at least 15 of the hottest | the rest |
+| `week` ("This week") | Sunday evening | Monday to Friday | 10 of the hottest | the same 10, and how many more |
+
+1. `git pull`, then `python3 scripts/make-ig-post.py weekend --list` (or `week`). It reads the live calendar and lists every confirmed event in range, with a rough heat score. If Python can't find PIL, `pip install pillow`.
+2. **Fewer than 15 (or 10)?** Look for more in those dates first: up to 8 searches and 10 page reads, plus the caches. Add what you find under sections 3 and 4 and push it. Still short: post what there is. Never pad with unconfirmed events, other dates, or small events outside California.
+3. Check the ones you're leaning toward against the web cache and the Instagram cache (free) for a cancellation or a new date or time. Fix the calendar first if something moved, and wait until `https://motocal.co/api/events` shows it.
+4. **Pick the hottest tickets:** what a rider would be most bummed to miss. Shows, swap meets, races, rallies and campouts; annual runs with some history; first-evers and last-evers; anything with a real crowd or a great flyer. These beat monthly bike nights, dealer rides and chapter rides. The score is only a starting guess. Cover every day that has something, spread it around the state (NorCal included whenever it has anything), and mix the kinds of bikes. If one listing is just a ride to another, take one of them.
+5. Write the picks to a file outside the repo: `[{ "id": "...", "short": "C&F Parts Swap: The Last One" }]`. `short` is the name on the flyer, about 30 characters, and has to be the event's real name cut down, not a new one. Leave it out when the title already fits.
+6. `python3 scripts/make-ig-post.py weekend --picks <file>`. **Look at the image** (`public/social/<key>.jpg`) and read the caption in `scout/ig/<key>.json`. Names, towns, days and times have to match the calendar, and nothing may be cut off.
+7. Commit the image and the `.json` together (`Instagram: weekend-2026-12-18`) and push to main. That push starts the "Instagram posts" job, which waits for the image to be live and posts it. Delete images past the newest 8 and records past the newest 12 of each kind in the same commit.
+8. Wait for it: `gh api "repos/matthiascmyk/motocal/actions/workflows/ig-posts.yml/runs?per_page=3"`, usually 2 to 4 minutes. Then `git pull`; the record's `posted.link` is the post.
+9. If it failed, read the job's log. Backup runs try again on their own inside the posting window and can't double-post, so don't make a second file or post it another way. Tell Matthias what broke.
+
+Posting windows: Friday 5 am to Saturday 10 am, and Sunday 4 pm to Monday noon, Pacific. Outside them the job won't post. If no scheduled Claude run built the post, the backup builds one from the automatic ranking.
+
+**GitHub minutes.** The private repo gets 2,000 free job minutes a month (3,000 on GitHub Pro), and when they run out the caches and the Instagram posts stop. Flyer readings are saved in `flyer-ocr.json` on the `ig-cache` branch so pushes stay cheap. If scheduled jobs stop running near the end of a month, this is the first thing to check.
+
+Report: say it's up, how many events made the flyer, and the link. Under 200 characters.

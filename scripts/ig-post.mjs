@@ -1,5 +1,5 @@
 // Publishes one image post to @motocal69 through the Instagram Graph API.
-// Run only by .github/workflows/ig-post.yml (manual), with IG_ACCESS_TOKEN / IG_USER_ID secrets.
+// Run by scripts/ig-queue.mjs (the Friday and Sunday posts) and .github/workflows/ig-post.yml (one-offs, by hand).
 const { IG_ACCESS_TOKEN: TOKEN, IG_USER_ID: IGID, IMAGE_URL, CAPTION } = process.env;
 if (!TOKEN || !IGID || !IMAGE_URL || !CAPTION) { console.error("Missing token, user id, image url or caption."); process.exit(1); }
 const API = "https://graph.facebook.com/v21.0";

@@ -14,6 +14,7 @@ Build spec: https://claude.ai/artifact/DEnQJ2AinuLyq8naLMpmdd
 | Worker | `src/worker.js` | `/api/*` (events, submissions, reports, admin), `/e/<id>` event pages, `/feed.ics`, `/sitemap.xml`. |
 | Database | Cloudflare D1 `motocal` | Submissions, submitters (trusted after 3 approvals) and reports. Schema in `migrations/0001_init.sql`. |
 | Board | `src/board.js`, `public/js/board.js` | The message board at /board: a Feed (tags; Active, Hot and New sorts), Classifieds (sort by distance), light accounts (handle, email, password, bike), route cards that open in Google Maps or Waze, photos. Tables are `board_*` in D1 (`migrations/0003_board.sql` and `0004_auth.sql`; the Worker creates them on first use). Sign-in (passwords, emailed links, texted codes) is in `src/board.js` and `src/auth.js`; password hashing runs in a small Durable Object because the free plan's CPU limit is too short for it. Moderation is in admin. |
+| Instagram | `scripts/make-ig-post.py`, `scripts/ig-queue.mjs`, `.github/workflows/ig-posts.yml` | "This weekend" goes to @motocal69 on Friday morning (15 hottest events on the flyer, the rest in the caption) and "This week" on Sunday evening (10 hottest, Monday to Friday). A scheduled Claude run picks them; the steps are in `scout/SCOUT.md` section 8. |
 | Scout | `scout/` | `SCOUT.md` is the scout's manual; `sources.json` its reading list; `log/` its run log; `review.md` the things it wants a human call on. |
 
 **Hosting:** a Cloudflare Worker named `motocal`, connected to this repo. Every push to `main` deploys. The build step runs `node scripts/validate.mjs`, so a broken `events.json` never goes live.
@@ -25,7 +26,7 @@ Build spec: https://claude.ai/artifact/DEnQJ2AinuLyq8naLMpmdd
 - **Board sign-in emails.** People can always sign in with a password. "Email me a sign-in link" and "Forgot your password?" emails start working (and the email box shows up on the sign-in page) once you add a Resend API key as a Secret named `RESEND_API_KEY` and a Variable `BOARD_EMAIL_FROM` (like `Moto Cal <board@motocal.co>`, on a domain verified in Resend). Until then, someone who forgets their password needs a device where they're still signed in.
 - **Board sign-in by text (optional, costs money).** Make a Verify service in Twilio and an API key, then add three Secrets: `TWILIO_API_KEY` (starts with SK), `TWILIO_API_SECRET` and `TWILIO_VERIFY_SID` (starts with VA). About 6 cents per sign-in (December 2026: $0.05 plus $0.0083 a text). The option shows up once all three are set. Codes only go to US numbers people have confirmed on their profile, at most 60 texts a day for the whole site (`TEXTS_A_DAY` in `src/board.js`).
 - **Tip jar.** Put the link in `public/data/meta.json` under `site.tipJarUrl` and commit. The footer link appears on its own.
-- **Instagram API token** (for the scout's Instagram watchlist and the weekly post): save it as a GitHub Actions secret. Steps are in the build spec.
+- **Instagram API token** (for the scout's Instagram watchlist and the two weekly posts): save it as a GitHub Actions secret. Steps are in the build spec.
 
 ## Editing by hand
 

@@ -38,7 +38,10 @@ jobs:
       - name: Install the flyer reader (OCR, plus ImageMagick to clean up images first)
         run: sudo apt-get install -y -qq tesseract-ocr imagemagick > /dev/null
       - name: Keep the last cache in case Instagram refuses today
-        run: git fetch -q origin ig-cache && git show FETCH_HEAD:latest.json > /tmp/previous-cache.json || true
+        run: |
+          git fetch -q origin ig-cache || exit 0
+          git show FETCH_HEAD:latest.json > /tmp/previous-cache.json || true
+          git show FETCH_HEAD:flyer-ocr.json > /tmp/previous-ocr.json || true
       # A push only re-runs the flyer check, unless its commit message says [read instagram]
       # (a way to force a fresh read when the schedule skips and Run workflow isn't at hand).
       - name: Read the watchlist (once a day only, so Meta doesn't flag the account)
@@ -53,6 +56,8 @@ jobs:
         run: mkdir -p /tmp/ig && { [ -f /tmp/ig/latest.json ] || cp /tmp/previous-cache.json /tmp/ig/latest.json 2>/dev/null || true; }
       - name: Check every attached flyer against its listing
         run: node scripts/check-flyers.mjs /tmp/ig
+        env:
+          PREVIOUS_OCR: /tmp/previous-ocr.json
       - name: Find flyers for listings that have none
         run: node scripts/find-flyers.mjs /tmp/ig
       - name: Replace the ig-cache branch
@@ -64,7 +69,8 @@ jobs:
              && node -e 'const f=(p)=>{try{return Date.parse(JSON.parse(require("fs").readFileSync(p)).fetched)||0}catch{return 0}}; process.exit(f("/tmp/remote-latest.json")>f("/tmp/ig/latest.json")?0:1)'; then
             echo "A newer Instagram read was saved meanwhile; re-checking flyers against it."
             cp /tmp/remote-latest.json /tmp/ig/latest.json
-            node scripts/check-flyers.mjs /tmp/ig
+            cp /tmp/ig/flyer-ocr.json /tmp/previous-ocr.json 2>/dev/null || true
+            PREVIOUS_OCR=/tmp/previous-ocr.json node scripts/check-flyers.mjs /tmp/ig
             node scripts/find-flyers.mjs /tmp/ig
           fi
           cd /tmp/ig

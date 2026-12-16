@@ -16,6 +16,23 @@ const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath)) : { ac
 const igImage = {};
 for (const [handle, a] of Object.entries(cache.accounts || {})) for (const p of a.posts || []) if (p.url) igImage[p.url.replace(/\/$/, "")] = { handle, image: p.image, text: p.flyerText, caption: p.caption || "" };
 
+// Reading a flyer takes about 20 seconds, so what it said is kept (flyer-ocr.json, next to the results) and used
+// again until it's a week old; an Instagram post's image never changes, so those keep for a month. Without this,
+// every push re-read every flyer: 20 minutes a time, against GitHub's 2,000 free minutes a month (Dec 15, 2026).
+// Dates and verdicts are still worked out fresh each run. A flyer that couldn't be downloaded is tried again.
+let known = {};
+try { known = JSON.parse(readFileSync(process.env.PREVIOUS_OCR)); } catch {}
+const kept = {};
+let reread = 0, reused = 0;
+async function readOnce(key, url, days) {
+  const k = known[key];
+  if (k && Date.now() - Date.parse(k.at) < days * 864e5) { kept[key] = k; reused++; return k.text; }
+  const text = await ocr(url);
+  reread++;
+  if (text) kept[key] = { at: new Date().toISOString(), text };
+  return text;
+}
+
 // Stylized flyers often defeat a single OCR pass, so read each image several ways
 // (as is, enlarged and evened out, and inverted for light-on-dark lettering) and keep all the text.
 async function ocr(url) {
@@ -84,7 +101,7 @@ for (const e of events) {
   const f = e.flyer || e.instagramPost ? e : e.flyerPending || {};
   if ((e.end || e.start) < today || !(f.flyer || f.instagramPost)) continue;
   let text = null, how, caption = "";
-  if (f.flyer) { text = await ocr(f.flyer); how = "site flyer"; }
+  if (f.flyer) { text = await readOnce(f.flyer, f.flyer, 7); how = "site flyer"; }
   else {
     const hit = igImage[f.instagramPost.replace(/\/$/, "")];
     how = "instagram flyer";
@@ -94,7 +111,7 @@ for (const e of events) {
       text = hit.text || null;
       // The cached OCR is a single quick pass; read the image properly when it didn't find the date.
       if (hit.image && !(text && dateOnFlyer(text, e.start))) {
-        const more = await ocr(hit.image);
+        const more = await readOnce(f.instagramPost, hit.image, 30);
         if (more) text = [text, more].filter(Boolean).join(" ");
       }
     }
@@ -113,6 +130,7 @@ for (const e of events) {
 }
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/flyer-check.json`, JSON.stringify({ checked: new Date().toISOString(), results }, null, 1));
+writeFileSync(`${outDir}/flyer-ocr.json`, JSON.stringify(kept, null, 1));
 const n = (v) => results.filter((r) => r.verdict === v).length;
-console.log(`flyers: ${results.length} checked, ${n("ok")} ok, ${n("mismatch")} mismatch, ${n("unreadable")} unreadable`);
+console.log(`flyers: ${results.length} checked, ${n("ok")} ok, ${n("mismatch")} mismatch, ${n("unreadable")} unreadable (${reread} images read, ${reused} reused)`);
 for (const r of results.filter((r) => r.verdict !== "ok")) console.log(`  ${r.verdict}: ${r.id} (${r.how})`);
