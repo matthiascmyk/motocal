@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:03:54.000Z",
+  "updated": "2026-12-17T11:51:19.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -3800,6 +3800,55 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "ie-litas-sock-exchange-2026-12-17",
+      "series": "ie-litas-meet-greet",
+      "title": "IE Litas Meet & Greet and Sock Exchange",
+      "type": "bike-night",
+      "tags": [
+        "women-femme",
+        "raffle"
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "timeNote": "6 to 9 pm. Bring a pair of socks to swap.",
+      "venue": "Rosie's South 40",
+      "address": "6339 Etiwanda Ave, Mira Loma, CA 91752",
+      "city": "Jurupa Valley",
+      "region": "inland-desert",
+      "lat": 33.997,
+      "lng": -117.486,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "The Litas Inland Empire",
+      "organizerInstagram": "thelitas_inlandempire",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": "https://www.instagram.com/p/DgfWWKbhyX0/",
+      "summary": "The Inland Empire Litas' monthly meetup, with a holiday sock swap and raffle prizes. Riders and drivers are both welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgfWWKbhyX0/",
+          "label": "The Litas Inland Empire on Instagram (flyer)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-17"
+    },
+    {
       "id": "cerberusontwo-christmas-ride-2026-12-18",
       "series": "cerberusontwo-christmas-ride",
       "title": "CerberusOnTwo Annual Christmas Ride",
@@ -3894,6 +3943,56 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "tambike-sd-sleigh-ride-2-2026-12-18",
+      "series": "tambike-sd-sleigh-ride",
+      "title": "San Diego Sleigh Ride Part 2 (Tambike SD)",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "startTime": "12:00",
+      "endTime": null,
+      "timeNote": "Noon. The meeting spot isn't posted: message Tambike SD on Instagram to join. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": null,
+      "address": null,
+      "city": "San Diego",
+      "region": "san-diego",
+      "lat": 32.716,
+      "lng": -117.161,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Tambike SD",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Tambike SD's toy drop: riders deliver the gifts collected on the crew's earlier holiday ride to kids in San Diego.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgwSPjGJfxG/",
+          "label": "Organizer's Instagram post (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "abate-38-los-ninos-toy-run-2026-12-19",
       "series": "abate-38-los-ninos-toy-run",
       "title": "36th Annual Los Niños Toy Run (ABATE Local 38)",
@@ -3947,6 +4046,58 @@
       "flyerVerified": "2026-12-10"
     },
     {
+      "id": "bikers4fun-ventura-rides-2026-12-19",
+      "series": "bikers4fun-saturday-ride",
+      "title": "Bikers4Fun Saturday Rides to Ventura",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "09:45",
+      "endTime": "15:00",
+      "timeNote": "Two rides. Meet 9:15 to 9:45 am at Bartels' Harley-Davidson for Marshall's Bodacious BBQ, or 9 to 9:15 am at the Chevron at 20500 Newhall Ave, Newhall (then Old Susana Cafe in Simi Valley by 10) for the Cliff House.",
+      "venue": "Bartels' Harley-Davidson (start)",
+      "address": "4141 Lincoln Blvd, Marina del Rey, CA 90292",
+      "city": "Marina del Rey",
+      "region": "greater-la",
+      "lat": 33.98,
+      "lng": -118.452,
+      "geo": "city",
+      "meetup": "Bartels' Harley-Davidson, Marina del Rey",
+      "destination": "Marshall's Bodacious BBQ, Ventura",
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bikers4Fun Independent Riders",
+      "organizerInstagram": null,
+      "website": "https://www.bikers4fun.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Free, open group rides up the coast to lunch in Ventura, with one start by the beach and one in the Santa Clarita Valley.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102930/we-always-offer-two-separate-rides-on-satl",
+          "label": "CycleFish listing (posted by the organizer)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.bikers4fun.com/",
+          "label": "Bikers4Fun (names the Dec 19 Ventura run)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "c-m-foreign-parts-swap-2026-12-19",
       "series": "c-m-foreign-parts-swap",
       "title": "C&F Foreign Motorcycle Parts Swap Meet (last one)",
@@ -3996,6 +4147,108 @@
         }
       ],
       "lastVerified": "2026-12-15",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "socal-sport-bikers-canyons-candy-canes-2026-12-19",
+      "series": "socal-sport-bikers-ride",
+      "title": "Canyons & Candy Canes Ride (SoCal Sport Bikers)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "14:00",
+      "endTime": "20:00",
+      "timeNote": "Meet at 2 pm; runs until about 8 pm. Full details are for members of the group's Meetup page. Start point from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Pacific Palisades (start)",
+      "address": "17380 Sunset Blvd, Pacific Palisades, CA 90272",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Sport Bikers",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/socalsportbikers/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A sportbike group ride from Pacific Palisades that carves the canyons, then goes to look at Christmas lights.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/socalsportbikers/events/317831584/",
+          "label": "SoCal Sport Bikers on Meetup",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "chopper-collective-coffee-ride-2026-12-19",
+      "series": "chopper-collective-ride",
+      "title": "Chopper Collective Coffee Meetup & Ride",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 9 am. The crew isn't giving away the route; lunch is at Maritos Patagonian Grill. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Cafe Moto (start)",
+      "address": "2619 National Ave, San Diego, CA 92113",
+      "city": "San Diego",
+      "region": "san-diego",
+      "lat": 32.716,
+      "lng": -117.161,
+      "geo": "city",
+      "meetup": "Cafe Moto, Logan Heights",
+      "destination": "Maritos Patagonian Grill (lunch)",
+      "admission": null,
+      "free": false,
+      "organizer": "Chopper Collective",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego's Chopper Collective meets for coffee in Logan Heights, then rides a surprise route to lunch.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhB4MKHvUDD/",
+          "label": "Organizer's Instagram post (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -4112,7 +4365,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "id": "four-corners-mc-ride-to-capitola-2026-12-19",
       "series": "four-corners-mc-group-ride",
       "title": "Four Corners Motorcycle Club Ride to Capitola",
@@ -4120,7 +4373,7 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "startTime": "10:00",
-      "timeNote": "Meet 9:30 am at the Shell station, safety talk 9:50, kickstands up 10. About 88 miles: over Hecker Pass to lunch at Zelda's on the Beach in Capitola, back over the Santa Cruz mountains to Los Gatos.",
+      "timeNote": "Meet 9:30 am at the Shell station, safety talk 9:50, kickstands up 10. East Bay riders meet at 8:30 am at Tommy T's, 5104 Hopyard Rd, Pleasanton. Over Hecker Pass to lunch at Zelda's in Capitola, back over the Santa Cruz mountains to Los Gatos.",
       "venue": "Shell station (start)",
       "address": "5801 Silver Creek Valley Rd, San Jose, CA 95138",
       "city": "San Jose",
@@ -4139,6 +4392,11 @@
         {
           "url": "https://www.meetup.com/fourcornersmotorcycleclub/",
           "label": "Four Corners Motorcycle Club on Meetup",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.meetup.com/tri-valley-tracy-laid-back-motorcycle-cruising/events/317793554/",
+          "label": "Tri-Valley & Tracy Laid Back Motorcycle Cruising on Meetup (Pleasanton start)",
           "kind": "organizer"
         }
       ],
@@ -4194,8 +4452,12 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's forum thread (BARF)"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's forum thread (BARF)",
+      "flyerPending": {
+        "flyer": "https://bayarearidersforum.com/forums/data/attachments/331/331503-d40bdb7a3b498a97a331199832b49fe6.jpg",
+        "flyerSource": "https://www.bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/"
+      }
     },
     {
       "id": "hdbc-holiday-meetup-2026-12-19",
@@ -4752,13 +5014,16 @@
       "series": "daygo-moto-supers-superbikes-meet",
       "title": "Supers & Superbikes Meet (Daygo Moto)",
       "type": "bike-night",
-      "tags": [],
+      "tags": [
+        "food",
+        "vendors"
+      ],
       "start": "2026-12-19",
       "end": "2026-12-19",
       "startTime": "18:00",
-      "endTime": null,
-      "timeNote": "From 6 pm. Details from a listing site (Rippin').",
-      "venue": "San Diego Harley-Davidson lot",
+      "endTime": "20:30",
+      "timeNote": "6 to 8:30 pm, with a two-step contest at 8:15. No rev-bombing. The dealer also bills a bike night in the same lot from 4 to 7 pm.",
+      "venue": "San Diego Harley-Davidson",
       "address": "4645 Morena Blvd, San Diego, CA 92117",
       "city": "San Diego",
       "region": "san-diego",
@@ -4770,11 +5035,11 @@
       "admission": null,
       "free": false,
       "organizer": "Daygo Moto",
-      "organizerInstagram": null,
+      "organizerInstagram": "daygomoto",
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgoKWXOmLZj/",
       "summary": "Daygo Moto's evening meet for supermotos and superbikes in San Diego's Bay Park.",
       "ageLimit": null,
       "rainPlan": null,
@@ -4792,10 +5057,21 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgoKWXOmLZj/",
+          "label": "Daygo Moto on Instagram (flyer)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg-uzMXl6pu/",
+          "label": "San Diego Harley-Davidson's bike night post (linked from Adam's calendar)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "lemon-grove-vfw-veterans-home-christmas-ride-2026-12-19",
@@ -5041,6 +5317,56 @@
       ],
       "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "canyon-toy-run-agoura-newcombs-2026-12-20",
+      "series": "canyon-toy-run",
+      "title": "Canyon Toy Run (Agoura Hills to Newcomb's Ranch)",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "08:45",
+      "endTime": null,
+      "timeNote": "Meet 8:45 am at the Chevron; listed until 4:45 pm. The flyer is on the linked Instagram post. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Chevron (start)",
+      "address": "5051 Kanan Rd, Agoura Hills, CA 91301",
+      "city": "Agoura Hills",
+      "region": "greater-la",
+      "lat": 34.136,
+      "lng": -118.774,
+      "geo": "city",
+      "meetup": "Chevron, 5051 Kanan Rd, Agoura Hills",
+      "destination": "Newcomb's Ranch, Angeles Crest Highway",
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A canyon-road toy run from Agoura Hills across to Newcomb's Ranch on the Angeles Crest. Bring a toy.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg_26QfOPgw/",
+          "label": "Organizer's Instagram post (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "cycle-gear-rancho-cordova-toy-drive-2026-12-20",
@@ -5455,7 +5781,7 @@
       "end": "2026-12-22",
       "startTime": "19:00",
       "endTime": null,
-      "timeNote": "From 7 pm. The hosts say this is the final one. Details from a listing (Adam's SoCal Moto Calendar).",
+      "timeNote": "From 7 pm. The hosts call this the last one.",
       "venue": "Taco Land",
       "address": "2235 W Lincoln Ave, Anaheim, CA 92801",
       "city": "Anaheim",
@@ -5472,7 +5798,7 @@
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DhBUocLzUPe/",
       "summary": "The last edition of this Anaheim taco-shop bike night for Harley riders, with vendors.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5490,10 +5816,16 @@
           "url": "https://www.instagram.com/reel/Dg0KPJTBsSM/",
           "label": "Tacos & Harleys on Instagram (linked from the calendar)",
           "kind": "instagram"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhBUocLzUPe/",
+          "label": "Tacos & Harleys on Instagram (flyer)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "barf-solstice-sunrise-2026-12-22",
@@ -5552,7 +5884,7 @@
       "end": "2026-12-23",
       "startTime": "18:00",
       "endTime": "21:00",
-      "timeNote": "6 to 9 pm. Motorcycles only in the small lot; no rev-bombing. Gas card giveaways. Details from a listing site (Adam's SoCal Moto Calendar).",
+      "timeNote": "6 to 9 pm. Motorcycles only in the small lot; no rev-bombing. Gas card giveaways.",
       "venue": "Señor Grubby's",
       "address": "377 Carlsbad Village Dr, Carlsbad, CA 92008",
       "city": "Carlsbad",
@@ -5565,11 +5897,11 @@
       "admission": null,
       "free": false,
       "organizer": "Daygo Moto",
-      "organizerInstagram": null,
+      "organizerInstagram": "daygomoto",
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Dg6KlG5o0cG/",
       "summary": "Daygo Moto's evening bike meet at Señor Grubby's in Carlsbad Village, billed as North County San Diego's biggest.",
       "ageLimit": null,
       "rainPlan": null,
@@ -5582,10 +5914,16 @@
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "label": "Adam's SoCal Moto Calendar (Teamup)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg6KlG5o0cG/",
+          "label": "Daygo Moto on Instagram (flyer)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "biggs-hog-christmas-eve-ride-2026-12-24",
@@ -5841,6 +6179,56 @@
         }
       ],
       "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "ccbr-skaggs-springs-ride-2026-12-27",
+      "series": "ccbr-ride",
+      "title": "Central Cal BMW Riders: Skaggs Springs Road Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "07:30",
+      "endTime": "17:00",
+      "timeNote": "Meet 7:30 am with a full tank, or join at the Chevron in Cloverdale (1165 S Cloverdale Blvd) around 9:10 to 9:20.",
+      "venue": "Starbucks (start)",
+      "address": "2922 N Main St, Walnut Creek, CA 94597",
+      "city": "Walnut Creek",
+      "region": "bay-area",
+      "lat": 37.906,
+      "lng": -122.065,
+      "geo": "city",
+      "meetup": "Starbucks, Walnut Creek",
+      "destination": "Dinucci's, Valley Ford (lunch)",
+      "admission": null,
+      "free": false,
+      "organizer": "Central Cal BMW Riders (CCBR)",
+      "organizerInstagram": null,
+      "website": "https://www.ccbr.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The BMW club rides twisty Skaggs Springs Road to Stewarts Point, then down the Sonoma coast to lunch in Valley Ford.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=3164427",
+          "label": "CCBR event page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/",
+          "label": "CCBR on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6174,9 +6562,9 @@
       ],
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "startTime": "09:00",
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Kickstands up at 9 am. RSVP on Meetup, which has the meeting address.",
+      "timeNote": "Kickstands up at 10 am (the club moved it from 9). RSVP on Meetup, which has the meeting address.",
       "venue": "Capital City Motorcycle Club (start)",
       "address": null,
       "city": "Sacramento",
@@ -6198,8 +6586,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "changed",
+      "statusNote": "Start moved from 9 am to 10 am.",
       "grassroots": true,
       "sources": [
         {
@@ -6208,8 +6596,9 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's Meetup page"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Meetup page",
+      "changedAt": "2026-12-17"
     },
     {
       "id": "gilroy-burrito-run-2027-01-01",
@@ -6462,6 +6851,51 @@
       "verifiedVia": "Listing sites (StateRide, CycleFish)"
     },
     {
+      "id": "ridge-runners-new-years-dual-sport-2027-01-01",
+      "series": "ridge-runners-new-years-dual-sport",
+      "title": "Ridge Runners MC New Year's Day Dual-Sport Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Start time and meeting spot aren't posted yet; ask the club. Date from a listing site (Rippin').",
+      "venue": null,
+      "address": null,
+      "city": "Soquel",
+      "region": "central-coast",
+      "lat": 36.988,
+      "lng": -121.957,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Ridge Runners MC",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A New Year's Day dual-sport ride out of Soquel, in Santa Cruz County, with the Ridge Runners MC.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/new-years-day-dualsport-ride-ridge-runners-m-c-soquel-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "tags": [],
       "startTime": "09:00",
       "endTime": null,
@@ -6706,7 +7140,7 @@
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Dg36DqYBhe3/",
       "summary": "The Inland Empire Litas kick off 2027 with a women's group ride out to Blackbird in Temecula.",
       "ageLimit": null,
       "rainPlan": null,
@@ -6719,10 +7153,61 @@
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "label": "Adam's SoCal Moto Calendar (Teamup)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg36DqYBhe3/",
+          "label": "The Litas Inland Empire on Instagram (flyer)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-17"
+    },
+    {
+      "id": "la-scooter-group-mulholland-2027-01-03",
+      "series": "la-scooter-group-ride",
+      "title": "LA Scooter Group New Year's Ride: Mulholland to Malibu",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "09:30",
+      "endTime": null,
+      "timeNote": "Meet 8:30 to 9 am, kickstands up about 9:30. More than 60 miles of twisties for experienced riders; scooters over 110cc recommended.",
+      "venue": "Trails Cafe, Griffith Park (start)",
+      "address": "2333 Fern Dell Dr, Los Angeles, CA",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": "Trails Cafe, Griffith Park",
+      "destination": "Spruzzo's, Malibu (lunch)",
+      "admission": null,
+      "free": false,
+      "organizer": "Los Angeles Scooter Group",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/lascootergroup/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "LA's scooter riders open 2027 with a half-day cruise along most of Mulholland to the Rock Store, then down to lunch on PCH.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/lascootergroup/events/317675900/",
+          "label": "LA Scooter Group on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "cali-bike-nights-new-year-ride-2027-01-03",
@@ -6768,6 +7253,56 @@
       ],
       "lastVerified": "2026-12-11",
       "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "oceanside-westside-hq-ride-2027-01-03",
+      "series": "westside-motorcycle-collective-ride",
+      "title": "San Diego Ride to the Westside HQ Grand Opening",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Meet 10 am, safety check, kickstands up 10:30. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "G&M Gas (start)",
+      "address": "1660 Oceanside Blvd, Oceanside, CA 92054",
+      "city": "Oceanside",
+      "region": "san-diego",
+      "lat": 33.196,
+      "lng": -117.379,
+      "geo": "city",
+      "meetup": "G&M Gas, 1660 Oceanside Blvd, Oceanside",
+      "destination": "Westside Motorcycle Collective HQ at Sludge Cycles, 2710 S Broadway, Los Angeles",
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A co-ed group ride up from Oceanside to the Westside Motorcycle Collective's headquarters party in Los Angeles. All bikes welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dg7uU5Wphtg/",
+          "label": "Organizer's Instagram post (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "sd-sportriders-campo-ride-2027-01-03",
@@ -6824,12 +7359,18 @@
       "series": "westside-motorcycle-collective-party",
       "title": "Westside Motorcycle Collective New HQ Party",
       "type": "shop-party",
-      "tags": [],
+      "tags": [
+        "bike-show",
+        "live-music",
+        "food",
+        "raffle",
+        "vendors"
+      ],
       "start": "2027-01-03",
       "end": "2027-01-03",
       "startTime": "12:00",
-      "endTime": null,
-      "timeNote": "From noon. Details from a listing site (Rippin').",
+      "endTime": "16:00",
+      "timeNote": "Noon to 4 pm at Sludge Cycles. Custom bike show, live-band karaoke, stunt show, games and raffles.",
       "venue": "Westside Motorcycle Collective",
       "address": "2710 S Broadway, Los Angeles, CA 90007",
       "city": "Los Angeles",
@@ -6847,7 +7388,7 @@
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
-      "summary": "Westside Motorcycle Collective throws a party to open its new headquarters on South Broadway in Los Angeles.",
+      "summary": "The Westside Motorcycle Collective opens its new headquarters at Sludge Cycles with a custom bike show, stunt show and live-band karaoke.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
@@ -6864,9 +7405,14 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -7150,6 +7696,56 @@
       "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-15"
+    },
+    {
+      "id": "westside-parts-labor-ride-2027-01-09",
+      "series": "westside-motorcycle-collective-ride",
+      "title": "Westside Motorcycle Collective Ride to Parts & Labor",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8 am at Randy's Donuts, kickstands up 9. Second meet 9:30 am at 8693 Irvine Center Dr, Irvine, kickstands up 9:45. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Randy's Donuts (start)",
+      "address": "805 W Manchester Blvd, Inglewood, CA 90301",
+      "city": "Inglewood",
+      "region": "greater-la",
+      "lat": 33.962,
+      "lng": -118.353,
+      "geo": "city",
+      "meetup": "Randy's Donuts, Inglewood",
+      "destination": "Parts & Labor Expo, Del Mar Fairgrounds",
+      "admission": null,
+      "free": false,
+      "organizer": "Westside Motorcycle Collective",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A group ride down the coast from Inglewood and Irvine to Biltwell's Parts & Labor Expo in Del Mar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhBHTaQyrmj/",
+          "label": "Organizer's Instagram post (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "biker-babes-workshop-2027-01-10",
@@ -8709,6 +9305,96 @@
       "verifiedVia": "Organizer's flyer (Dual Sport West)"
     },
     {
+      "id": "lifestyle-cycles-palms-to-pines-ride-2027-01-30",
+      "series": "lifestyle-cycles-group-ride",
+      "title": "Lifestyle Cycles Palms to Pines Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "startTime": "08:30",
+      "endTime": "15:00",
+      "timeNote": "Meet 8 am, pre-ride talk 8:15, kickstands up 8:30. About 210 miles for intermediate riders; the route can change with winter weather.",
+      "venue": "Lifestyle Cycles (start)",
+      "address": "1510 N State College Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Lifestyle Cycles, 1510 N State College Blvd, Anaheim",
+      "destination": "La Quinta Brewing, Palm Desert (lunch); ends in Temecula",
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles Riding Group",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": "https://www.meetup.com/lifestyle-cycles-riding-group",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' riding group takes the Palms to Pines Highway over the mountains to Palm Desert and back to Temecula.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317499815/",
+          "label": "Lifestyle Cycles Riding Group on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "ccbr-gilroy-ride-2027-01-31",
+      "series": "ccbr-ride",
+      "title": "Central Cal BMW Riders: Gilroy Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "timeNote": "8 am to 5 pm. The club hasn't posted the start point or route yet.",
+      "venue": null,
+      "address": null,
+      "city": "Gilroy",
+      "region": "bay-area",
+      "lat": 37.006,
+      "lng": -121.568,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Central Cal BMW Riders (CCBR)",
+      "organizerInstagram": null,
+      "website": "https://www.ccbr.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Sunday day ride to Gilroy with the Central Cal BMW Riders.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=3015791",
+          "label": "CCBR event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "perris-flat-track-2027-01-31",
       "series": "perris-flat-track",
       "title": "Flat Track Points Race at Perris Raceway",
@@ -10159,6 +10845,56 @@
       "verifiedVia": "Organizer's flyer (Dual Sport West)"
     },
     {
+      "id": "ccbr-ride-to-the-oysters-2027-02-28",
+      "series": "ccbr-ride",
+      "title": "Central Cal BMW Riders: Ride to the Oysters",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "startTime": "10:30",
+      "endTime": "14:00",
+      "timeNote": "Meet 10 am, kickstands up 10:30. Register on the club's site.",
+      "venue": "Red Whale Coffee (start)",
+      "address": "169 Paul Dr, San Rafael, CA",
+      "city": "San Rafael",
+      "region": "bay-area",
+      "lat": 37.974,
+      "lng": -122.531,
+      "geo": "city",
+      "meetup": "Red Whale Coffee, San Rafael",
+      "destination": "Rocker Oysterfellers, Valley Ford",
+      "admission": null,
+      "free": false,
+      "organizer": "Central Cal BMW Riders (CCBR)",
+      "organizerInstagram": null,
+      "website": "https://www.ccbr.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An easy late-winter ride through West Marin to lunch at Rocker Oysterfellers.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=3015842",
+          "label": "CCBR event page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315619353/",
+          "label": "CCBR on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "socal-cycle-swap-2027-02-28",
       "series": "socal-cycle-swap",
       "title": "So-Cal Cycle Swap Meet",
@@ -10671,6 +11407,51 @@
       "verifiedVia": "Organizer's flyer (Dual Sport West)"
     },
     {
+      "id": "ccbr-ride-to-the-pie-2027-03-14",
+      "series": "ccbr-ride",
+      "title": "Central Cal BMW Riders: Ride to the Pie",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "startTime": "10:00",
+      "endTime": "15:00",
+      "timeNote": "Meet at 10 am.",
+      "venue": "Peet's (start)",
+      "address": "1110 Blossom Hill Rd, San Jose, CA",
+      "city": "San Jose",
+      "region": "bay-area",
+      "lat": 37.338,
+      "lng": -121.886,
+      "geo": "city",
+      "meetup": "Peet's, Blossom Hill Rd, San Jose",
+      "destination": "Gizdich Ranch, Watsonville (lunch)",
+      "admission": null,
+      "free": false,
+      "organizer": "Central Cal BMW Riders (CCBR)",
+      "organizerInstagram": null,
+      "website": "https://www.ccbr.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A ride through the Santa Cruz Mountains to lunch and pie at Gizdich Ranch.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=3015419",
+          "label": "CCBR event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "halal-harleys-show-2027-03-14",
       "series": "halal-harleys-show",
       "title": "Halal Harleys Motorcycle Show",
@@ -10845,6 +11626,51 @@
       "verifiedVia": "Ticket page",
       "flyerSource": "https://ticketstripe.com/mojaveexperience2027",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "bma-dogtown-adventure-2027-03-20",
+      "series": "bma-dogtown-adventure",
+      "title": "Dogtown Adventure (one-day ADV ride)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "timeNote": "Leaves at 9 am. About 200 miles of pavement and dirt; bring lunch and a full tank.",
+      "venue": "Bass Pro Shops lot (start)",
+      "address": "1356 Bass Pro Dr, Manteca, CA 95337",
+      "city": "Manteca",
+      "region": "central-valley",
+      "lat": 37.797,
+      "lng": -121.216,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$140",
+      "free": false,
+      "organizer": "Backroad Motorcycle Adventures",
+      "organizerInstagram": null,
+      "website": "https://www.advrides.net/book-adventures",
+      "ticketUrl": "https://www.advrides.net/event-details-registration/dogtown-adventure-4",
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided adventure-bike day through the back country of Stanislaus and Mariposa counties.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.advrides.net/event-details-registration/dogtown-adventure-4",
+          "label": "Backroad Motorcycle Adventures event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "socal-norton-club-rock-inn-loop-2027-03-21",
@@ -11868,6 +12694,51 @@
       "flyerVerified": "2026-12-07"
     },
     {
+      "id": "bma-calmoto-lost-coast-2027-04-23",
+      "series": "bma-calmoto-lost-coast",
+      "title": "CalMoto Lost Coast Ride (Backroad Motorcycle Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Friday 9 am to Sunday 6 pm. Road route and dirt route, about 160 miles a day. The road option was sold out on Dec 17.",
+      "venue": "Chevron (start)",
+      "address": "810 S Main St, Fort Bragg, CA 95437",
+      "city": "Fort Bragg",
+      "region": "north-coast",
+      "lat": 39.446,
+      "lng": -123.805,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Fortuna and the Lost Coast",
+      "admission": "$300",
+      "free": false,
+      "organizer": "Backroad Motorcycle Adventures",
+      "organizerInstagram": null,
+      "website": "https://www.advrides.net/book-adventures",
+      "ticketUrl": "https://www.advrides.net/event-details-registration/calmoto-lost-coast-2-day-ride",
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided weekend with the CalMoto shops up the Mendocino coast and through the King Range, on pavement or on dirt.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.advrides.net/event-details-registration/calmoto-lost-coast-2-day-ride",
+          "label": "Backroad Motorcycle Adventures event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "hedonism-scooter-rally-2027-04-23",
       "series": "hedonism-scooter-rally",
       "title": "Hedonism Scooter Rally",
@@ -11968,6 +12839,51 @@
       "flyerPending": null,
       "flyerSource": "https://www.leesburgbikefest.com",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "ccbr-west-point-ride-2027-04-25",
+      "series": "ccbr-ride",
+      "title": "Central Cal BMW Riders: West Point Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-25",
+      "end": "2027-04-25",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "timeNote": "8 am to 5 pm. The club hasn't posted the start point or route yet.",
+      "venue": null,
+      "address": null,
+      "city": "West Point",
+      "region": "sacramento",
+      "lat": 38.399,
+      "lng": -120.527,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Central Cal BMW Riders (CCBR)",
+      "organizerInstagram": null,
+      "website": "https://www.ccbr.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A spring day ride to West Point in the Calaveras County foothills with the Central Cal BMW Riders.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=2812184",
+          "label": "CCBR event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "socal-cycle-swap-2027-04-25",
@@ -12118,6 +13034,53 @@
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://www.alrdoc.org/eventView.php?event_id=5729",
       "flyerVerified": "2026-12-15"
+    },
+    {
+      "id": "ccbr-spring-fling-2027-04-30",
+      "series": "ccbr-spring-fling",
+      "title": "CCBR Spring Fling (Central Cal BMW Riders)",
+      "type": "campout",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-04-30",
+      "end": "2027-05-02",
+      "startTime": "12:00",
+      "endTime": "12:00",
+      "timeNote": "Friday noon to Sunday noon. Registration runs Dec 26 to Apr 23; advance only, none at the gate, with a waitlist if it fills.",
+      "venue": "Camp Lotus",
+      "address": "5461 Bassi Rd, Lotus, CA 95651",
+      "city": "Lotus",
+      "region": "sacramento",
+      "lat": 38.801,
+      "lng": -120.909,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Prepaid registration (price on the club's site)",
+      "free": false,
+      "organizer": "Central Cal BMW Riders (CCBR)",
+      "organizerInstagram": null,
+      "website": "https://www.ccbr.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The BMW club's big weekend of the year: camping and riding from Camp Lotus, near Coloma in the Gold Country.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=3096946",
+          "label": "CCBR event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "hanford-swap-flat-track-2027-04-30",
@@ -12663,7 +13626,7 @@
       "website": "https://www.jcracingproductions.com/event-details/2027-flat-track-points-race-series",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgFv5UcIi2D/",
       "summary": "Flat track racing on one of Southern California's oldest dirt ovals, with vintage (AHRMA), hooligan and two-stroke challenge classes alongside the regular series.",
       "ageLimit": null,
       "rainPlan": null,
@@ -12681,14 +13644,16 @@
           "url": "https://www.ahrma.org/schedules-results/",
           "label": "AHRMA 2027 national schedules (flat track)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgFv5UcIi2D/",
+          "label": "JC Racing Productions on Instagram (2027 schedule)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://static.wixstatic.com/media/c581a4_08cb31b0494040f9bc879f8202d3c26b~mv2.jpeg",
-        "flyerSource": "https://www.jcracingproductions.com/2026-flat-track-points-race-series"
-      }
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "socal-norton-club-frazier-park-2027-05-15",
@@ -13585,6 +14550,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "bma-epic-amador-2027-06-05",
+      "series": "bma-epic-amador",
+      "title": "Epic Amador Adventure Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "timeNote": "Leaves at 9 am. Bring lunch and a full tank.",
+      "venue": "Jackson (start)",
+      "address": "555 CA-49, Jackson, CA 95642",
+      "city": "Jackson",
+      "region": "sacramento",
+      "lat": 38.349,
+      "lng": -120.774,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$125",
+      "free": false,
+      "organizer": "Backroad Motorcycle Adventures",
+      "organizerInstagram": null,
+      "website": "https://www.advrides.net/book-adventures",
+      "ticketUrl": "https://www.advrides.net/event-details-registration/epic-amador-1-day-adventure",
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided one-day adventure ride on the twisty back roads and dirt of Amador County.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.advrides.net/event-details-registration/epic-amador-1-day-adventure",
+          "label": "Backroad Motorcycle Adventures event page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "motherlode-motorcycle-show-2027-06-05",
       "series": "motherlode-motorcycle-show",
       "title": "Motherlode Motorcycle Show",
@@ -14095,6 +15105,54 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (CycleFish index)"
+    },
+    {
+      "id": "bmw-moa-national-rally-2027-06-17",
+      "series": "bmw-moa-national-rally",
+      "title": "BMW MOA National Rally",
+      "type": "rally",
+      "tags": [
+        "vendors",
+        "camping"
+      ],
+      "start": "2027-06-17",
+      "end": "2027-06-20",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Thursday to Sunday.",
+      "venue": "Montana ExpoPark",
+      "address": "400 3rd St NW, Great Falls, MT",
+      "city": "Great Falls, MT",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "BMW Motorcycle Owners of America",
+      "organizerInstagram": null,
+      "website": "https://rally.bmwmoa.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The BMW Motorcycle Owners of America's annual national rally, at the Montana fairgrounds in Great Falls for 2027.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=3079146",
+          "label": "Central Cal BMW Riders calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Club calendar (CCBR)"
     },
     {
       "id": "amca-fort-sutter-national-meet-2027-06-18",
@@ -17096,7 +18154,7 @@
       "website": "https://www.jcracingproductions.com/event-details/2027-flat-track-points-race-series-1",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgFv5UcIi2D/",
       "summary": "Flat track racing on one of Southern California's oldest dirt ovals, with vintage (AHRMA), hooligan and two-stroke challenge classes alongside the regular series.",
       "ageLimit": null,
       "rainPlan": null,
@@ -17114,14 +18172,16 @@
           "url": "https://www.ahrma.org/schedules-results/",
           "label": "AHRMA 2027 national schedules (flat track)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgFv5UcIi2D/",
+          "label": "JC Racing Productions on Instagram (2027 schedule)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://static.wixstatic.com/media/c581a4_08cb31b0494040f9bc879f8202d3c26b~mv2.jpeg",
-        "flyerSource": "https://www.jcracingproductions.com/2026-flat-track-points-race-series"
-      }
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "lone-pine-300-2027-11-06",
