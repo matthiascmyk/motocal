@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:51:19.000Z",
+  "updated": "2026-12-17T12:03:50.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -3229,7 +3229,7 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
+      "status": "confirmed",
       "statusNote": "New route: Ortega Highway (SR-74) is closed this weekend, so the ride no longer goes through De Luz to Cook's Corner. Meetup and kickstands-up times are unchanged.",
       "grassroots": false,
       "sources": [
@@ -3696,7 +3696,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3746,7 +3746,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3796,7 +3796,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -3890,7 +3890,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -3939,7 +3939,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4039,7 +4039,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
@@ -4146,7 +4146,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -4298,7 +4298,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4343,7 +4343,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4504,7 +4504,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-14"
     },
@@ -4555,7 +4555,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -4604,7 +4604,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4654,7 +4654,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4709,7 +4709,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -4764,7 +4764,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -4809,7 +4809,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4855,7 +4855,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4908,7 +4908,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "flyerSource": "https://www.pasadenamotorcycleclub.com/",
       "flyerVerified": "2026-12-14"
@@ -4955,7 +4955,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -5006,7 +5006,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5115,7 +5115,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -5163,7 +5163,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5212,7 +5212,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -5268,7 +5268,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5315,7 +5315,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5413,7 +5413,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -5465,7 +5465,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -5510,7 +5510,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
@@ -5561,7 +5561,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5621,7 +5621,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "changedAt": "2026-12-14"
     },
@@ -5669,7 +5669,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing sites (Rippin', allevents)"
     },
     {
@@ -5714,7 +5714,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5764,7 +5764,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5871,7 +5871,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's forum thread (BARF)"
     },
     {
@@ -5969,7 +5969,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6028,7 +6028,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerSource": "https://hbsantaclausride.com/",
@@ -6076,7 +6076,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -6645,7 +6645,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -6698,8 +6698,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (StateRide)"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "id": "lomita-new-years-day-ride-2027-01-01",
@@ -6847,8 +6847,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing sites (StateRide, CycleFish)"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "id": "ridge-runners-new-years-dual-sport-2027-01-01",
@@ -6918,7 +6918,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-17",
       "id": "imrg-san-diego-new-year-ride-2027-01-02",
       "series": "imrg-san-diego-group-ride",
       "title": "Indian Motorcycle Riders Group Ride (All Bikes Welcome)",
@@ -6943,7 +6943,7 @@
           "kind": "aggregator"
         }
       ],
-      "verifiedVia": "Listing site (StateRide)"
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "id": "bike-shed-la-italian-bikes-2027-01-02",
@@ -7056,6 +7056,51 @@
       "verifiedVia": "Organizer's Meetup page"
     },
     {
+      "id": "river-city-beemers-ride-2027-01-02",
+      "series": "river-city-beemers-ride",
+      "title": "River City Beemers Monthly Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Clutch out at 9 am with a full tank; breakfast and the club meeting are around 8. Usually 2 to 3 hours and 100 to 200 miles at a spirited pace, with a slower group when enough riders show.",
+      "venue": "Susie's Country Oaks Cafe (start)",
+      "address": "1000 Melody Ln, Roseville, CA 95678",
+      "city": "Roseville",
+      "region": "sacramento",
+      "lat": 38.752,
+      "lng": -121.288,
+      "geo": "city",
+      "meetup": "Susie's Country Oaks Cafe, Roseville",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "River City Beemers",
+      "organizerInstagram": null,
+      "website": "https://rivercitybeemers.wildapricot.org/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Sacramento-area BMW club's first-Saturday ride on Northern California back roads, from breakfast in Roseville.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://rivercitybeemers.wildapricot.org/event-2796456",
+          "label": "River City Beemers: Monthly Ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "bike-shed-la-adv-sundays-2027-01-03",
       "series": "bike-shed-la-adv-sundays",
       "title": "Adventure Bike Ride from Bike Shed LA",
@@ -7110,6 +7155,53 @@
       "lastVerified": "2026-12-15",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-15"
+    },
+    {
+      "id": "calmoto-shop-ride-2027-01-03",
+      "series": "calmoto-shop-ride",
+      "title": "CalMoto First-Sunday Shop Ride",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "CalMoto rides the first Sunday of every month; the start time and route go up on its site about two weeks ahead.",
+      "venue": "CalMoto Livermore (start)",
+      "address": null,
+      "city": "Livermore",
+      "region": "bay-area",
+      "lat": 37.682,
+      "lng": -121.768,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "CalMoto Livermore",
+      "organizerInstagram": null,
+      "website": "https://www.calmoto.com/shop-rides-and-events/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An informal group ride from the CalMoto shop on lesser-known East Bay roads, with a stop for lunch or brunch.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.calmoto.com/shop-rides-and-events/",
+          "label": "CalMoto: Shop Rides and Events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "ie-litas-first-ride-2027-01-03",
@@ -7557,8 +7649,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-06",
-      "verifiedVia": "Event flyer",
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
     },
@@ -7792,8 +7884,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Event listing"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Ticket page"
     },
     {
       "id": "halal-harleys-show-2027-01-10",
@@ -7845,8 +7937,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing sites (StateRide, CycleFish index)"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (CycleFish)"
     },
     {
       "id": "lifestyle-cycles-flos-airport-cafe-ride-2027-01-10",
@@ -7990,8 +8082,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (LightningCustoms)"
     },
     {
       "id": "cycle-gear-bike-night-inland-desert-2027-01-12",
@@ -9859,6 +9951,51 @@
       "verifiedVia": "Organizer's Meetup page"
     },
     {
+      "id": "river-city-beemers-ride-2027-02-06",
+      "series": "river-city-beemers-ride",
+      "title": "River City Beemers Monthly Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Clutch out at 9 am with a full tank; breakfast and the club meeting are around 8. Usually 2 to 3 hours and 100 to 200 miles at a spirited pace, with a slower group when enough riders show.",
+      "venue": "Susie's Country Oaks Cafe (start)",
+      "address": "1000 Melody Ln, Roseville, CA 95678",
+      "city": "Roseville",
+      "region": "sacramento",
+      "lat": 38.752,
+      "lng": -121.288,
+      "geo": "city",
+      "meetup": "Susie's Country Oaks Cafe, Roseville",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "River City Beemers",
+      "organizerInstagram": null,
+      "website": "https://rivercitybeemers.wildapricot.org/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Sacramento-area BMW club's first-Saturday ride on Northern California back roads, from breakfast in Roseville.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://rivercitybeemers.wildapricot.org/event-2796456",
+          "label": "River City Beemers: Monthly Ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "socal-norton-club-bike-shed-2027-02-06",
       "series": "socal-norton-club-ride",
       "title": "SoCal Norton Club at Bike Shed LA",
@@ -9956,6 +10093,53 @@
         }
       ],
       "lastVerified": "2026-12-15",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "calmoto-shop-ride-2027-02-07",
+      "series": "calmoto-shop-ride",
+      "title": "CalMoto First-Sunday Shop Ride",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "CalMoto rides the first Sunday of every month; the start time and route go up on its site about two weeks ahead.",
+      "venue": "CalMoto Livermore (start)",
+      "address": null,
+      "city": "Livermore",
+      "region": "bay-area",
+      "lat": 37.682,
+      "lng": -121.768,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "CalMoto Livermore",
+      "organizerInstagram": null,
+      "website": "https://www.calmoto.com/shop-rides-and-events/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An informal group ride from the CalMoto shop on lesser-known East Bay roads, with a stop for lunch or brunch.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.calmoto.com/shop-rides-and-events/",
+          "label": "CalMoto: Shop Rides and Events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -10944,6 +11128,54 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "airheads-death-valley-rendezvous-2027-03-04",
+      "series": "airheads-death-valley-rendezvous",
+      "title": "Airheads Death Valley Rendezvous",
+      "type": "campout",
+      "tags": [
+        "camping",
+        "food"
+      ],
+      "start": "2027-03-04",
+      "end": "2027-03-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": "Furnace Creek Campground",
+      "address": null,
+      "city": "Furnace Creek",
+      "region": "inland-desert",
+      "lat": 36.457,
+      "lng": -116.866,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Airheads Beemer Club",
+      "organizerInstagram": null,
+      "website": "https://www.airheads.org/calendar/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "About 100 old-BMW riders camp at Furnace Creek for a long weekend of riding on pavement and dirt, with catered meals.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "expected",
+      "statusNote": "2027 dates aren't posted. The last one ran Thursday to Sunday, March 5-8, 2026.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.airheads.org/events/event/death-valley-rendezvous-34-the-oldest-lowest-of-them-all/",
+          "label": "Airheads Beemer Club: Death Valley Rendezvous #34 (2026)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website (2026 edition)"
+    },
+    {
       "id": "gpskevin-baja-on-any-sunday-2027-03-05",
       "series": "gpskevin-baja-on-any-sunday",
       "title": "Baja On Any Sunday (GPSKevin Adventure Rides)",
@@ -11102,6 +11334,51 @@
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://www.theraceofgentlemen.com/",
       "flyerVerified": "2026-12-15"
+    },
+    {
+      "id": "river-city-beemers-ride-2027-03-06",
+      "series": "river-city-beemers-ride",
+      "title": "River City Beemers Monthly Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Clutch out at 9 am with a full tank; breakfast and the club meeting are around 8. Usually 2 to 3 hours and 100 to 200 miles at a spirited pace, with a slower group when enough riders show.",
+      "venue": "Susie's Country Oaks Cafe (start)",
+      "address": "1000 Melody Ln, Roseville, CA 95678",
+      "city": "Roseville",
+      "region": "sacramento",
+      "lat": 38.752,
+      "lng": -121.288,
+      "geo": "city",
+      "meetup": "Susie's Country Oaks Cafe, Roseville",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "River City Beemers",
+      "organizerInstagram": null,
+      "website": "https://rivercitybeemers.wildapricot.org/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Sacramento-area BMW club's first-Saturday ride on Northern California back roads, from breakfast in Roseville.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://rivercitybeemers.wildapricot.org/event-2796456",
+          "label": "River City Beemers: Monthly Ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "the-californian-2027-03-06",
@@ -11405,6 +11682,58 @@
       ],
       "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's flyer (Dual Sport West)"
+    },
+    {
+      "id": "gold-rush-poker-run-2027-03-14",
+      "series": "gold-rush-poker-run",
+      "title": "48th Annual Gold Rush Poker Run (Port Stockton MC)",
+      "type": "charity-run",
+      "tags": [
+        "food",
+        "live-music"
+      ],
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Check-in and sign-up 9 to 11 am, first kickstands up 10 to 10:30, lunch 1 to 2:30 pm.",
+      "venue": null,
+      "address": "728 S Laurel St, Stockton, CA 95205",
+      "city": "Stockton",
+      "region": "central-valley",
+      "lat": 37.958,
+      "lng": -121.291,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$23.18 to $40 on Eventbrite",
+      "free": false,
+      "organizer": "Port Stockton Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905",
+      "ticketUrl": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905",
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "One of the year's first poker runs: the Port Stockton Motorcycle Club's back-road loop through the Mother Lode, raising money for the Haven of Peace women's shelter.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905",
+          "label": "Organizer's ticket page (Eventbrite)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Ticket page",
+      "flyerPending": {
+        "flyer": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199917362%2F213738210101%2F1%2Foriginal.20261216-172551?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.493&s=b575823819cfc777d8909d134263018c",
+        "flyerSource": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905"
+      }
     },
     {
       "id": "ccbr-ride-to-the-pie-2027-03-14",
@@ -11895,10 +12224,10 @@
         "vendors"
       ],
       "start": "2027-03-31",
-      "end": "2027-04-03",
+      "end": "2027-04-04",
       "startTime": null,
       "endTime": null,
-      "timeNote": "The organizer's site gives March 31 to April 3, 2027 (30th anniversary), with RockYard concerts each night: Yelawolf (Mar 31), Everclear and Candlebox (Apr 1), Midland with Paul Cauthen (Apr 2), Lynyrd Skynyrd and P.O.D. (Apr 3). Stage opens 6:30 pm, headliner 8:30 pm; concerts are included with admission. The Tixr ticket page shows Mar 31 to Apr 4. Ticket resellers listing April 8-12 are wrong.",
+      "timeNote": "Five days, March 31 to April 4 (30th anniversary), with RockYard concerts each night: Yelawolf (Mar 31), Everclear and Candlebox (Apr 1), Midland with Paul Cauthen (Apr 2), Lynyrd Skynyrd and P.O.D. (Apr 3). Stage opens 6:30 pm, headliner 8:30 pm; concerts are included with admission. Ticket resellers listing April 8-12 are wrong.",
       "venue": "WestWorld of Scottsdale",
       "address": "16601 N Pima Rd, Scottsdale, AZ 85260",
       "city": "Scottsdale, AZ",
@@ -11950,7 +12279,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-10",
       "flyerSource": "https://azbikeweek.com/",
@@ -12172,6 +12501,51 @@
       "flyerVerified": "2026-12-07"
     },
     {
+      "id": "aft-sidewinder-half-mile-2027-04-03",
+      "series": "american-flat-track",
+      "title": "Sidewinder Half Mile (American Flat Track)",
+      "type": "race",
+      "tags": [],
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Saturday of Arizona Bike Week. Race times aren't posted yet.",
+      "venue": "Central Arizona Raceway",
+      "address": null,
+      "city": "Casa Grande, AZ",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "American Flat Track",
+      "organizerInstagram": null,
+      "website": "https://www.americanflattrack.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Grand National flat track series races a half mile south of Phoenix on the Saturday of Arizona Bike Week.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/",
+          "label": "Cycle News: 2027 American Flat Track schedule (Dec 4, 2026)",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "News (Cycle News)"
+    },
+    {
       "id": "norcal-cycle-car-swap-2027-04-04",
       "series": "norcal-cycle-car-swap",
       "title": "NorCal Cycle & Car Swap",
@@ -12244,7 +12618,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-17",
       "id": "aft-ventura-short-track-2027-04-10",
       "series": "aft-ventura-short-track",
       "title": "Ventura Short Track (American Flat Track)",
@@ -12512,7 +12886,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-17",
       "id": "aft-silver-dollar-short-track-2027-04-17",
       "series": "aft-silver-dollar-short-track",
       "title": "Silver Dollar Short Track (American Flat Track)",
@@ -12839,6 +13213,56 @@
       "flyerPending": null,
       "flyerSource": "https://www.leesburgbikefest.com",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "norra-baja-10-day-rally-2027-04-23",
+      "series": "norra-baja-rally",
+      "title": "NORRA Baja 10 Day Rally (Mexican 1000, 60th anniversary)",
+      "type": "race",
+      "tags": [],
+      "start": "2027-04-23",
+      "end": "2027-05-07",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Full rally Apr 23 to May 7, Ensenada to Cabo and back with two rest days. Six-day southbound option Apr 23 to May 1; four-day northbound May 2 to 7.",
+      "venue": null,
+      "address": null,
+      "city": "Ensenada",
+      "region": "baja",
+      "lat": 31.867,
+      "lng": -116.596,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Cabo San Lucas and back",
+      "admission": null,
+      "free": false,
+      "organizer": "NORRA",
+      "organizerInstagram": null,
+      "website": "https://www.norra.com/mexican1000_info.php",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Baja rally that keeps vintage off-road racing alive marks 60 years since the first Mexican 1000, with classes for vintage and modern motorcycles.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.norra.com/mexican1000_info.php",
+          "label": "NORRA: 2027 rally info",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.norra.com/moto-entries-2027.php",
+          "label": "NORRA: 2027 moto entries by class",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "ccbr-west-point-ride-2027-04-25",
@@ -13909,6 +14333,96 @@
       "flyerVerified": "2026-12-07"
     },
     {
+      "id": "distinguished-gentlemans-ride-los-angeles-2027-05-16",
+      "series": "distinguished-gentlemans-ride",
+      "title": "Distinguished Gentleman's Ride (Los Angeles)",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-05-16",
+      "end": "2027-05-16",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "The Distinguished Gentleman's Ride",
+      "organizerInstagram": null,
+      "website": "https://www.gentlemansride.com/rides/usa/los-angeles",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Riders in suits and tweed on classic and vintage-styled bikes raise money for men's health, on the same Sunday as hundreds of cities worldwide.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "The 2027 date isn't announced. It usually runs the third Sunday of May (May 17 in 2026).",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.gentlemansride.com/",
+          "label": "The Distinguished Gentleman's Ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "distinguished-gentlemans-ride-san-francisco-2027-05-16",
+      "series": "distinguished-gentlemans-ride",
+      "title": "Distinguished Gentleman's Ride (San Francisco)",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-05-16",
+      "end": "2027-05-16",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "The Distinguished Gentleman's Ride",
+      "organizerInstagram": null,
+      "website": "https://www.gentlemansride.com/rides/usa/san-francisco",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Riders in suits and tweed on classic and vintage-styled bikes raise money for men's health, on the same Sunday as hundreds of cities worldwide.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "The 2027 date isn't announced. It usually runs the third Sunday of May (May 17 in 2026).",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.gentlemansride.com/",
+          "label": "The Distinguished Gentleman's Ride",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "run-for-the-wall-2027-05-19",
       "series": "run-for-the-wall",
       "title": "Run For The Wall (Ontario send-off)",
@@ -14007,7 +14521,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Searched for 2027 dates (not posted)",
       "flyerPending": null
     },
@@ -14107,7 +14621,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -14230,7 +14744,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
       "grassroots": false,
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "id": "db-motorcycle-fun-run-2027-05-29",
       "title": "DB Motorcycle Fun Run",
       "type": "charity-run",
@@ -14780,7 +15294,7 @@
       "status": "expected",
       "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
       "grassroots": true,
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "id": "vampires-mc-santa-cruz-rally-2027-06-11",
       "title": "Vampires MC Santa Cruz Rally",
       "type": "campout",
@@ -15149,6 +15663,16 @@
           "url": "https://www.ccbr.org/content.aspx?page_id=4091&club_id=309760&item_id=3079146",
           "label": "Central Cal BMW Riders calendar",
           "kind": "organizer"
+        },
+        {
+          "url": "https://rivercitybeemers.wildapricot.org/event-6952615",
+          "label": "River City Beemers calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.bikernews.org/wtn/motorcycle-rallies-events/",
+          "label": "WTN 2027 rally calendar",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-17",
@@ -15401,7 +15925,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "AMA series page (2026 schedule)"
     },
     {
@@ -15513,7 +16037,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -15565,7 +16089,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "SF Pride website (parade dates)"
     },
     {
@@ -15726,7 +16250,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Local news (BenitoLink)"
     },
     {
@@ -16452,7 +16976,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -16694,7 +17218,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Searched for 2027 dates (not posted)",
       "flyerPending": null
     },
@@ -17307,7 +17831,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -17661,6 +18185,54 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "biketoberfest-2027-10-14",
+      "series": "biketoberfest",
+      "title": "Biketoberfest",
+      "type": "rally",
+      "tags": [
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-10-14",
+      "end": "2027-10-17",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Thursday to Sunday.",
+      "venue": null,
+      "address": null,
+      "city": "Daytona Beach, FL",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": "https://www.daytonabeach.com/biketoberfest/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Daytona's fall rally: four days of rides, vendors and live music across Volusia County.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.daytonabeach.com/biketoberfest/",
+          "label": "Biketoberfest official page (2027 dates)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "bishop-200-2027-10-16",
       "series": "countdown-bishop-200",
       "title": "Bishop 200 (dual-sport ride)",
@@ -17751,7 +18323,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -18334,7 +18906,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website (2026 edition)"
     },
     {
@@ -18411,7 +18983,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
       "grassroots": true,
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "id": "west-marin-toy-run-2027-11-21",
       "title": "West Marin Toy Run",
       "type": "charity-run",
@@ -18479,7 +19051,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "AMA series page (2026 schedule)"
     },
     {
