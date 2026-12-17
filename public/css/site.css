@@ -947,3 +947,29 @@ html.pg-bar .pg-title { font-size: 1.7rem; }
 .bd-or::before, .bd-or::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
 .bd-newhere { margin: 20px 0 0; }
 #bd-code, #bd-phone-code { margin-top: 14px; }
+
+/* ---------------------------------------------------------------- browse pages (src/landing.js) and the footer links to them */
+.crumb [aria-hidden] { color: var(--ink-3); margin: 0 4px; }
+.crumb [aria-current] { color: var(--ink-2); }
+.page-browse .page-head { margin-top: 10px; }
+.page-browse .page-head h1 { font-size: clamp(2.5rem, 7.5vw, 4.8rem); text-wrap: balance; }
+.page-browse .page-head p + p { margin-top: 8px; }
+.browse-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.browse-chips .chip { text-decoration: none; }
+.archive-month .empty { color: var(--ink-2); margin: 4px 0 0; }
+.browse-foot { margin: 22px 0 0; color: var(--ink-2); }
+.browse-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px 32px; }
+.browse-cols h2, .more-like h2 {
+  font-weight: 900; font-stretch: 62%; text-transform: uppercase; line-height: 0.88; font-size: 2rem; margin: 22px 0 0;
+  color: var(--accent-text); border-bottom: 2px solid var(--accent); padding-bottom: 4px;
+}
+.browse-list { list-style: none; margin: 0; padding: 0; }
+.browse-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); }
+.browse-list a { flex: 1; padding: 9px 0; font-weight: 700; }
+.browse-list .n { color: var(--ink-2); font-size: 0.9rem; }
+.more-like { margin: 34px 0 0; }
+.more-like .browse-foot { margin: 10px 0 0; }
+.more-like .browse-chips { margin: 24px 0 0; }
+.foot-browse { margin: 14px 0 0; padding: 0 0 4px; border-bottom: 1px solid var(--line); }
+.site-foot .foot-browse p { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.95rem; }
+@media (pointer: coarse) { .site-foot .foot-browse p { gap: 12px 18px; } .site-foot .foot-links { gap: 12px 18px; } }

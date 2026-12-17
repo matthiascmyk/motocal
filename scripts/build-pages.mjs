@@ -21,24 +21,33 @@ ${scripts}
 
 const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((d) => `<span>${d}</span>`).join("");
 
+// Who we are, for search engines: the site's name, logo and Instagram.
+const SITE_LD = { "@context": "https://schema.org", "@graph": [
+  { "@type": "WebSite", "@id": "https://motocal.co/#site", name: "Moto Cal", alternateName: ["MotoCal", "motocal.co"], url: "https://motocal.co/", publisher: { "@id": "https://motocal.co/#org" } },
+  { "@type": "Organization", "@id": "https://motocal.co/#org", name: "Moto Cal", url: "https://motocal.co/", logo: "https://motocal.co/img/icon-512.png", sameAs: ["https://www.instagram.com/motocal69/"] },
+] };
+// The Worker swaps what's between these marks for the real thing (homePage in src/worker.js).
+const slot = (name, fallback) => `<!--slot:${name}-->${fallback}<!--/slot-->`;
+
 page({
   file: "index.html", path: "/", active: "calendar", bodyClass: "page-home",
+  extraHead: `<script type="application/ld+json">${JSON.stringify(SITE_LD)}</script>\n`,
   body: `<main id="main" class="wrap">
-  <h1 class="visually-hidden">Moto Cal: the California motorcycle event calendar</h1>
+  <h1 class="visually-hidden">Moto Cal: California motorcycle events calendar</h1>
   <section class="weekend" aria-labelledby="weekend-h">
     <div class="flyer-sheet">
       <div class="flyer-head">
-        <h2 id="weekend-h">This weekend</h2>
-        <p id="weekend-sub"></p>
+        <h2 id="weekend-h">${slot("weekend-h", "This weekend")}</h2>
+        <p id="weekend-sub">${slot("weekend-sub", "")}</p>
         <a class="flyer-more" href="/submit">Got one? Put it up</a>
       </div>
-      <div class="tabs" id="weekend-tabs"><p class="loading">Loading the weekend...</p></div>
+      <div class="tabs" id="weekend-tabs">${slot("weekend-tabs", `<p class="loading">Loading the weekend...</p>`)}</div>
     </div>
   </section>
 
   <section aria-labelledby="month-title">
     <div class="cal-head">
-      <h2 class="month-title" id="month-title" aria-live="polite">&nbsp;</h2>
+      <h2 class="month-title" id="month-title" aria-live="polite">${slot("month-title", "&nbsp;")}</h2>
       <div class="month-nav">
         <button class="icon-btn" id="prev" type="button" aria-label="Previous month">&#8249;</button>
         <button class="icon-btn" id="today" type="button">Today</button>
@@ -53,7 +62,7 @@ page({
     <div id="month-view">
       <div class="cal">
         <div class="dow" aria-hidden="true">${DOW}</div>
-        <div id="weeks"><p class="loading">Loading the calendar...</p></div>
+        <div id="weeks">${slot("weeks", `<p class="loading">Loading the calendar...</p>`)}</div>
       </div>
       <ul class="legend" id="legend" aria-label="Key"></ul>
     </div>
@@ -61,8 +70,8 @@ page({
       <div class="mapbox" id="map" role="region" aria-label="Map of this month's events"></div>
       <p class="map-note" id="map-note"></p>
     </div>
-    <section class="daylist" id="daylist" aria-live="polite"></section>
-    <noscript><p>The calendar needs JavaScript. You can still <a href="/feed.ics">subscribe to the calendar feed</a>.</p></noscript>
+    <section class="daylist" id="daylist" aria-live="polite">${slot("daylist", "")}</section>
+    <noscript><p>Changing months and filtering need JavaScript. You can still <a href="/events">browse every month</a> or <a href="/feed.ics">subscribe to the calendar feed</a>.</p></noscript>
   </section>
 </main>
 <dialog class="sheet" id="event-dialog" aria-label="Event details">
@@ -206,7 +215,7 @@ page({
   body: `<main id="main" class="wrap">
   <div class="page-head">
     <h1>Past events</h1>
-    <p><span id="archive-q"></span>Everything that's already happened, newest first. Good for knowing when the annual ones come around.</p>
+    <p><span id="archive-q"></span>Everything that's already happened, newest first. Good for knowing when the annual ones come around. You can also <a href="/events">go month by month</a>.</p>
   </div>
   <nav class="archive-year" id="years" aria-label="Year"></nav>
   <div class="archive" id="archive"><p class="loading">Loading...</p></div>

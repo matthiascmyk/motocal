@@ -1,6 +1,7 @@
 // Checks public/data/events.json before every deploy (it's the Workers Builds build command).
 // A bad scout commit fails the build, so the last good version stays live.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { PAGE_PATHS, PLACES, KINDS } from "../src/pages.js";
 
 const meta = JSON.parse(readFileSync(new URL("../public/data/meta.json", import.meta.url)));
 const data = JSON.parse(readFileSync(new URL("../public/data/events.json", import.meta.url)));
@@ -40,8 +41,17 @@ for (const [i, e] of (data.events || []).entries()) {
   if (e.status === "expected" && (e.flyer || e.instagramPost)) err("has an official flyer but is marked expected: an organizer's flyer announces the date, so read it and use its dates (status confirmed)");
   if ((e.flyer || e.instagramPost) && !/^\d{4}-\d{2}-\d{2}$/.test(e.flyerVerified || "")) err("flyer attached without flyerVerified (YYYY-MM-DD): read the flyer and confirm the listing matches it before attaching");
 }
+// The browse pages (src/pages.js) only work if wrangler.jsonc sends their addresses to the Worker.
+const routed = new Set(readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf8").match(/"run_worker_first":\s*\[([\s\S]*?)\]/)?.[1].match(/"[^"]+"/g)?.map((s) => s.slice(1, -1)) || []);
+for (const p of PAGE_PATHS) if (!routed.has(p)) errors.push(`wrangler.jsonc: add "${p}" to run_worker_first (src/pages.js has a page there)`);
+for (const p of [...PLACES, ...KINDS]) {
+  if (existsSync(new URL(`../public/${p.slug}.html`, import.meta.url))) errors.push(`public/${p.slug}.html hides the browse page at /${p.slug}`);
+  for (const r of p.regions || []) if (!REGIONS.has(r)) errors.push(`src/pages.js: ${p.slug} has unknown region "${r}"`);
+  for (const a of p.areas || []) if (!meta.areas.some((x) => x.id === a)) errors.push(`src/pages.js: ${p.slug} has unknown area "${a}"`);
+  for (const t of p.types || []) if (!TYPES.has(t)) errors.push(`src/pages.js: ${p.slug} has unknown type "${t}"`);
+}
 if (errors.length) {
-  console.error(`events.json failed ${errors.length} check(s):\n- ` + errors.slice(0, 60).join("\n- "));
+  console.error(`Build check found ${errors.length} problem(s):\n- ` + errors.slice(0, 60).join("\n- "));
   process.exit(1);
 }
 console.log(`events.json OK: ${data.events.length} events`);

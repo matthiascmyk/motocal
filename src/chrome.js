@@ -2,11 +2,12 @@
 // and by scripts/build-pages.mjs (static pages in public/). Edit here, then run
 // `node scripts/build-pages.mjs` to refresh the static pages.
 import { esc } from "../public/js/render.js";
+import { PLACES, KINDS } from "./pages.js";
 
-export const ASSET_V = "20261216b"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261217a"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
-  const full = title ? `${title} | Moto Cal` : "Moto Cal: the California motorcycle event calendar";
+  const full = title ? `${title} | Moto Cal` : "California motorcycle events calendar | Moto Cal";
   const desc = description || "A month calendar of California motorcycle events for every kind of bike: runs, swap meets, bike nights, rallies and shows, from parking-lot meetups to the big ones.";
   const url = `https://motocal.co${path}`;
   return `<!doctype html>
@@ -77,6 +78,10 @@ export function footer() {
   <div class="foot-in">
     <p class="foot-warn">Details change. Check the organizer's page before you ride out.</p>
     <p>Moto Cal isn't affiliated with any event listed here. Ride at your own risk.</p>
+    <nav class="foot-browse" aria-label="Browse events">
+      <p><a href="/this-weekend">This weekend</a> ${KINDS.map((k) => `<a href="/${k.slug}">${k.label}</a>`).join(" ")}</p>
+      <p>${PLACES.map((p) => `<a href="/${p.slug}">${p.label}</a>`).join(" ")} <a href="/events">Every month</a></p>
+    </nav>
     <ul class="foot-links">
       <li><a href="/archive">Past events</a></li>
       <li><a href="/poster">Printable poster</a></li>

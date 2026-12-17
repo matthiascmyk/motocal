@@ -262,3 +262,103 @@ export function filterSummary(f, meta) {
 export function sortEvents(a, b) {
   return a.start.localeCompare(b.start) || (a.startTime || "99").localeCompare(b.startTime || "99") || a.title.localeCompare(b.title);
 }
+
+// ---------- the home page pieces (the Worker prints them into the HTML, then calendar.js keeps them current) ----------
+const MAX_LANES = 3;
+export const covers = (e, d) => e.start <= d && (e.end || e.start) >= d;
+export function monthBounds(ym) { const [y, m] = ym.split("-").map(Number); return { first: `${ym}-01`, last: toISO(y, m + 1, 0) }; }
+const short12 = (t) => { if (!t) return ""; const [h, m] = t.split(":").map(Number); const hh = h % 12 || 12; return `${hh}${m ? ":" + String(m).padStart(2, "0") : ""}${h < 12 ? "a" : "p"}`; };
+export function evClasses(e, meta, today) {
+  return [`fam-${familyOf(e, meta)}`, e.grassroots ? "gr" : "", e.status === "expected" ? "expected" : "", e.status === "cancelled" ? "cancelled" : "", isPast(e, today) ? "past" : ""].filter(Boolean).join(" ");
+}
+
+// One line in a list of events.
+export function rowHTML(e, meta, { today, showDate = true }) {
+  const when = showDate ? shortWhen(e) : e.startTime ? fmtTime(e.startTime) : (e.end && e.end !== e.start ? `${shortDate(e.start)}–${shortDate(e.end)}` : "All day");
+  const status = e.status === "expected" ? " Expected." : e.status === "cancelled" ? " Cancelled." : e.status === "postponed" ? " Postponed." : "";
+  return `<li><a class="row ${evClasses(e, meta, today)}" href="/e/${esc(e.id)}" data-id="${esc(e.id)}">
+    <span class="rs" aria-hidden="true"></span>
+    <span class="rw">${esc(when)}</span>
+    <span><span class="rt">${esc(e.title)}</span><br><span class="rm">${esc(typeLabel(e, meta))} in ${esc(e.city)}${e.grassroots ? ` <span class="grt">Grassroots</span>` : ""}${esc(status)}</span></span>
+  </a></li>`;
+}
+
+// The month grid: one .week per row, events as bars in lanes, dots for phones.
+export function monthGridHTML(events, ym, meta, { today, day }) {
+  const { first, last } = monthBounds(ym);
+  const gridStart = addDays(first, -dow(first));
+  const gridEnd = addDays(last, 6 - dow(last));
+  const evs = events.filter((e) => e.start <= gridEnd && (e.end || e.start) >= gridStart);
+  let out = "";
+  for (let ws = gridStart; ws <= gridEnd; ws = addDays(ws, 7)) {
+    const we = addDays(ws, 6);
+    const days = [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(ws, i));
+    const here = days.map((d) => evs.filter((e) => covers(e, d)));
+    out += `<div class="week">` + days.map((d, i) => {
+      const n = here[i].length;
+      const cls = ["day", d.slice(0, 7) !== ym ? "other" : "", d < today ? "past" : "", d === today ? "today" : "", d === day ? "sel" : ""].filter(Boolean).join(" ");
+      return `<button class="${cls}" type="button" data-date="${d}" style="grid-column: ${i + 1}" aria-label="${longDate(d)}${n ? `, ${n} event${n > 1 ? "s" : ""}` : ", nothing listed"}"${d === today ? ' aria-current="date"' : ""}><span class="n">${Number(d.slice(8))}</span></button>`;
+    }).join("");
+    // lay events into lanes so multi-day bars line up across the week
+    const list = evs.filter((e) => e.start <= we && (e.end || e.start) >= ws).sort((a, b) =>
+      daysBetween(b.start, b.end || b.start) - daysBetween(a.start, a.end || a.start) || sortEvents(a, b));
+    const lanes = days.map(() => []);
+    const hidden = days.map(() => 0);
+    for (const e of list) {
+      const s = Math.max(0, daysBetween(ws, e.start)), t = Math.min(6, daysBetween(ws, e.end || e.start));
+      let lane = 0;
+      for (;;) { let free = true; for (let d = s; d <= t; d++) if (lanes[d][lane]) { free = false; break; } if (free) break; lane++; }
+      for (let d = s; d <= t; d++) lanes[d][lane] = e;
+      if (lane >= MAX_LANES) { for (let d = s; d <= t; d++) hidden[d]++; continue; }
+      const contL = e.start < ws, contR = (e.end || e.start) > we;
+      const tm = e.startTime && !contL && s === t ? `<span class="tm">${short12(e.startTime)}</span>` : "";
+      out += `<a class="bar ${evClasses(e, meta, today)}${contL ? " cont-l" : ""}${contR ? " cont-r" : ""}" href="/e/${esc(e.id)}" data-id="${esc(e.id)}" style="grid-area: ${lane + 2} / ${s + 1} / auto / ${t + 2}" title="${esc(`${e.title}, ${shortWhen(e)}, ${e.city}${e.status === "expected" ? " (expected)" : ""}`)}">${tm}<span class="bt">${esc(e.title)}</span></a>`;
+    }
+    days.forEach((d, i) => {
+      if (hidden[i]) out += `<button class="more" type="button" data-date="${d}" style="grid-column: ${i + 1}">+${hidden[i]} more</button>`;
+      if (here[i].length) {
+        out += `<span class="dots" style="grid-column: ${i + 1}" aria-hidden="true">${here[i].slice(0, 6).map((e) => `<i class="dot ${evClasses(e, meta, today)}"></i>`).join("")}${here[i].length > 6 ? `<b class="dot-more">+</b>` : ""}</span>`;
+      }
+    });
+    out += `</div>`;
+  }
+  return out;
+}
+
+// The day under the grid.
+export function dayListHTML(events, d, meta, today) {
+  const list = events.filter((e) => covers(e, d));
+  return `<h2>${esc(longDate(d).replace(/, \d{4}$/, ""))}</h2>
+    ${list.length ? `<ul class="rows">${list.map((e) => rowHTML(e, meta, { today, showDate: false })).join("")}</ul>`
+      : `<p class="empty">Nothing on the calendar for this day yet. Know of something? <a href="/submit">Put it up</a>.</p>`}`;
+}
+
+// Friday to Sunday: this weekend if it's already Friday or later, otherwise the one coming up.
+export function weekendRange(today) {
+  const wd = dow(today);
+  const fri = wd === 0 ? addDays(today, -2) : addDays(today, 5 - wd);
+  return { fri, sun: addDays(fri, 2) };
+}
+
+// This weekend, the flyer up top: the grassroots events.
+export function weekendFlyer(events, meta, today) {
+  const { fri, sun } = weekendRange(today);
+  const live = (e) => e.grassroots && e.status !== "cancelled" && (e.end || e.start) >= today;
+  let list = events.filter((e) => live(e) && e.start <= sun && (e.end || e.start) >= fri);
+  let title = "This weekend", sub = `Grassroots, ${dayName(fri, true)} ${shortDate(fri)} to ${dayName(sun, true)} ${shortDate(sun)}`;
+  if (!list.length) {
+    list = events.filter((e) => live(e) && e.start > sun).slice(0, 5);
+    title = "Coming up";
+    sub = "No grassroots events on the books this weekend yet. Next ones out:";
+  }
+  const tabs = list.map((e) => {
+    const when = `${dayName(e.start, true)}${e.start > sun || e.start < fri ? " " + shortDate(e.start) : ""}${e.startTime ? ", " + fmtTime(e.startTime) : ""}`;
+    return `<a class="tab${e.status === "expected" ? " expected" : ""}" href="/e/${esc(e.id)}" data-id="${esc(e.id)}">
+      <span class="t-when">${esc(when)}</span>
+      <span class="t-title">${esc(e.title)}</span>
+      <span class="t-where">${esc(typeShort(e, meta))}, ${esc(e.city)}</span>
+      ${e.status === "expected" ? `<span class="t-flag">Expected. Date not announced yet</span>` : ""}
+    </a>`;
+  }).join("");
+  return { title, sub, tabs };
+}

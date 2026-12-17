@@ -8,13 +8,17 @@
 //   GET  /e/<id>         shareable event page;  /e/<id>.ics  one-event calendar file
 //   GET  /feed.ics       subscribable calendar feed, same filters as the site
 //   GET  /api/chat/info  Peanut Gallery: on/off and how many are in;  /api/chat/ws  the room's WebSocket
+//   GET  /               the home page, with this weekend and this month already drawn in
+//   GET  /this-weekend, /events, /events/<month>, /bay-area, /swap-meets, /bay-area/swap-meets ...  browse pages (src/landing.js)
+//   http:// and www. go to https://motocal.co
 //   GET  /board          the message board page;  /api/board/*  its API (src/board.js);  /bp/<id>  board photos
 import META from "../public/data/meta.json";
 import {
   esc, todayPacific, addDays, daysBetween, readFilters, matches, filterSummary, sortEvents,
-  eventDetailHTML, monthLabel, typeLabel, shortWhen, safeUrl, TZ,
+  eventDetailHTML, monthLabel, shortWhen, safeUrl, TZ, monthGridHTML, dayListHTML, weekendFlyer,
 } from "../public/js/render.js";
-import { head, masthead, footer, ASSET_V } from "./chrome.js";
+import { masthead, footer, ASSET_V } from "./chrome.js";
+import { browsePage, weekendPage, monthPage, hubPage, eventHead, eventCrumb, eventMore, browseURLs } from "./landing.js";
 export { PeanutGallery } from "./gallery.js";
 export { Passwords } from "./auth.js";
 import { boardApi, boardAdmin, boardDaily, servePhoto, ensureSchema, BOARD_BACKUP_TABLES } from "./board.js";
@@ -60,6 +64,8 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const p = url.pathname;
+    const moved = canonicalURL(request, url);
+    if (moved) return new Response(null, { status: 301, headers: { location: moved, "cache-control": "public, max-age=3600" } });
     try {
       if (p === "/api/events" && request.method === "GET") return json(await loadEvents(env, url), 200, { "cache-control": "public, max-age=60" });
       if (p === "/api/submit" && request.method === "POST") return await submit(request, env);
@@ -82,6 +88,11 @@ export default {
       if (p === "/sitemap.xml") return await sitemap(env, url);
       const m = /^\/e\/([a-z0-9][a-z0-9-]{1,140})(\.ics)?\/?$/.exec(p);
       if (m) return await eventPage(env, url, m[1], !!m[2]);
+      if (request.method === "GET" || request.method === "HEAD") {
+        if (p === "/" && !url.search) return await homePage(request, env, ctx, url);
+        const b = /^\/([a-z-]+)(?:\/([a-z0-9-]+))?\/?$/.exec(p);
+        if (b && !PLAIN_PAGES.has(b[1])) return await browse(env, ctx, url, b[1], b[2] || null);
+      }
       return env.ASSETS.fetch(request);
     } catch (err) {
       console.error("worker error", p, err && err.stack || err);
@@ -104,6 +115,73 @@ export default {
     }
   },
 };
+
+// ---------------------------------------------------------------- one address for every page
+// http:// and www. used to serve their own copy of the site. Pages go to https://motocal.co; the API and the
+// calendar feeds answer where they're asked, so open tabs and subscribed calendars keep working.
+// Cloudflare's cf-visitor header says which scheme the visitor used; it isn't there in local development.
+function canonicalURL(request, url) {
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  if (url.pathname.startsWith("/api/") || url.pathname.endsWith(".ics")) return null;
+  const plain = /"scheme":\s*"http"/.test(request.headers.get("cf-visitor") || "");
+  if (url.hostname !== "www.motocal.co" && !(plain && url.hostname === "motocal.co")) return null;
+  return `${SITE}${url.pathname}${url.search}`;
+}
+
+// Drawn pages are kept at the edge for two minutes, so a busy day doesn't redraw them for every visitor.
+const PAGE_SECONDS = 120;
+async function keep(ctx, path, draw) {
+  const key = new Request(`${SITE}/__drawn${path}?v=${ASSET_V}&d=${todayPacific()}`);
+  const store = typeof caches !== "undefined" ? caches.default : null;
+  const hit = store && await store.match(key).catch(() => null);
+  if (hit) return await hit.text();
+  const body = await draw();
+  if (body && store) ctx.waitUntil(store.put(key, new Response(body, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": `public, max-age=${PAGE_SECONDS}` } })).catch(() => {}));
+  return body;
+}
+
+// ---------------------------------------------------------------- the home page
+// public/index.html is the shell. The Worker fills its <!--slot--> marks so the events are in the page itself, for search
+// engines and slow phones; calendar.js redraws the same markup once it has fresh data. Anything wrong here serves the plain shell.
+async function homePage(request, env, ctx, url) {
+  try {
+    const body = await keep(ctx, "/", async () => {
+      const [res, { events }] = await Promise.all([env.ASSETS.fetch(new Request(new URL("/", url.origin))), loadEvents(env, url)]);
+      if (!res.ok) throw new Error(`shell ${res.status}`);
+      const today = todayPacific(), month = today.slice(0, 7);
+      const flyer = weekendFlyer(events, META, today);
+      const slots = {
+        "weekend-h": esc(flyer.title), "weekend-sub": esc(flyer.sub), "weekend-tabs": flyer.tabs, "month-title": esc(monthLabel(month)),
+        weeks: monthGridHTML(events, month, META, { today, day: today }), daylist: dayListHTML(events, today, META, today),
+      };
+      return (await res.text()).replace(/<!--slot:([a-z-]+)-->[\s\S]*?<!--\/slot-->/g, (whole, name) => slots[name] || whole);
+    });
+    return html(body, 200, { "cache-control": "public, max-age=60" });
+  } catch (err) {
+    console.error("home page", err && err.stack || err);
+    return env.ASSETS.fetch(request);
+  }
+}
+
+// ---------------------------------------------------------------- browse pages
+const PLAIN_PAGES = new Set(["about", "submit", "archive", "poster", "qr", "admin"]);
+async function browse(env, ctx, url, slug, sub) {
+  const path = `/${slug}${sub ? `/${sub}` : ""}`;
+  const body = await keep(ctx, path, async () => {
+    const { events } = await loadEvents(env, url);
+    const today = todayPacific();
+    if (slug === "this-weekend") return sub ? null : weekendPage(events, today);
+    if (slug === "events") return sub ? monthPage(events, today, sub) : hubPage(events, today);
+    return browsePage(events, today, slug, sub);
+  });
+  if (!body) return await notFound(env, url);
+  if (url.pathname !== path) return new Response(null, { status: 301, headers: { location: `${path}${url.search}` } });
+  return html(body, 200, { "cache-control": "public, max-age=60" });
+}
+async function notFound(env, url) {
+  const nf = await env.ASSETS.fetch(new Request(new URL("/404.html", url.origin)));
+  return html(await nf.text(), 404);
+}
 
 // ---------------------------------------------------------------- events
 let cache = { at: 0, data: null };
@@ -615,33 +693,20 @@ async function boardPage(env, url) {
 async function eventPage(env, url, id, ics) {
   const { events } = await loadEvents(env, url);
   const ev = events.find((e) => e.id === id);
-  if (!ev) {
-    const nf = await env.ASSETS.fetch(new Request(new URL("/404.html", url.origin)));
-    return html(await nf.text(), 404);
-  }
+  if (!ev) return await notFound(env, url);
   if (ics) {
     return new Response(calendar([ev], ev.title), {
       headers: { "content-type": "text/calendar; charset=utf-8", "content-disposition": `attachment; filename="${id}.ics"`, ...BASE_HEADERS },
     });
   }
   const today = todayPacific();
-  const month = ev.start.slice(0, 7);
-  const desc = `${shortWhen(ev)} in ${ev.city}. ${typeLabel(ev, META)}.${ev.summary ? " " + ev.summary : ""}`.slice(0, 240);
-  const ld = {
-    "@context": "https://schema.org", "@type": "Event", name: ev.title, startDate: ev.startTime ? `${ev.start}T${ev.startTime}` : ev.start,
-    endDate: ev.endTime ? `${ev.end || ev.start}T${ev.endTime}` : ev.end || ev.start,
-    eventStatus: ev.status === "cancelled" ? "https://schema.org/EventCancelled" : ev.status === "postponed" ? "https://schema.org/EventPostponed" : "https://schema.org/EventScheduled",
-    location: { "@type": "Place", name: ev.venue || ev.city, address: ev.address || `${ev.city}, CA` },
-    description: ev.summary || undefined, url: `${SITE}/e/${ev.id}`,
-    organizer: ev.organizer ? { "@type": "Organization", name: ev.organizer, url: safeUrl(ev.website) || undefined } : undefined,
-  };
-  const page = `${head({ title: ev.title, description: desc, path: `/e/${ev.id}`, noindex: ev.status === "expected",
-    extra: `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n` })}
+  const page = `${eventHead(ev, ev.status === "expected")}
 <body class="page-event">
 ${masthead("calendar")}
 <main id="main" class="wrap narrow">
-  <p class="crumb"><a href="/?m=${esc(month)}">Back to ${esc(monthLabel(month))}</a></p>
+  ${eventCrumb(ev)}
   ${eventDetailHTML(ev, META, { siteUrl: SITE, today, page: true })}
+  ${eventMore(ev, events, today)}
 </main>
 ${footer()}
 <script type="module" src="/js/event.js?v=${ASSET_V}"></script>
@@ -652,10 +717,11 @@ ${footer()}
 
 async function sitemap(env, url) {
   const { events } = await loadEvents(env, url);
-  const from = addDays(todayPacific(), -400);
-  const urls = ["/", "/board", "/submit", "/about", "/archive", "/poster"].map((u) => `${SITE}${u}`)
-    .concat(events.filter((e) => e.status !== "expected" && (e.end || e.start) >= from).map((e) => `${SITE}/e/${e.id}`));
-  const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join("\n")}\n</urlset>\n`;
+  const today = todayPacific(), from = addDays(today, -400);
+  // lastmod is the day the listing was last checked, which is printed on the page
+  const urls = [["/", today], ...browseURLs(events, today), ...["/board", "/submit", "/about", "/archive", "/poster"].map((u) => [u, ""]),
+    ...events.filter((e) => e.status !== "expected" && (e.end || e.start) >= from).map((e) => [`/e/${e.id}`, e.lastVerified || ""])];
+  const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${esc(SITE + u)}</loc>${/^\d{4}-\d{2}-\d{2}$/.test(d) ? `<lastmod>${d}</lastmod>` : ""}</url>`).join("\n")}\n</urlset>\n`;
   return new Response(body, { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=3600", ...BASE_HEADERS } });
 }
 

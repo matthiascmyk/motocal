@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Moto Cal: the California motorcycle event calendar</title>
+<title>California motorcycle events calendar | Moto Cal</title>
 <meta name="description" content="A month calendar of California motorcycle events for every kind of bike: runs, swap meets, bike nights, rallies and shows, from parking-lot meetups to the big ones.">
 <link rel="canonical" href="https://motocal.co/">
 <meta name="theme-color" content="#0c0b09">
@@ -19,8 +19,9 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/fonts/grenze-gotisch-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script src="/js/theme-init.js?v=20261216b"></script>
-<link rel="stylesheet" href="/css/site.css?v=20261216b">
+<script src="/js/theme-init.js?v=20261217a"></script>
+<link rel="stylesheet" href="/css/site.css?v=20261217a">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://motocal.co/#site","name":"Moto Cal","alternateName":["MotoCal","motocal.co"],"url":"https://motocal.co/","publisher":{"@id":"https://motocal.co/#org"}},{"@type":"Organization","@id":"https://motocal.co/#org","name":"Moto Cal","url":"https://motocal.co/","logo":"https://motocal.co/img/icon-512.png","sameAs":["https://www.instagram.com/motocal69/"]}]}</script>
 </head>
 <body class="page-home">
 <a class="skip" href="#main">Skip to content</a>
@@ -54,21 +55,21 @@
   <div class="halftone" aria-hidden="true"></div>
 </header>
 <main id="main" class="wrap">
-  <h1 class="visually-hidden">Moto Cal: the California motorcycle event calendar</h1>
+  <h1 class="visually-hidden">Moto Cal: California motorcycle events calendar</h1>
   <section class="weekend" aria-labelledby="weekend-h">
     <div class="flyer-sheet">
       <div class="flyer-head">
-        <h2 id="weekend-h">This weekend</h2>
-        <p id="weekend-sub"></p>
+        <h2 id="weekend-h"><!--slot:weekend-h-->This weekend<!--/slot--></h2>
+        <p id="weekend-sub"><!--slot:weekend-sub--><!--/slot--></p>
         <a class="flyer-more" href="/submit">Got one? Put it up</a>
       </div>
-      <div class="tabs" id="weekend-tabs"><p class="loading">Loading the weekend...</p></div>
+      <div class="tabs" id="weekend-tabs"><!--slot:weekend-tabs--><p class="loading">Loading the weekend...</p><!--/slot--></div>
     </div>
   </section>
 
   <section aria-labelledby="month-title">
     <div class="cal-head">
-      <h2 class="month-title" id="month-title" aria-live="polite">&nbsp;</h2>
+      <h2 class="month-title" id="month-title" aria-live="polite"><!--slot:month-title-->&nbsp;<!--/slot--></h2>
       <div class="month-nav">
         <button class="icon-btn" id="prev" type="button" aria-label="Previous month">&#8249;</button>
         <button class="icon-btn" id="today" type="button">Today</button>
@@ -83,7 +84,7 @@
     <div id="month-view">
       <div class="cal">
         <div class="dow" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
-        <div id="weeks"><p class="loading">Loading the calendar...</p></div>
+        <div id="weeks"><!--slot:weeks--><p class="loading">Loading the calendar...</p><!--/slot--></div>
       </div>
       <ul class="legend" id="legend" aria-label="Key"></ul>
     </div>
@@ -91,8 +92,8 @@
       <div class="mapbox" id="map" role="region" aria-label="Map of this month's events"></div>
       <p class="map-note" id="map-note"></p>
     </div>
-    <section class="daylist" id="daylist" aria-live="polite"></section>
-    <noscript><p>The calendar needs JavaScript. You can still <a href="/feed.ics">subscribe to the calendar feed</a>.</p></noscript>
+    <section class="daylist" id="daylist" aria-live="polite"><!--slot:daylist--><!--/slot--></section>
+    <noscript><p>Changing months and filtering need JavaScript. You can still <a href="/events">browse every month</a> or <a href="/feed.ics">subscribe to the calendar feed</a>.</p></noscript>
   </section>
 </main>
 <dialog class="sheet" id="event-dialog" aria-label="Event details">
@@ -103,6 +104,10 @@
   <div class="foot-in">
     <p class="foot-warn">Details change. Check the organizer's page before you ride out.</p>
     <p>Moto Cal isn't affiliated with any event listed here. Ride at your own risk.</p>
+    <nav class="foot-browse" aria-label="Browse events">
+      <p><a href="/this-weekend">This weekend</a> <a href="/swap-meets">Swap meets</a> <a href="/bike-nights">Bike nights</a> <a href="/group-rides">Group rides</a> <a href="/charity-rides">Charity rides</a> <a href="/bike-shows">Bike shows</a> <a href="/rallies">Rallies</a> <a href="/campouts">Campouts</a> <a href="/races">Races</a></p>
+      <p><a href="/bay-area">Bay Area</a> <a href="/sacramento">Sacramento</a> <a href="/los-angeles">Los Angeles</a> <a href="/orange-county">Orange County</a> <a href="/inland-empire">Inland Empire</a> <a href="/san-diego">San Diego</a> <a href="/central-valley">Central Valley</a> <a href="/central-coast">Central Coast</a> <a href="/northern-california">Northern California</a> <a href="/southern-california">Southern California</a> <a href="/events">Every month</a></p>
+    </nav>
     <ul class="foot-links">
       <li><a href="/archive">Past events</a></li>
       <li><a href="/poster">Printable poster</a></li>
@@ -132,6 +137,6 @@
     <p><button class="btn primary" type="submit">Open the review queue</button> <button class="btn" type="button" value="cancel" data-close>Cancel</button></p>
   </form>
 </dialog>
-<script type="module" src="/js/calendar.js?v=20261216b"></script>
+<script type="module" src="/js/calendar.js?v=20261217a"></script>
 </body>
 </html>

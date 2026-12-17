@@ -1,12 +1,10 @@
 // The home page: this weekend's flyer, the month grid (dots on phones), the map, filters and the event sheet.
 import { $, $$, getMeta, getEvents, savedSet, bindEventActions, initChrome } from "./ui.js";
 import {
-  esc, todayPacific, addDays, dow, daysBetween, monthLabel, longDate, shortDate, dayName, fmtTime, shortWhen,
-  familyOf, typeLabel, typeShort, regionLabel, isPast, readFilters, filtersToParams, matches, sortEvents,
-  eventDetailHTML, toISO, index,
+  esc, todayPacific, monthLabel, shortWhen, isPast, readFilters, filtersToParams, matches, sortEvents,
+  eventDetailHTML, toISO, evClasses as classesFor, rowHTML as row, monthBounds, monthGridHTML, dayListHTML, weekendFlyer,
 } from "./render.js";
 
-const MAX_LANES = 3;
 const S = { meta: null, all: [], byId: new Map(), f: null, month: "", view: "month", day: null, today: todayPacific(), saved: savedSet() };
 let map = null, tiles = null, pins = null, leafletReady = null;
 
@@ -40,14 +38,10 @@ async function init() {
 
 // ---------------------------------------------------------------- helpers
 const el = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; };
-const monthStart = () => `${S.month}-01`;
-function monthEnd() { const [y, m] = S.month.split("-").map(Number); return toISO(y, m + 1, 0); }
+const monthStart = () => monthBounds(S.month).first;
+const monthEnd = () => monthBounds(S.month).last;
 const visible = () => S.all.filter((e) => matches(e, S.f, S.meta, S.saved));
-const covers = (e, d) => e.start <= d && (e.end || e.start) >= d;
-const short12 = (t) => { if (!t) return ""; const [h, m] = t.split(":").map(Number); const hh = h % 12 || 12; return `${hh}${m ? ":" + String(m).padStart(2, "0") : ""}${h < 12 ? "a" : "p"}`; };
-function evClasses(e) {
-  return [`fam-${familyOf(e, S.meta)}`, e.grassroots ? "gr" : "", e.status === "expected" ? "expected" : "", e.status === "cancelled" ? "cancelled" : "", isPast(e, S.today) ? "past" : ""].filter(Boolean).join(" ");
-}
+const evClasses = (e) => classesFor(e, S.meta, S.today);
 function shiftMonth(n) {
   const [y, m] = S.month.split("-").map(Number);
   S.month = toISO(y, m + n, 1).slice(0, 7);
@@ -90,79 +84,10 @@ function render() {
 }
 
 function renderMonth() {
-  const first = monthStart(), last = monthEnd();
-  const gridStart = addDays(first, -dow(first));
-  const gridEnd = addDays(last, 6 - dow(last));
-  const evs = visible().filter((e) => e.start <= gridEnd && (e.end || e.start) >= gridStart);
-  const weeks = $("#weeks");
-  weeks.textContent = "";
-  for (let ws = gridStart; ws <= gridEnd; ws = addDays(ws, 7)) {
-    const we = addDays(ws, 6);
-    const wk = el("div", "week");
-    const days = [];
-    for (let i = 0; i < 7; i++) {
-      const d = addDays(ws, i);
-      const n = evs.filter((e) => covers(e, d)).length;
-      const b = el("button", ["day", d.slice(0, 7) !== S.month ? "other" : "", d < S.today ? "past" : "", d === S.today ? "today" : "", d === S.day ? "sel" : ""].filter(Boolean).join(" "));
-      b.type = "button";
-      b.dataset.date = d;
-      b.style.gridColumn = String(i + 1);
-      b.setAttribute("aria-label", `${longDate(d)}${n ? `, ${n} event${n > 1 ? "s" : ""}` : ", nothing listed"}`);
-      if (d === S.today) b.setAttribute("aria-current", "date");
-      b.innerHTML = `<span class="n">${Number(d.slice(8))}</span>`;
-      wk.append(b);
-      days.push(d);
-    }
-    // lay events into lanes so multi-day bars line up across the week
-    const list = evs.filter((e) => e.start <= we && (e.end || e.start) >= ws).sort((a, b) =>
-      daysBetween(b.start, b.end || b.start) - daysBetween(a.start, a.end || a.start) || sortEvents(a, b));
-    const lanes = days.map(() => []);
-    const hidden = days.map(() => 0);
-    for (const e of list) {
-      const s = Math.max(0, daysBetween(ws, e.start)), t = Math.min(6, daysBetween(ws, e.end || e.start));
-      let lane = 0;
-      for (;;) { let free = true; for (let d = s; d <= t; d++) if (lanes[d][lane]) { free = false; break; } if (free) break; lane++; }
-      for (let d = s; d <= t; d++) lanes[d][lane] = e;
-      if (lane >= MAX_LANES) { for (let d = s; d <= t; d++) hidden[d]++; continue; }
-      const contL = e.start < ws, contR = (e.end || e.start) > we;
-      const a = el("a", `bar ${evClasses(e)}${contL ? " cont-l" : ""}${contR ? " cont-r" : ""}`);
-      a.href = `/e/${e.id}`;
-      a.dataset.id = e.id;
-      a.style.gridColumn = `${s + 1} / ${t + 2}`;
-      a.style.gridRow = String(lane + 2);
-      a.title = `${e.title}, ${shortWhen(e)}, ${e.city}${e.status === "expected" ? " (expected)" : ""}`;
-      const tm = e.startTime && !contL && s === t ? `<span class="tm">${short12(e.startTime)}</span>` : "";
-      a.innerHTML = `${tm}<span class="bt">${esc(e.title)}</span>`;
-      wk.append(a);
-    }
-    days.forEach((d, i) => {
-      if (hidden[i]) {
-        const m = el("button", "more", `+${hidden[i]} more`);
-        m.type = "button"; m.dataset.date = d; m.style.gridColumn = String(i + 1);
-        wk.append(m);
-      }
-      const here = evs.filter((e) => covers(e, d));
-      if (here.length) {
-        const dots = el("span", "dots");
-        dots.style.gridColumn = String(i + 1);
-        dots.setAttribute("aria-hidden", "true");
-        dots.innerHTML = here.slice(0, 6).map((e) => `<i class="dot ${evClasses(e)}"></i>`).join("") + (here.length > 6 ? `<b class="dot-more">+</b>` : "");
-        wk.append(dots);
-      }
-    });
-    weeks.append(wk);
-  }
+  $("#weeks").innerHTML = monthGridHTML(visible(), S.month, S.meta, { today: S.today, day: S.day });
 }
 
-function rowHTML(e, showDate) {
-  const when = showDate ? shortWhen(e) : e.startTime ? fmtTime(e.startTime) : (e.end && e.end !== e.start ? `${shortDate(e.start)}–${shortDate(e.end)}` : "All day");
-  const status = e.status === "expected" ? " Expected." : e.status === "cancelled" ? " Cancelled." : e.status === "postponed" ? " Postponed." : "";
-  return `<li><a class="row ${evClasses(e)}" href="/e/${esc(e.id)}" data-id="${esc(e.id)}">
-    <span class="rs" aria-hidden="true"></span>
-    <span class="rw">${esc(when)}</span>
-    <span><span class="rt">${esc(e.title)}</span><br><span class="rm">${esc(typeLabel(e, S.meta))} in ${esc(e.city)}${e.grassroots ? ` <span class="grt">Grassroots</span>` : ""}${esc(status)}</span></span>
-  </a></li>`;
-}
+const rowHTML = (e) => row(e, S.meta, { today: S.today });
 
 function renderList() {
   const box = $("#daylist");
@@ -171,51 +96,26 @@ function renderList() {
     const up = all.filter((e) => !isPast(e, S.today));
     const past = all.length - up.length;
     box.innerHTML = `<h2>Matches for “${esc(S.f.q)}”</h2>
-      ${up.length ? `<ul class="rows">${up.slice(0, 60).map((e) => rowHTML(e, true)).join("")}</ul>` : `<p class="empty">Nothing coming up matches that.</p>`}
+      ${up.length ? `<ul class="rows">${up.slice(0, 60).map((e) => rowHTML(e)).join("")}</ul>` : `<p class="empty">Nothing coming up matches that.</p>`}
       ${past ? `<p class="empty">${past} past event${past > 1 ? "s" : ""} also match. <a href="/archive?q=${encodeURIComponent(S.f.q)}">See them in the archive</a>.</p>` : ""}`;
     return;
   }
   if (S.view === "map") {
     const list = visible().filter((e) => e.start <= monthEnd() && (e.end || e.start) >= monthStart());
-    box.innerHTML = `<h2>${esc(monthLabel(S.month))}</h2>${list.length ? `<ul class="rows">${list.map((e) => rowHTML(e, true)).join("")}</ul>` : `<p class="empty">Nothing this month matches your filters.</p>`}`;
+    box.innerHTML = `<h2>${esc(monthLabel(S.month))}</h2>${list.length ? `<ul class="rows">${list.map((e) => rowHTML(e)).join("")}</ul>` : `<p class="empty">Nothing this month matches your filters.</p>`}`;
     return;
   }
-  const d = S.day;
-  const list = visible().filter((e) => covers(e, d));
-  box.innerHTML = `<h2>${esc(longDate(d).replace(/, \d{4}$/, ""))}</h2>
-    ${list.length ? `<ul class="rows">${list.map((e) => rowHTML(e, false)).join("")}</ul>`
-      : `<p class="empty">Nothing on the calendar for this day yet. Know of something? <a href="/submit">Put it up</a>.</p>`}`;
+  box.innerHTML = dayListHTML(visible(), S.day, S.meta, S.today);
 }
 
 // ---------------------------------------------------------------- this weekend (the flyer up top)
 function renderWeekend() {
-  const t = S.today, wd = dow(t);
-  const fri = wd === 0 ? addDays(t, -2) : wd >= 5 ? addDays(t, 5 - wd) : addDays(t, 5 - wd);
-  const sun = addDays(fri, 2);
-  const live = (e) => e.grassroots && e.status !== "cancelled" && (e.end || e.start) >= t;
-  let list = S.all.filter((e) => live(e) && e.start <= sun && (e.end || e.start) >= fri);
-  const tabs = $("#weekend-tabs");
-  if (list.length) {
-    $("#weekend-h").textContent = "This weekend";
-    $("#weekend-sub").textContent = `Grassroots, ${dayName(fri, true)} ${shortDate(fri)} to ${dayName(sun, true)} ${shortDate(sun)}`;
-  } else {
-    list = S.all.filter((e) => live(e) && e.start > sun).slice(0, 5);
-    $("#weekend-h").textContent = "Coming up";
-    $("#weekend-sub").textContent = "No grassroots events on the books this weekend yet. Next ones out:";
-  }
-  if (!list.length) {
-    tabs.outerHTML = `<p class="flyer-empty">Nothing grassroots on the books yet. Know of a run, a swap or a parking-lot show? <a href="/submit">Put it up</a>.</p>`;
-    return;
-  }
-  tabs.innerHTML = list.map((e) => {
-    const when = `${dayName(e.start, true)}${e.start > sun || e.start < fri ? " " + shortDate(e.start) : ""}${e.startTime ? ", " + fmtTime(e.startTime) : ""}`;
-    return `<a class="tab${e.status === "expected" ? " expected" : ""}" href="/e/${esc(e.id)}" data-id="${esc(e.id)}">
-      <span class="t-when">${esc(when)}</span>
-      <span class="t-title">${esc(e.title)}</span>
-      <span class="t-where">${esc(typeShort(e, S.meta))}, ${esc(e.city)}</span>
-      ${e.status === "expected" ? `<span class="t-flag">Expected. Date not announced yet</span>` : ""}
-    </a>`;
-  }).join("");
+  const { title, sub, tabs } = weekendFlyer(S.all, S.meta, S.today);
+  $("#weekend-h").textContent = title;
+  $("#weekend-sub").textContent = sub;
+  const box = $("#weekend-tabs");
+  if (tabs) box.innerHTML = tabs;
+  else box.outerHTML = `<p class="flyer-empty">Nothing grassroots on the books yet. Know of a run, a swap or a parking-lot show? <a href="/submit">Put it up</a>.</p>`;
 }
 
 // ---------------------------------------------------------------- filters
