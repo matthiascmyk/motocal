@@ -434,6 +434,12 @@
           "url": "https://www.bayarearidersforum.com/forums/threads/old-sac-theater-of-lights-12-20-26-from-livermore.568249/",
           "seen": "2026-12-14",
           "details": "A Dec 3 reply calls Dec 20 'the day of the Sacto Toy run'. Still no organizer page, place or time."
+        },
+        {
+          "source": "Statewide calendar, Rippin, Meetup and BARF re-read",
+          "url": null,
+          "seen": "2026-12-17",
+          "details": "Still nothing for Dec 20 beyond the forum reply."
         }
       ]
     },
@@ -514,26 +520,6 @@
           "url": null,
           "seen": "2026-12-10",
           "details": "Heading reads Handbuilt Show 2027: Austin + Los Angeles; no LA date yet."
-        }
-      ]
-    },
-    {
-      "id": "bmw-norcal-49er-rally-2027",
-      "title": "BMW Club of NorCal 49er Rally",
-      "type": "rally",
-      "start": null,
-      "end": null,
-      "city": "Mariposa",
-      "region": "sacramento",
-      "venue": "Mariposa County Fairgrounds",
-      "organizer": "BMW Club of Northern California",
-      "firstSeen": "2026-12-10",
-      "sightings": [
-        {
-          "source": "Club events page",
-          "url": "https://bmwnorcal.wildapricot.org/Events",
-          "seen": "2026-12-10",
-          "details": "Memorial Day weekend each year; 2027 not posted."
         }
       ]
     },
@@ -658,66 +644,6 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "dogtown-adventure-2027",
-      "title": "Dogtown Adventure (one-day ADV ride)",
-      "type": "run",
-      "start": null,
-      "end": null,
-      "city": "Manteca",
-      "region": "central-valley",
-      "venue": null,
-      "organizer": null,
-      "firstSeen": "2026-12-12",
-      "sightings": [
-        {
-          "source": "BARF California ADV events thread (Dec 5 post)",
-          "url": "https://www.advrides.net/event-details-registration/dogtown-adventure-4",
-          "seen": "2026-12-12",
-          "details": "One-day ride from Manteca on March 20, $140; the post sits in a 2027 list but the year is not stated (Mar 20, 2027 is a Saturday)."
-        }
-      ]
-    },
-    {
-      "id": "homoto-ride-and-hike-2026-12-20",
-      "title": "Homoto Motorcycle Club Ride and Hike",
-      "type": "run",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "city": null,
-      "region": "bay-area",
-      "venue": null,
-      "organizer": "Homoto Motorcycle Club",
-      "firstSeen": "2026-12-13",
-      "sightings": [
-        {
-          "source": "Meetup search (San Mateo, motorcycle riding)",
-          "url": "https://www.meetup.com/homoto-motorcycle-club/events/316829057/",
-          "seen": "2026-12-13",
-          "details": "Sun Dec 20, 8:30 am. The search page (a Dec 7 copy) shows no start place. Homoto is an LGBTQ+ motorcycle club in the Bay Area; list it once the meeting place is known."
-        }
-      ]
-    },
-    {
-      "id": "real-riders-springing-into-action-2027-02-06",
-      "title": "REAL RIDERS: Springing Into Action ride",
-      "type": "run",
-      "start": "2027-02-06",
-      "end": "2027-02-06",
-      "city": null,
-      "region": "greater-la",
-      "venue": null,
-      "organizer": "REAL RIDERS - We Ride Everywhere!",
-      "firstSeen": "2026-12-13",
-      "sightings": [
-        {
-          "source": "Meetup search (Inglewood, motorcycle riding)",
-          "url": "https://www.meetup.com/real-riders-we-ride-everywhere/events/315605180/",
-          "seen": "2026-12-13",
-          "details": "Sat Feb 6, 2027, 8 am; no start place shown on the search page."
-        }
-      ]
-    },
-    {
       "id": "rosarito-beach-motorcycle-run-rd4c",
       "title": "Rosarito Beach Motorcycle Run (Rolling Deep 4 Charities)",
       "type": "run",
@@ -774,6 +700,12 @@
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "seen": "2026-12-14",
           "details": "Sat Dec 19, noon. Women's holiday parade ride through Orange County, beginner/intermediate, surface streets only; 'more details coming soon' on @thelitasorangecounty. No meetup spot yet."
+        },
+        {
+          "source": "Adam's SoCal Moto Calendar",
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "seen": "2026-12-17",
+          "details": "Two days out and still no meetup spot."
         }
       ]
     },
@@ -994,6 +926,186 @@
           "url": "https://www.lightningcustoms.com/state/nevada",
           "seen": "2026-12-15",
           "details": "24th annual, Memorial Day weekend (May 28, 2027). Scope call: is it big enough for an out-of-state listing?"
+        }
+      ]
+    },
+    {
+      "id": "henchmen-mc-san-jose-2027-events",
+      "title": "Henchmen MC San Jose 2027 open houses and events",
+      "type": "club-party",
+      "start": null,
+      "end": null,
+      "city": "San Jose",
+      "region": "bay-area",
+      "venue": null,
+      "organizer": "Henchmen MC San Jose",
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "Instagram cache (henchmen_san_jose)",
+          "url": "https://www.instagram.com/p/DhA6IPKBPeR/",
+          "seen": "2026-12-17",
+          "details": "A 2027 schedule flyer, caption says 'ok to share'. The OCR only catches open houses in January, (April?), August and November, a feed on the 24th, something on March 6 and an end-of-summer event. Needs a human look."
+        }
+      ]
+    },
+    {
+      "id": "satyrs-badger-flat-run-2027",
+      "title": "Satyrs MC Badger Flat Run",
+      "type": "campout",
+      "start": null,
+      "end": null,
+      "city": null,
+      "region": "central-valley",
+      "venue": null,
+      "organizer": "Satyrs Motorcycle Club of Los Angeles",
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "Organizer's site",
+          "url": "https://satyrsmc.org/badger",
+          "seen": "2026-12-17",
+          "details": "The LA gay men's motorcycle club (1954) has a page for its yearly Badger campout, but the details load by script and couldn't be read. Find the 2027 dates."
+        }
+      ]
+    },
+    {
+      "id": "motorcycles-in-the-park-2027",
+      "title": "Motorcycles in the Park (Balboa Park)",
+      "type": "bike-night",
+      "start": null,
+      "end": null,
+      "city": "San Diego",
+      "region": "san-diego",
+      "venue": "San Diego Automotive Museum",
+      "organizer": "San Diego Automotive Museum",
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "Balboa Park calendar",
+          "url": "https://balboapark.org/event/motorcycles-in-the-park/2026-10-25/",
+          "seen": "2026-12-17",
+          "details": "Fourth-Sunday meets seen Jul 27, 2025, Mar 22 and Oct 25, 2026. No 2027 date posted on the park or museum calendars."
+        }
+      ]
+    },
+    {
+      "id": "central-coast-classic-motorcycle-show-2027",
+      "title": "Central Coast Classic Motorcycle Show & Swap Meet",
+      "type": "ride-in-show",
+      "start": null,
+      "end": null,
+      "city": "San Luis Obispo",
+      "region": "central-coast",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "New Times SLO (older edition)",
+          "url": "https://www.newtimesslo.com/rev-your-engines-the-sixth-annual-central-coast-classic-motorcycle-show-rides-into-town-on-oct-11-2940520/",
+          "seen": "2026-12-17",
+          "details": "Ran every October for years. No recent edition found, so it may have ended."
+        }
+      ]
+    },
+    {
+      "id": "humboldt-mendocino-county-line-run-2027",
+      "title": "Humboldt/Mendocino County Line Run",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "Eureka",
+      "region": "north-coast",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "UBNC Humboldt calendar",
+          "url": "https://www.ubnchumboldt.com/calendar-of-events.html",
+          "seen": "2026-12-17",
+          "details": "2026 edition was Sun Mar 29: meet 9 am on Herrick Ave, leave 10 am. The calendar's 2027 page isn't up yet; it also lists a Unity Run, BACA ride, Fugawi Run, Widows Sons run and Fog Dogs Grave Yard Run worth checking."
+        }
+      ]
+    },
+    {
+      "id": "shriners-toy-run-d36-2027-12-05",
+      "title": "Shriners Toy Run (District 36 destination)",
+      "type": "charity-run",
+      "start": "2027-12-05",
+      "end": "2027-12-05",
+      "city": null,
+      "region": null,
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "AMA District 36 Road Riders 2027 calendar",
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "seen": "2026-12-17",
+          "details": "Sun Dec 5, 2027; no town or host given. Probably Sacramento."
+        }
+      ]
+    },
+    {
+      "id": "rally-baja-adv-2027",
+      "title": "Rally Baja ADV",
+      "type": "rally",
+      "start": null,
+      "end": null,
+      "city": "Ensenada",
+      "region": "baja",
+      "venue": null,
+      "organizer": null,
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "ADV Pulse (2026 edition)",
+          "url": "https://www.advpulse.com/?p=127375",
+          "seen": "2026-12-17",
+          "details": "Third edition ran Dec 3-6, 2026 from Ensenada with 220+ riders. Watch for 2027."
+        }
+      ]
+    },
+    {
+      "id": "norra-san-felipe-speedfest-2027-01-14",
+      "title": "NORRA San Felipe SpeedFest",
+      "type": "race",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "city": "San Felipe",
+      "region": "baja",
+      "venue": null,
+      "organizer": "NORRA",
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "Organizer's site",
+          "url": "https://www.norra.com/norra300.php",
+          "seen": "2026-12-17",
+          "details": "Scope call: mostly trucks and UTVs, with some motorcycle classes."
+        }
+      ]
+    },
+    {
+      "id": "alr-west-coast-rally-2027",
+      "title": "American Legion Riders West Coast Rally",
+      "type": "rally",
+      "start": null,
+      "end": null,
+      "city": null,
+      "region": null,
+      "venue": null,
+      "organizer": "American Legion Riders",
+      "firstSeen": "2026-12-17",
+      "sightings": [
+        {
+          "source": "2026 registration page",
+          "url": "https://www.eventcreate.com/e/2026-alr-west-coast-rally",
+          "seen": "2026-12-17",
+          "details": "2026 edition Sep 11-13. Watch for 2027."
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:09:46.000Z",
+  "updated": "2026-12-17T12:12:26.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -4431,7 +4431,7 @@
       "organizerInstagram": null,
       "website": "https://santaclaracycle.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://bayarearidersforum.com/forums/data/attachments/331/331504-262289004ed6529757c41d1fb846ee33.jpg",
       "instagramPost": null,
       "summary": "A family-run Sunnyvale shop collects toys for Toys for Tots, then leads a Santa-hat ride through town.",
       "ageLimit": null,
@@ -4454,10 +4454,8 @@
       ],
       "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's forum thread (BARF)",
-      "flyerPending": {
-        "flyer": "https://bayarearidersforum.com/forums/data/attachments/331/331504-262289004ed6529757c41d1fb846ee33.jpg",
-        "flyerSource": "https://www.bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/"
-      }
+      "flyerSource": "https://www.bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "hdbc-holiday-meetup-2026-12-19",
@@ -10907,6 +10905,56 @@
       "flyerVerified": "2026-12-10"
     },
     {
+      "id": "no-wimps-baja-2027-02-14",
+      "series": "no-wimps-baja",
+      "title": "Alexander's No Wimps in Baja (10th anniversary)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-14",
+      "end": "2027-02-20",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "The organizer's site says Feb 14 to 20; Cycle News (August) gave Feb 13 to 20. Five or six riding days for expert dirt riders, or stubborn intermediates.",
+      "venue": null,
+      "address": null,
+      "city": "Baja California",
+      "region": "baja",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Malcolm Smith Adventures",
+      "organizerInstagram": null,
+      "website": "https://www.malcolmsmithadventures.com/nowimps",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A deliberately brutal week of technical dirt riding in Baja, carrying on the name of Malcolm Smith's old SoCal No Wimps dual-sport rides.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.malcolmsmithadventures.com/",
+          "label": "Malcolm Smith Adventures: 2027 dates",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.cyclenews.com/2026/08/article/no-wimps-2027-registration-now-open/",
+          "label": "Cycle News: No Wimps 2027 registration",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "halal-harleys-show-2027-02-14",
       "series": "halal-harleys-show",
       "title": "Halal Harleys Motorcycle Show",
@@ -12229,7 +12277,7 @@
       "organizerInstagram": null,
       "website": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905",
       "ticketUrl": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905",
-      "flyer": null,
+      "flyer": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199917362%2F213738210101%2F1%2Foriginal.20261216-172551?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.493&s=b575823819cfc777d8909d134263018c",
       "instagramPost": null,
       "summary": "One of the year's first poker runs: the Port Stockton Motorcycle Club's back-road loop through the Mother Lode, raising money for the Haven of Peace women's shelter.",
       "ageLimit": null,
@@ -12252,10 +12300,8 @@
       ],
       "lastVerified": "2026-12-17",
       "verifiedVia": "Ticket page",
-      "flyerPending": {
-        "flyer": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199917362%2F213738210101%2F1%2Foriginal.20261216-172551?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.493&s=b575823819cfc777d8909d134263018c",
-        "flyerSource": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905"
-      }
+      "flyerSource": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "ccbr-ride-to-the-pie-2027-03-14",
@@ -13258,6 +13304,56 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "malcolms-baja-ride-2027-04-10",
+      "series": "malcolms-baja-ride",
+      "title": "Malcolm's Baja Ride (Malcolm Smith Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-10",
+      "end": "2027-04-19",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Starts at the Estero Beach Hotel in Ensenada. A GPS route you ride at your own pace, with support riders along the way.",
+      "venue": null,
+      "address": null,
+      "city": "Ensenada",
+      "region": "baja",
+      "lat": 31.867,
+      "lng": -116.596,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Cabo San Lucas",
+      "admission": null,
+      "free": false,
+      "organizer": "Malcolm Smith Adventures",
+      "organizerInstagram": null,
+      "website": "https://www.malcolmsmithadventures.com/malcolmsbajaride-landing-page",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The dirt-bike ride down the length of Baja that Malcolm Smith started in the 1990s, from Ensenada to Cabo San Lucas.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.malcolmsmithadventures.com/",
+          "label": "Malcolm Smith Adventures: 2027 dates",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.cyclenews.com/2025/06/article/malcolms-baja-ride-2026-announced/",
+          "label": "Cycle News: how the ride works (2026 edition)",
+          "kind": "news"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "tags": [],
@@ -14695,7 +14791,7 @@
       "organizerInstagram": null,
       "website": "https://ama-d36.org/dual-sport-adventure-rides/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://ama-d36.org/wp-content/uploads/2026/12/DS-Promo-2027rev.png",
       "instagramPost": null,
       "summary": "A new two-day dual-sport ride at Lake Tahoe on AMA District 36's 2027 calendar.",
       "ageLimit": null,
@@ -14713,10 +14809,8 @@
       ],
       "lastVerified": "2026-12-15",
       "verifiedVia": "AMA District 36 schedule",
-      "flyerPending": {
-        "flyer": "https://ama-d36.org/wp-content/uploads/2026/12/DS-Promo-2027rev.png",
-        "flyerSource": "https://ama-d36.org/dual-sport-adventure-rides/"
-      }
+      "flyerSource": "https://ama-d36.org/dual-sport-adventure-rides/",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "sna-stanislaus-canyon-2027-05-08",

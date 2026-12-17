@@ -1150,9 +1150,230 @@
       "addedBy": "scout",
       "addedOn": "2026-12-15",
       "active": true
+    },
+    {
+      "id": "central-cal-bmw-riders",
+      "kind": "organizer",
+      "url": "https://www.ccbr.org/content.aspx?page_id=4001&club_id=309760",
+      "label": "Central Cal BMW Riders: event calendar (add &action=cira&vd=1/1/2027 for a month)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "ccbr-meetup",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/",
+      "label": "Central Cal BMW Riders on Meetup",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "river-city-beemers",
+      "kind": "organizer",
+      "url": "https://rivercitybeemers.wildapricot.org/events?EventViewMode=1&EventListViewMode=1",
+      "label": "River City Beemers (Roseville): events list",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "backroad-moto-adventures",
+      "kind": "organizer",
+      "url": "https://www.advrides.net/book-adventures",
+      "label": "Backroad Motorcycle Adventures: rides to book",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "sierra-nevada-adventures",
+      "kind": "organizer",
+      "url": "https://sierranevadaadventures.com/",
+      "label": "Sierra Nevada Adventures: upcoming guided ADV rides",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "california-motorcycle-rider",
+      "kind": "aggregator",
+      "url": "https://californiamotorcyclerider.com/events",
+      "label": "California Motorcycle Rider: statewide calendar",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "cmr-group-rides",
+      "kind": "aggregator",
+      "url": "https://californiamotorcyclerider.com/events/group-rides",
+      "label": "California Motorcycle Rider: group rides",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "cmr-rallies",
+      "kind": "aggregator",
+      "url": "https://californiamotorcyclerider.com/events/rallies",
+      "label": "California Motorcycle Rider: rallies",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "ama-d36-road-riders",
+      "kind": "organizer",
+      "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "label": "AMA District 36 Road Riders: 2027 club run calendar",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "coast-to-desert-riders",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/coast-to-desert-riders/",
+      "label": "Coast to Desert Riders (El Dorado County) on Meetup",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "tri-valley-cruising",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/tri-valley-tracy-laid-back-motorcycle-cruising/",
+      "label": "Tri-Valley & Tracy Laid Back Motorcycle Cruising on Meetup",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "socal-sport-bikers",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/socalsportbikers/",
+      "label": "SoCal Sport Bikers on Meetup",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "roadcats-mc",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/roadcats-moto-club/",
+      "label": "Roadcats Moto Club on Meetup",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "calmoto-shop-rides",
+      "kind": "organizer",
+      "url": "https://www.calmoto.com/shop-rides-and-events/",
+      "label": "CalMoto Livermore: first-Sunday shop rides",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "mgnoc-meetings",
+      "kind": "organizer",
+      "url": "https://www.mgnoc.com/club_meetings_and_rides.html",
+      "label": "Moto Guzzi National Owners Club: meetings and rides",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "meetup-los-angeles-moto",
+      "kind": "aggregator",
+      "url": "https://www.meetup.com/find/us--ca--los-angeles/motorcycle-riding/",
+      "label": "Meetup: motorcycle riding near Los Angeles",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "meetup-long-beach-moto",
+      "kind": "aggregator",
+      "url": "https://www.meetup.com/find/us--ca--long-beach/motorcycle-riding/",
+      "label": "Meetup: motorcycle riding near Long Beach",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "meetup-oakland-moto",
+      "kind": "aggregator",
+      "url": "https://www.meetup.com/find/us--ca--oakland/motorcycle-riding/",
+      "label": "Meetup: motorcycle riding near Oakland",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "ubnc-humboldt-calendar",
+      "kind": "organizer",
+      "url": "https://www.ubnchumboldt.com/calendar-of-events.html",
+      "label": "United Bikers of Northern California: Humboldt calendar",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "norra",
+      "kind": "organizer",
+      "url": "https://www.norra.com/mexican1000_info.php",
+      "label": "NORRA: Baja 10 Day Rally",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "biketoberfest",
+      "kind": "organizer",
+      "url": "https://www.daytonabeach.com/biketoberfest/",
+      "label": "Biketoberfest (Daytona)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "gentlemans-ride",
+      "kind": "organizer",
+      "url": "https://www.gentlemansride.com/",
+      "label": "The Distinguished Gentleman's Ride",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "western-races",
+      "kind": "aggregator",
+      "url": "https://westernraces.com/events/index.php",
+      "label": "Western Races: flat track schedule (Lodi, Stockton, Monterey, Taft)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
+    },
+    {
+      "id": "cyclenews-schedule",
+      "kind": "aggregator",
+      "url": "https://www.cyclenews.com/motorcycle-racing-schedule/",
+      "label": "Cycle News: racing schedule",
+      "addedBy": "scout",
+      "addedOn": "2026-12-17",
+      "active": true
     }
   ],
   "instagram": [
+    "westside_motorcycle_collective",
+    "choppercollective",
+    "calibikenights",
+    "satyrs.mc",
+    "snamark",
     "thequailevents",
     "venicevintagemotoclub",
     "jcracingproductions",
