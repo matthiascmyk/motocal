@@ -1,5 +1,5 @@
 {
-  "note": "Never list these. removedEvents: ids taken down after a removal request (from /api/status). names: organizers, clubs or accounts to skip.",
+  "note": "Never list these. removedEvents: ids taken down after a removal request (from /api/status). names: organizers, clubs or accounts to skip. guidedRides: ids of paid guided ADV rides taken down on Matthias's call (2026-12-17); with the names, never list them again.",
   "removedEvents": [
     "frosty-balls-poker-run-2027-01-02",
     "grunge-nation-bike-night-2026-12-19",
@@ -7,6 +7,29 @@
     "yuma-hog-toy-run-2026-12-12"
   ],
   "names": [
-    "moto-tokers"
+    "moto-tokers",
+    "sierra-nevada-adventures",
+    "backroad-motorcycle-adventures",
+    "gpskevin-adventure-rides",
+    "malcolm-smith-adventures"
+  ],
+  "guidedRides": [
+    "bma-calmoto-lost-coast-2027-04-23",
+    "bma-dogtown-adventure-2027-03-20",
+    "bma-epic-amador-2027-06-05",
+    "gpskevin-baja-on-any-sunday-2027-03-05",
+    "gpskevin-sierra-passes-2027-05-15",
+    "malcolms-baja-ride-2027-04-10",
+    "no-wimps-baja-2027-02-14",
+    "sna-49er-adventure-2027-04-24",
+    "sna-death-valley-adventure-2027-02-19",
+    "sna-death-valley-ca-bdr-2027-03-19",
+    "sna-diablo-range-adventure-2027-04-03",
+    "sna-lost-coast-bdr-x-2027-06-11",
+    "sna-mother-lode-adventure-2027-03-06",
+    "sna-redwood-coast-adventure-2027-05-15",
+    "sna-stanislaus-canyon-2027-05-08",
+    "sna-timbuctoo-2027-04-17",
+    "sna-yuba-river-canyon-2027-05-22"
   ]
 }

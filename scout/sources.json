@@ -1068,7 +1068,8 @@
       "label": "GPSKevin Adventure Rides (Baja and Sierra group rides)",
       "addedBy": "scout",
       "addedOn": "2026-12-15",
-      "active": true
+      "active": false,
+      "note": "Off 2026-12-17: paid guided ADV rides don't go on the calendar (Matthias)."
     },
     {
       "id": "roadshows-reno",
@@ -1185,7 +1186,8 @@
       "label": "Backroad Motorcycle Adventures: rides to book",
       "addedBy": "scout",
       "addedOn": "2026-12-17",
-      "active": true
+      "active": false,
+      "note": "Off 2026-12-17: paid guided ADV rides don't go on the calendar (Matthias)."
     },
     {
       "id": "sierra-nevada-adventures",
@@ -1194,7 +1196,8 @@
       "label": "Sierra Nevada Adventures: upcoming guided ADV rides",
       "addedBy": "scout",
       "addedOn": "2026-12-17",
-      "active": true
+      "active": false,
+      "note": "Off 2026-12-17: paid guided ADV rides don't go on the calendar (Matthias)."
     },
     {
       "id": "california-motorcycle-rider",
