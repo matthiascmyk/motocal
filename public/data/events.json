@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:03:50.000Z",
+  "updated": "2026-12-17T12:09:46.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -4455,7 +4455,7 @@
       "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's forum thread (BARF)",
       "flyerPending": {
-        "flyer": "https://bayarearidersforum.com/forums/data/attachments/331/331503-d40bdb7a3b498a97a331199832b49fe6.jpg",
+        "flyer": "https://bayarearidersforum.com/forums/data/attachments/331/331504-262289004ed6529757c41d1fb846ee33.jpg",
         "flyerSource": "https://www.bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/"
       }
     },
@@ -6749,6 +6749,53 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "omc-new-years-day-run-2027-01-01",
+      "series": "omc-new-years-day-run",
+      "title": "Oakland MC New Year's Day Run",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Doughnuts and coffee at the club's clubhall from 9:15 am; the ride leaves at 10 sharp. Route to be announced. It's a club ride, so ask the club if you're new.",
+      "venue": "Oakland Motorcycle Club clubhall (start)",
+      "address": null,
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.804,
+      "lng": -122.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Oakland Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://oaklandmc.org/club-events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Oakland Motorcycle Club rings in the year with doughnuts, coffee and a group ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's calendar"
+    },
+    {
       "id": "palmdale-elks-riders-bike-night-2027-01-01",
       "series": "palmdale-elks-riders-bike-night",
       "title": "Palmdale Elks Riders Bike Night",
@@ -6860,7 +6907,7 @@
       "end": "2027-01-01",
       "startTime": null,
       "endTime": null,
-      "timeNote": "Start time and meeting spot aren't posted yet; ask the club. Date from a listing site (Rippin').",
+      "timeNote": "Start time and meeting spot aren't posted yet; ask the club. Date from a listing site (Rippin') and the Oakland Motorcycle Club's calendar.",
       "venue": null,
       "address": null,
       "city": "Soquel",
@@ -6890,6 +6937,11 @@
           "url": "https://live.rippin.app/meets/new-years-day-dualsport-ride-ridge-runners-m-c-soquel-ca",
           "label": "Rippin' listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club calendar (Ridge Runner dual sport, Jan 1)",
+          "kind": "organizer"
         }
       ],
       "lastVerified": "2026-12-17",
@@ -7302,6 +7354,51 @@
       "verifiedVia": "Organizer's Meetup page"
     },
     {
+      "id": "guzzi-rock-store-meet-2027-01-03",
+      "series": "guzzi-rock-store-meet",
+      "title": "Moto Guzzi Meet at the Rock Store",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "First Sunday of every month at 11 am, usually with a ride afterward.",
+      "venue": "The Rock Store",
+      "address": "30354 Mulholland Hwy, Cornell, CA 91301",
+      "city": "Cornell",
+      "region": "greater-la",
+      "lat": 34.114,
+      "lng": -118.778,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Guzzi National Owners Club (Southern California)",
+      "organizerInstagram": null,
+      "website": "https://www.mgnoc.com/club_meetings_and_rides.html",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Southern California's Moto Guzzi riders gather at the Rock Store on Mulholland to kick tires, then ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.mgnoc.com/club_meetings_and_rides.html",
+          "label": "Moto Guzzi National Owners Club: meetings and rides",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "cali-bike-nights-new-year-ride-2027-01-03",
       "series": "cali-bike-nights-new-year-ride",
       "title": "New Year Ride (Cali Bike Nights)",
@@ -7556,6 +7653,53 @@
       ],
       "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "guzzi-bay-area-dinner-2027-01-05",
+      "series": "guzzi-bay-area-dinner",
+      "title": "Moto Guzzi Riders' Bay Area Dinner",
+      "type": "bike-night",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "First Tuesday of every month at 6 pm. All motorcyclists welcome; reserved bike parking in back.",
+      "venue": "The Littlest Little Italy",
+      "address": "320 W St John St, San Jose, CA",
+      "city": "San Jose",
+      "region": "bay-area",
+      "lat": 37.338,
+      "lng": -121.886,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Guzzi National Owners Club (Bay Area)",
+      "organizerInstagram": null,
+      "website": "https://www.mgnoc.com/club_meetings_and_rides.html",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bay Area Moto Guzzi riders and friends meet for dinner in downtown San Jose.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.mgnoc.com/club_meetings_and_rides.html",
+          "label": "Moto Guzzi National Owners Club: meetings and rides",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "black-sheep-temecula-bike-night-2027-01-08",
@@ -7886,6 +8030,53 @@
       ],
       "lastVerified": "2026-12-17",
       "verifiedVia": "Ticket page"
+    },
+    {
+      "id": "coast-to-desert-stumpy-meadows-2027-01-10",
+      "series": "coast-to-desert-riders-ride",
+      "title": "Coast to Desert Riders: Stumpy Meadows the Long Way",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "09:30",
+      "endTime": "13:30",
+      "timeNote": "Breakfast from 8:30 am at the cafe; the ride runs 9:30 am to 1:30 pm. About 150 miles of twisties and uphill switchbacks for experienced riders, snow permitting.",
+      "venue": "Crepe Town Cafe and Grill (start)",
+      "address": "4068 Mother Lode Dr, Shingle Springs, CA",
+      "city": "Shingle Springs",
+      "region": "sacramento",
+      "lat": 38.666,
+      "lng": -120.926,
+      "geo": "city",
+      "meetup": "Crepe Town Cafe and Grill, Shingle Springs",
+      "destination": "Stumpy Meadows",
+      "admission": null,
+      "free": false,
+      "organizer": "Coast to Desert Riders",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/coast-to-desert-riders/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A New Year ride on El Dorado County back roads to Stumpy Meadows, after breakfast in Shingle Springs.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/coast-to-desert-riders/events/317841454/",
+          "label": "Coast to Desert Riders on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "halal-harleys-show-2027-01-10",
@@ -9635,6 +9826,53 @@
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
+      "id": "guzzi-bay-area-dinner-2027-02-02",
+      "series": "guzzi-bay-area-dinner",
+      "title": "Moto Guzzi Riders' Bay Area Dinner",
+      "type": "bike-night",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "First Tuesday of every month at 6 pm. All motorcyclists welcome; reserved bike parking in back.",
+      "venue": "The Littlest Little Italy",
+      "address": "320 W St John St, San Jose, CA",
+      "city": "San Jose",
+      "region": "bay-area",
+      "lat": 37.338,
+      "lng": -121.886,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Guzzi National Owners Club (Bay Area)",
+      "organizerInstagram": null,
+      "website": "https://www.mgnoc.com/club_meetings_and_rides.html",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bay Area Moto Guzzi riders and friends meet for dinner in downtown San Jose.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.mgnoc.com/club_meetings_and_rides.html",
+          "label": "Moto Guzzi National Owners Club: meetings and rides",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "palmdale-elks-riders-bike-night-2027-02-05",
       "series": "palmdale-elks-riders-bike-night",
       "title": "Palmdale Elks Riders Bike Night",
@@ -10136,6 +10374,51 @@
         {
           "url": "https://www.calmoto.com/shop-rides-and-events/",
           "label": "CalMoto: Shop Rides and Events",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "guzzi-rock-store-meet-2027-02-07",
+      "series": "guzzi-rock-store-meet",
+      "title": "Moto Guzzi Meet at the Rock Store",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "First Sunday of every month at 11 am, usually with a ride afterward.",
+      "venue": "The Rock Store",
+      "address": "30354 Mulholland Hwy, Cornell, CA 91301",
+      "city": "Cornell",
+      "region": "greater-la",
+      "lat": 34.114,
+      "lng": -118.778,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Guzzi National Owners Club (Southern California)",
+      "organizerInstagram": null,
+      "website": "https://www.mgnoc.com/club_meetings_and_rides.html",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Southern California's Moto Guzzi riders gather at the Rock Store on Mulholland to kick tires, then ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.mgnoc.com/club_meetings_and_rides.html",
+          "label": "Moto Guzzi National Owners Club: meetings and rides",
           "kind": "organizer"
         }
       ],
@@ -10722,6 +11005,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "sna-death-valley-adventure-2027-02-19",
+      "series": "sna-death-valley-adventure",
+      "title": "Death Valley Adventure Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. Three days, about 600 miles with 175 on dirt. Lodging not included.",
+      "venue": "Denny's (start)",
+      "address": null,
+      "city": "Ridgecrest",
+      "region": "inland-desert",
+      "lat": 35.622,
+      "lng": -117.671,
+      "geo": "city",
+      "meetup": "Denny's, Ridgecrest",
+      "destination": null,
+      "admission": "$520; $495 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/multi-day/death-valley-rides/death-valley-adventure-3-days/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided three-day ADV ride past the Trona Pinnacles, over Emigrant Pass and through Titus Canyon.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/multi-day/death-valley-rides/death-valley-adventure-3-days/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "hellfest-west-2027-02-20",
       "series": "hellfest-west",
       "title": "Hellfest West",
@@ -11128,6 +11456,53 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "guzzi-bay-area-dinner-2027-03-02",
+      "series": "guzzi-bay-area-dinner",
+      "title": "Moto Guzzi Riders' Bay Area Dinner",
+      "type": "bike-night",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-03-02",
+      "end": "2027-03-02",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "First Tuesday of every month at 6 pm. All motorcyclists welcome; reserved bike parking in back.",
+      "venue": "The Littlest Little Italy",
+      "address": "320 W St John St, San Jose, CA",
+      "city": "San Jose",
+      "region": "bay-area",
+      "lat": 37.338,
+      "lng": -121.886,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Guzzi National Owners Club (Bay Area)",
+      "organizerInstagram": null,
+      "website": "https://www.mgnoc.com/club_meetings_and_rides.html",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Bay Area Moto Guzzi riders and friends meet for dinner in downtown San Jose.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.mgnoc.com/club_meetings_and_rides.html",
+          "label": "Moto Guzzi National Owners Club: meetings and rides",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "airheads-death-valley-rendezvous-2027-03-04",
       "series": "airheads-death-valley-rendezvous",
       "title": "Airheads Death Valley Rendezvous",
@@ -11336,6 +11711,51 @@
       "flyerVerified": "2026-12-15"
     },
     {
+      "id": "sna-mother-lode-adventure-2027-03-06",
+      "series": "sna-mother-lode-adventure",
+      "title": "Mother Lode Adventure Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. About 200 miles with 75 on dirt.",
+      "venue": "Starbucks (start)",
+      "address": null,
+      "city": "Folsom",
+      "region": "sacramento",
+      "lat": 38.678,
+      "lng": -121.176,
+      "geo": "city",
+      "meetup": "Starbucks, Folsom",
+      "destination": null,
+      "admission": "$180; $155 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/single-day/gold-country-rides/mother-lode-adventure-ride/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided day of back roads and dirt through the gold towns of Amador and Calaveras counties.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/single-day/gold-country-rides/mother-lode-adventure-ride/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "river-city-beemers-ride-2027-03-06",
       "series": "river-city-beemers-ride",
       "title": "River City Beemers Monthly Ride",
@@ -11437,6 +11857,103 @@
       ],
       "lastVerified": "2026-12-15",
       "verifiedVia": "Club calendar (SoCal Norton Club)"
+    },
+    {
+      "id": "guzzi-rock-store-meet-2027-03-07",
+      "series": "guzzi-rock-store-meet",
+      "title": "Moto Guzzi Meet at the Rock Store",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "First Sunday of every month at 11 am, usually with a ride afterward.",
+      "venue": "The Rock Store",
+      "address": "30354 Mulholland Hwy, Cornell, CA 91301",
+      "city": "Cornell",
+      "region": "greater-la",
+      "lat": 34.114,
+      "lng": -118.778,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Guzzi National Owners Club (Southern California)",
+      "organizerInstagram": null,
+      "website": "https://www.mgnoc.com/club_meetings_and_rides.html",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Southern California's Moto Guzzi riders gather at the Rock Store on Mulholland to kick tires, then ride.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.mgnoc.com/club_meetings_and_rides.html",
+          "label": "Moto Guzzi National Owners Club: meetings and rides",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "omc-opening-day-poker-run-2027-03-07",
+      "series": "omc-opening-day-poker-run",
+      "title": "Oakland MC Opening Day Poker Run",
+      "type": "charity-run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "timeNote": "Clubhall opens at 8 am with donuts and coffee; photos at 9 sharp, then the ride and lunch.",
+      "venue": "Oakland Motorcycle Club clubhall (start)",
+      "address": null,
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.804,
+      "lng": -122.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Oakland Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://oaklandmc.org/club-events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Oakland Motorcycle Club opens its riding season with a group photo, a poker run and lunch.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://californiamotorcyclerider.com/events/opening-day-poker-run-2027-03-07-a251",
+          "label": "California Motorcycle Rider listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's calendar"
     },
     {
       "id": "socal-norton-club-ojai-pilgrimage-2027-03-07",
@@ -11716,7 +12233,7 @@
       "instagramPost": null,
       "summary": "One of the year's first poker runs: the Port Stockton Motorcycle Club's back-road loop through the Mother Lode, raising money for the Haven of Peace women's shelter.",
       "ageLimit": null,
-      "rainPlan": null,
+      "rainPlan": "Rain date April 5 on the District 36 calendar",
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
@@ -11725,6 +12242,11 @@
         {
           "url": "https://www.eventbrite.com/e/48th-gold-rush-poker-run-a-motorcycle-event-tickets-2006991600905",
           "label": "Organizer's ticket page (Eventbrite)",
+          "kind": "organizer"
+        },
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
           "kind": "organizer"
         }
       ],
@@ -11890,6 +12412,51 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "sna-death-valley-ca-bdr-2027-03-19",
+      "series": "sna-death-valley-ca-bdr",
+      "title": "Death Valley CA-BDR Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. Three days, about 600 miles with more than 250 on dirt. Lodging not included.",
+      "venue": "Chevron (start)",
+      "address": null,
+      "city": "Lone Pine",
+      "region": "inland-desert",
+      "lat": 36.606,
+      "lng": -118.063,
+      "geo": "city",
+      "meetup": "Chevron, Lone Pine",
+      "destination": null,
+      "admission": "$520; $495 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/multi-day/death-valley-rides/death-valley-ca-bdr-3-days/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided three-day run at the northern half of the California BDR, from Lone Pine over the Inyo Mountains into Death Valley.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/multi-day/death-valley-rides/death-valley-ca-bdr-3-days/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "mojave-experience-2027-03-19",
@@ -12164,6 +12731,58 @@
       "flyerPending": null,
       "flyerSource": "https://hideaway-usa.com/2027/03/26/cave-creek-bike-week-2027",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "sfmc-easter-sunrise-ride-2027-03-28",
+      "series": "sfmc-easter-sunrise-ride",
+      "title": "SFMC Easter Sunrise Ride to Mount Tam",
+      "type": "run",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-03-28",
+      "end": "2027-03-28",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Easter Sunday, before dawn. The club posts times on its Easter page closer to the date.",
+      "venue": "San Francisco Motorcycle Club (start)",
+      "address": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Mount Tamalpais, then breakfast at the clubhouse",
+      "admission": null,
+      "free": false,
+      "organizer": "San Francisco Motorcycle Club",
+      "organizerInstagram": "sfmc1904",
+      "website": "https://www.sf-mc.org/2026easter",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 1904-founded San Francisco Motorcycle Club rides up Mount Tam for the Easter sunrise, then serves breakfast back at the clubhouse.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.sf-mc.org/2026easter",
+          "label": "SFMC: Easter sunrise ride and breakfast (2026 page)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
     },
     {
       "id": "socal-cycle-swap-2027-03-28",
@@ -12444,6 +13063,51 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's Instagram"
+    },
+    {
+      "id": "sna-diablo-range-adventure-2027-04-03",
+      "series": "sna-diablo-range-adventure",
+      "title": "Diablo Range Adventure Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. Two days, about 400 miles with 125 on dirt. Lodging not included.",
+      "venue": "Chevron (start)",
+      "address": null,
+      "city": "Hollister",
+      "region": "central-coast",
+      "lat": 36.852,
+      "lng": -121.402,
+      "geo": "city",
+      "meetup": "Chevron, Hollister",
+      "destination": null,
+      "admission": "$370; $345 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/multi-day/pacific-coast-rides/diablo-range-adventure-2-days/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided weekend through the empty Diablo Range south of the Bay Area, by the New Idria ghost town.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/multi-day/pacific-coast-rides/diablo-range-adventure-2-days/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "donnie-smith-bike-show-2027-04-03",
@@ -12909,6 +13573,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "sna-timbuctoo-2027-04-17",
+      "series": "sna-timbuctoo",
+      "title": "Timbuctoo and Beyond Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. About 175 miles with 65 on dirt.",
+      "venue": "Raley's (start)",
+      "address": null,
+      "city": "Auburn",
+      "region": "sacramento",
+      "lat": 38.897,
+      "lng": -121.077,
+      "geo": "city",
+      "meetup": "Raley's, Auburn",
+      "destination": null,
+      "admission": "$180; $155 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/single-day/gold-country-rides/timbuctoo-and-beyond/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided day on old wagon roads and single-lane back roads to the ghost town of Timbuctoo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/single-day/gold-country-rides/timbuctoo-and-beyond/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "socal-norton-club-big-bear-2027-04-18",
       "series": "socal-norton-club-ride",
       "title": "SoCal Norton Club Ride to Big Bear",
@@ -13240,7 +13949,7 @@
       "organizerInstagram": null,
       "website": "https://www.norra.com/mexican1000_info.php",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.norra.com/images/norra_2027_series_top5_1958.jpg",
       "instagramPost": null,
       "summary": "The Baja rally that keeps vintage off-road racing alive marks 60 years since the first Mexican 1000, with classes for vintage and modern motorcycles.",
       "ageLimit": null,
@@ -13258,6 +13967,53 @@
         {
           "url": "https://www.norra.com/moto-entries-2027.php",
           "label": "NORRA: 2027 moto entries by class",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.norra.com/mexican1000_info.php",
+      "flyerVerified": "2026-12-17"
+    },
+    {
+      "id": "sna-49er-adventure-2027-04-24",
+      "series": "sna-49er-adventure",
+      "title": "49er Adventure Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-24",
+      "end": "2027-04-25",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. Two days, about 400 miles with 150 on dirt. Lodging not included.",
+      "venue": "Mel and Faye's Diner (start)",
+      "address": null,
+      "city": "Jackson",
+      "region": "sacramento",
+      "lat": 38.349,
+      "lng": -120.774,
+      "geo": "city",
+      "meetup": "Mel and Faye's Diner, Jackson",
+      "destination": null,
+      "admission": "$370; $345 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/multi-day/gold-country-rides/49er-adventure-ride-2-days/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided weekend on Gold Rush back roads and dirt out of Jackson.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/multi-day/gold-country-rides/49er-adventure-ride-2-days/",
+          "label": "Sierra Nevada Adventures ride page",
           "kind": "organizer"
         }
       ],
@@ -13820,6 +14576,51 @@
       "flyerVerified": "2026-12-10"
     },
     {
+      "id": "ccmc-rolling-on-the-river-2027-05-01",
+      "series": "ccmc-rolling-on-the-river",
+      "title": "Capital City MC Rolling on the River Run",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "The District 36 calendar gives May 1 and May 15, one of them the rain date; check with the club. Start time and route aren't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.582,
+      "lng": -121.494,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Capital City Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Sacramento club's spring run, part of the AMA District 36 road riders' 2027 calendar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
+    },
+    {
       "id": "myrtle-beach-bike-week-spring-2027-05-07",
       "series": "myrtle-beach-bike-week-spring",
       "title": "Myrtle Beach Bike Week Spring Rally",
@@ -13918,6 +14719,51 @@
       }
     },
     {
+      "id": "sna-stanislaus-canyon-2027-05-08",
+      "series": "sna-stanislaus-canyon",
+      "title": "Stanislaus Canyon Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. About 175 miles with 75 on dirt.",
+      "venue": "Mel and Faye's Diner (start)",
+      "address": null,
+      "city": "Jackson",
+      "region": "sacramento",
+      "lat": 38.349,
+      "lng": -120.774,
+      "geo": "city",
+      "meetup": "Mel and Faye's Diner, Jackson",
+      "destination": null,
+      "admission": "$180; $155 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/single-day/river-canyon-rides/stanislaus-canyon-ride/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided day ride on forest dirt roads into the Stanislaus River canyon and its old mining camps.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/single-day/river-canyon-rides/stanislaus-canyon-ride/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "vintage-bike-oc-2027-05-09",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -13998,7 +14844,7 @@
       "organizerInstagram": null,
       "website": "https://thunderrodebikefest.com",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://thunderrodebikefest.com/wp-content/uploads/2026/12/Blonde-BF27-logo.jpg",
       "instagramPost": null,
       "summary": "Free three-day Route 66 bike festival in downtown Kingman with a biker street market, live music, bike games and contests; proceeds go to a veterans charity.",
       "ageLimit": null,
@@ -14019,9 +14865,10 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website",
-      "flyerPending": null
+      "flyerSource": "https://thunderrodebikefest.com/",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "perris-flat-track-2027-05-15",
@@ -14050,7 +14897,7 @@
       "website": "https://www.jcracingproductions.com/event-details/2027-flat-track-points-race-series",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": "https://www.instagram.com/p/DgFv5UcIi2D/",
+      "instagramPost": null,
       "summary": "Flat track racing on one of Southern California's oldest dirt ovals, with vintage (AHRMA), hooligan and two-stroke challenge classes alongside the regular series.",
       "ageLimit": null,
       "rainPlan": null,
@@ -14077,7 +14924,10 @@
       ],
       "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website",
-      "flyerVerified": "2026-12-17"
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgFv5UcIi2D/",
+        "flyerSource": "https://www.instagram.com/p/DgFv5UcIi2D/"
+      }
     },
     {
       "id": "socal-norton-club-frazier-park-2027-05-15",
@@ -14173,6 +15023,51 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (StateRide)"
+    },
+    {
+      "id": "sna-redwood-coast-adventure-2027-05-15",
+      "series": "sna-redwood-coast-adventure",
+      "title": "Redwood Coast Adventure Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-15",
+      "end": "2027-05-16",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. Two days, about 400 miles with 70 on dirt, overnight in Fort Bragg (lodging not included).",
+      "venue": "Chevron (start)",
+      "address": null,
+      "city": "Santa Rosa",
+      "region": "north-coast",
+      "lat": 38.44,
+      "lng": -122.714,
+      "geo": "city",
+      "meetup": "Chevron, Santa Rosa",
+      "destination": null,
+      "admission": "$370; $345 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/multi-day/pacific-coast-rides/redwood-coast-adv-2-days/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided weekend through the redwoods to Fort Bragg and back along the coast.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/multi-day/pacific-coast-rides/redwood-coast-adv-2-days/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "gpskevin-sierra-passes-2027-05-15",
@@ -14606,18 +15501,73 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": "At the Stonyford Rodeo Grounds all weekend",
-      "status": "expected",
-      "statusNote": "The club says May 2027 but hasn't posted the exact dates. It always runs the weekend before Memorial Day weekend, which would be May 22-23.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://oaklandmc.org/club-events",
-          "label": "Oakland MC: club events (May 2027)",
+          "label": "Oakland MC: club events and calendar (May 22-23, 2027)",
           "kind": "organizer"
         },
         {
           "url": "https://oaklandmc.org/sheetiron-300",
           "label": "Oakland MC: Sheetiron 300",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://californiamotorcyclerider.com/events/omc-sheetiron-300-dualsport-2027-05-15-af5a",
+          "label": "California Motorcycle Rider listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's calendar"
+    },
+    {
+      "id": "sna-yuba-river-canyon-2027-05-22",
+      "series": "sna-yuba-river-canyon",
+      "title": "Yuba River Canyon Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-22",
+      "end": "2027-05-22",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. About 175 miles with 75 on dirt.",
+      "venue": "Chevron (start)",
+      "address": null,
+      "city": "Auburn",
+      "region": "sacramento",
+      "lat": 38.897,
+      "lng": -121.077,
+      "geo": "city",
+      "meetup": "Chevron, Auburn",
+      "destination": null,
+      "admission": "$180; $155 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/single-day/river-canyon-rides/yuba-river-canyon-ride-/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided day of dirt and twisty pavement above the Yuba River's gold-rush canyons.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/single-day/river-canyon-rides/yuba-river-canyon-ride-/",
+          "label": "Sierra Nevada Adventures ride page",
           "kind": "organizer"
         }
       ],
@@ -14672,6 +15622,61 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "bmw-norcal-49er-rally-2027-05-28",
+      "series": "bmw-norcal-49er-rally",
+      "title": "BMW NorCal 49er Rally",
+      "type": "rally",
+      "tags": [
+        "camping",
+        "food",
+        "live-music",
+        "vendors"
+      ],
+      "start": "2027-05-28",
+      "end": "2027-05-31",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Memorial Day weekend, Friday to Monday. The date comes from the Oakland Motorcycle Club's calendar; the BMW club hasn't opened 2027 registration yet.",
+      "venue": "Mariposa County Fairgrounds",
+      "address": "5007 Fairgrounds Rd, Mariposa, CA 95338",
+      "city": "Mariposa",
+      "region": "sacramento",
+      "lat": 37.485,
+      "lng": -119.966,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "BMW Club of Northern California",
+      "organizerInstagram": null,
+      "website": "https://bmwnorcal.wildapricot.org/Events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "One of the West's oldest BMW rallies: four days of grass camping, bands, a beer garden and speakers at the Mariposa fairgrounds.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://californiamotorcyclerider.com/events/norcal-bmw-49er-rally-2027-05-28-7dc5",
+          "label": "California Motorcycle Rider listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Listing site (California Motorcycle Rider)"
     },
     {
       "id": "classic-not-plastic-2027-05-28",
@@ -15211,6 +16216,51 @@
       "flyerVerified": "2026-12-11"
     },
     {
+      "id": "sna-lost-coast-bdr-x-2027-06-11",
+      "series": "sna-lost-coast-bdr-x",
+      "title": "Lost Coast BDR-X Ride (Sierra Nevada Adventures)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-06-11",
+      "end": "2027-06-13",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am, ride starts at 9. Three days, about 500 miles with 200 on dirt. Lodging not included.",
+      "venue": "Chevron (start)",
+      "address": null,
+      "city": "Fort Bragg",
+      "region": "north-coast",
+      "lat": 39.446,
+      "lng": -123.805,
+      "geo": "city",
+      "meetup": "Chevron, Fort Bragg",
+      "destination": null,
+      "admission": "$520; $495 for members (membership is free)",
+      "free": false,
+      "organizer": "Sierra Nevada Adventures",
+      "organizerInstagram": null,
+      "website": "https://sierranevadaadventures.com/rides/multi-day/pacific-coast-rides/lost-coast-bdr-x-ride-3-days/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A guided three-day ride up the Lost Coast to Redwood National Park and back.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://sierranevadaadventures.com/rides/multi-day/pacific-coast-rides/lost-coast-bdr-x-ride-3-days/",
+          "label": "Sierra Nevada Adventures ride page",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
       "id": "motoblot-2027-06-11",
       "series": "motoblot",
       "title": "Motoblot",
@@ -15345,7 +16395,7 @@
       "organizerInstagram": null,
       "website": "http://www.laconiamcweek.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://laconiamcweek.com/wp-content/uploads/elementor/thumbs/Main-Laconia-Type_2027-rr2qryvlchvtpsoix874tbnkm1qw5fbi1nq7swbvkw.avif",
       "instagramPost": null,
       "summary": "America's oldest motorcycle rally, a nine-day gathering centered on Weirs Beach on Lake Winnipesaukee, with races, rides, vendors and music.",
       "ageLimit": null,
@@ -15361,9 +16411,57 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing site (motorcycles.news)",
-      "flyerPending": null
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://laconiamcweek.com/",
+      "flyerVerified": "2026-12-17"
+    },
+    {
+      "id": "omc-120th-anniversary-2027-06-12",
+      "series": "omc-anniversary",
+      "title": "Oakland Motorcycle Club 120th Anniversary",
+      "type": "club-party",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Times and details to come.",
+      "venue": "Oakland Motorcycle Club clubhall",
+      "address": null,
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.804,
+      "lng": -122.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Oakland Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://oaklandmc.org/club-events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "One of the country's oldest motorcycle clubs turns 120 with a ride, food, drinks and games.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's calendar"
     },
     {
       "id": "pmc-greenhorn-2027-06-12",
@@ -15414,7 +16512,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://www.pasadenamotorcycleclub.com/greenhorn",
       "flyerVerified": "2026-12-14"
@@ -15825,6 +16923,56 @@
       ],
       "lastVerified": "2026-12-15",
       "verifiedVia": "Community listing (Scooter Speed)"
+    },
+    {
+      "id": "omc-summer-solstice-run-2027-06-23",
+      "series": "omc-summer-solstice-run",
+      "title": "Oakland MC Summer Solstice Run",
+      "type": "run",
+      "tags": [],
+      "start": "2027-06-23",
+      "end": "2027-06-23",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "timeNote": "Wednesday evening; leaves the clubhall at 7 pm.",
+      "venue": "Oakland Motorcycle Club clubhall (start)",
+      "address": null,
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.804,
+      "lng": -122.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": "Golden Gate headlands, for sunset",
+      "admission": null,
+      "free": false,
+      "organizer": "Oakland Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://oaklandmc.org/club-events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A weeknight ride on an old Three Bridge Run route to watch the sunset from the hills north of San Francisco.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://californiamotorcyclerider.com/events/tracy-s-summer-solstice-run-2027-06-16-704d",
+          "label": "California Motorcycle Rider listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's calendar"
     },
     {
       "id": "peoples-champ-cooks-corner-2027-06-25",
@@ -16578,9 +17726,9 @@
       ],
       "start": "2027-07-17",
       "end": "2027-07-17",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "A poker run. Hot breakfast before the morning ride, live music when you get back. The 2027 start time isn't posted yet.",
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "timeNote": "A poker run, 9 am to 4 pm on the club's calendar. Hot breakfast before the ride, live music when you get back.",
       "venue": "Oakland Motorcycle Club clubhall (start and finish)",
       "address": null,
       "city": "Oakland",
@@ -16615,9 +17763,14 @@
           "url": "https://oaklandmc.org/three-bridge-run",
           "label": "Oakland MC: Three Bridge Run",
           "kind": "organizer"
+        },
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -16724,6 +17877,51 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "san-jose-dons-dam-run-2027-07-31",
+      "series": "san-jose-dons-dam-run",
+      "title": "San Jose Dons MC Dam Run",
+      "type": "run",
+      "tags": [],
+      "start": "2027-07-31",
+      "end": "2027-07-31",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Start time and route aren't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "San Jose",
+      "region": "bay-area",
+      "lat": 37.338,
+      "lng": -121.886,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "San Jose Dons Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A summer road run by the San Jose Dons, a club that dates to 1932, on the District 36 road riders' calendar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
     },
     {
       "id": "norcal-cycle-car-swap-2027-08-01",
@@ -17223,6 +18421,103 @@
       "flyerPending": null
     },
     {
+      "id": "bmw-norcal-range-of-light-2027-09-03",
+      "series": "bmw-norcal-range-of-light",
+      "title": "Range of Light Gypsy Tour (BMW NorCal)",
+      "type": "campout",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-09-03",
+      "end": "2027-09-06",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": null,
+      "venue": null,
+      "address": null,
+      "city": "Sierra Nevada (base TBA)",
+      "region": "sacramento",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "BMW Club of Northern California",
+      "organizerInstagram": null,
+      "website": "https://bmwnorcal.wildapricot.org/Events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The BMW club's long-running Labor Day weekend tour of the Sierra.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "expected",
+      "statusNote": "2027 dates aren't posted. It runs over Labor Day weekend, which is September 3-6.",
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://bmwnorcal.wildapricot.org/Events",
+          "label": "BMW Club of NorCal: events (2026 Range of Light)",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "omc-captains-run-2027-09-04",
+      "series": "omc-captains-run",
+      "title": "Oakland MC Captain's Run",
+      "type": "run",
+      "tags": [],
+      "start": "2027-09-04",
+      "end": "2027-09-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Labor Day weekend. Route and start time come from the club's road captain.",
+      "venue": null,
+      "address": null,
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.804,
+      "lng": -122.271,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Oakland Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "https://oaklandmc.org/club-events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Oakland Motorcycle Club's annual Labor Day weekend run, open to members and guests.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://oaklandmc.org/club-events",
+          "label": "Oakland MC: club calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://californiamotorcyclerider.com/events/omc-captain-s-run-2027-09-04-697f",
+          "label": "California Motorcycle Rider listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's calendar"
+    },
+    {
       "id": "scoot-invasion-2027-09-04",
       "series": "scoot-invasion",
       "title": "Scoot Invasion",
@@ -17266,6 +18561,53 @@
       ],
       "lastVerified": "2026-12-15",
       "verifiedVia": "Community listing (Scooter Speed)"
+    },
+    {
+      "id": "d36-western-heyday-2027-09-10",
+      "series": "d36-western-heyday",
+      "title": "AMA District 36 Western Heyday",
+      "type": "campout",
+      "tags": [
+        "camping"
+      ],
+      "start": "2027-09-10",
+      "end": "2027-09-12",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Friday to Sunday. Book a site with the KOA, 707-882-2375, and say you're with AMA District 36.",
+      "venue": "Manchester Beach KOA",
+      "address": "44300 Kinney Rd, Manchester, CA 95459",
+      "city": "Manchester",
+      "region": "north-coast",
+      "lat": 38.97,
+      "lng": -123.688,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$40 per person",
+      "free": false,
+      "organizer": "AMA District 36 Road Riders",
+      "organizerInstagram": null,
+      "website": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Northern California's road clubs camp together for a weekend on the Mendocino coast.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": true,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
     },
     {
       "tags": [],
@@ -17725,7 +19067,7 @@
       "end": "2027-09-25",
       "startTime": null,
       "endTime": null,
-      "timeNote": "Thursday to Saturday across Reno, Carson City and Virginia City. The organizer's home page gives the 2027 dates; the schedule isn't posted yet.",
+      "timeNote": "Thursday to Saturday across Reno, Carson City and Virginia City. The VIP package includes 3-day parking and a Friday poker run with lunch; the full schedule isn't posted yet.",
       "venue": null,
       "address": null,
       "city": "Reno, NV",
@@ -17735,14 +19077,14 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "VIP registration $95 per rider",
       "free": false,
       "organizer": "Street Vibrations",
-      "organizerInstagram": null,
+      "organizerInstagram": "streetvibrationsreno",
       "website": "https://roadshowsreno.com/fall-rally/",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/Df8bNVSFAaD/",
       "summary": "Reno's big fall motorcycle rally, spread across downtown Reno, Sparks, Virginia City, Carson City and the Lake Tahoe loop.",
       "ageLimit": null,
       "rainPlan": null,
@@ -17770,10 +19112,16 @@
           "url": "https://www.visitrenotahoe.com/iconic-events/street-vibrations",
           "label": "Visit Reno Tahoe: Street Vibrations",
           "kind": "community"
+        },
+        {
+          "url": "https://www.instagram.com/p/Df8bNVSFAaD/",
+          "label": "Street Vibrations on Instagram (2027 registration)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "jacumba-breakdown-2027-09-25",
@@ -17936,6 +19284,51 @@
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website",
       "flyerPending": null
+    },
+    {
+      "id": "san-jose-dons-gypsy-run-2027-10-02",
+      "series": "san-jose-dons-gypsy-run",
+      "title": "San Jose Dons MC Gypsy Run",
+      "type": "run",
+      "tags": [],
+      "start": "2027-10-02",
+      "end": "2027-10-02",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Start time and route aren't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "San Jose",
+      "region": "bay-area",
+      "lat": 37.338,
+      "lng": -121.886,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "San Jose Dons Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The San Jose Dons' fall road run, on the District 36 road riders' calendar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
     },
     {
       "id": "jersey-bike-run-show-2027-10-03",
@@ -18213,7 +19606,7 @@
       "organizerInstagram": null,
       "website": "https://www.daytonabeach.com/biketoberfest/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://assets.simpleviewinc.com/sv-daytonabeach/image/upload/c_fill,h_502,q_50,w_500/v1/clients/daytonabeach/Biketoberfest_Official_Logo_2027_final_white_be7e54c9-d4af-47db-ba3c-9b81e13e0bb5.jpg",
       "instagramPost": null,
       "summary": "Daytona's fall rally: four days of rides, vendors and live music across Volusia County.",
       "ageLimit": null,
@@ -18230,7 +19623,9 @@
         }
       ],
       "lastVerified": "2026-12-17",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.daytonabeach.com/biketoberfest/",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "bishop-200-2027-10-16",
@@ -18440,6 +19835,51 @@
       }
     },
     {
+      "id": "ccmc-tombstone-run-2027-10-23",
+      "series": "ccmc-tombstone-run",
+      "title": "Capital City MC Tombstone Run",
+      "type": "run",
+      "tags": [],
+      "start": "2027-10-23",
+      "end": "2027-10-23",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Start time and route aren't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "Sacramento",
+      "region": "sacramento",
+      "lat": 38.582,
+      "lng": -121.494,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Capital City Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Sacramento club's October run, on the District 36 road riders' calendar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
+    },
+    {
       "id": "pmc-poker-run-2027-10-23",
       "series": "pmc-poker-run",
       "title": "PMC Poker Run (48th Annual)",
@@ -18468,7 +19908,7 @@
       "website": "https://www.pasadenamotorcycleclub.com/poker-run",
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DfVHAjFtDbJ/",
       "summary": "The Pasadena Motorcycle Club's 48th annual poker run, a free half-day back-road tour open to riders of every level.",
       "ageLimit": null,
       "rainPlan": null,
@@ -18481,10 +19921,16 @@
           "url": "https://www.pasadenamotorcycleclub.com/",
           "label": "Pasadena Motorcycle Club: save the dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfVHAjFtDbJ/",
+          "label": "Pasadena Motorcycle Club on Instagram (2027 dates)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "Organizer's website and Instagram",
+      "flyerVerified": "2026-12-17"
     },
     {
       "id": "road-to-roses-show-2027-10-23",
@@ -18960,6 +20406,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "port-stockton-mc-turkey-run-2027-11-20",
+      "series": "port-stockton-mc-turkey-run",
+      "title": "Port Stockton MC Turkey Run",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-11-20",
+      "end": "2027-11-20",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Start time and details aren't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "Stockton",
+      "region": "central-valley",
+      "lat": 37.958,
+      "lng": -121.291,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Port Stockton Motorcycle Club",
+      "organizerInstagram": null,
+      "website": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Port Stockton Motorcycle Club's pre-Thanksgiving run, on the District 36 road riders' calendar.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
+    },
+    {
       "tags": [],
       "startTime": null,
       "endTime": null,
@@ -19102,6 +20593,56 @@
       ],
       "lastVerified": "2026-12-07",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "sfmc-old-timers-dance-2027-12-04",
+      "series": "sfmc-old-timers-dance",
+      "title": "SFMC Old Timers Dance",
+      "type": "club-party",
+      "tags": [],
+      "start": "2027-12-04",
+      "end": "2027-12-04",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Times and details aren't posted yet.",
+      "venue": null,
+      "address": null,
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "San Francisco Motorcycle Club",
+      "organizerInstagram": "sfmc1904",
+      "website": "http://www.ama-d36-road-rider.org/2025-calendar",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The San Francisco Motorcycle Club's annual holiday-season dance.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "http://www.ama-d36-road-rider.org/2025-calendar",
+          "label": "AMA District 36 Road Riders: 2027 calendar",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://bayarearidersforum.com/forums/threads/sfmc-old-timers-dance-dec-6.568081/",
+          "label": "Bay Area Riders Forum: the 2026 dance",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-17",
+      "verifiedVia": "District 36 road calendar"
     },
     {
       "id": "norcal-cycle-car-swap-2027-12-05",
