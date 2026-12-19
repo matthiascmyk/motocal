@@ -1369,9 +1369,68 @@
       "addedBy": "scout",
       "addedOn": "2026-12-17",
       "active": true
+    },
+    {
+      "id": "popsnbangs-la-bike-nights",
+      "kind": "aggregator",
+      "url": "https://popsnbangs.com/los-angeles/bike-nights/",
+      "label": "Pops N Bangs: Los Angeles and OC bike nights (also bike meets and sportbike meets pages; calendar.ics feeds per page)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-19",
+      "active": true
+    },
+    {
+      "id": "popsnbangs-sd-bike-meets",
+      "kind": "aggregator",
+      "url": "https://popsnbangs.com/san-diego/bike-meets/",
+      "label": "Pops N Bangs: San Diego bike meets (El Cajon H.O.G., IMRG rides)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-19",
+      "active": true
+    },
+    {
+      "id": "popsnbangs-bay-area",
+      "kind": "aggregator",
+      "url": "https://popsnbangs.com/bay-area/bike-nights/",
+      "label": "Pops N Bangs: Bay Area bike nights",
+      "addedBy": "scout",
+      "addedOn": "2026-12-19",
+      "active": true
+    },
+    {
+      "id": "popsnbangs-sacramento",
+      "kind": "aggregator",
+      "url": "https://popsnbangs.com/sacramento/",
+      "label": "Pops N Bangs: Sacramento calendar (mostly cars; some bike meets)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-19",
+      "active": true
+    },
+    {
+      "id": "droc-bike-nights",
+      "kind": "organizer",
+      "url": "https://drocdesmo.com/event-directory/bike-nights/",
+      "label": "Ducati Riders of Orange County: bike nights (4th Thursday at Ducati Newport Beach, 2nd Thursday rotating; free, open to non-members)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-19",
+      "active": true
+    },
+    {
+      "id": "el-cajon-hog",
+      "kind": "organizer",
+      "url": "https://elcajonhog.org/",
+      "label": "El Cajon H.O.G. Chapter 5728 (New Year's Day ride and chapter rides)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-19",
+      "active": true
     }
   ],
   "instagram": [
+    "ca_motorcycle_community",
+    "drocdesmo",
+    "liliesofthevalleymoto",
+    "labikersfamily",
+    "sdtriumphcoffee",
     "westside_motorcycle_collective",
     "choppercollective",
     "calibikenights",

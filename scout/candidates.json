@@ -265,27 +265,6 @@
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "party-at-the-pen-west-2027",
-      "title": "Party At The Pen West",
-      "type": "major-show",
-      "start": null,
-      "end": null,
-      "city": "Boise, ID",
-      "region": "elsewhere",
-      "organizer": "Party At The Pen",
-      "sightings": [
-        {
-          "source": "Buffalo Chip custom show guide (2026)",
-          "url": "https://www.buffalochip.com/sturgis_rider_news/custom-show-guide-top-15-shows-to-attend-2026/",
-          "seen": "2026-12-06",
-          "details": "PATP West runs at the Old Idaho State Penitentiary in Boise, usually in September (PATP West 2026 photos are in the Instagram cache). 2027 date not announced; PATP East is June 12-13, 2027."
-        }
-      ],
-      "note": "North America major; sister show of PATP East (already listed).",
-      "venue": null,
-      "firstSeen": "2026-12-06"
-    },
-    {
       "id": "warped-to-the-future-2027",
       "title": "Warped to the Future ADV rally",
       "type": "campout",
@@ -366,26 +345,6 @@
       ]
     },
     {
-      "id": "humboldt-hells-angels-bike-night-2026-12-18",
-      "title": "Humboldt Hells Angels Bike Night",
-      "type": "bike-night",
-      "start": "2026-12-18",
-      "end": null,
-      "city": "Eureka",
-      "region": "north-coast",
-      "venue": null,
-      "organizer": "Hells Angels MC Humboldt",
-      "firstSeen": "2026-12-10",
-      "sightings": [
-        {
-          "source": "UBNC Humboldt calendar",
-          "url": null,
-          "seen": "2026-12-10",
-          "details": "Calendar lists it Fri Dec 18, 2026 with no time or place."
-        }
-      ]
-    },
-    {
       "id": "stonybarf-2027",
       "title": "StonyBARF XXIV",
       "type": "campout",
@@ -440,6 +399,12 @@
           "url": null,
           "seen": "2026-12-17",
           "details": "Still nothing for Dec 20 beyond the forum reply."
+        },
+        {
+          "source": "Statewide feeds re-read (Teamup, Rippin', Pops N Bangs, CycleFish)",
+          "url": null,
+          "seen": "2026-12-19",
+          "details": "Still nothing for Dec 20 beyond the forum reply. Drop after tomorrow."
         }
       ]
     },
@@ -706,6 +671,12 @@
           "url": "https://teamup.com/ksit1tbasszz1rc1t7",
           "seen": "2026-12-17",
           "details": "Two days out and still no meetup spot."
+        },
+        {
+          "source": "Adam's SoCal Moto Calendar (live feed)",
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "seen": "2026-12-19",
+          "details": "Day of the ride and the calendar still says only 'Orange County, CA'. Drop after today."
         }
       ]
     },
@@ -946,6 +917,12 @@
           "url": "https://www.instagram.com/p/DhA6IPKBPeR/",
           "seen": "2026-12-17",
           "details": "A 2027 schedule flyer, caption says 'ok to share'. The OCR only catches open houses in January, (April?), August and November, a feed on the 24th, something on March 6 and an end-of-summer event. Needs a human look."
+        },
+        {
+          "source": "Instagram cache (henchmen_san_jose)",
+          "url": "https://www.instagram.com/p/DhFC861hR-x/",
+          "seen": "2026-12-19",
+          "details": "New post: HMCSJ 2026 Christmas party flyer, no readable date. The 2027 schedule flyer is still unreadable by OCR."
         }
       ]
     },
@@ -1108,6 +1085,54 @@
           "details": "2026 edition Sep 11-13. Watch for 2027."
         }
       ]
+    },
+    {
+      "id": "droc-ducati-bike-nights-2027",
+      "title": "DROC Ducati Bike Night (Ducati Newport Beach)",
+      "type": "bike-night",
+      "start": null,
+      "end": null,
+      "city": "Costa Mesa",
+      "region": "greater-la",
+      "venue": "Ducati Newport Beach",
+      "organizer": "Ducati Riders of Orange County (DROC)",
+      "firstSeen": "2026-12-19",
+      "sightings": [
+        {
+          "source": "DROC bike nights page",
+          "url": "https://drocdesmo.com/event-directory/bike-nights/",
+          "seen": "2026-12-19",
+          "details": "Standing pattern: 4th Thursday at Ducati Newport Beach (1601 Newport Blvd, Costa Mesa) and 2nd Thursday at a rotating OC venue, 6:30 to 8:30 pm, free and open to non-members. The club's events calendar shows no upcoming dates yet."
+        },
+        {
+          "source": "Pops N Bangs (recurring, unconfirmed)",
+          "url": "https://popsnbangs.com/los-angeles/events/droc-ducati-bike-night-costa-mesa/",
+          "seen": "2026-12-19",
+          "details": "Lists Jan 28 and Feb 25, 2027 from the pattern."
+        }
+      ],
+      "note": "List each date once DROC's own calendar (or Instagram @drocdesmo) posts it."
+    },
+    {
+      "id": "lbbmw-cactus-ride-2-2027-02-26",
+      "title": "Cactus Ride 2 (Long Beach BMW Motorcycles)",
+      "type": "campout",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "city": "Long Beach",
+      "region": "greater-la",
+      "venue": "Long Beach BMW Motorcycles (start)",
+      "organizer": "Long Beach BMW Motorcycles",
+      "firstSeen": "2026-12-19",
+      "sightings": [
+        {
+          "source": "CycleFish",
+          "url": "https://www.cyclefish.com/motorcycle_event/102985/cactus-ride-2",
+          "seen": "2026-12-19",
+          "details": "Three days of ADV riding and camping in the Mojave with GS challenges and prizes, all skill levels; tickets appear to be on the dealer's Tickettailor page."
+        }
+      ],
+      "note": "Scope call for Matthias: a dealer-run, ticketed ADV camping weekend. It reads like a rally, but it may be the kind of paid ADV ride he takes down. Not listed."
     }
   ]
 }
