@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:12:26.000Z",
+  "updated": "2026-12-19T11:54:25.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -1481,58 +1481,6 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
-    },
-    {
-      "id": "ubnc-toy-run-2026-12-06",
-      "series": "ubnc-toy-run",
-      "title": "UBNC Toy Run",
-      "type": "charity-run",
-      "tags": [
-        "all-ages"
-      ],
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "startTime": "12:00",
-      "endTime": null,
-      "timeNote": "In 2025, kickstands went up at noon. Gather early.",
-      "venue": "Arcata Plaza",
-      "address": null,
-      "city": "Arcata",
-      "region": "north-coast",
-      "lat": 40.8665,
-      "lng": -124.0828,
-      "geo": "city",
-      "meetup": "Arcata Plaza",
-      "destination": "Eureka Veterans Memorial Hall",
-      "admission": "Bring a new, unwrapped toy",
-      "free": true,
-      "organizer": "United Bikers of Northern California",
-      "organizerInstagram": null,
-      "website": "https://www.ubnchumboldt.com/",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "Humboldt County's long-running toy run from the Arcata Plaza to the Eureka Vets Hall, where riders drop off toys and get lunch.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "expected",
-      "statusNote": "UBNC's own 2026 calendar doesn't list its toy run. It shows a U.B.N.C. Veterans ride on Dec 6 and a Kiwanis Toy Run on Dec 13, with no details for either. Check with UBNC before you ride.",
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://www.ubnchumboldt.com/calendar-of-events.html",
-          "label": "UBNC Humboldt calendar of events (2026)",
-          "kind": "organizer"
-        },
-        {
-          "url": "https://kymkemp.com/2025/10/29/united-bikers-of-northern-california-announces-50th-annual-toy-run/",
-          "label": "UBNC press release (2025)",
-          "kind": "news"
-        }
-      ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Organizer's website"
     },
     {
       "id": "cycle-gear-seaside-bike-night-2026-12-08",
@@ -4039,11 +3987,61 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null,
       "flyerSource": "https://territorialhd.com/event/52275/2026-12-19losninos",
       "flyerVerified": "2026-12-10"
+    },
+    {
+      "id": "818-christmas-ride-2026-12-19",
+      "series": "818-christmas-ride",
+      "title": "818 Christmas Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "16:30",
+      "endTime": null,
+      "timeNote": "4:30 pm in Chatsworth. The organizer gives the meetup address by DM on Instagram. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": null,
+      "address": null,
+      "city": "Chatsworth",
+      "region": "greater-la",
+      "lat": 34.257,
+      "lng": -118.601,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A late-afternoon Christmas ride for San Fernando Valley riders, starting in Chatsworth.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhCWMzPRXxY/",
+          "label": "Instagram post linked from the calendar",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "bikers4fun-ventura-rides-2026-12-19",
@@ -4094,7 +4092,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -4146,7 +4144,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -4196,7 +4194,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -4211,7 +4209,7 @@
       "end": "2026-12-19",
       "startTime": "09:00",
       "endTime": null,
-      "timeNote": "Meet 9 am. The crew isn't giving away the route; lunch is at Maritos Patagonian Grill. Details from a listing (Adam's SoCal Moto Calendar).",
+      "timeNote": "Meet 9 am at Cafe Moto in Logan Heights. The crew isn't giving away the route; lunch is at Maritos Patagonian Grill.",
       "venue": "Cafe Moto (start)",
       "address": "2619 National Ave, San Diego, CA 92113",
       "city": "San Diego",
@@ -4224,7 +4222,7 @@
       "admission": null,
       "free": false,
       "organizer": "Chopper Collective",
-      "organizerInstagram": null,
+      "organizerInstagram": "choppercollective",
       "website": null,
       "ticketUrl": null,
       "flyer": null,
@@ -4244,12 +4242,12 @@
         },
         {
           "url": "https://www.instagram.com/reel/DhB4MKHvUDD/",
-          "label": "Organizer's Instagram post (linked from the calendar)",
+          "label": "Organizer's Instagram post (final details)",
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "coffeyshop-choppers-ride-out-2026-12-19",
@@ -4298,7 +4296,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4343,7 +4341,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4365,7 +4363,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "id": "four-corners-mc-ride-to-capitola-2026-12-19",
       "series": "four-corners-mc-group-ride",
       "title": "Four Corners Motorcycle Club Ride to Capitola",
@@ -4452,7 +4450,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's forum thread (BARF)",
       "flyerSource": "https://www.bayarearidersforum.com/forums/threads/holiday-toy-drive-moto-santa-ride-saturday-12-19.568257/",
       "flyerVerified": "2026-12-17"
@@ -4502,7 +4500,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-14"
     },
@@ -4553,7 +4551,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -4602,7 +4600,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4652,7 +4650,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -4707,7 +4705,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -4762,8 +4760,60 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "lilies-of-the-valley-meet-greet-2026-12-19",
+      "series": "lilies-of-the-valley-ride",
+      "title": "Lilies of the Valley Meet & Greet Rides (Women Only)",
+      "type": "run",
+      "tags": [
+        "women-femme"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Three women's rides meet at 9:30 am and leave at 10 from Ventura, Chatsworth and Burbank, all ending at the group's hub. RSVP by DM to @liliesofthevalleymoto for the meetup spots. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": null,
+      "address": null,
+      "city": "Moorpark",
+      "region": "greater-la",
+      "lat": 34.286,
+      "lng": -118.882,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Lilies of the Valley",
+      "organizerInstagram": "liliesofthevalleymoto",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A ladies-only meet and greet: three short rides from Ventura, Chatsworth and Burbank converge on the Lilies of the Valley riding group's hub.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhGLE5aB_qQ/",
+          "label": "Instagram post linked from the calendar",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "godspeed-mc-miracle-at-the-mission-toy-run-2026-12-19",
@@ -4807,7 +4857,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4853,7 +4903,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -4906,10 +4956,60 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "flyerSource": "https://www.pasadenamotorcycleclub.com/",
       "flyerVerified": "2026-12-14"
+    },
+    {
+      "id": "sd-triumph-coffee-sweater-ride-2026-12-19",
+      "series": "sd-triumph-coffee-ride",
+      "title": "SD Triumph Coffee Sweater Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Meet at Industrial Grind Coffee (listed from 10 am); kickstands up 10:30. The ride ends at the Tijuana food court at 1655 Broadway in Chula Vista. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Industrial Grind Coffee (start)",
+      "address": "6020 Santo Rd A, San Diego, CA 92124",
+      "city": "San Diego",
+      "region": "san-diego",
+      "lat": 32.716,
+      "lng": -117.161,
+      "geo": "city",
+      "meetup": "Industrial Grind Coffee, Tierrasanta",
+      "destination": "Tijuana food court, Chula Vista",
+      "admission": null,
+      "free": false,
+      "organizer": "SD Triumph Coffee",
+      "organizerInstagram": "sdtriumphcoffee",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego's Saturday coffee crew wears its holiday sweaters for a ride from Tierrasanta down to a Chula Vista food court.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/sd-triumph-coffee-industrial-grind-coffee-6020-santo-rd-a-san-diego-ca-92124",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "santa-and-me-toy-run-2026-12-19",
@@ -4953,7 +5053,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -5004,7 +5104,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5067,7 +5167,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-17"
     },
@@ -5113,7 +5213,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -5161,7 +5261,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5210,7 +5310,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')",
       "flyerPending": null
     },
@@ -5266,7 +5366,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5313,7 +5413,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5363,7 +5463,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -5411,8 +5511,53 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "la-bikers-family-sunday-ride-2026-12-20",
+      "series": "la-bikers-family-sunday-ride",
+      "title": "LA Bikers Family Sunday Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Meets at 10 am in Boyle Heights; route not posted. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": null,
+      "address": "1166 S Soto St, Los Angeles, CA 90023",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": "1166 S Soto St, Boyle Heights",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "LA Bikers Family",
+      "organizerInstagram": "labikersfamily",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Sunday group ride with the LA Bikers Family crew, leaving from Boyle Heights.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "moto-girly-pops-sunset-ride-2026-12-20",
@@ -5463,7 +5608,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -5508,7 +5653,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's forum thread (BARF index)",
       "flyerPending": null
     },
@@ -5559,7 +5704,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5572,7 +5717,7 @@
       "end": "2026-12-20",
       "startTime": "09:00",
       "endTime": null,
-      "timeNote": "Meet and gas 8 am at the Chevron on Harbor Blvd, safety brief 8:30, kickstands up 9. Second meet and gas 9:30 am at the Chevron at 27101 Ortega Hwy, San Juan Capistrano; kickstands up 10. RSVP through the club's Meetup or Partiful. Details from a listing site (Adam's SoCal Moto Calendar).",
+      "timeNote": "Moved from Dec 13 because Ortega Highway was closed. Meet and gas 8 am at the Chevron on Harbor Blvd, safety brief 8:30, kickstands up 9. Second meet and gas 9:30 am at the Chevron at 27101 Ortega Hwy, San Juan Capistrano; kickstands up 10. RSVP through the club's Meetup or Partiful. Details from a listing site (Adam's SoCal Moto Calendar).",
       "venue": "Chevron (start)",
       "address": "3190 Harbor Blvd, Costa Mesa, CA 92626",
       "city": "Costa Mesa",
@@ -5594,8 +5739,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
-      "statusNote": "Moved from Dec 13 to Dec 20 because Ortega Highway was closed Dec 11-14; start times are the same.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": true,
       "sources": [
         {
@@ -5619,9 +5764,64 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "changedAt": "2026-12-14"
+    },
+    {
+      "id": "salton-sea-winter-solstice-run-2026-12-20",
+      "series": "salton-sea-winter-solstice-run",
+      "title": "Salton Sea Winter Solstice Run (CVMA 33-1)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "startTime": "07:00",
+      "endTime": "16:00",
+      "timeNote": "South Bay riders meet 6:30 am at the Chevron on Jamacha Rd and leave at 7 sharp to join CVMA Chapter 33-1 at the McDonald's at 1550 Main St, Ramona (kickstands up 8). Stops in Salton City (10), Niland (11:45 and 1:15) and Brawley (2:30), with an optional finish about 4 pm at VFW Post 9578 in Alpine. Roughly 300 miles; come fueled and wear red.",
+      "venue": "Chevron (start)",
+      "address": "8659 Jamacha Rd, Spring Valley, CA 91977",
+      "city": "Spring Valley",
+      "region": "san-diego",
+      "lat": 32.745,
+      "lng": -116.999,
+      "geo": "city",
+      "meetup": "Chevron, Jamacha Rd, Spring Valley; then McDonald's, Ramona",
+      "destination": "VFW Post 9578, Alpine (optional finish)",
+      "admission": null,
+      "free": false,
+      "organizer": "Combat Veterans Motorcycle Association Chapter 33-1",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A daylong desert loop from San Diego's South Bay and Ramona around the Salton Sea and back to Alpine, ridden in support of the Combat Veterans Motorcycle Association's Chapter 33-1.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/DhCPHZNhI13/",
+          "label": "Ride post on Instagram (South Bay riders)",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/salton-sea-winter-solstice-run-spring-valley-to-alpine-chevron-8659-jamacha-rd-spring-valley-ca-91977",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Instagram post and Adam's SoCal Moto Calendar"
     },
     {
       "id": "shriners-toy-run-2026-12-20",
@@ -5667,7 +5867,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing sites (Rippin', allevents)"
     },
     {
@@ -5712,7 +5912,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -5762,7 +5962,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -5821,7 +6021,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-17"
     },
@@ -5869,7 +6069,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's forum thread (BARF)"
     },
     {
@@ -5919,7 +6119,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-17"
     },
@@ -5967,7 +6167,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6026,7 +6226,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerSource": "https://hbsantaclausride.com/",
@@ -6074,7 +6274,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -6129,7 +6329,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6176,7 +6376,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6946,6 +7146,106 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "el-cajon-hog-new-years-day-ride-2027-01-01",
+      "series": "el-cajon-hog-new-years-day-ride",
+      "title": "Throw Up and Show Up New Year's Day Ride (El Cajon H.O.G.)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "10:00",
+      "endTime": "13:00",
+      "timeNote": "Riders' briefing 9:45 am, kickstands up 10. About two and a half hours of back roads with a coffee stop in Ramona; arrive with a full tank. It doubles as the chapter's membership drive. Details from a listing (Pops N Bangs).",
+      "venue": "El Cajon VFW (start)",
+      "address": "136 Chambers St, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "El Cajon VFW",
+      "destination": "Barona Casino food court",
+      "admission": null,
+      "free": false,
+      "organizer": "El Cajon H.O.G. Chapter 5728",
+      "organizerInstagram": null,
+      "website": "https://elcajonhog.org/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "El Cajon's Harley Owners Group chapter starts the year with a back-country loop through Ramona, ending at the Barona Casino food court.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://popsnbangs.com/san-diego/events/el-cajon-hog-throw-up-and-show-up-ride-2027/",
+          "label": "Pops N Bangs listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/throw-up-and-show-up-new-year-s-day-ride-el-cajon-h-o-g-el-cajon-vfw-el-cajon-ca",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Listing site (Pops N Bangs)"
+    },
+    {
+      "id": "viclasos-new-years-day-ride-2027-01-01",
+      "series": "viclasos-new-years-day-ride",
+      "title": "Viclasos New Year's Day Ride to Elysian Park",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet 7:30 am fully fueled at Tepeyac Restaurant; kickstands up 8:30 sharp. Streets around Elysian Park close once it fills, so the organizer says come early. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Tepeyac Restaurant (start)",
+      "address": "13131 Crossroads Pkwy, City of Industry, CA 91748",
+      "city": "City of Industry",
+      "region": "greater-la",
+      "lat": 34.02,
+      "lng": -117.959,
+      "geo": "city",
+      "meetup": "Tepeyac Restaurant, City of Industry",
+      "destination": "Elysian Park, Los Angeles",
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A New Year's morning ride from City of Industry to the big vicla gathering at Elysian Park. All riders welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dgyx-5phQAX/",
+          "label": "Instagram post linked from the calendar",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "tags": [],
       "startTime": "09:00",
       "endTime": null,
@@ -7182,8 +7482,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
-      "statusNote": "It's a morning ride: meet at 9 am, not a noon meet (Bike Shed's own calendar).",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -7570,11 +7870,11 @@
       "admission": null,
       "free": false,
       "organizer": "Westside Motorcycle Collective",
-      "organizerInstagram": null,
+      "organizerInstagram": "westside_motorcycle_collective",
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgpzqSqBXco/",
       "summary": "The Westside Motorcycle Collective opens its new headquarters at Sludge Cycles with a custom bike show, stunt show and live-band karaoke.",
       "ageLimit": null,
       "rainPlan": null,
@@ -7583,6 +7883,11 @@
       "statusNote": null,
       "grassroots": true,
       "sources": [
+        {
+          "url": "https://www.instagram.com/p/DgpzqSqBXco/",
+          "label": "Organizer's Instagram: grand opening save-the-date flyer",
+          "kind": "instagram"
+        },
         {
           "url": "https://live.rippin.app/meets/new-hq-party-westside-motorcycle-collective-2710-s-broadway-los-angeles-ca-90007",
           "label": "Rippin' listing",
@@ -7599,8 +7904,9 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-19"
     },
     {
       "id": "ducati-north-county-bike-night-2027-01-05",
@@ -7874,6 +8180,51 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "mitchells-modesto-polar-bear-run-2027-01-09",
+      "series": "mitchells-modesto-polar-bear-run",
+      "title": "Polar Bear Run (Mitchell's Modesto Harley-Davidson)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Listed for 9 am. Come early for free coffee and donuts and check-in before the ride to Chicken Ranch Casino. Details from a listing (CycleFish).",
+      "venue": "Mitchell's Modesto Harley-Davidson (start)",
+      "address": "500 N Carpenter Rd, Modesto, CA 95351",
+      "city": "Modesto",
+      "region": "central-valley",
+      "lat": 37.639,
+      "lng": -120.997,
+      "geo": "city",
+      "meetup": "Mitchell's Modesto Harley-Davidson",
+      "destination": "Chicken Ranch Casino, Jamestown",
+      "admission": null,
+      "free": false,
+      "organizer": "Mitchell's Modesto Harley-Davidson",
+      "organizerInstagram": null,
+      "website": "http://mitchellsmodestohd.com/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Mitchell's Modesto Harley-Davidson's annual winter ride, with coffee and donuts at the dealership before the run up to Chicken Ranch Casino.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102972/polar-bear-run-with-mitchell-s-modesto-harley",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Listing site (CycleFish)"
+    },
+    {
       "id": "bike-shed-la-sports-bike-day-2027-01-09",
       "series": "bike-shed-la-sports-bike-day",
       "title": "Sports Bike Day at Bike Shed LA",
@@ -7907,8 +8258,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
-      "statusNote": "Starts at 9 am, not noon (Bike Shed's own calendar).",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -7941,7 +8292,7 @@
       "end": "2027-01-09",
       "startTime": "09:00",
       "endTime": null,
-      "timeNote": "Meet 8 am at Randy's Donuts, kickstands up 9. Second meet 9:30 am at 8693 Irvine Center Dr, Irvine, kickstands up 9:45. Details from a listing (Adam's SoCal Moto Calendar).",
+      "timeNote": "Meet 8 am at Randy's Donuts, kickstands up 9. Second meet 9:30 am at the 7-Eleven at 8693 Irvine Center Dr, Irvine, kickstands up 9:45. Ends at Parts & Labor at the Del Mar Fairgrounds.",
       "venue": "Randy's Donuts (start)",
       "address": "805 W Manchester Blvd, Inglewood, CA 90301",
       "city": "Inglewood",
@@ -7954,11 +8305,11 @@
       "admission": null,
       "free": false,
       "organizer": "Westside Motorcycle Collective",
-      "organizerInstagram": null,
+      "organizerInstagram": "westside_motorcycle_collective",
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DhBHTaQyrmj/",
       "summary": "A group ride down the coast from Inglewood and Irvine to Biltwell's Parts & Labor Expo in Del Mar.",
       "ageLimit": null,
       "rainPlan": null,
@@ -7974,12 +8325,13 @@
         },
         {
           "url": "https://www.instagram.com/p/DhBHTaQyrmj/",
-          "label": "Organizer's Instagram post (linked from the calendar)",
+          "label": "Organizer's Instagram flyer",
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerVerified": "2026-12-19"
     },
     {
       "id": "biker-babes-workshop-2027-01-10",
@@ -9329,7 +9681,7 @@
       "end": "2027-01-23",
       "startTime": "10:00",
       "endTime": "18:00",
-      "timeNote": "Hours aren't posted yet. The Saguaro hotel hosts the pre- and after-parties.",
+      "timeNote": "Show hours aren't posted yet. The kick-off party is Friday, Jan 22, 5 pm to midnight at the Saguaro hotel (drag bingo 5-7, games 9-10); the Saguaro also hosts the after-party.",
       "venue": "Palm Springs Surf Club",
       "address": "1500 S Gene Autry Trail, Palm Springs, CA 92264",
       "city": "Palm Springs",
@@ -9369,9 +9721,14 @@
           "url": "https://www.tickettailor.com/events/paradiseroadshow/2417862",
           "label": "Paradise Road Show 2027 tickets (Tickettailor)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhD9OdME3QA/",
+          "label": "Paradise Road Show on Instagram: kick-off party",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -9717,8 +10074,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Organizer's Instagram",
       "flyerPending": {
         "flyer": "https://static.wixstatic.com/media/c581a4_08cb31b0494040f9bc879f8202d3c26b~mv2.jpeg",
         "flyerSource": "https://www.jcracingproductions.com/2026-flat-track-points-race-series"
@@ -9978,7 +10335,10 @@
       ],
       "lastVerified": "2026-12-14",
       "verifiedVia": "Organizer's website",
-      "flyerPending": null
+      "flyerPending": {
+        "flyer": "https://static.wixstatic.com/media/a8e44c_ae220c6f8b4e4e33a36b3652cd599ae9%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a8e44c_ae220c6f8b4e4e33a36b3652cd599ae9%7Emv2.png",
+        "flyerSource": "https://coloradomotorcycleexpo.com/"
+      }
     },
     {
       "id": "david-mann-chopper-fest-2027-02-06",
@@ -12267,9 +12627,14 @@
           "url": "https://www.nittygrittychoppercitytx.com",
           "label": "Nitty Gritty Chopper City website",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhDs12ZB7wr/",
+          "label": "Nitty Gritty Chopper City on Instagram (Dec 17)",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -13227,8 +13592,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
-      "statusNote": "Moved from April 24-25 to April 17-18, 2027 (organizer's announcement).",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -13452,7 +13817,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerSource": "https://www.babesrideout.com/pages/babes-in-borrego",
       "flyerVerified": "2026-12-07"
@@ -15885,7 +16250,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -17927,6 +18292,53 @@
       ],
       "lastVerified": "2026-12-17",
       "verifiedVia": "District 36 road calendar"
+    },
+    {
+      "id": "party-at-the-pen-west-2027-09-11",
+      "series": "party-at-the-pen-west",
+      "title": "Party At The Pen West",
+      "type": "major-show",
+      "tags": [
+        "bike-show"
+      ],
+      "start": "2027-09-11",
+      "end": "2027-09-12",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "The organizer says registration and updates are coming soon.",
+      "venue": "Old Idaho Penitentiary",
+      "address": null,
+      "city": "Boise, ID",
+      "region": "elsewhere",
+      "lat": null,
+      "lng": null,
+      "geo": null,
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Party At The Pen",
+      "organizerInstagram": "partyatthepenshow",
+      "website": "https://partyatthepenshow.com",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The western edition of Party At The Pen: a vintage and custom motorcycle show inside the Old Idaho Penitentiary in Boise.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DhEWfmRmD6i/",
+          "label": "Party At The Pen on Instagram: 2027 dates",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-19",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "tags": [],
