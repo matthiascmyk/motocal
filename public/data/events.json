@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:36:27.000Z",
+  "updated": "2026-12-21T11:54:46.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -5967,7 +5967,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -6026,7 +6026,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-17"
     },
@@ -6074,8 +6074,53 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's forum thread (BARF)"
+    },
+    {
+      "id": "ocrg-christmas-ride-2026-12-23",
+      "series": "ocrg-christmas-ride",
+      "title": "Christmas Ride (Orange County Riding Group)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "startTime": "18:30",
+      "endTime": null,
+      "timeNote": "Meet at 6 pm at the Starbucks on Beach Blvd in Stanton, kickstands up 6:30. First stop is the Helmsman in Newport Beach for $1 wing Wednesday, then PCH to Long Beach, ending near Ballast Point. Wear your Christmas outfit. Details from the organizer's flyer on Adam's SoCal Moto Calendar.",
+      "venue": "Starbucks (meetup)",
+      "address": "12950 Beach Blvd, Stanton, CA 90680",
+      "city": "Stanton",
+      "region": "greater-la",
+      "lat": 33.802,
+      "lng": -117.993,
+      "geo": "city",
+      "meetup": "Starbucks, 12950 Beach Blvd, Stanton",
+      "destination": "Long Beach (near Ballast Point), by way of the Helmsman in Newport Beach",
+      "admission": null,
+      "free": true,
+      "organizer": "Orange County Riding Group",
+      "organizerInstagram": "orange_countyriding_group",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An evening Christmas ride from Stanton to Newport Beach for wings, then up PCH to Long Beach. Single riders and clubs on any make are welcome; 18 and over.",
+      "ageLimit": "18+",
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226429995",
+          "label": "Adam's SoCal Moto Calendar: OCRG Christmas Ride (with the organizer's flyer)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
     },
     {
       "id": "daygo-moto-senor-grubbys-bike-meet-2026-12-23",
@@ -6124,7 +6169,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-17"
     },
@@ -6172,7 +6217,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6231,7 +6276,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerSource": "https://hbsantaclausride.com/",
@@ -6279,7 +6324,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -6334,7 +6379,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6381,7 +6426,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6431,7 +6476,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6481,8 +6526,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "lifestyle-cycles-bike-shed-breakfast-ride-2026-12-27",
@@ -6536,7 +6581,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -6600,10 +6645,55 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-13",
-      "verifiedVia": "Listing sites (StateRide, CycleFish, LightningCustoms)",
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing sites (Rippin', CycleFish)",
       "flyerSource": "https://www.instagram.com/socalcycleswap/",
       "flyerVerified": "2026-12-14"
+    },
+    {
+      "id": "barf-nerdcon-2026-12-28",
+      "series": "barf-nerdcon",
+      "title": "BARF Bonus NerdCon at Tommy's Joynt",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "startTime": "18:00",
+      "endTime": null,
+      "timeNote": "Dinner at Tommy's Joynt from 6 pm, then drinks down the street at the Ha-Ra Club (875 Geary). Posted on the Bay Area Riders Forum.",
+      "venue": "Tommy's Joynt",
+      "address": "1101 Geary Blvd, San Francisco, CA",
+      "city": "San Francisco",
+      "region": "bay-area",
+      "lat": 37.775,
+      "lng": -122.419,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": true,
+      "organizer": "Bay Area Riders Forum (NerdCon crew)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Bay Area Riders Forum's holiday bonus NerdCon: an open dinner meetup for riders at Tommy's Joynt on Geary, with drinks after.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://bayarearidersforum.com/forums/threads/bonus-nerdcon-12-28-26-6-00.568342/",
+          "label": "BARF thread: Bonus NerdCon 12/28/26 @ 6:00",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Organizer's forum thread (BARF)"
     },
     {
       "id": "socal-norton-club-run-for-the-roses-2026-12-31",
@@ -6713,9 +6803,9 @@
       "tags": [],
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "startTime": "11:00",
-      "endTime": null,
-      "timeNote": "From 11 am at the campground staging area. Off-road and dual-sport riding. Time and place from a listing (The Biker Nation).",
+      "startTime": "08:00",
+      "endTime": "14:00",
+      "timeNote": "Sign-up starts at 8 am the day of; the ride day runs to 2 pm. Off-road and dual-sport riding from the Navajo Flat staging area (Red Hill Rd off Hwy 58). Tri-tip BBQ lunch $15.",
       "venue": "Navajo Flat Campground (Pozo riding area)",
       "address": "11156 Red Hill Rd, Santa Margarita, CA",
       "city": "Pozo",
@@ -6725,22 +6815,27 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "$60 (includes a CCMA membership and an event T-shirt); youth ride free",
       "free": false,
       "organizer": "Central Coast Motorcycle Association",
       "organizerInstagram": null,
       "website": "https://www.pozoriders.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://images.squarespace-cdn.com/content/v1/6a7b217e0f90e83040d087c5/ce3af646-cefd-419a-a0ce-a99939457d8e/260C8ABA-962A-4CF1-8279-7E1E780B9001.PNG",
       "instagramPost": null,
       "summary": "The Central Coast Motorcycle Association's traditional New Year's Day dirt ride in the Pozo and La Panza OHV area.",
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": true,
+      "status": "changed",
+      "statusNote": "Start corrected from 11 am to 8 am sign-up, per the organizer's own calendar and flyer.",
+      "grassroots": false,
       "sources": [
+        {
+          "url": "https://www.pozoriders.com/events-1-1-1/event-one-rg2bh-mx2wm-3ea3j-khawa",
+          "label": "Pozo Riders (CCMA): Hangover Ride - Pozo, Jan 1, 2027",
+          "kind": "organizer"
+        },
         {
           "url": "https://live.rippin.app/meets/ccma-new-year-s-day-ride-aka-the-hangover-pozo-ohv-area-pozo-ca",
           "label": "Rippin listing",
@@ -6752,8 +6847,12 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Listing site (The Biker Nation)"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Organizer's website",
+      "changedAt": "2026-12-21",
+      "flyerSource": "https://www.pozoriders.com/events-1-1-1/event-one-rg2bh-mx2wm-3ea3j-khawa",
+      "flyerVerified": "2026-12-21",
+      "flyerPending": null
     },
     {
       "id": "ccmc-new-year-ride-2027-01-01",
@@ -6789,8 +6888,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
-      "statusNote": "Start moved from 9 am to 10 am.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": true,
       "sources": [
         {
@@ -6848,7 +6947,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -6905,6 +7004,56 @@
       "verifiedVia": "Listing site (CycleFish)"
     },
     {
+      "id": "redding-dirt-riders-new-years-poker-run-2027-01-01",
+      "series": "redding-dirt-riders-new-years-poker-run",
+      "title": "New Year's Day Poker Run (Redding Dirt Riders)",
+      "type": "charity-run",
+      "tags": [],
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "The start time and meeting spot aren't posted yet. The date comes from a listing site (Rippin', citing the AMA event search).",
+      "venue": null,
+      "address": null,
+      "city": "Shasta Lake",
+      "region": "far-north",
+      "lat": 40.68,
+      "lng": -122.37,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Redding Dirt Riders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Redding Dirt Riders club's New Year's Day poker run in the Shasta Lake area.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://live.rippin.app/meets/new-years-day-poker-run-redding-dirt-riders-shasta-lake-ca",
+          "label": "Rippin' listing (source: AMA event search)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://services.americanmotorcyclist.com/CharterAndEventSearch",
+          "label": "AMA charter and event search",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing site (Rippin')"
+    },
+    {
       "id": "lomita-new-years-day-ride-2027-01-01",
       "series": "lomita-new-years-day-ride",
       "title": "New Year's Day Ride (Lomita)",
@@ -6948,8 +7097,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "omc-new-years-day-run-2027-01-01",
@@ -7045,7 +7194,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -7709,17 +7858,17 @@
       "tags": [],
       "start": "2027-01-03",
       "end": "2027-01-03",
-      "startTime": "11:00",
+      "startTime": "12:00",
       "endTime": null,
-      "timeNote": "Details from a listing site (Rippin'); route not posted.",
-      "venue": null,
+      "timeNote": "Meet at 11 am in the Tepeyac Tequila Sports Bar & Grill parking lot, kickstands up at noon. Ride hosted by Ali; all clubs, makes and models welcome. Details from the flyer reposted by California Motorcycle Community and Adam's SoCal Moto Calendar.",
+      "venue": "Tepeyac Tequila Sports Bar & Grill (parking lot)",
       "address": "13131 Crossroads Pkwy S, City of Industry, CA",
       "city": "City of Industry",
       "region": "greater-la",
       "lat": 34.02,
       "lng": -117.959,
       "geo": "city",
-      "meetup": null,
+      "meetup": "Tepeyac Tequila Sports Bar & Grill, 13131 Crossroads Pkwy S, City of Industry",
       "destination": null,
       "admission": null,
       "free": false,
@@ -7741,10 +7890,20 @@
           "url": "https://live.rippin.app/meets/new-year-ride-calibikenights-13131-crossroads-pkwy-s-city-of-industry-ca",
           "label": "Rippin listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhJ4grvB918/",
+          "label": "California Motorcycle Community repost of the flyer",
+          "kind": "community"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
+          "label": "Adam's SoCal Moto Calendar (Teamup)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Event flyer (reposted by California Motorcycle Community)"
     },
     {
       "id": "oceanside-westside-hq-ride-2027-01-03",
@@ -7843,8 +8002,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar, CMR)"
     },
     {
       "id": "westside-motorcycle-collective-hq-party-2027-01-03",
@@ -7960,7 +8119,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -8057,7 +8216,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -8106,6 +8265,60 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "beachside-moto-club-ride-2027-01-09",
+      "series": "beachside-moto-club-ride",
+      "title": "Beachside Moto Club Saturday Group Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "10:30",
+      "endTime": null,
+      "timeNote": "Meet at 9 am at Thunder Road Cafe, kickstands up 10:30, ride to Brewyard Beer Co. in Glendale. Times and places from the club's flyer.",
+      "venue": "Thunder Road Cafe (meetup)",
+      "address": "7253 Santa Monica Blvd, West Hollywood, CA 90046",
+      "city": "West Hollywood",
+      "region": "greater-la",
+      "lat": 34.09,
+      "lng": -118.362,
+      "geo": "city",
+      "meetup": "Thunder Road Cafe, 7253 Santa Monica Blvd, West Hollywood",
+      "destination": "Brewyard Beer Co., 906 Western Ave, Glendale",
+      "admission": null,
+      "free": true,
+      "organizer": "Beachside Moto Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Beachside Moto Club's first ride of 2027: a Saturday morning run from Thunder Road Cafe in West Hollywood to Brewyard Beer Co. in Glendale. Everyone is welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226357950",
+          "label": "Adam's SoCal Moto Calendar: Beachside Moto Club January Ride (with the club's flyer)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgsaxYfRP5i/",
+          "label": "Beachside Moto Club's Instagram post",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgsaxYfRP5i/",
+        "flyerSource": "https://www.instagram.com/p/DgsaxYfRP5i/"
+      }
     },
     {
       "id": "biltwell-parts-labor-2027-01-09",
@@ -8179,7 +8392,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -8533,8 +8746,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "socal-norton-club-old-place-2027-01-10",
@@ -9184,6 +9397,56 @@
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
+      "id": "cerberus-kickstands-coffee-2027-01-16",
+      "series": "cerberus-kickstands-coffee",
+      "title": "Kickstands & Coffee (Cerberus On Two)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "timeNote": "Third Saturday of every month, 10 am to noon. Meet at the back of the lot. Tips go to a wild burro charity. Details from the organizer's flyer on Adam's SoCal Moto Calendar.",
+      "venue": "Saboree Breakfast and Brunch",
+      "address": "12630 Perris Blvd, Moreno Valley, CA 92553",
+      "city": "Moreno Valley",
+      "region": "inland-desert",
+      "lat": 33.937,
+      "lng": -117.23,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": true,
+      "organizer": "Cerberus On Two",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly morning coffee meet for riders at Saboree in Moreno Valley, and a launch point for rides after.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226369243",
+          "label": "Adam's SoCal Moto Calendar: Kickstands & Coffee (with the organizer's flyer)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhL-3Jxyh47/",
+          "label": "Cerberus On Two's Instagram post",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "lifestyle-cycles-rainbow-oaks-ride-2027-01-16",
       "series": "lifestyle-cycles-group-ride",
       "title": "Lifestyle Cycles Group Ride to Rainbow Oaks Restaurant",
@@ -9230,8 +9493,62 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-12",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "national-city-hd-steel-horse-ride-2027-01-16",
+      "series": "national-city-hd-steel-horse-ride",
+      "title": "Steel Horse Saturday (National City Harley-Davidson)",
+      "type": "run",
+      "tags": [
+        "bike-show",
+        "vendors",
+        "live-music"
+      ],
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "10:00",
+      "endTime": "14:00",
+      "timeNote": "9 am to 2 pm at the dealership, kickstands up at 10 for the third-Saturday community ride. Details from the dealer's event page as quoted on Adam's SoCal Moto Calendar.",
+      "venue": "National City Harley-Davidson",
+      "address": "3201 Hoover Ave, National City, CA 91950",
+      "city": "National City",
+      "region": "san-diego",
+      "lat": 32.678,
+      "lng": -117.099,
+      "geo": "city",
+      "meetup": "National City Harley-Davidson, 3201 Hoover Ave",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Vision Culture Foundation and National City Harley-Davidson",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A third-Saturday community ride plus a mural launch, custom chopper and bike show, classic cars and lowriders, vendors and live music. All bikes welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226020527",
+          "label": "Adam's SoCal Moto Calendar: Steel Horse Saturday",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://nationalcityhd.com/event/53990/steel-horse-saturday-january-16-2027",
+          "label": "National City H-D event page",
+          "kind": "venue"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "bike-shed-la-american-v-twins-2027-01-17",
@@ -9333,7 +9650,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
@@ -9383,8 +9700,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-11",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "sdhd-throttle-into-the-new-year-ride-2027-01-17",
@@ -9433,7 +9750,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -11428,6 +11745,56 @@
       "flyerSource": "https://www.hellfest.com/"
     },
     {
+      "id": "cerberus-kickstands-coffee-2027-02-20",
+      "series": "cerberus-kickstands-coffee",
+      "title": "Kickstands & Coffee (Cerberus On Two)",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "timeNote": "Third Saturday of every month, 10 am to noon. Meet at the back of the lot. Tips go to a wild burro charity. Details from the organizer's flyer on Adam's SoCal Moto Calendar.",
+      "venue": "Saboree Breakfast and Brunch",
+      "address": "12630 Perris Blvd, Moreno Valley, CA 92553",
+      "city": "Moreno Valley",
+      "region": "inland-desert",
+      "lat": 33.937,
+      "lng": -117.23,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": true,
+      "organizer": "Cerberus On Two",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly morning coffee meet for riders at Saboree in Moreno Valley, and a launch point for rides after.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226369243",
+          "label": "Adam's SoCal Moto Calendar: Kickstands & Coffee (with the organizer's flyer)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhL-3Jxyh47/",
+          "label": "Cerberus On Two's Instagram post",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "mama-tried-2027-02-20",
       "series": "mama-tried",
       "title": "Mama Tried Motorcycle Show",
@@ -11865,8 +12232,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Organizer's website (2026 edition)"
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Organizer's website (still shows 2026)"
     },
     {
       "id": "daytona-bike-week-2027-03-05",
@@ -15093,7 +15460,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -15138,7 +15505,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -15226,7 +15593,7 @@
       "rainPlan": null,
       "camping": "Cash only at the campground, no reservations",
       "status": "expected",
-      "statusNote": "2027 dates aren't announced. Bus City runs the weekend before Memorial Day (May 15 to 18 in 2025), so this sits on May 20 to 23.",
+      "statusNote": "2027 dates aren't announced. Bus City runs the weekend before Memorial Day (May 14 to 17 in 2026, May 15 to 18 in 2025), so this sits on May 20 to 23.",
       "grassroots": true,
       "sources": [
         {
@@ -15238,9 +15605,14 @@
           "url": "https://vwcamperfamily.ning.com/events/bus-city-xv",
           "label": "VW Camper Family: Bus City XV (2023)",
           "kind": "community"
+        },
+        {
+          "url": "https://happeningnext.com/event/bus-city-nor-cal-xviii-eid3a0d8bjd4o",
+          "label": "HappeningNext: Bus City Nor Cal XVIII (May 14-17, 2026)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)",
       "flyerPending": null
     },
@@ -15528,7 +15900,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The 2026 run was the last Saturday of May (May 30).",
       "grassroots": false,
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "id": "db-motorcycle-fun-run-2027-05-29",
       "title": "DB Motorcycle Fun Run",
       "type": "charity-run",
@@ -16033,7 +16405,7 @@
       "status": "expected",
       "statusNote": "2027 dates aren't announced. The 32nd rally ran Friday and Saturday, June 12-13, 2026.",
       "grassroots": true,
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "id": "vampires-mc-santa-cruz-rally-2027-06-11",
       "title": "Vampires MC Santa Cruz Rally",
       "type": "campout",
@@ -16762,7 +17134,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "AMA series page (2026 schedule)"
     },
     {
@@ -16874,7 +17246,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -16926,7 +17298,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "SF Pride website (parade dates)"
     },
     {
@@ -17087,7 +17459,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Local news (BenitoLink)"
     },
     {
@@ -17863,7 +18235,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -18105,7 +18477,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)",
       "flyerPending": null
     },
@@ -18153,7 +18525,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -18915,7 +19287,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -19454,7 +19826,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -20088,7 +20460,7 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "Organizer's website (2026 edition)"
     },
     {
@@ -20210,7 +20582,7 @@
       "status": "expected",
       "statusNote": "2027 date isn't announced. The run has gone every year since 2000, the weekend before Thanksgiving.",
       "grassroots": true,
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "id": "west-marin-toy-run-2027-11-21",
       "title": "West Marin Toy Run",
       "type": "charity-run",
@@ -20278,7 +20650,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-21",
       "verifiedVia": "AMA series page (2026 schedule)"
     },
     {

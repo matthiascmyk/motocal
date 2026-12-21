@@ -365,50 +365,6 @@
       ]
     },
     {
-      "id": "sacramento-toy-run-2026-12-20",
-      "title": "Sacramento Toy Run",
-      "type": "charity-run",
-      "start": "2026-12-20",
-      "end": null,
-      "city": "Sacramento",
-      "region": "sacramento",
-      "venue": null,
-      "organizer": null,
-      "firstSeen": "2026-12-10",
-      "sightings": [
-        {
-          "source": "BARF forum reply",
-          "url": null,
-          "seen": "2026-12-10",
-          "details": "Only a forum reply mentions Dec 20; no organizer page found."
-        },
-        {
-          "source": "Web search and page reads",
-          "url": null,
-          "seen": "2026-12-13",
-          "details": "Searched again; found only past Sacramento runs (Shriners Rally4Kids on Dec 7, 2025, and a 2021 edition). Nothing dated Dec 20, 2026."
-        },
-        {
-          "source": "BARF Old Sac Theater of Lights thread",
-          "url": "https://www.bayarearidersforum.com/forums/threads/old-sac-theater-of-lights-12-20-26-from-livermore.568249/",
-          "seen": "2026-12-14",
-          "details": "A Dec 3 reply calls Dec 20 'the day of the Sacto Toy run'. Still no organizer page, place or time."
-        },
-        {
-          "source": "Statewide calendar, Rippin, Meetup and BARF re-read",
-          "url": null,
-          "seen": "2026-12-17",
-          "details": "Still nothing for Dec 20 beyond the forum reply."
-        },
-        {
-          "source": "Statewide feeds re-read (Teamup, Rippin', Pops N Bangs, CycleFish)",
-          "url": null,
-          "seen": "2026-12-19",
-          "details": "Still nothing for Dec 20 beyond the forum reply. Drop after tomorrow."
-        }
-      ]
-    },
-    {
       "id": "friends-of-steve-mcqueen-show-2027",
       "title": "Friends of Steve McQueen Car & Motorcycle Show",
       "type": "ride-in-show",
@@ -645,38 +601,6 @@
           "url": "https://pokinbears.com/info",
           "seen": "2026-12-14",
           "details": "Three-day chopper campout near Salida, Colorado, Memorial Day weekend (Fri May 28 to Sun May 30, 2027); gate 3 pm Friday; ride-in $20 ahead, $30 at the gate; pack rides, chopper drags, music; proceeds to BikerDown Colorado. Held as a scope call: out of state and probably smaller than the majors list."
-        }
-      ]
-    },
-    {
-      "id": "litas-oc-holiday-ride-2026-12-19",
-      "title": "The Litas OC Holiday Ride",
-      "type": "run",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "city": null,
-      "region": "greater-la",
-      "venue": null,
-      "organizer": "The Litas Orange County",
-      "firstSeen": "2026-12-14",
-      "sightings": [
-        {
-          "source": "Adam's SoCal Moto Calendar (Teamup)",
-          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
-          "seen": "2026-12-14",
-          "details": "Sat Dec 19, noon. Women's holiday parade ride through Orange County, beginner/intermediate, surface streets only; 'more details coming soon' on @thelitasorangecounty. No meetup spot yet."
-        },
-        {
-          "source": "Adam's SoCal Moto Calendar",
-          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
-          "seen": "2026-12-17",
-          "details": "Two days out and still no meetup spot."
-        },
-        {
-          "source": "Adam's SoCal Moto Calendar (live feed)",
-          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
-          "seen": "2026-12-19",
-          "details": "Day of the ride and the calendar still says only 'Orange County, CA'. Drop after today."
         }
       ]
     },
@@ -1133,6 +1057,69 @@
         }
       ],
       "note": "Scope call for Matthias: a dealer-run, ticketed ADV camping weekend. It reads like a rally, but it may be the kind of paid ADV ride he takes down. Not listed."
+    },
+    {
+      "id": "animal-memorial-poker-run-chico-2027",
+      "title": "2nd Annual \"Animal\" Memorial Poker Run",
+      "type": "charity-run",
+      "start": null,
+      "end": null,
+      "city": "Chico",
+      "region": "far-north",
+      "venue": "Sierra Steel Harley-Davidson, 1501 Mangrove Ave",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "California Motorcycle Community (Instagram repost)",
+          "url": "https://www.instagram.com/p/DhGOoTFBu5V/",
+          "seen": "2026-12-21",
+          "details": "Flyer: registration 9:30 am at Sierra Steel H-D, kickstands up 10:30, $20 single / $35 couple, after party; proceeds to the family. The flyer's date wasn't readable and the caption gives none."
+        }
+      ],
+      "note": "Add once the date turns up (the organizer's own post or Sierra Steel H-D's events page).",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "fresno-burrito-run-2027",
+      "title": "Burrito run (Fresno, Starbucks at Herndon and 99)",
+      "type": "run",
+      "start": null,
+      "end": null,
+      "city": "Fresno",
+      "region": "central-valley",
+      "venue": "Starbucks, Herndon Ave & Hwy 99",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "California Motorcycle Community (Instagram repost)",
+          "url": "https://www.instagram.com/p/DhKDtI6hkPJ/",
+          "seen": "2026-12-21",
+          "details": "Flyer OCR reads '...RRITO', 'Starbucks Herndon & 99', 'Good rides, great food, good times' and possibly 'Jan. 15'. No readable date."
+        }
+      ],
+      "note": "Probably a January ride; confirm the date and host.",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "adventure-dirt-riders-rides-2027",
+      "title": "Adventure Dirt Riders dual-sport rides (Sacramento area)",
+      "type": "run",
+      "start": "2027-01-02",
+      "end": null,
+      "city": "Sacramento area",
+      "region": "sacramento",
+      "venue": null,
+      "organizer": "Adventure Dirt Riders",
+      "sightings": [
+        {
+          "source": "Adventure Dirt Riders (Meetup)",
+          "url": "https://www.meetup.com/adventuredirtriders/",
+          "seen": "2026-12-21",
+          "details": "'Save the date (weather permitting)' rides on Sat Jan 2, Jan 16, Jan 30 and Feb 13, 2027, 8:30 am, location to be announced. Recent rides started from West Sacramento and Folsom."
+        }
+      ],
+      "note": "List each ride once its meeting spot is posted.",
+      "firstSeen": "2026-12-21"
     }
   ]
 }

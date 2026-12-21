@@ -1423,9 +1423,30 @@
       "addedBy": "scout",
       "addedOn": "2026-12-19",
       "active": true
+    },
+    {
+      "id": "pozo-riders-ccma",
+      "kind": "organizer",
+      "url": "https://www.pozoriders.com/events-1-1-1",
+      "label": "Pozo Riders / Central Coast Motorcycle Association calendar (Hangover Ride, Nathan Woods Memorial Poker Run)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-21",
+      "active": true
+    },
+    {
+      "id": "adventure-dirt-riders",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/adventuredirtriders/",
+      "label": "Adventure Dirt Riders (Sacramento-area dual-sport and ADV group rides on Meetup; routes posted a few days ahead)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-21",
+      "active": true
     }
   ],
   "instagram": [
+    "den_is_the_menace",
+    "beachsidemotoclub",
+    "orange_countyriding_group",
     "ca_motorcycle_community",
     "drocdesmo",
     "liliesofthevalleymoto",
