@@ -266,6 +266,7 @@ const ROCK_LIST = ["rock1", "rock2", "rock3", "rock4"];
 let MZ = null; // live arrangement
 function arrange(name) {
   const S = SONGS[name]; if (!S) return null;
+  if (S.comp) return { name, S, comp: true, form: S.form, sec: 0, bar: 0, step: 0, solo: null };
   const sc = SCALES[S.scale], form = S.form.slice();
   // shuffle the middle of the form a little so the order changes each time round
   for (let i = 1; i < form.length - 1; i++) if (Math.random() < 0.3) { const j = 1 + Math.floor(Math.random() * (form.length - 2)); [form[i], form[j]] = [form[j], form[i]]; }
@@ -286,6 +287,7 @@ function makeRiff(sc) { // a guitar riff on low strings: scale degrees + rests, 
 }
 const degNote = (sc, d) => { const n = sc.length, o = Math.floor(d / n), i = ((d % n) + n) % n; return sc[i] + o * 12; };
 function playSong(name, force) {
+  if (name === "ride" && G && G.lvl <= 12) name = "anthem";
   if (name === "ride") name = ROCK_LIST[((G && G.lvl) || Math.floor(Math.random() * 4)) % ROCK_LIST.length];
   if (!AU) { pendingSong = name; return; }
   if (AU.song === name && !force) return; AU.song = name; MZ = arrange(name); AU.next = AC.currentTime + 0.12;
@@ -301,6 +303,7 @@ function guitarBus() {
 }
 function schedule() {
   if (!AU || !MZ || !SET.music) { if (AU) AU.next = AC.currentTime + 0.05; return; }
+  if (MZ.comp) return compSchedule();
   const Z = MZ, S = Z.S, sc = Z.sc, dt = 60 / S.bpm / 4;
   while (AU.next < AC.currentTime + 0.18) {
     const i = Z.step % 16, sw = (i % 2 === 1 ? (S.swing || 0) * dt : 0), t = AU.next + sw;
@@ -348,7 +351,8 @@ function schedule() {
 }
 function drum(d, t) {
   const b = AU.music;
-  if (d === "k") { tone("sine", 120, t, 0.18, 0.55, { slide: 40, bus: b }); tone("triangle", 60, t, 0.12, 0.3, { bus: b }); }
+  if (d === "k2") { tone("sine", 105, t, 0.09, 0.32, { slide: 45, bus: b }); tone("triangle", 55, t, 0.06, 0.15, { bus: b }); }
+  else if (d === "k") { tone("sine", 120, t, 0.18, 0.55, { slide: 40, bus: b }); tone("triangle", 60, t, 0.12, 0.3, { bus: b }); }
   else if (d === "s") { tone("triangle", 200, t, 0.1, 0.28, { slide: 130, bus: b }); snap(t, 0.12, 0.16); }
   else if (d === "h") snap(t, 0.03, 0.035, 7000);
   else if (d === "o") snap(t, 0.12, 0.03, 6000);
@@ -377,6 +381,124 @@ function lead(kind, note, t, dur, hot) {
 }
 function duck(on) { if (!AU) return; AU.duck = on; setVol(); }
 
+// ---------- two composed originals: "Open Throttle" (levels 1 to 12) and "Black Mass on the 395" (the devil) ----------
+// Written note by note for this game. Each section is a list of bars; each bar is a list of events on a 16-step grid.
+// Event kinds: p power chord, m palm mute, t tremolo note (repeats every 16th), l lead note, b bass note, x stab with a long ring.
+const SONG_ANTHEM = (() => {
+  const A = 45, G = 43, F = 41, C = 48, D = 50, E = 52;
+  const ev = (s, k, n, len, v) => ({ s, k, n, len, v: v == null ? 1 : v });
+  // the main riff: pedal A, climbing stabs
+  const riffBar = (alt) => alt
+    ? [ev(0, "p", A, 2), ev(3, "p", A, 1), ev(6, "p", G, 2), ev(8, "p", A, 2), ev(10, "p", G, 1), ev(12, "p", F, 2), ev(14, "p", G, 2)]
+    : [ev(0, "p", A, 2), ev(3, "p", A, 1), ev(6, "p", G, 2), ev(8, "p", A, 2), ev(10, "p", C, 1), ev(11, "p", C, 1), ev(12, "p", D, 2), ev(14, "p", E, 2)];
+  const bassFollow = bar => bar.filter(e => e.k === "p" || e.k === "m" || e.k === "x").map(e => ev(e.s, "b", e.n - 12, e.len));
+  const mutes = (root, accent) => { const o = []; for (let s = 0; s < 16; s += 2) o.push(ev(s, "m", root, 1, s === 0 || (accent && s === 10) ? 1 : 0.6)); return o; };
+  const L = (pairs) => pairs.map(([s, n, len]) => ev(s, "l", n, len));
+  // verse melody, A minor, over A A F G | A A F G
+  const verseLead = [
+    L([[4, 64, 2], [6, 64, 2], [8, 67, 4], [12, 64, 4]]),
+    L([[0, 62, 4], [4, 60, 2], [6, 62, 2], [8, 64, 8]]),
+    L([[0, 69, 2], [2, 67, 2], [4, 65, 4], [8, 64, 4], [12, 60, 4]]),
+    L([[0, 62, 6], [6, 59, 2], [8, 62, 8]]),
+    L([[4, 64, 2], [6, 64, 2], [8, 69, 4], [12, 67, 4]]),
+    L([[0, 64, 4], [4, 62, 2], [6, 64, 2], [8, 60, 8]]),
+    L([[0, 69, 2], [2, 72, 2], [4, 69, 4], [8, 67, 4], [12, 65, 4]]),
+    L([[0, 67, 4], [4, 69, 2], [6, 71, 2], [8, 67, 8]]),
+  ];
+  const verseRoots = [A, A, F, G, A, A, F, G];
+  // the chorus: the big open-road lift, F C G A
+  const chorusRoots = [F, C, G, A, F, C, G, A];
+  const chorusLead = [
+    L([[0, 69, 4], [4, 72, 4], [8, 74, 8]]),
+    L([[0, 76, 6], [6, 74, 2], [8, 72, 8]]),
+    L([[0, 74, 4], [4, 71, 4], [8, 67, 4], [12, 69, 4]]),
+    L([[0, 69, 12], [12, 76, 4]]),
+    L([[0, 69, 4], [4, 72, 4], [8, 74, 4], [12, 77, 4]]),
+    L([[0, 76, 8], [8, 79, 4], [12, 76, 4]]),
+    L([[0, 74, 4], [4, 76, 4], [8, 74, 4], [12, 71, 4]]),
+    L([[0, 69, 16]]),
+  ];
+  const chorusGtr = r => [ev(0, "x", r, 7), ev(7, "p", r, 1, 0.7), ev(8, "x", r, 6), ev(14, "p", r, 1, 0.8), ev(15, "p", r, 1, 0.8)];
+  const sec = {
+    intro: { drums: ["................", "..h...h...h...hh", "k.h.s.h.k.k.s.h.", "k.h.s.h.k.h.ssss"], bars: [0, 1, 2, 3].map(b => { const r = riffBar(b === 3); return b < 2 ? r : r.concat(bassFollow(r)); }) },
+    riff: { drums: ["k.h.s.hkk.h.s.h.", "k.h.s.hkk.h.s.h.", "k.h.s.hkk.h.s.h.", "k.h.s.hkk.h.sss."], bars: [0, 1, 2, 3].map(b => { const r = riffBar(b === 3); return r.concat(bassFollow(r)); }) },
+    verse: { drums: ["k.h.s.h.k.k.s.h.", "k.h.s.h.k.k.s.h.", "k.h.s.h.k.k.s.h.", "k.h.s.h.k.k.s.ho", "k.h.s.h.k.k.s.h.", "k.h.s.h.k.k.s.h.", "k.h.s.h.k.k.s.h.", "k.h.s.h.s.ssssss"],
+      bars: verseRoots.map((r, b) => mutes(r, b % 4 === 3).concat(bassFollow(mutes(r)), verseLead[b])) },
+    chorus: { drums: ["kohks.hokohks.ho", "kohks.hokohks.ho", "kohks.hokohks.ho", "kohks.hokohks.ho", "kohks.hokohks.ho", "kohks.hokohks.ho", "kohks.hokohks.ho", "k.hks.h.sss.s.ss"], crash: [0, 4],
+      bars: chorusRoots.map((r, b) => chorusGtr(r).concat(bassFollow(mutes(r)), chorusLead[b])) },
+    solo: { drums: ["k.hks.h.k.hks.h."], solo: { scale: [0, 3, 5, 7, 10], root: 57 },
+      bars: verseRoots.map(r => mutes(r).concat(bassFollow(mutes(r)))) },
+    brk: { drums: ["k.......s.......", "k.......s.......", "k.......s...k.k.", "k...s...s.ssssss"],
+      bars: [A, F, G, E].map(r => [ev(0, "x", r, 14), ev(0, "b", r - 12, 14)]) },
+  };
+  return { comp: true, bpm: 140, sec, form: ["intro", "riff", "verse", "chorus", "riff", "verse", "chorus", "solo", "brk", "chorus", "chorus", "riff"] };
+})();
+
+const SONG_THRASH = (() => {
+  const E = 52, F = 53, Fs = 54, G = 55, As = 58, C = 48, B = 47, D = 50;
+  const ev = (s, k, n, len, v) => ({ s, k, n, len, v: v == null ? 1 : v });
+  const trem = (runs) => runs.flatMap(([from, to, n]) => { const o = []; for (let s = from; s < to; s++) o.push(ev(s, "t", n, 1, s % 4 === 0 ? 1 : 0.75)); return o; });
+  const bassOf = bar => bar.filter(e => e.k !== "l").map(e => ev(e.s, "b", e.n - 12, e.len));
+  // the climb: chromatic E F F# G, then back down, tritone stab to finish the phrase
+  const climb = [
+    trem([[0, 8, E], [8, 12, F], [12, 16, Fs]]),
+    trem([[0, 8, G], [8, 12, Fs], [12, 16, F]]),
+    trem([[0, 8, E], [8, 12, F], [12, 16, Fs]]),
+    trem([[0, 8, As]]).concat([ev(8, "x", E, 3), ev(12, "x", E, 2), ev(14, "p", F, 2)]),
+  ];
+  const gallop = (end) => [ev(0, "m", E, 1), ev(2, "m", E, 1), ev(3, "m", E, 1), ev(4, "m", E, 1), ev(6, "m", E, 1), ev(7, "m", E, 1), ev(8, "m", E, 1), ev(10, "m", E, 1), ev(11, "m", E, 1), ev(12, "x", end, 4)];
+  const blast = [trem([[0, 2, E], [2, 4, F], [4, 6, E], [6, 8, F], [8, 10, E], [10, 12, F], [12, 14, Fs], [14, 16, G]]), trem([[0, 2, As], [2, 4, G], [4, 6, As], [6, 8, G], [8, 16, E]])];
+  const breakdown = [
+    [ev(0, "x", E, 5), ev(6, "x", F, 2), ev(8, "p", E, 2), ev(12, "x", G, 4)],
+    [ev(0, "x", E, 5), ev(6, "x", F, 2), ev(8, "p", E, 2), ev(12, "x", As, 4)],
+    [ev(0, "x", E, 5), ev(6, "x", F, 2), ev(8, "p", E, 2), ev(12, "x", G, 2), ev(14, "x", Fs, 2)],
+    [ev(0, "x", F, 6), ev(6, "x", E, 10)],
+  ];
+  const K16 = "kkkkkkkkkkkkkkkk";
+  const sec = {
+    intro: { drums: ["c...............", "s.s.s.s.ssssssss"], bars: [[ev(0, "x", E, 15), ev(0, "b", E - 12, 15)], [ev(0, "p", E, 1), ev(4, "p", E, 1), ev(8, "p", F, 1), ev(12, "p", Fs, 1), ev(14, "p", G, 1)]] },
+    riffA: { drums: ["....s.......s..."], kick: K16, crash: [0], bars: climb.map(b => b.concat(bassOf(b))) },
+    gallop: { drums: ["k.s.k.s.k.s.k.s."], crash: [0], bars: [C, As, B, F].map(r => { const b = gallop(r); return b.concat(bassOf(b)); }) },
+    blast: { drums: ["sss.sss.sss.ssss"], kick: K16, crash: [0, 1], bars: blast.map(b => b.concat(bassOf(b))) },
+    breakdown: { drums: ["k..k..k.s.......", "k..k..k.s.......", "k..k..k.s.......", "k..k..k.s.ssssss"], crash: [0], bars: breakdown.map(b => b.concat(bassOf(b))) },
+    solo: { drums: ["....s.......s..."], kick: K16, solo: { scale: [0, 1, 4, 5, 7, 8, 10], root: 64, fast: true }, bars: [0, 1, 2, 3].map(() => { const b = trem([[0, 16, E]]); b.forEach(e => e.v *= 0.6); return b.concat(bassOf(b)); }) },
+  };
+  return { comp: true, bpm: 190, sec, form: ["intro", "riffA", "riffA", "gallop", "blast", "riffA", "breakdown", "solo", "gallop", "riffA"] };
+})();
+SONGS.anthem = SONG_ANTHEM; SONGS.thrash = SONG_THRASH;
+
+function compSchedule() {
+  const Z = MZ, S = Z.S, dt = 60 / S.bpm / 4;
+  while (AU.next < AC.currentTime + 0.18) {
+    const i = Z.step % 16, t = AU.next;
+    if (i === 0 && Z.step > 0) { Z.bar++; if (Z.bar >= S.sec[Z.form[Z.sec]].bars.length) { Z.bar = 0; Z.sec = (Z.sec + 1) % Z.form.length; Z.solo = null; } }
+    const sn = Z.form[Z.sec], sec = S.sec[sn], bar = sec.bars[Z.bar];
+    // drums
+    const dp = sec.drums[Z.bar % sec.drums.length], d = dp[i];
+    if (d && d !== ".") drum(d, t);
+    if (sec.kick && sec.kick[i] === "k") drum("k2", t);
+    if (i === 0 && sec.crash && sec.crash.includes(Z.bar)) drum("c", t);
+    // instruments
+    for (const e of bar) if (e.s === i) compEvent(e, t, dt);
+    // solo lines, written fresh each time round from the section's scale
+    if (sec.solo) {
+      if (!Z.solo) { const sc = sec.solo.scale, o = []; let deg = 4; for (let k = 0; k < 64; k++) { if (sec.solo.fast || k % 2 === 0 || Math.random() < 0.3) { deg = clamp(deg + pick([-2, -1, -1, 1, 1, 2, 3]), 0, sc.length * 2); o.push(deg); } else o.push(null); } Z.solo = o; }
+      const n = Z.solo[(Z.bar % 4) * 16 + i];
+      if (n != null) { const sc = sec.solo.scale, note = sec.solo.root + sc[n % sc.length] + 12 * Math.floor(n / sc.length); compEvent({ k: "l", n: note, len: sec.solo.fast ? 1 : 2, v: 1, hot: true }, t, dt); }
+    }
+    Z.step++; AU.next += dt;
+  }
+}
+function compEvent(e, t, dt) {
+  const bus = AU.music;
+  if (e.k === "p") power(e.n, t, dt * e.len * 1.05, e.v);
+  else if (e.k === "x") power(e.n, t, dt * e.len * 1.1, 1.05 * e.v);
+  else if (e.k === "m") { const g = guitarBus(); for (const iv of [0, 7]) tone("sawtooth", mf(e.n - 12 + iv), t, dt * 0.8, 0.2 * e.v, { bus: g, lp: 900, det: rnd(-5, 5) }); }
+  else if (e.k === "t") { const g = guitarBus(); tone("sawtooth", mf(e.n), t, dt * 0.95, 0.2 * e.v, { bus: g, det: rnd(-4, 4) }); tone("sawtooth", mf(e.n - 12), t, dt * 0.95, 0.12 * e.v, { bus: g, det: rnd(-4, 4) }); }
+  else if (e.k === "b") { tone("triangle", mf(e.n - 12), t, dt * Math.max(1, e.len) * 1.1, 0.2, { bus }); tone("sawtooth", mf(e.n - 12), t, dt * Math.max(1, e.len) * 0.9, 0.06, { lp: 420, bus }); }
+  else if (e.k === "l") { const g = guitarBus(); tone("sawtooth", mf(e.n + 12), t, dt * e.len * 1.1, e.hot ? 0.17 : 0.13, { bus: g, det: 4 }); tone("square", mf(e.n + 12), t, dt * e.len, 0.045, { bus: g, det: -6 }); }
+}
+
 // ---------- materials ----------
 const MAT = {
   lit: new THREE.MeshLambertMaterial({ vertexColors: true }),
@@ -385,9 +507,9 @@ const MAT = {
 };
 const CHROME = "#e4e6ee", DARK = "#18181b", TIRE = "#131313", BLACK = "#0c0c0e";
 const PAINTS = [
-  { n: "CANDY APPLE RED", c: ["#ff4a3a", "#b0101a"], s: "#f0c840" },
+  { n: "CHEMICAL CANDY APPLE RED", c: ["#ff4a3a", "#b0101a"], s: "#f0c840" },
   { n: "METALFLAKE PURPLE", c: ["#c070ff", "#6a1cb0"], s: "#f4f4f4" },
-  { n: "FLAT BLACK PRIMER", c: ["#4a4a50", "#2a2a2e"], s: "#a01818" },
+  { n: "FLAT BLACK PLASTIDIP", c: ["#4a4a50", "#2a2a2e"], s: "#a01818" },
   { n: "HOT ROD FLAMES", c: ["#3a3ab0", "#18187a"], s: "#ffb030", flames: true },
   { n: "SALT FLATS BLUE", c: ["#7ac8ff", "#2a82e0"], s: "#ffffff" },
   { n: "SEAFOAM AND CREAM", c: ["#9ae8cc", "#4aa888"], s: "#fff4dc" },
@@ -864,12 +986,12 @@ function makeDesertTort(sepLegs) {
 // ---------- the run: 18 levels, same titles as the 32-bit version ----------
 const LEVELS = 15, BAJA = 16, FINAL = 18, BOSS = 13, CHASE = 14, PEACE = 15, WAR_LEVEL = 8, PAN_LEVEL = 10;
 const TITLES = [null, "Sunrise on Speed", "Born Too Loose", "When the Loctite Runs Dry", "Idle Hands Are the Hogcranker's Plaything", "Fuck a Knuck", "Jerry Springer",
-  "Mama Barely Tried", "Satan's Sissybar", "Rigid Rear, Rough Road", "Did I Tighten My Axle Nut?", "...That Noise Is Back", "Bad Moon Over Barstow",
-  "The Devil's Road", "Stars and Stripes Forever", "Superbloom", "Hold Fast", "Run What You Brung", "Cheap Tacos, Cold Beer"];
-const SUBS = [null, "The sun comes up. So do you.", "Biketokers posted up. Link in bio.", "The pigs are up. So is the coffee.", "Baggers drifting. Keep your line.", "High noon. The tar is soft.",
-  "Gas stop ahead. Somebody's watching.", "Red rock afternoon. Keep it pinned.", "Gas just doubled. Earn it back.", "No suspension. No mercy.", "A guy on the shoulder is waving a wrench.",
-  "Dusk. The desert gets loud.", "The moon is the wrong color.", "He throws fire. Keep riding.", "The pig is on your tail.", "Nothing can hurt you here.",
-  "The border. Then the dirt.", "Burros don't move for anybody.", "The road runs out at the sea."];
+  "Mama Barely Tried", "Stop for Tortoises", "Rigid Rear, Rough Road", "Did I Tighten My Axle Nut?", "...That Noise Is Back", "Bad Moon Over Barstow",
+  "The Devil's Road", "Born to Be Wild", "Superbloom", "Hold Fast", "Run What You Brung", "Beer at Last"];
+const SUBS = [null, "", "", "The pigs are up.", "", "High noon. The tar is soft.",
+  "", "", "You'll be rewarded in the afterlife", "", "A guy on the shoulder is waving a wrench.",
+  "", "", "He throws fire.", "The pig is on your tail.", "Nothing can hurt you here.",
+  "The border.  Slow for speed bumps and perrocitos.", "Burros don't move for anybody.", "The road runs out at the sea."];
 // time of day / palette per level
 const PAL = {
   dawn:   { top: "#3a4a8a", hor: "#ffb070", fog: "#e8a878", fn: 70, ff: 420, sun: "#ffc890", si: 0.85, el: 0.12, az: 0.35, hs: "#ffd8b0", hg: "#6a4a3a", hi: 0.75, sand: "#d0a070", far: "#b08060", road: "#4a4648", sh: "#b89068", mtn: "#8a6a8a", night: 0 },
@@ -898,7 +1020,7 @@ const DECO = {
 };
 const BOARDS = {
   dawn: [["LAST GAS", "80 MILES"], ["ROCK SHOP"]], morn: [["DATE SHAKES", "NEXT EXIT"], ["CACTUS MOTEL"]], noon: [["CHEAP TACOS"], ["ROCK SHOP"], ["LAST GAS", "80 MILES"]],
-  after: [["DATE SHAKES", "NEXT EXIT"], ["CACTUS MOTEL"]], red: [["TRADING POST"]], dusk: [["CACTUS MOTEL", "VACANCY"]], night: [["OPEN 24 HRS"]], chase: [["SLOW DOWN"]],
+  after: [["DATE SHAKES", "NEXT EXIT"], ["CACTUS MOTEL"]], red: [["WHOREHOUSE"]], dusk: [["CACTUS MOTEL", "VACANCY"]], night: [["OPEN 24 HRS"]], chase: [["SLOW DOWN BITCH"]],
   bloom: [["WILDFLOWERS", "NEXT 20 MI"]], baja: [["LLANTERA"], ["TACOS"], ["CERVEZA FRIA"]], coast: [["MARISCOS"], ["TACOS DE PESCADO"]],
 };
 const R_HW = 7.6; // road half width (four lanes, two each way)
@@ -909,7 +1031,7 @@ function levelDef(n) {
   const kind = n === BOSS ? "boss" : n === CHASE ? "chase" : n === PEACE ? "peace" : n === FINAL ? "final" : n >= BAJA ? "baja" : "ride";
   const pal = LVPAL[n], cruise = n > LEVELS ? 31 + (n - BAJA) : n === PEACE ? 26 : 26 + 0.75 * (n - 1);
   const dur = kind === "boss" ? 75 : kind === "chase" ? 52 : kind === "peace" ? 40 : kind === "final" ? 42 : 38;
-  const song = kind === "boss" ? "hell" : kind === "chase" ? "chase" : kind === "peace" ? "peace" : kind === "final" ? "final" : kind === "baja" ? "baja" : pal === "night" || pal === "badmoon" ? "night" : n <= 2 ? "desert" : "ride";
+  const song = kind === "boss" ? "thrash" : kind === "ride" && n <= 12 ? "anthem" : kind === "chase" ? "chase" : kind === "peace" ? "peace" : kind === "final" ? "final" : kind === "baja" ? "baja" : pal === "night" || pal === "badmoon" ? "night" : n <= 2 ? "desert" : "ride";
   return { n, kind, pal, P: PAL[pal], cruise, dur, len: cruise * dur * 1.06, song, name: TITLES[n], sub: SUBS[n], deco: DECO[pal], boards: BOARDS[pal] || [],
     curve: kind === "peace" ? 2 : kind === "baja" || kind === "final" ? 4.5 : 2 + Math.min(4, n * 0.3), hill: kind === "boss" ? 10 : kind === "final" ? 3 : 5 + Math.min(6, n * 0.4),
     poles: ["noon", "night", "chase", "after", "morn", "dawn", "red", "dusk", "badmoon"].includes(pal), fence: ["dawn", "morn", "noon", "after", "red", "dusk", "night", "chase"].includes(pal), baja: n >= BAJA, R: n >= BAJA ? 3.9 : R_HW };
@@ -1518,7 +1640,7 @@ const STRANDS = [
 const PARTS = [["carb", "Linkert carb", "throttle", 3000], ["pipes", "SPC Lanesplitter pipes", "throttle", 5000], ["ign", "Dyna 2000i ignition", "throttle", 6000], ["cams", "Feuling cams", "throttle", 7000],
   ["wheels", "Invader wheels", "swerve", 5000], ["fork", "Öhlins fork", "swerve", 10000], ["bore", "S&S 93\" big bore", "throttle", 15000, 12], ["emu", "Race Tech emulators", "swerve", 9000, 12]];
 const LOC_COST = 599, LOC_MAX = 9, PLOW_COST = 4500, TANK = 2;
-const RANKS = [[18, "Legend of the highway"], [15, "Legend of the highway"], [14, "Pig shaker"], [13, "Joshua Tree saint"], [11, "Road captain"], [8, "Patched member"], [5, "Hangaround"], [3, "Prospect"], [0, "Weekend warrior"]];
+const RANKS = [[18, "King of the highway"], [15, "King of the highway"], [14, "Pig killer"], [13, "Hog cranker"], [11, "Road dawg"], [8, "POUCH PICKLE"], [5, "Hangaround"], [3, "Prospect"], [0, "Weekend warrior"]];
 const rankOf = n => RANKS.find(r => n >= r[0])[1];
 const SLOTS = [[-1.8, 1.2], [1.5, 3.0], [-1.8, 4.6], [1.5, 6.6], [-1.8, 8.6], [1.5, 10.6], [-1.8, 12.6], [1.5, 14.6], [-1.8, 16.6]];
 
@@ -1727,7 +1849,7 @@ function setMode(m) { if (m !== "ride" && m !== "arrive") voxStop(); mode = m; m
 function hit(o, why) {
   if (P.inv > 0 || P.crash > 0 || TEST.god || L.hold || L.def.kind === "peace") return false;
   o.hit = true; if (G.chain >= 5) pop("COMBO BROKEN", "#aaaaaa", 44); G.chain = 0; shake = 0.7; sfx("hit"); dust(P.s, P.x, 14, "#c8a878");
-  if (o.smash && G.plow && o.type !== "fire") { removeObj(o); pop("PLOWED", "#e0e0e0"); earn(100); return false; }
+  if (o.smash && G.plow && o.type !== "fire") { removeObj(o); pop("PLOWED THAT SUMBITCH", "#e0e0e0"); earn(100); return false; }
   if (o.smash && G.plow && o.type === "fire") { removeObj(o); pop("PLOWED THROUGH FIRE", "#ffb030"); return false; }
   if (o.type === "tumble" || o.type === "fire") removeObj(o);
   if (FLESH[o.type]) { bloodFlash(0.35); bloodSpray(o.s != null ? o.s : P.s, o.x != null ? o.x : P.x, 22); bloodSplat(o.s != null ? o.s : P.s + 1, o.x != null ? o.x : P.x, 0.8); }
@@ -1797,7 +1919,7 @@ function bikePhysics(dt, k, cr) {
   if (P.slip > 0.38) { physCrash("lowside", P.slipDir || 1); return true; }
   if (P.slip > 0.04) {
     if (Math.random() < dt * 30) { const p = world.T.at(P.s + 0.9, P.x, 0.15); FX.add(p, V3(rnd(-1, 1), rnd(0.5, 1.5), rnd(-1, 1)), "#c8c4bc", 0.7); }
-    if (P.warnT <= 0) { P.warnT = 1.2; sfx("squeal"); pop("TIRES SLIDING", "#ffb030", 44); }
+    if (P.warnT <= 0) { P.warnT = 1.2; sfx("squeal"); pop("CAREFUL THIS AINT MOTOGP", "#ffb030", 44); }
     shake = Math.max(shake, P.slip * 0.6);
   } else if (P.weave > 4.2 && P.warnT <= 0) { P.warnT = 1.2; sfx("wobble"); pop("WOBBLE!", "#ffb030", 44); shake = Math.max(shake, 0.25); }
   return false;
@@ -1974,14 +2096,14 @@ function updateTruck(tk, dt) {
       tk.ss += tk.svs * dt; tk.sx = lerp(tk.sx, clamp(P.x + 1.7, -R, R + 0.6), clamp(dt, 0, 1));
       placeOn(sp, tk.ss, tk.sx, 0, 0, Math.sin(clock * 1.3) * 0.03); sp.position.y = groundAt(tk.ss, tk.sx);
       const U = sp.userData; U.wf.rotation.x -= tk.svs * dt / 0.33; U.wr.rotation.x -= tk.svs * dt / 0.31;
-      if (t > 1.6 && t < 4.6) b = `THE TORTOISE YOU SAVED RIDES UP BESIDE YOU<small>Same black Sportster. Shades on.</small>`;
+      if (t > 1.6 && t < 4.6) b = `THE TORTOISE YOU SAVED RIDES UP BESIDE YOU<small>Same black Sportster.</small>`;
       if (t > 4.6 && !tk.shot) {
         tk.shot = true; tk.spin = 5; sfx("bang"); shake = Math.max(shake, 0.5);
         muzzle(sp.localToWorld(_tk.set(-0.35, 1.3, -0.6)), _tk2.copy(tk.mesh.position).sub(sp.position).setY(0).normalize());
         setTimeout(() => { if (tk.mesh.parent) { sfx("boom"); for (let i = 0; i < 26; i++) FX.add(tk.mesh.localToWorld(_tk.set(rnd(-0.9, 0.9), 1, rnd(-2.4, -1))), V3(rnd(-2, 2), rnd(1, 5), rnd(-2, 2)), i % 3 ? "#ff8a20" : "#ffd040", 1.2); } }, 250);
         pop("THE TORTOISE SHOT FIRST.", "#c8ffa0", 30, 2600);
       }
-      if (t > 7.5 && t < 10 && !tk.nod) { tk.nod = true; pop("HE NODS ONCE AND RIDES ON AHEAD", "#e8e0c8", 38, 2400); }
+      if (t > 7.5 && t < 10 && !tk.nod) { tk.nod = true; pop("THANKS FOR THE FLIP, GOBBLESS", "#e8e0c8", 38, 2400); }
       if (t > 14) { tk.gone = true; sp.visible = tk.ss - P.s < 260; }
     } else if (!tk.shot && gunWindow()) b = revolverBanner(tk);
     else if (tk.mine && t < 8.5) b = `YOU SHOT FIRST.<small>Dan's revolver. ${G.ammo} left.</small>`;
@@ -2367,20 +2489,20 @@ function sceneEnd() { if (!SCN) return; for (const o of SCN.objs) drop(o); if (S
 
 // ---------- gas stop 6: the kickstart contest ----------
 const FOLK = {
-  dan: ["FULL STROKE. DON'T BABY IT.", "TELL THE LISTENERS WHAT YOU'RE RUNNING.", "I RODE TO THE END OF THE WORLD. I CAN WAIT.", "THIS IS GOING ON THE SHOW."],
+  dan: ["FULL STROKE. DON'T BABY IT.", "CMON FUCKER.", "…", "THIS IS GOING ON THE SHOW."],
   lady: ["MY EX HAD ONE. IT DIDN'T START EITHER.", "TAKE YOUR TIME, HON. I'M PUMPING.", "YOU WANT A RIDE SOMEWHERE?"],
   big: ["FIND COMPRESSION FIRST.", "STAND ON IT. ALL YOUR WEIGHT.", "QUIT BABYING IT."],
   kid: ["WHY DOESN'T IT HAVE A BUTTON?", "IS IT BROKEN?", "DO IT AGAIN!"],
   toker: ["HOLD ON, I'M FILMING", "CHAT SAYS IT'S FLOODED", "THIS IS GONNA DO NUMBERS"],
   mech: ["PETCOCK'S OFF.", "KILL SWITCH, GENIUS.", "SHE'S FLOODED. CRACK THE THROTTLE AND KICK IT CLEAR."],
   cowboy: ["HELL OF A LOT OF WORK FOR A RIDE.", "MY TRUCK STARTS.", "THAT THING STREET LEGAL?"],
-  hippie: ["SMELLS LIKE A REFINERY, MAN.", "I HAD A PANHEAD IN '74.", "SHE'S COLD-BLOODED. LIKE ME."],
+  hippie: ["SMELLS LIKE A REFINERY, MAN.", "I HAD A PANHEAD IN '74.", "SHE'S COLD-BLOODED."],
 };
-const KICK_INTRO = ["IT DIES AT THE PUMP. A CROWD GATHERS. A CROWD ALWAYS GATHERS.",
-  "DANGER DAN PARKS HIS FLAMED PANHEAD AND STICKS A MIC IN YOUR FACE. 'WE'RE RECORDING FOR THE TALK SHOP.'",
-  "DAN: 'KICK-ONLY, HUH? NO BUTTON? RESPECT. LET'S SEE IT.'",
-  "DAN: 'TICKLE THE CARB TWICE. NOT FOUR TIMES. TWICE.'",
-  "DAN: 'THEN FIND COMPRESSION AND GIVE IT ONE CLEAN KICK, ALL THE WAY THROUGH.'",
+const KICK_INTRO = ["IT DIES AT THE PUMP. A CROWD GATHERS.",
+  "DANGER DAN PARKS HIS FLAMED PANHEAD AND STICKS A MIC IN YOUR FACE. YOUR FACE BURNS FROM THE ETHANOL (OR IS THAT GASOLINE?!) OFF HIS BREATH.",
+  "DAN: 'LET'S SEE IT.'",
+  "DAN: 'TICKLE THE CARB TWICE.'",
+  "DAN: '…'",
   "DAN: 'LIGHT HER IN UNDER TWO SECONDS AND MY REVOLVER'S YOURS.'"];
 const kickZW = p => p === 0 ? 0.07 : p <= 2 ? 0.17 : p === 3 ? 0.12 : 0.05;
 function openKick() {
@@ -2420,7 +2542,7 @@ function kickStep(dt) {
   if (k.lit) { k.puffT = (k.puffT || 0) - dt; if (k.puffT <= 0) { k.puffT = 0.07; const p = bike.localToWorld(_bv.set(0.3, 0.45, 1.25)); FX.add(p, V3(rnd(-0.3, 0.3), rnd(0.4, 1), rnd(-0.3, 0.3)), pick(["#b8b8c0", "#9a9aa4"]), 1.2, -0.4); } bike.rotation.x = Math.sin(clock * 40) * 0.004; }
   if (k.bird) { k.bird.t += dt; const bt = k.bird.t; k.bird.m.position.set(k.bird.x0 + bt * 4, k.bird.y0 + bt * 3.5, k.bird.z0 - bt * 2); k.bird.m.rotation.z = Math.sin(clock * 30) * 0.6; if (bt > 4) { scene.remove(k.bird.m); k.bird = null; } }
   if (k.phase === "intro") {
-    if (k.line === 1 && k.t < 0.1) { bubble(k.dan, "WE'RE RECORDING FOR THE TALK SHOP.", 3); }
+    if (k.line === 1 && k.t < 0.1) { bubble(k.dan, "HEY AINT GONNA MAKE IT, I CAN TELL", 3); }
     if (k.t > 0.4 && (A || k.t > 3.2)) { k.t = 0; k.line++;
       if (k.line >= KICK_INTRO.length) { k.phase = "go"; k.go = 0; scnUI({ title: "THE KICKSTART CONTEST", msg: "DOWN TICKLES THE CARB. ENTER KICKS WHEN THE NEEDLE'S IN THE GREEN.", gauge: true, pips: true, btns: [{ label: "TICKLE CARB ▼", key: "D" }, { label: "KICK ⏎", key: "A", big: true }] }); }
       else { scnMsg(KICK_INTRO[k.line]); scnInfo(`<span class="dim">${k.line + 1} / ${KICK_INTRO.length}</span>`); if (k.line >= 2) bubble(k.dan, KICK_INTRO[k.line].replace(/^DAN: '|'$/g, ""), 3); } }
@@ -2451,7 +2573,7 @@ function kickStep(dt) {
           const bk = new Kit(); bk.box(0.5, 0.04, 0.12, "#1a1a1a", M(0, 0, 0, 0, 0, 0.3)); const bm = bk.build(); const p0 = spotPt(k.sp, -1.4, -1.2, 5.6, V3()); bm.position.copy(p0); scene.add(bm); k.bird = { m: bm, t: 0, x0: p0.x, y0: p0.y, z0: p0.z }; }
         else { sfx("cough"); scnMsg(k.prime === 0 ? pick(["NOTHING. SHE'S DRY. TICKLE THE CARB.", "IT WHEEZES. NO GAS IN THE BOWL."]) : pick(["KICKBACK! YOUR SHIN IS NOW A DIFFERENT SHAPE.", "IT COUGHS. ALMOST.", "NOTHING. JUST A SAD LITTLE PUFF."])); }
         kickHeckle();
-        if (k.kicks >= 12) { k.phase = "win"; k.t = 0; k.lit = true; k.hat = 0; engineSet(true, 0); scnMsg("DANGER DAN PUSH-STARTS YOU. THE CROWD WILL TALK ABOUT THIS FOR YEARS."); kickHeckle("lady"); playSong("ride"); $("sG").style.display = $("sPips").style.display = "none"; scnBtns([{ label: "GAS UP ⏎", key: "A", big: true }]); }
+        if (k.kicks >= 12) { k.phase = "win"; k.t = 0; k.lit = true; k.hat = 0; engineSet(true, 0); scnMsg("DANGER DAN PUSH-STARTS YOU, LAUGHING HIS ASS OFF. THE CROWD WILL TALK ABOUT THIS FOR YEARS."); kickHeckle("lady"); playSong("ride"); $("sG").style.display = $("sPips").style.display = "none"; scnBtns([{ label: "GAS UP ⏎", key: "A", big: true }]); }
       }
     }
     return;
@@ -2528,7 +2650,7 @@ function campStep(dt) {
       if (s.st === "dart") { s.u += s.sp * dt; s.tt -= dt; if (s.tt <= 0) { s.st = "sit"; s.tt = rnd(0.25, 0.8) * (s.n === 2 ? 0.6 : 1); } }
       else if (s.st === "sit") { s.tt -= dt; if (s.tt <= 0) { s.st = "dart"; s.tt = rnd(0.25, 0.65); } }
       else if (s.st === "flee") { s.u -= 1.1 * dt; if (s.u < -0.1) { s.st = "gone"; s.m.visible = false; } }
-      else if (s.st === "cook") { s.cook = Math.min(1, s.cook + dt * 0.45); s.m.traverse(o => { if (o.isMesh) o.material.color.setScalar(1 - s.cook * 0.6); }); if (s.cook >= 1 && !s.paid) { s.paid = true; earn(500); c.cooked++; c.done++; scnMsg(pick(["TASTES LIKE CHICKEN. +$5.00", "CRISPY. DAN WOULD BE PROUD. +$5.00", "YOU SAVE THE TAIL FOR LUCK. +$5.00"]), true); sfx("coin"); } }
+      else if (s.st === "cook") { s.cook = Math.min(1, s.cook + dt * 0.45); s.m.traverse(o => { if (o.isMesh) o.material.color.setScalar(1 - s.cook * 0.6); }); if (s.cook >= 1 && !s.paid) { s.paid = true; earn(500); c.cooked++; c.done++; scnMsg(pick(["TASTES LIKE CHICKEN. +$5.00", "CRISPY. +$5.00", "YOU SAVE THE TAIL FOR LUCK. +$5.00"]), true); sfx("coin"); } }
       const live = s.st === "dart" || s.st === "sit"; if (live && (!lead || s.u > lead.u)) lead = s;
       if (live && reach && s.u >= 0.82 && s.u < 0.985) { s.st = "cook"; sfx("close"); scnMsg("GOT HIM! ONTO THE SPIT HE GOES.", true); for (let i = 0; i < 6; i++) FX.add(s.m.position.clone().add(V3(0, 0.2, 0)), V3(rnd(-1, 1), rnd(1, 2), rnd(-1, 1)), "#8a7a68", 0.5); }
       else if (live && reach && s.u >= 0.63 && s.u < 0.82 && !s.spooked) { s.spooked = true; s.st = "sit"; s.tt = 0.5; s.sp *= 1.25; scnMsg("TOO EARLY. HE FREEZES AND STARES AT YOU."); }
@@ -2571,7 +2693,7 @@ function openWrench(kind, ev) {
   const sp = { s: P.s, x: P.x };
   SCN.cam = { pos: spotPt(sp, 2.6, 3.2, 1.3, V3()), look: spotPt(sp, 0.1, 0.45, 0.5, V3()), fov: 50 };
   if (kind === "pan" && ev && ev.man) { ev.man.rotation.y += 0; SCN.cam = { pos: spotPt(sp, 3.4, 3.6, 1.6, V3()), look: spotPt(sp, 0.6, -0.2, 0.7, V3()), fov: 55 }; }
-  const msg = kind === "pan" ? "THAT AXLE NUT'S BEEN TALKING TO ME FROM A MILE AWAY." : "IT WAS FINGER TIGHT. GET THE BIG WRENCH ON IT.";
+  const msg = kind === "pan" ? "THAT AXLE NUT'S BEEN WHISPERING TO ME." : "IT WAS FINGER TIGHT. GET THE BIG WRENCH ON IT.";
   scnUI({ title: "TORQUE IT TO SPEC", msg, gauge: true, btns: [{ label: "HOLD TO PULL ⏎", key: "A", big: true }] });
   wrenchInfo();
 }
@@ -2770,7 +2892,7 @@ function gagStep(dt) {
     case "plane": g.x += g.v * dt; g.s += P.speed * 0.75 * dt; placeOn(g.m, g.s, g.x, 0, g.v > 0 ? -Math.PI / 2 : Math.PI / 2, (g.v > 0 ? 1 : -1) * 0.15); g.m.position.y = T.yAt(g.s) + g.h + Math.sin(g.t * 1.3) * 1.5; g.m.userData.prop.rotation.z += dt * 50;
       if (Math.abs(g.x) > 260) g.end = true; break;
     case "rrun": { const U = g.m.userData; U.legs[0].rotation.x = Math.sin(clock * 40) * 0.8; U.legs[1].rotation.x = -Math.sin(clock * 40) * 0.8;
-      if (g.t < 3) { g.s = P.s + 5 + Math.sin(g.t * 2) * 1.2; g.x = R + 1.8; placeOn(g.m, g.s, g.x, 0, 0); if (!g.cooed && g.t > 0.6) { g.cooed = true; sfx("coo"); pop("MEEP MEEP? NAH. JUST A ROADRUNNER.", "#d8f0a0", 46, 1800); } }
+      if (g.t < 3) { g.s = P.s + 5 + Math.sin(g.t * 2) * 1.2; g.x = R + 1.8; placeOn(g.m, g.s, g.x, 0, 0); if (!g.cooed && g.t > 0.6) { g.cooed = true; sfx("coo"); pop("MEEP MEEP?", "#d8f0a0", 46, 1800); } }
       else { if (!g.dash) { g.dash = true; g.s = P.s + 34; } g.x -= 16 * dt; placeOn(g.m, g.s, g.x, 0, Math.PI / 2); }
       g.m.position.y = groundAt(g.s, g.x) + Math.abs(Math.sin(clock * 20)) * 0.05; g.m.scale.setScalar(1.6); if (g.x < -R - 8 || g.s < P.s - 20) g.end = true; break; }
     case "train": { const cars = g.m.userData.cars; g.s += g.v * dt; for (let i = 0; i < cars.length; i++) { const s = g.s + i * 20.5; placeOn(cars[i], s, L.rail, 0, Math.PI); cars[i].position.y = groundAt(s, L.rail) + 0.4; }
@@ -2817,7 +2939,7 @@ function sceneTick(dt) {
   if (!L) return;
   if (L.gag && (mode === "ride" || mode === "arrive")) gagStep(dt);
   if (L.anim) for (const a of L.anim) { const U = a.m.userData; if (U.nod) U.nod.rotation.z = Math.sin(clock * 1.6 + a.ph) * 0.22; if (U.spin) U.spin.rotation.z += dt * 1.4; }
-  if (L.mei) { const me = L.mei, ds = me.s - P.s; me.m.userData.tail.rotation.y = Math.sin(clock * 3) * 0.4; if (!me.said && ds < 40 && ds > 0 && mode === "ride") { me.said = true; G.sawMei = true; pop("SNOW MEI SAYS HI", "#e8f4ff", 40, 2600); sfx("coo"); } }
+  if (L.mei) { const me = L.mei, ds = me.s - P.s; me.m.userData.tail.rotation.y = Math.sin(clock * 3) * 0.4; if (!me.said && ds < 40 && ds > 0 && mode === "ride") { me.said = true; G.sawMei = true; pop("SNOW MEI", "#e8f4ff", 40, 2600); sfx("coo"); } }
   const tD = $("tD"); if (tD) { const on = isTouch() && gunWindow(); if ((tD.style.display !== "none") !== on) tD.style.display = on ? "" : "none"; }
 }
 $("tD").addEventListener("pointerdown", e => { e.preventDefault(); audioInit(); fireRevolver(); });

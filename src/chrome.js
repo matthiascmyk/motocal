@@ -4,7 +4,7 @@
 import { esc } from "../public/js/render.js";
 import { PLACES, KINDS } from "./pages.js";
 
-export const ASSET_V = "20261217a"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261221a"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "California motorcycle events calendar | Moto Cal";
