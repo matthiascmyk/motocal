@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:54:46.000Z",
+  "updated": "2026-12-21T11:55:55.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -10628,8 +10628,8 @@
       "organizer": "Colorado Motorcycle Expo",
       "organizerInstagram": null,
       "website": "https://coloradomotorcycleexpo.com/",
-      "ticketUrl": null,
-      "flyer": null,
+      "ticketUrl": "https://events.humanitix.com/colorado-motorcycle-expo",
+      "flyer": "https://images.humanitix.com/i/ec94ddc4-af94-44cd-a670-fdf7ee2a5c6b.png",
       "instagramPost": null,
       "summary": "Denver's big winter indoor show: custom bike show, vendors and a swap area.",
       "ageLimit": null,
@@ -10653,14 +10653,18 @@
           "url": "https://festivalnet.com/Colorado-Motorcycle-Expo/calendar",
           "label": "FestivalNet listing (Feb 6-7, 2027, National Western Complex)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://events.humanitix.com/colorado-motorcycle-expo",
+          "label": "Ticket page (Humanitix, hosted by Motorcycle Expos): Feb 6-7, 2027",
+          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://static.wixstatic.com/media/a8e44c_ae220c6f8b4e4e33a36b3652cd599ae9%7Emv2.png/v1/fit/w_2500,h_1330,al_c/a8e44c_ae220c6f8b4e4e33a36b3652cd599ae9%7Emv2.png",
-        "flyerSource": "https://coloradomotorcycleexpo.com/"
-      }
+      "lastVerified": "2026-12-21",
+      "verifiedVia": "Ticket page",
+      "flyerPending": null,
+      "flyerSource": "https://events.humanitix.com/colorado-motorcycle-expo",
+      "flyerVerified": "2026-12-21"
     },
     {
       "id": "david-mann-chopper-fest-2027-02-06",
