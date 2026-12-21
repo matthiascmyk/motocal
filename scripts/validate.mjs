@@ -41,6 +41,18 @@ for (const [i, e] of (data.events || []).entries()) {
   if (e.status === "expected" && (e.flyer || e.instagramPost)) err("has an official flyer but is marked expected: an organizer's flyer announces the date, so read it and use its dates (status confirmed)");
   if ((e.flyer || e.instagramPost) && !/^\d{4}-\d{2}-\d{2}$/.test(e.flyerVerified || "")) err("flyer attached without flyerVerified (YYYY-MM-DD): read the flyer and confirm the listing matches it before attaching");
 }
+// formerIds: old addresses that forward to this listing. They must look like ids and can't be a live id or claimed twice.
+const formerSeen = new Set();
+for (const e of data.events || []) {
+  if (e.formerIds == null) continue;
+  if (!Array.isArray(e.formerIds)) { errors.push(`event ${e.id}: formerIds must be a list of old ids`); continue; }
+  for (const f of e.formerIds) {
+    if (!ID.test(f || "")) errors.push(`event ${e.id}: formerIds entry "${f}" isn't an id`);
+    else if (seen.has(f)) errors.push(`event ${e.id}: formerIds entry "${f}" is still a live event id`);
+    else if (formerSeen.has(f)) errors.push(`event ${e.id}: formerIds entry "${f}" is claimed by two events`);
+    formerSeen.add(f);
+  }
+}
 // The browse pages (src/pages.js) only work if wrangler.jsonc sends their addresses to the Worker.
 const routed = new Set(readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf8").match(/"run_worker_first":\s*\[([\s\S]*?)\]/)?.[1].match(/"[^"]+"/g)?.map((s) => s.slice(1, -1)) || []);
 for (const p of PAGE_PATHS) if (!routed.has(p)) errors.push(`wrangler.jsonc: add "${p}" to run_worker_first (src/pages.js has a page there)`);

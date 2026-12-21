@@ -693,7 +693,12 @@ async function boardPage(env, url) {
 async function eventPage(env, url, id, ics) {
   const { events } = await loadEvents(env, url);
   const ev = events.find((e) => e.id === id);
-  if (!ev) return await notFound(env, url);
+  if (!ev) {
+    // A listing that moved to a new id (formerIds) or a merged submission (replaces) keeps its old address working.
+    const now = events.find((e) => (e.formerIds || []).includes(id) || (e.replaces || []).includes(id));
+    if (now) return new Response(null, { status: 301, headers: { location: `${SITE}/e/${now.id}${ics ? ".ics" : ""}${url.search}`, "cache-control": "public, max-age=3600" } });
+    return await notFound(env, url);
+  }
   if (ics) {
     return new Response(calendar([ev], ev.title), {
       headers: { "content-type": "text/calendar; charset=utf-8", "content-disposition": `attachment; filename="${id}.ics"`, ...BASE_HEADERS },
