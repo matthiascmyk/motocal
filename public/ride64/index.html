@@ -79,6 +79,21 @@ table.st td:last-child{text-align:right}
 #loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Bungee,Impact,sans-serif;color:var(--gold);font-size:28px;background:#0c0806}
 @media (prefers-reduced-motion:reduce){.pop{animation-duration:.01s}}
 #blood{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,#0000 30%,#8a0008aa 70%,#4a0004ee 100%)}
+#lean{position:absolute;left:50%;bottom:24%;width:min(30%,13em);transform:translateX(-50%);opacity:0;transition:opacity .25s;text-align:center;pointer-events:none}
+#lean .lb{height:.7em;border:2px solid #fff8;border-radius:99px;background:#0008;overflow:hidden}#lean i{display:block;height:100%;width:0;border-radius:99px}
+#lean span{font:800 .62em "Chakra Petch",sans-serif;letter-spacing:.2em;color:#fffc;text-shadow:0 1px 0 #000}#lean.hot .lb{animation:leanhot .25s infinite alternate}
+@keyframes leanhot{to{border-color:#ff3a2a;box-shadow:0 0 .6em #ff3a2a}}
+#fhint{position:absolute;left:0;right:0;top:9%;display:none;text-align:center;font:700 clamp(8px,2.8cqh,16px) "Chakra Petch",sans-serif;color:#f3e6d2;text-shadow:0 2px 0 #000;transition:opacity .6s;pointer-events:none;z-index:6}
+#fpad{position:absolute;left:0;right:0;bottom:3%;display:none;grid-template-columns:1fr 1fr 1fr 1fr;gap:2%;padding:0 3%;pointer-events:none;z-index:6}
+#fpad button{pointer-events:auto;font:800 clamp(9px,3.4cqh,20px) "Chakra Petch",sans-serif;color:#fff;background:#0007;border:3px solid #fff5;border-radius:1em;padding:.9em .2em;touch-action:none;user-select:none;-webkit-user-select:none}
+#fpad button.on{background:#ff6a2acc;border-color:#ffc23a}
+#fpad small{display:block;opacity:.6;font-size:.7em;font-weight:600}
+#fhud{position:absolute;left:3%;right:3%;top:3%;display:none;gap:4%;pointer-events:none;z-index:6}
+#fhud .fb{flex:1;height:clamp(8px,2.6cqh,16px);background:#0008;border:2px solid #fff6;border-radius:99px;overflow:hidden}
+#fhud .fb i{display:block;height:100%;width:100%;transition:width .15s}
+#fhYou{background:linear-gradient(90deg,#3ad06a,#9fe870)}#fhHim{background:linear-gradient(90deg,#ff6a2a,#ff2a2a);margin-left:auto}
+#fko{position:absolute;inset:0;display:none;align-items:center;justify-content:center;pointer-events:none;z-index:7}
+#fko b{font:400 clamp(40px,22cqh,140px) Bungee,Impact,sans-serif;color:#ffc23a;text-shadow:0 .06em 0 #000,0 0 .4em #ff6a2a;animation:gob 1.6s ease-out}
 #fade{position:absolute;inset:0;pointer-events:none;opacity:0;background:#020208;display:flex;align-items:center;justify-content:center}
 #fadeT{font-family:Bungee,Impact,sans-serif;color:#8a9ac8;font-size:clamp(14px,8cqh,48px);letter-spacing:.2em}
 #bubs{position:absolute;inset:0;pointer-events:none}
@@ -118,6 +133,7 @@ table.st td:last-child{text-align:right}
   <div class="inv"><span id="hLoc">LOCTITE 3</span><span id="hLives">SPILLS LEFT 3</span><span id="hPack" style="display:none"></span><span id="hGun" style="display:none"></span></div></div>
  <div class="br"><span id="hNext">GAS STOP</span><div class="bar"><i id="hProg"></i></div></div>
  <div id="banner"></div>
+ <div id="lean"><div class="lb"><i id="leanF"></i></div><span>LEAN</span></div>
  <div id="chase">PIG BEHIND YOU<div class="bar"><i id="hChase"></i></div></div>
  <div id="pops"></div>
 </div>
@@ -125,6 +141,10 @@ table.st td:last-child{text-align:right}
 <div id="bubs"></div>
 <div id="scn"><div class="sbox"><h3 id="sH"></h3><p id="sM"></p><div id="sG"><i id="sZ"></i><i id="sF"></i><b id="sN"></b></div><div id="sPips"></div><div class="srow"><p id="sI"></p><div class="sbtns"><button id="sB2" type="button"></button><button id="sB1" type="button"></button></div></div></div></div>
 <div id="gob"><b>GOBLESS BROTHER</b></div>
+<div id="fhud"><div class="fb"><i id="fhYou"></i></div><div class="fb"><i id="fhHim"></i></div></div>
+<div id="fko"><b>K.O.</b></div>
+<div id="fhint"><b style="color:#fff">WHITE</b> fist: BLOCK · <b style="color:#ff9a3a">ORANGE</b>: DODGE · <b style="color:#ff4040">RED</b>: DODGE · hit him when he sees stars</div>
+<div id="fpad"><button id="fL" type="button">LEFT<small>◀ Z</small></button><button id="fB" type="button">BLOCK<small>▼ S</small></button><button id="fD" type="button">DODGE<small>▲ SPACE</small></button><button id="fR" type="button">RIGHT<small>▶ X</small></button></div>
 <div id="fade"><span id="fadeT"></span></div>
 <div id="card"><div class="n" id="cN"></div><h1 id="cT"></h1><p id="cS"></p></div>
 <div id="ov">
@@ -133,7 +153,7 @@ table.st td:last-child{text-align:right}
 </div>
 <div id="touch"><button id="tL">◀</button><button id="tR">▶</button><button id="tG">GAS</button><button id="tB">BRAKE</button><button id="tP">II</button><button id="tD" style="display:none">DRAW</button></div>
 </div><div id="rot">Hold your phone sideways.<button id="rotFlip" type="button">Flip ⟲</button></div></div>
-<script src="three.min.js?v=20261221a"></script>
-<script src="game.js?v=20261221a"></script>
+<script src="three.min.js?v=20261221b"></script>
+<script src="game.js?v=20261221b"></script>
 </body>
 </html>
