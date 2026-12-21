@@ -91,7 +91,7 @@ function audioInit() {
   try { voxPrep(); } catch (e) {}
   if (pendingSong) playSong(pendingSong, true);
 }
-function setVol() { if (!AU) return; const t = AC.currentTime; AU.music.gain.setTargetAtTime(SET.music ? (AU.duck ? 0.1 : 0.28) : 0, t, 0.1); AU.sfx.gain.setTargetAtTime(SET.sfx ? 0.55 : 0, t, 0.05); store("oc64_settings", SET); }
+function setVol() { if (!AU) return; const t = AC.currentTime; AU.music.gain.setTargetAtTime(SET.music ? (AU.duck ? 0.09 : 0.25) : 0, t, 0.1); AU.sfx.gain.setTargetAtTime(SET.sfx ? 0.55 : 0, t, 0.05); store("oc64_settings", SET); }
 function engineSet(on, sp) {
   if (!AU) return; const t = AC.currentTime;
   const gears = [0, 8, 15, 23, 32, 42, 55, 80]; let g = 1; while (g < gears.length - 1 && sp > gears[g]) g++;
@@ -299,8 +299,8 @@ function makeRiff(sc) { // a guitar riff on low strings: scale degrees + rests, 
 }
 const degNote = (sc, d) => { const n = sc.length, o = Math.floor(d / n), i = ((d % n) + n) % n; return sc[i] + o * 12; };
 // the band tracks he picked: recorded loops that play from files next to the game
-const FILE_SONGS = { boogie: "music/gravel_boogie.mp3", burnout: "music/burnout.mp3", nightrun: "music/night_run.mp3", mojave: "music/mojave_mile.mp3" };
-const FILE_GAIN = 0.2;
+const FILE_SONGS = { boogie: "music/gravel_boogie.mp3", burnout: "music/burnout.mp3", nightrun: "music/night_run.mp3", mojave: "music/mojave_mile.mp3", polka: "music/burro_polka.mp3", ensenada: "music/sol_de_ensenada.mp3" };
+const FILE_GAIN = 0.18;
 function fileSong(name) {
   if (AU.file && AU.file.name === name) return;
   if (AU.file) { AU.file.el.pause(); AU.file.el.currentTime = 0; }
@@ -1057,7 +1057,7 @@ function levelDef(n) {
   const kind = n === BOSS ? "boss" : n === CHASE ? "chase" : n === PEACE ? "peace" : n === FINAL ? "final" : n >= BAJA ? "baja" : "ride";
   const pal = LVPAL[n], cruise = n > LEVELS ? 31 + (n - BAJA) : n === PEACE ? 26 : 26 + 0.75 * (n - 1);
   const dur = kind === "boss" ? 75 : kind === "chase" ? 52 : kind === "peace" ? 40 : kind === "final" ? 42 : 38;
-  const song = kind === "boss" ? "thrash" : kind === "ride" && n <= 12 ? (n <= 8 ? "boogie" : n === 11 ? "mojave" : "nightrun") : kind === "chase" ? "burnout" : kind === "peace" ? "peace" : kind === "final" ? "final" : kind === "baja" ? "baja" : pal === "night" || pal === "badmoon" ? "night" : n <= 2 ? "desert" : "ride";
+  const song = kind === "boss" ? "thrash" : kind === "ride" && n <= 12 ? (n <= 8 ? "boogie" : n === 11 ? "mojave" : "nightrun") : kind === "chase" ? "burnout" : kind === "peace" ? "peace" : kind === "final" ? "ensenada" : kind === "baja" ? "polka" : pal === "night" || pal === "badmoon" ? "night" : n <= 2 ? "desert" : "ride";
   return { n, kind, pal, P: PAL[pal], cruise, dur, len: cruise * dur * 1.06, song, name: TITLES[n], sub: SUBS[n], deco: DECO[pal], boards: BOARDS[pal] || [],
     curve: kind === "peace" ? 2 : kind === "baja" || kind === "final" ? 4.5 : 2 + Math.min(4, n * 0.3), hill: kind === "boss" ? 10 : kind === "final" ? 3 : 5 + Math.min(6, n * 0.4),
     poles: ["noon", "night", "chase", "after", "morn", "dawn", "red", "dusk", "badmoon"].includes(pal), fence: ["dawn", "morn", "noon", "after", "red", "dusk", "night", "chase"].includes(pal), baja: n >= BAJA, R: n >= BAJA ? 3.9 : R_HW };
@@ -1665,7 +1665,7 @@ const STRANDS = [
 ];
 const PARTS = [["carb", "Linkert carb", "throttle", 3000], ["pipes", "SPC Lanesplitter pipes", "throttle", 5000], ["ign", "Dyna 2000i ignition", "throttle", 6000], ["cams", "Feuling cams", "throttle", 7000],
   ["wheels", "Invader wheels", "swerve", 5000], ["fork", "Öhlins fork", "swerve", 10000], ["bore", "S&S 93\" big bore", "throttle", 15000, 12], ["emu", "Race Tech emulators", "swerve", 9000, 12]];
-const LOC_COST = 599, LOC_MAX = 9, PLOW_COST = 4500, TANK = 2;
+const BULLET_COST = 899, LOC_COST = 599, LOC_MAX = 9, PLOW_COST = 4500, TANK = 2;
 const RANKS = [[18, "King of the highway"], [15, "King of the highway"], [14, "Pig killer"], [13, "Hog cranker"], [11, "Road dawg"], [8, "POUCH PICKLE"], [5, "Hangaround"], [3, "Prospect"], [0, "Weekend warrior"]];
 const rankOf = n => RANKS.find(r => n >= r[0])[1];
 const SLOTS = [[-1.8, 1.2], [1.5, 3.0], [-1.8, 4.6], [1.5, 6.6], [-1.8, 8.6], [1.5, 10.6], [-1.8, 12.6], [1.5, 14.6], [-1.8, 16.6]];
@@ -1935,8 +1935,8 @@ function botInput() {
 const LEAN_MAX = 0.6;
 function bikePhysics(dt, k, cr) {
   const spF = P.speed / (cr * 1.08), dctl = Math.abs(P.ctl - (P.pctl || 0)); P.pctl = P.ctl;
-  const grip = Math.abs(P.ctl) * spF * spF * 0.62 + Math.abs(k) * P.speed * P.speed * 0.013; P.grip = grip;
-  if (grip > 1) { P.slip = (P.slip || 0) + (grip - 1) * dt * 0.75; if (Math.abs(P.ctl) > 0.2 && ((P.slipPeak || 0) < 0.05 || !P.slipDir)) P.slipDir = Math.sign(P.ctl); }
+  const grip = Math.abs(P.ctl) * spF * spF * 0.66 + Math.abs(k) * P.speed * P.speed * 0.013; P.grip = grip;
+  if (grip > 1) { P.slip = (P.slip || 0) + (grip - 1) * dt * 0.85; if (Math.abs(P.ctl) > 0.2 && ((P.slipPeak || 0) < 0.05 || !P.slipDir)) P.slipDir = Math.sign(P.ctl); }
   else P.slip = Math.max(0, (P.slip || 0) - dt * 1.3);
   P.weave = (P.weave || 0) * Math.exp(-dt * 1.7) + dctl * spF * spF;
   P.slipPeak = Math.max((P.slipPeak || 0) * Math.exp(-dt * 1.2), P.slip); // a slide you just came out of can still throw you
@@ -2490,14 +2490,14 @@ function scnPips(n, max, colorOf) { const p = $("sPips"); let h = "<em>CARB</em>
 function sceneBtn(k, down) { if (!SCN) return; if (down) { audioInit(); SCN.tap.add(k); SCN.hold[k] = true; } else SCN.hold[k] = false; }
 for (const id of ["sB1", "sB2"]) { const b = $(id); b.addEventListener("pointerdown", e => { e.preventDefault(); b.classList.add("on"); sceneBtn(b.dataset.k, true); }); for (const ev of ["pointerup", "pointercancel", "pointerleave"]) b.addEventListener(ev, e => { b.classList.remove("on"); sceneBtn(b.dataset.k, false); }); }
 function sceneKeyDown(e) {
-  if (mode === "ride" && gunWindow() && (e.code === "Space" || e.code === "Enter" || e.code === "KeyF")) { fireRevolver(); return true; }
+  if (mode === "ride" && (gunWindow() || canShoot()) && (e.code === "Space" || e.code === "Enter" || e.code === "KeyF")) { if (!e.repeat) fireRevolver(); return true; }
   if (!SCN || !SCENE_MODES.includes(mode) || MENU) return false;
   if (mode === "bar" || mode === "fight" || mode === "lot") { const k = BAR_KEYS[e.code]; if (!k) return e.code === "KeyP" || e.code === "Escape"; if (!e.repeat) SCN.tap.add(k); SCN.hold[k] = true; return true; }
   const k = e.code === "Enter" || e.code === "Space" ? "A" : e.code === "ArrowDown" || e.code === "KeyS" ? "D" : null;
   if (!k) return e.code === "KeyP" || e.code === "Escape" || e.code.startsWith("Arrow");
   if (!e.repeat) SCN.tap.add(k); SCN.hold[k] = true; return true;
 }
-const BAR_KEYS = { Enter: "A", Space: "A", ArrowLeft: "L", KeyA: "L", KeyZ: "L", ArrowRight: "R", KeyD: "R", KeyX: "R", ArrowUp: "U", KeyW: "U", ArrowDown: "D", KeyS: "D" };
+const BAR_KEYS = { KeyV: "V", Enter: "A", Space: "A", ArrowLeft: "L", KeyA: "L", KeyZ: "L", ArrowRight: "R", KeyD: "R", KeyX: "R", ArrowUp: "U", KeyW: "U", ArrowDown: "D", KeyS: "D" };
 function sceneKeyUp(e) { if (!SCN) return false; if (mode === "bar" || mode === "fight" || mode === "lot") { const k = BAR_KEYS[e.code]; if (k) SCN.hold[k] = false; return !!k; } const k = e.code === "Enter" || e.code === "Space" ? "A" : e.code === "ArrowDown" || e.code === "KeyS" ? "D" : null; if (k) SCN.hold[k] = false; return !!k; }
 
 // speech bubbles over people's heads
@@ -2770,8 +2770,45 @@ function bloodSplat(s, x, r) {
 
 // ---------- the revolver ----------
 function gunWindow() { const tk = L && L.events && L.events.truck; return !!(tk && tk.state === 1 && !tk.sp && !tk.shot && G.gun && G.ammo > 0 && tk.t >= 3.4 && tk.t < 4.9 && mode === "ride"); }
+// any time you have bullets: whatever is in your line ahead goes up in a red cloud
+function canShoot() { return !!(L && G.gun && G.ammo > 0 && mode === "ride" && !L.hold && !(P.crash > 0) && !SCN); }
+const SHOT_SKIP = { hole: 1, tope: 1, fire: 1, gas: 1, can: 1 };
+function shotTarget() {
+  let best = null, bd = 75;
+  for (const o of L.obs) { if (o.dead || o.pickup || o.tope || o.fly || SHOT_SKIP[o.type]) continue; const ds = o.s - P.s, w = (o.w || 0.5) + 0.8; if (ds > 1.5 && ds < bd && Math.abs(o.x - P.x) < w) { bd = ds; best = o; } }
+  return best;
+}
+function fireAnywhere() {
+  if (!canShoot()) return false;
+  G.ammo--; sfx("bang"); shake = Math.max(shake, 0.45); { const a = world.T.at(P.s + 0.6, P.x - 0.35, 1.35); muzzle(a, world.T.at(P.s + 6, P.x - 0.35, 1.35).sub(a).normalize()); }
+  const o = shotTarget();
+  if (!o) { pop(G.ammo ? `MISSED · ${G.ammo} LEFT` : "MISSED · EMPTY", "#aaaaaa", 38, 1400); const p = world.T.at(P.s + 70, P.x, 0.3); for (let i = 0; i < 8; i++) FX.add(p, V3(rnd(-1, 1), rnd(1, 3), rnd(-1, 1)), L.def.P.sh || "#c8a878", 0.7); return true; }
+  (L.shots = L.shots || []).push({ o, t: Math.min(0.25, (o.s - P.s) / 300) });
+  G.blasted = (G.blasted || 0) + 1; pop(G.ammo ? `BLOWN TO BITS · ${G.ammo} LEFT` : "BLOWN TO BITS · EMPTY", "#ff3030", 40, 1800);
+  return true;
+}
+let PUFF_TEX = null;
+function puffTex() { if (PUFF_TEX) return PUFF_TEX; const c = document.createElement("canvas"); c.width = c.height = 64; const x = c.getContext("2d"), g = x.createRadialGradient(32, 32, 2, 32, 32, 31); g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(0.5, "rgba(255,255,255,0.6)"); g.addColorStop(1, "rgba(255,255,255,0)"); x.fillStyle = g; x.fillRect(0, 0, 64, 64); PUFF_TEX = new THREE.CanvasTexture(c); return PUFF_TEX; }
+const PUFFS = [];
+function redCloud(o) {
+  const big = o.type === "semi" || o.type === "slowsemi" ? 2.2 : o.type === "car" || o.type === "pickup" ? 1.5 : 1;
+  const c = o.mesh ? o.mesh.position.clone() : world.T.at(o.s, o.x, 0); c.y += 1 * big;
+  sfx("boom"); shake = Math.max(shake, 0.6);
+  for (let i = 0; i < 14 + 6 * big; i++) {
+    const m = new THREE.Sprite(new THREE.SpriteMaterial({ map: puffTex(), color: pick(["#c8101a", "#a00810", "#e02020", "#7a0610", "#ff4a30"]), transparent: true, depthWrite: false, opacity: 0.95 }));
+    m.position.copy(c).add(V3(rnd(-1, 1) * big, rnd(-0.6, 1) * big, rnd(-1, 1) * big)); const s0 = rnd(0.8, 1.6) * big; m.scale.setScalar(s0); scene.add(m);
+    PUFFS.push({ m, t: 0, life: rnd(1.1, 2.0), s0, v: V3(rnd(-2.5, 2.5), rnd(0.5, 3), rnd(-2.5, 2.5)).multiplyScalar(big) });
+  }
+  for (let i = 0; i < 40 * big; i++) FX.add(c, V3(rnd(-6, 6), rnd(1, 9), rnd(-6, 6)), i % 4 ? "#b0101a" : "#5a0408", rnd(0.8, 1.6), 12);
+  bloodSplat(o.s, o.x, 1.1 * big); if (FLESH[o.type]) bloodFlash(0.25);
+}
+function puffStep(dt) {
+  for (let i = PUFFS.length - 1; i >= 0; i--) { const p = PUFFS[i]; p.t += dt; const k = p.t / p.life; p.m.position.addScaledVector(p.v, dt); p.v.multiplyScalar(1 - dt * 1.8); p.m.scale.setScalar(p.s0 * (1 + k * 2.2)); p.m.material.opacity = 0.95 * (1 - k) * (1 - k);
+    if (k >= 1 || !L) { scene.remove(p.m); p.m.material.dispose(); PUFFS.splice(i, 1); } }
+}
 function fireRevolver() {
-  const tk = L.events.truck; if (!gunWindow()) return;
+  if (!gunWindow()) return fireAnywhere();
+  const tk = L.events.truck;
   G.ammo--; G.shotFirst = true; tk.shot = true; tk.spin = 5; tk.mine = true; sfx("bang"); shake = Math.max(shake, 0.5);
   muzzle(world.T.at(P.s - 0.3, P.x - 0.4, 1.4), _bv.copy(tk.mesh.position).sub(bike.position).setY(0).normalize());
   setTimeout(() => { if (tk.mesh && tk.mesh.parent) { sfx("boom"); for (let i = 0; i < 26; i++) FX.add(tk.mesh.localToWorld(_bv.set(rnd(-0.9, 0.9), 1.3, rnd(-1.2, 0.2))), V3(rnd(-2, 2), rnd(0.5, 3.5), rnd(-2, 2)), i % 3 ? "#b0101a" : "#ffd040", 1.0); } }, 200);
@@ -2844,7 +2881,7 @@ function sceneLevelStart(def) {
   // a station with a garage on the side, every third stop
   if (station && def.n % 3 === 0 && !def.baja && def.kind === "ride") addChopShop(station);
   // Snow Mei, in the flowers
-  if (def.kind === "peace") { const s = def.len * 0.25; L.mei = { s, x: def.R + 2.4, said: false, m: addProp(makeMei(), s, def.R + 2.4, 0, -Math.PI / 2 - 0.4) }; for (let i = 0; i < 4; i++) addProp(DECOR.poppy().build(), s + rnd(-4, 4), def.R + rnd(1.5, 4.5), 0, rnd(0, 3)); }
+  if (def.kind === "peace") { const s = def.len * 0.25; L.mei = { s, x: def.R + 1.9, said: false, m: addProp(makeMei(), s, def.R + 1.9, 0, -Math.PI / 2 - 0.4) }; for (let i = 0; i < 4; i++) addProp(DECOR.poppy().build(), s + rnd(-4, 4), def.R + rnd(1.5, 4.5), 0, rnd(0, 3)); }
   // the border
   if (def.n === BAJA) addProp(makeBorderGate(def), 70, 0, 0, 0);
   if (def.n === BAJA && G.pack.length) setTimeout(() => { if (mode === "ride") pop("THE PACK CAUGHT UP IN MEXICO", "#ffd040", 26, 2600); }, 1800);
@@ -2869,13 +2906,23 @@ function addChopShop(st) {
   const n = neonPlane("THE CHOP SHOP", "#ff3a2a", 6, 1.3, 512, 110, 70); n.position.set(bx - 3.65, 3.85, bz); n.rotation.y = -Math.PI / 2; g.add(n); st.userData.neon.push({ m: n, c: n.material.color.clone(), t: 1, on: true });
   st.add(g); st.userData.chop = true;
 }
-function makeMei() {
-  const k = new Kit(0.08), c = "#e8e4dc", sp = "#4a4440";
-  k.ball(0.26, c, M(0, 0.32, 0, 0, 0, 0, 0.85, 0.8, 1.25)); k.ball(0.17, c, M(0, 0.56, -0.3)); k.ball(0.07, "#f4f0ea", M(0, 0.5, -0.43, 0, 0, 0, 1.2, 0.8, 1));
-  for (const s of [-1, 1]) { k.ball(0.06, c, M(s * 0.11, 0.7, -0.28), 5, 4); k.ball(0.028, "#7ab0c0", M(s * 0.07, 0.59, -0.44), 5, 3); k.cyl(0.06, 0.07, 0.3, c, M(s * 0.12, 0.12, -0.2), 6); k.cyl(0.06, 0.07, 0.3, c, M(s * 0.13, 0.12, 0.22), 6); }
-  for (let i = 0; i < 14; i++) k.ball(0.035, sp, M(rnd(-0.18, 0.18), rnd(0.35, 0.55), rnd(-0.2, 0.3)), 4, 3);
-  const g = k.build(), tk = new Kit(0.08); tk.path([[0, 0, 0], [0.05, 0.05, 0.25], [0.15, 0.2, 0.45], [0.2, 0.45, 0.5]], 0.07, c, 6); for (let i = 0; i < 4; i++) tk.ball(0.05, sp, M(0.05 + i * 0.05, 0.05 + i * 0.12, 0.2 + i * 0.1), 4, 3);
-  const tail = tk.build(); tail.position.set(0, 0.3, 0.3); g.add(tail); g.userData.tail = tail; g.scale.setScalar(1.3); return g;
+const _meiE = new THREE.Euler();
+function makeMei() { // Snow Mei: sat up on her haunches, one big paw up, waving
+  const k = new Kit(0.08), c = "#e8e4dc", sp = "#4a4440", bl = "#f4f0ea";
+  k.ball(0.27, c, M(0, 0.26, 0.08, 0, 0, 0, 1, 0.9, 1.1)); // haunches
+  k.ball(0.22, c, M(0, 0.6, -0.04, 0, 0, 0, 0.9, 1.35, 0.85)); // chest, upright
+  k.ball(0.15, bl, M(0, 0.55, -0.2, 0, 0, 0, 0.8, 1.2, 0.5)); // pale belly
+  k.ball(0.19, c, M(0, 0.98, -0.1)); k.ball(0.08, bl, M(0, 0.92, -0.26, 0, 0, 0, 1.3, 0.85, 1)); k.ball(0.025, "#d08a90", M(0, 0.95, -0.33), 4, 3);
+  for (const s of [-1, 1]) { k.ball(0.065, c, M(s * 0.12, 1.15, -0.06), 5, 4); k.ball(0.035, "#2a2a2a", M(s * 0.12, 1.16, -0.1), 4, 3); k.ball(0.032, "#7ab0c0", M(s * 0.075, 1.02, -0.26), 5, 3);
+    k.ball(0.1, c, M(s * 0.2, 0.12, -0.12, 0, 0, 0, 0.8, 0.6, 1.4)); } // hind feet out front
+  k.cyl(0.055, 0.065, 0.48, c, M(-0.11, 0.26, -0.2), 6); k.ball(0.07, c, M(-0.11, 0.04, -0.24), 5, 3); // the paw she stands on
+  for (let i = 0; i < 18; i++) { const a = rnd(0, 6.28); k.ball(0.032, sp, M(Math.sin(a) * rnd(0.18, 0.26), rnd(0.2, 0.85), 0.04 + Math.cos(a) * rnd(0.15, 0.22)), 4, 3); }
+  for (let i = 0; i < 4; i++) k.ball(0.025, sp, M(rnd(-0.12, 0.12), 1.1, rnd(-0.05, 0.08)), 4, 3);
+  const g = k.build();
+  const pk = new Kit(0.08); pk.cyl(0.055, 0.065, 0.38, c, M(0, 0.19, 0), 6); pk.ball(0.085, c, M(0, 0.4, 0, 0, 0, 0, 1, 0.8, 0.8), 6, 4); pk.ball(0.03, sp, M(0.02, 0.22, -0.05), 4, 3); for (const x of [-0.04, 0, 0.04]) pk.ball(0.022, "#c88890", M(x, 0.44, -0.06), 4, 3);
+  const paw = pk.build(); paw.position.set(0.14, 0.72, -0.12); paw.rotation.z = -2.9; g.add(paw); g.userData.paw = paw;
+  const tk = new Kit(0.08); tk.path([[0, 0, 0], [0.12, -0.15, 0.18], [0.3, -0.22, 0.2], [0.42, -0.18, 0.02], [0.4, -0.1, -0.15]], 0.075, c, 6); for (let i = 0; i < 5; i++) tk.ball(0.05, sp, M(0.06 + i * 0.08, -0.1 - (i < 3 ? i * 0.04 : 0.08), 0.12 + (i < 3 ? 0.03 * i : -0.04 * i)), 4, 3);
+  const tail = tk.build(); tail.position.set(0.05, 0.22, 0.3); g.add(tail); g.userData.tail = tail; g.scale.setScalar(1.8); return g;
 }
 function makeBorderGate(def) {
   const k = new Kit(0.04), w = def.R + 4, c = "#d8d0c0", g = new THREE.Group();
@@ -2970,8 +3017,10 @@ function sceneTick(dt) {
   if (!L) return;
   if (L.gag && (mode === "ride" || mode === "arrive")) gagStep(dt);
   if (L.anim) for (const a of L.anim) { const U = a.m.userData; if (U.nod) U.nod.rotation.z = Math.sin(clock * 1.6 + a.ph) * 0.22; if (U.spin) U.spin.rotation.z += dt * 1.4; }
-  if (L.mei) { const me = L.mei, ds = me.s - P.s; me.m.userData.tail.rotation.y = Math.sin(clock * 3) * 0.4; if (!me.said && ds < 40 && ds > 0 && mode === "ride") { me.said = true; G.sawMei = true; pop("SNOW MEI", "#e8f4ff", 40, 2600); sfx("coo"); } }
-  const tD = $("tD"); if (tD) { const on = isTouch() && gunWindow(); if ((tD.style.display !== "none") !== on) tD.style.display = on ? "" : "none"; }
+  if (L.mei) { const me = L.mei, ds = me.s - P.s; me.m.userData.tail.rotation.y = Math.sin(clock * 2) * 0.25; const wave = ds < 80 && ds > -30; me.m.userData.paw.rotation.z = wave ? -0.85 + Math.sin(clock * 7) * 0.4 : -2.9; me.m.userData.paw.rotation.x = wave ? -0.2 : 0; if (wave) { _meiE.set(0, Math.atan2(bike.position.x - me.m.position.x, bike.position.z - me.m.position.z) + Math.PI, 0, "YXZ"); me.m.quaternion.setFromEuler(_meiE); } if (!me.said && ds < 40 && ds > 0 && mode === "ride") { me.said = true; G.sawMei = true; pop("SNOW MEI MEI SAYS HI", "#e8f4ff", 40, 2600); sfx("coo"); } }
+  puffStep(dt);
+  if (L.shots && L.shots.length) for (const q of L.shots.splice(0)) { q.t -= dt; if (q.t > 0) { L.shots.push(q); continue; } if (!q.o.dead) { redCloud(q.o); removeObj(q.o); L.obs = L.obs.filter(z => !z.dead); } }
+  const tD = $("tD"); if (tD) { const on = isTouch() && (gunWindow() || canShoot()); if (on) { const t = gunWindow() ? "DRAW" : "FIRE " + G.ammo; if (tD.textContent !== t) tD.textContent = t; } if ((tD.style.display !== "none") !== on) tD.style.display = on ? "" : "none"; }
 }
 $("tD").addEventListener("pointerdown", e => { e.preventDefault(); audioInit(); fireRevolver(); });
 
@@ -3083,7 +3132,7 @@ function devilFly(dv, dt) { // punched: tumbles up and away toward the horizon
 
 // ---------- level 11: the roadhouse. Walk around, drink other people's beer, and the big one takes it outside (in). ----------
 // No dialogue anywhere: the room, the music and the fists do the talking.
-const BAR_LEVEL = 11;
+const BAR_TIME = 45, BAR_LEVEL = 11;
 SCENE_MODES.push("bar", "fight", "lot", "enter");
 const BAR_O = new THREE.Vector3(0, 600, 0); // the room floats above the desert, out of sight of everything else
 const BAR_W = 9, BAR_D = 6.2, BAR_H = 3.5; // half width (x), half depth (z), height
@@ -3096,6 +3145,8 @@ Object.assign(SFX, {
   smack: t => { tone("sine", 110, t, 0.18, 0.45, { slide: 45 }); burst(t, 0.09, 0.45, 1100); },
   roar: t => { for (let i = 0; i < 6; i++) burst(t + i * 0.07, 0.5, 0.1, 500 + i * 140); },
   thud: t => { tone("sine", 60, t, 0.5, 0.5, { slide: 30 }); burst(t, 0.2, 0.35, 300); },
+  grunt: t => { const f = 95 + Math.random() * 35; tone("sawtooth", f, t, 0.22, 0.16, { slide: f * 0.7, lp: 620 }); tone("square", f * 2.02, t, 0.16, 0.05, { slide: f * 1.3, lp: 900 }); burst(t, 0.1, 0.06, 500); },
+  retch: t => { tone("sawtooth", 150, t, 0.35, 0.12, { slide: 70, lp: 700 }); burst(t + 0.05, 0.5, 0.35, 900); burst(t + 0.25, 0.9, 0.3, 1500); for (let i = 0; i < 5; i++) burst(t + 0.5 + i * 0.12, 0.08, 0.15, 400); },
   bell: t => { for (let i = 0; i < 3; i++) { tone("sine", 1250, t + i * 0.32, 0.9, 0.12, { wet: true }); tone("sine", 2510, t + i * 0.32, 0.6, 0.05); } },
 });
 
@@ -3273,7 +3324,7 @@ function openBar(retry) {
   setMode("bar"); playSong("mojave"); duck(false); engineSet(false, 0); banner(""); $("card").style.display = "none";
   bike.visible = false; bikeShadow.visible = false;
   const room = buildBar(); room.position.copy(BAR_O);
-  SCN = { kind: "bar", t: 0, phase: "walk", objs: [], tap: new Set(), hold: {}, room, beers: [], people: [], drunk: retry ? SCN_DRUNK_KEEP : 0, drank: [], fp: { x: 3.4, z: BAR_D - 1.3, yaw: 0.25, bob: 0, vx: 0, vz: 0, drift: 0 }, home: { s: P.s, x: P.x }, lights: [], cam: null, held: null, sip: 0, near: null };
+  SCN = { kind: "bar", t: 0, phase: "walk", objs: [], tap: new Set(), hold: {}, room, beers: [], people: [], drunk: retry ? SCN_DRUNK_KEEP : 0, drank: [], fp: { x: 3.4, z: BAR_D - 1.3, yaw: 0.25, bob: 0, vx: 0, vz: 0, drift: 0 }, home: { s: P.s, x: P.x }, lights: [], cam: null, held: null, sip: 0, near: null, puke: 0, pukeCd: 0, puked: 0, splats: [], blobs: [] };
   scnAdd(room); barSetLook(true);
   // lights: warm over each pool table, red from the bar neon, blue by the door
   const addL = (c, i, dist, x, y, z) => { const l = new THREE.PointLight(c, i, dist, 2); l.position.set(BAR_O.x + x, BAR_O.y + y, BAR_O.z + z); scene.add(l); SCN.lights.push(l); return l; };
@@ -3301,7 +3352,7 @@ function openBar(retry) {
   scene.add(camera); SCN.held = makeHeldBeer(); SCN.held.visible = false; camera.add(SCN.held); SCN.objs.push(SCN.held);
   scnUI({ title: "THE ROADHOUSE", msg: "", btns: [] }); $("sM").style.display = "none";
   barCamera(0);
-  if (TEST.barFast) SCN.t = 29;
+  if (TEST.barFast) SCN.t = BAR_TIME - 1;
 }
 let SCN_DRUNK_KEEP = 0;
 function barBlur(dr) { const b = Math.min(2.2, dr * 0.28); $("gl").style.filter = b > 0.05 ? `blur(${b.toFixed(2)}px) saturate(${(1 + dr * 0.04).toFixed(2)})` : ""; }
@@ -3325,12 +3376,46 @@ function barMove(dt, fwd, turn) {
   for (const [x, z] of SCN.room.userData.pools) { const dx = nx - x, dz = nz - z; if (Math.abs(dx) < 1.65 && Math.abs(dz) < 1.05) { if (1.65 - Math.abs(dx) < 1.05 - Math.abs(dz)) nx = x + Math.sign(dx) * 1.65; else nz = z + Math.sign(dz) * 1.05; } }
   const push = (x, z, r) => { const dx = nx - x, dz = nz - z, dd = Math.hypot(dx, dz); if (dd < r && dd > 0.001) { nx = x + dx / dd * r; nz = z + dz / dd * r; } };
   for (const [x, z] of SCN.room.userData.tables) push(x, z, 0.75);
-  for (const p of SCN.people) if (p.userData.role !== "keep") push(p.position.x - BAR_O.x, p.position.z - BAR_O.z, 0.42);
+  for (const p of SCN.people) { if (p.userData.role === "keep") continue; const px = p.position.x - BAR_O.x, pz = p.position.z - BAR_O.z;
+    if (fwd && dr >= 2 && Math.hypot(nx - px, nz - pz) < 0.44 && clock - (p.userData.gruntT || -9) > 1.6) { p.userData.gruntT = clock; p.userData.bump = 0.5; p.userData.bumpDir = Math.atan2(px - f.x, pz - f.z); sfx("grunt", rnd(-2, 2)); }
+    push(px, pz, 0.42); }
   f.x = nx; f.z = nz;
+}
+// ---------- puking: green, everywhere ----------
+const PUKE_COLS = ["#6aa828", "#4f8a1c", "#86b834", "#3f7414", "#9cbc3c"];
+function pukeStep(S, dt) {
+  const f = S.fp, u = 1 - S.puke / 1.7; S.puke -= dt;
+  f.pitch = -Math.sin(Math.min(1, u * 1.4) * Math.PI) * 0.45; // head goes down
+  if (u > 0.18 && u < 0.85) { // the stream
+    const n = Math.round(dt * 70), fx = -Math.sin(f.yaw), fz = -Math.cos(f.yaw);
+    for (let i = 0; i < n; i++) {
+      const m = new THREE.Mesh(BLOB_GEO, new THREE.MeshLambertMaterial({ color: pick(PUKE_COLS), emissive: 0x0c1804 }));
+      m.position.set(BAR_O.x + f.x + fx * 0.4, BAR_O.y + 1.38, BAR_O.z + f.z + fz * 0.4); m.scale.setScalar(rnd(0.5, 1.1)); scene.add(m); S.objs.push(m);
+      const sp = rnd(2.2, 3.6), sd = rnd(-0.35, 0.35); S.blobs.push({ m, v: V3((fx * Math.cos(sd) - fz * Math.sin(sd)) * sp, rnd(-0.4, 1.0), (fz * Math.cos(sd) + fx * Math.sin(sd)) * sp) });
+    }
+    shake = Math.max(shake, 0.08);
+  }
+  if (S.puke <= 0) { f.pitch = 0; S.drunk = Math.max(0, S.drunk - 1.5); S.pukeCd = 2.5;
+    for (const p of S.people) { if (p.userData.role === "keep") continue; const dx = p.position.x - BAR_O.x - f.x, dz = p.position.z - BAR_O.z - f.z; if (Math.hypot(dx, dz) < 3) { p.userData.gruntT = clock; p.userData.bump = 0.5; p.userData.bumpDir = Math.atan2(dx, dz); setTimeout(() => sfx("grunt", rnd(-3, 3)), rnd(100, 600)); } } }
+}
+const BLOB_GEO = new THREE.IcosahedronGeometry(0.028, 0);
+function blobStep(S, dt) {
+  for (let i = S.blobs.length - 1; i >= 0; i--) { const b = S.blobs[i]; b.v.y -= 9.8 * dt; b.m.position.addScaledVector(b.v, dt);
+    const lx = b.m.position.x - BAR_O.x, lz = b.m.position.z - BAR_O.z, top = barSurface(lx, lz);
+    if (b.m.position.y <= BAR_O.y + top) { scene.remove(b.m); b.m.material.dispose(); S.blobs.splice(i, 1);
+      if (S.splats.length < 160 && Math.random() < 0.35) { const r = rnd(0.07, 0.2), sp = new THREE.Mesh(new THREE.CircleGeometry(r, 8), new THREE.MeshLambertMaterial({ color: pick(PUKE_COLS), emissive: 0x081204, transparent: true, opacity: 0.85, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }));
+        sp.rotation.x = -Math.PI / 2; sp.rotation.z = rnd(0, 6); sp.scale.set(1, rnd(1, 1.8), 1); sp.position.set(b.m.position.x, BAR_O.y + top + 0.006 + S.splats.length * 0.00005, b.m.position.z); scene.add(sp); S.objs.push(sp); S.splats.push(sp); } }
+    else if (Math.abs(lx) > BAR_W || Math.abs(lz) > BAR_D) { scene.remove(b.m); S.blobs.splice(i, 1); } }
+}
+function barSurface(x, z) { // what a falling blob lands on: pool felt, a high-top, the bar top, or the floor
+  const U = SCN.room.userData; for (const [px, pz] of U.pools) if (Math.abs(x - px) < 1.25 && Math.abs(z - pz) < 0.7) return 0.82;
+  for (const [tx, tz] of U.tables) if (Math.hypot(x - tx, z - tz) < 0.42) return 1.05;
+  if (z < -BAR_D + 1.85) return 1.1; return 0;
 }
 function barStep(dt) {
   const S = SCN, A = S.tap.has("A"), f = S.fp; S.t += dt;
   // the room lives: pool shots, drinkers lift their bottles, the stools rock
+  for (const p of S.people) { const U = p.userData; if (U.bump > 0) { U.bump = Math.max(0, U.bump - dt); const k = Math.sin(U.bump / 0.5 * Math.PI) * 0.22; p.rotation.x = Math.cos(U.bumpDir - p.rotation.y) * -k; p.rotation.z = Math.sin(U.bumpDir - p.rotation.y) * k; if (U.bump <= 0) p.rotation.x = p.rotation.z = 0; } }
   for (const p of S.people) { const U = p.userData, c = clock + U.ph;
     if (U.role === "stool") p.rotation.z = Math.sin(c * 0.8) * 0.03;
     if (U.role === "keep") { U.arm.rotation.x = 1.2 + Math.sin(c * 4) * 0.25; p.position.x = BAR_O.x + U.x + Math.sin(c * 0.4) * 0.8; }
@@ -3339,24 +3424,29 @@ function barStep(dt) {
   }
   if (S.phase === "walk") {
     const fwd = (keys.up || TOUCH.g || S.hold.U ? 1 : 0) - (keys.down || TOUCH.b || S.hold.D ? 1 : 0), turn = (keys.right || TOUCH.r || S.hold.R ? 1 : 0) - (keys.left || TOUCH.l || S.hold.L ? 1 : 0);
-    if (S.sip <= 0) barMove(dt, fwd, turn);
+    if (S.sip <= 0 && S.puke <= 0) barMove(dt, fwd, turn);
     // which beer is in reach and in front of you
     let best = null, bd = 1.45;
     for (const b of S.beers) { if (b.gone) continue; const dx = b.x - f.x, dz = b.z - f.z, dd = Math.hypot(dx, dz), ang = Math.atan2(-dx, -dz) - f.yaw, da = Math.abs(Math.atan2(Math.sin(ang), Math.cos(ang))); const sc = dd + da * 0.9; if (dd < 1.45 && da < 0.9 && sc < bd) { bd = sc; best = b; } }
     for (const b of S.beers) b.m.userData.ring.visible = b === best && !b.gone, b.m.userData.ring.scale.setScalar(1 + Math.sin(clock * 6) * 0.12);
     S.near = best;
-    scnBtns(best && S.sip <= 0 ? [{ label: "DRINK ⏎", key: "A", big: true }] : []);
+    const canPuke = S.drunk >= 3 && S.sip <= 0 && S.puke <= 0 && S.pukeCd <= 0;
+    scnBtns([...(best && S.sip <= 0 && S.puke <= 0 ? [{ label: "DRINK ⏎", key: "A", big: true }] : []), ...(canPuke ? [{ label: "PUKE V", key: "V" }] : [])]);
+    S.pukeCd = Math.max(0, S.pukeCd - dt);
+    if (canPuke && S.tap.has("V")) { S.puke = 1.7; S.puked++; sfx("retch"); }
+    if (S.puke > 0) pukeStep(S, dt);
     scnInfo(`<span class="dim">BEERS</span> <b class="gold">${S.drank.length}</b>`);
-    if (A && best && S.sip <= 0) { // pick it up and drink it
+    if (A && best && S.sip <= 0 && S.puke <= 0) { // pick it up and drink it
       best.gone = true; best.m.visible = false; S.drank.push(best); S.sip = 1.5; S.held.visible = true; sfx("clink"); setTimeout(() => sfx("glug"), 300);
-      if (S.t >= 30 && !S.mark) S.mark = best.owner;
+      if (S.t >= BAR_TIME && !S.mark) S.mark = best.owner;
     }
     if (S.sip > 0) { // the bottle comes up, tips back, and goes away
       S.sip -= dt; const u = 1 - S.sip / 1.5, up = Math.sin(Math.min(1, u) * Math.PI);
       S.held.position.set(0.12 - up * 0.06, -0.42 + up * 0.3, -0.42); S.held.rotation.set(0.2 + up * 1.7, 0, -0.3 * up); f.pitch = up * 0.25;
       if (S.sip <= 0) { S.held.visible = false; f.pitch = 0; S.drunk = Math.min(9, S.drunk + 1); }
     }
-    if (S.t >= 30 && !S.mark && S.drank.length && S.sip <= 0) S.mark = S.drank[S.drank.length - 1].owner;
+    blobStep(S, dt);
+    if (S.t >= BAR_TIME && !S.mark && S.drank.length && S.sip <= 0 && S.puke <= 0) S.mark = S.drank[S.drank.length - 1].owner;
     if (S.mark && S.sip <= 0) { S.phase = "confront"; S.ct = 0; const U = S.mark.userData; U.leaving = true; U.arm.rotation.x = 0; sfx("thock"); }
   } else if (S.phase === "confront") { // he gets up, finds you, and shoves you
     S.ct += dt; const p = S.mark, U = p.userData, tx = BAR_O.x + f.x, tz = BAR_O.z + f.z, dx = tx - p.position.x, dz = tz - p.position.z, dd = Math.hypot(dx, dz);
@@ -3654,6 +3744,7 @@ function shopMenu(sel) {
     if (G.parts[id] || (min && next < min)) continue;
     opts.push({ label: `${name} · ${kind === "throttle" ? "more top speed" : "quicker steering"}`, right: money(price), off: G.money < price, fn: () => { spend(price); G.parts[id] = 1; if (kind === "throttle") G.thr++; else G.swv++; sfx("ok"); rebuildBike(); parkBike(); saveGame(); shopMenu(); } });
   }
+  if (G.gun && G.ammo < 6) opts.push({ label: `Box of .38s (revolver ${G.ammo}/6)`, right: money(BULLET_COST), off: G.money < BULLET_COST, fn: () => { spend(BULLET_COST); G.ammo = 6; sfx("loc"); saveGame(); shopMenu(2); } });
   if (!G.plow) opts.push({ label: "Cattle plow · smashes tumbleweeds and fire", right: money(PLOW_COST), off: G.money < PLOW_COST, fn: () => { spend(PLOW_COST); G.plow = true; sfx("ok"); rebuildBike(); parkBike(); saveGame(); shopMenu(); } });
   opts.push({ label: `Repaint · ${PAINTS[G.paint || 0].n.toLowerCase()}`, right: "free", fn: () => { do G.paint = ((G.paint || 0) + 1) % PAINTS.length; while (PAINTS[G.paint].dan && !G.metDan); sfx("sel"); rebuildBike(); parkBike(); saveGame(); const s = MENU.sel; shopMenu(s); } });
   opts.push({ label: "Quit to title", fn: () => { hideMenus(); openTitle(); } });
@@ -3675,7 +3766,7 @@ function gameOver(line) {
   showMenu({ title: "You went down", body, opts });
 }
 function openEnding() {
-  setMode("ending"); playSong("final"); earn(5000); G.won = true; recordRun(true); store("oc64_save_v1", null);
+  setMode("ending"); playSong("ensenada"); earn(5000); G.won = true; recordRun(true); store("oc64_save_v1", null);
   // park the pack on the sand by the water
   const s0 = P.s; L.pack.forEach((p, i) => { p.s = s0 - 3 - i * 2.6; p.x = -L.def.R - 2 - (i % 2) * 1.5; placeOn(p.mesh, p.s, p.x, 0, 0.6, 0.12); p.mesh.position.y = groundAt(p.s, p.x); });
   P.x = -L.def.R - 2; placeOn(bike, P.s, P.x, 0, 0.6, 0.12); bike.position.y = groundAt(P.s, P.x);
@@ -3719,7 +3810,7 @@ function updateHud() { updateLean();
   hudSet("hCombo", G.chain >= 5 ? `COMBO x${combo()}` : G.chain ? `chain ${G.chain}` : "");
   hudSet("hMph", String(Math.round(P.speed * 2.237)));
   hudSet("hLoc", `LOCTITE ${G.loc}`); hudSet("hLives", `SPILLS LEFT ${G.lives}`);
-  if (G.gun) { $("hGun").style.display = ""; hudSet("hGun", `REVOLVER ${G.ammo}`); } else $("hGun").style.display = "none";
+  if (G.gun) { $("hGun").style.display = ""; hudSet("hGun", `REVOLVER ${G.ammo}${isTouch() ? "" : " · F TO FIRE"}`); } else $("hGun").style.display = "none";
   if (G.pack.length) { $("hPack").style.display = ""; hudSet("hPack", `PACK ${G.pack.length + 1}`); } else $("hPack").style.display = "none";
   const left = Math.max(0, d.len - P.s); hudSet("hNext", d.kind === "final" ? `THE SEA · ${(left / 1609).toFixed(1)} MI` : station && station.userData.roadhouse ? `ROADHOUSE · ${(left / 1609).toFixed(1)} MI` : `GAS STOP · ${(left / 1609).toFixed(1)} MI`);
   $("hProg").style.width = clamp(P.s / d.len * 100, 0, 100) + "%";
