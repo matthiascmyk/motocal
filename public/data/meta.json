@@ -325,6 +325,10 @@
     {
       "id": "rain-or-shine",
       "label": "Rain or shine"
+    },
+    {
+      "id": "vans-buses",
+      "label": "Vans & buses"
     }
   ],
   "statuses": [

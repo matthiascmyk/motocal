@@ -23,7 +23,8 @@ const REACH = new Map(PLACES.map((p) => {
   }];
 }));
 const inPlace = (e, p) => { const r = REACH.get(p.slug); return !OUTSIDE.has(e.region) && (r.regions.has(e.region) || r.towns.has(town(e.city))); };
-const isKind = (e, k) => k.types.includes(e.type);
+// A category is a set of event types, or (vans & buses) a tag.
+const isKind = (e, k) => k.types.includes(e.type) || (k.tags || []).some((t) => (e.tags || []).includes(t));
 
 // What's still to come, with cancelled ones left out. Worked out once per copy of the event list.
 let memo = { events: null, today: "", up: null };
@@ -146,7 +147,8 @@ export function browsePage(events, today, slug, sub) {
     : [[`All ${place.label} events`, `/${place.slug}`], [`All California ${kind.label.toLowerCase()}`, `/${kind.slug}`]];
   // The same filter on the calendar, the map and the feed. Places picked by town (Orange County) have no filter to match.
   const q = new URLSearchParams();
-  if (kind) q.set("type", kind.types.join(","));
+  if (kind && kind.types.length) q.set("type", kind.types.join(","));
+  if (kind && kind.tags) q.set("tags", kind.tags.join(","));
   if (place && place.areas) q.set("area", place.areas.join(","));
   if (place && place.regions) q.set("region", place.regions.join(","));
   const qs = q.toString().replace(/%2C/g, ",");

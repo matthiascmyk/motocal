@@ -33,6 +33,7 @@ export const KINDS = [
   { slug: "rallies", label: "Rallies", types: ["rally"], noun: "motorcycle rallies", intro: "Multi-day rallies and festivals with vendors, music and a lot of bikes." },
   { slug: "campouts", label: "Campouts", types: ["campout"], noun: "motorcycle campouts", intro: "Overnight rides and camping trips. Strap a tent to it." },
   { slug: "races", label: "Races", types: ["race"], noun: "motorcycle races", intro: "Flat track, hooligan, desert and vintage racing you can go watch." },
+  { slug: "vans-and-buses", label: "Vans & buses", types: [], tags: ["vans-buses"], noun: "van and bus meets", intro: "Vanning and VW bus shows, swaps, campouts and van-ins. Not bikes, but the same crowd." },
 ];
 
 export const MIN_COMBO = 4; // a place + kind page gets linked and indexed once it has this many events coming up

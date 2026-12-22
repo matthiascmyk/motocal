@@ -11428,7 +11428,8 @@
         "swap-area",
         "vintage-only",
         "food",
-        "raffle"
+        "raffle",
+        "vans-buses"
       ],
       "start": "2027-02-13",
       "end": "2027-02-13",
@@ -15568,7 +15569,8 @@
       "title": "Bus City",
       "type": "campout",
       "tags": [
-        "camping"
+        "camping",
+        "vans-buses"
       ],
       "start": "2027-05-20",
       "end": "2027-05-23",
@@ -16281,7 +16283,8 @@
         "swap-area",
         "vintage-only",
         "food",
-        "raffle"
+        "raffle",
+        "vans-buses"
       ],
       "start": "2027-06-05",
       "end": "2027-06-05",
@@ -17473,7 +17476,8 @@
       "type": "rally",
       "tags": [
         "camping",
-        "vendors"
+        "vendors",
+        "vans-buses"
       ],
       "start": "2027-07-07",
       "end": "2027-07-11",
@@ -18438,7 +18442,8 @@
       "type": "ride-in-show",
       "tags": [
         "swap-area",
-        "vendors"
+        "vendors",
+        "vans-buses"
       ],
       "start": "2027-08-29",
       "end": "2027-08-29",
@@ -19548,7 +19553,8 @@
         "swap-area",
         "vintage-only",
         "food",
-        "raffle"
+        "raffle",
+        "vans-buses"
       ],
       "start": "2027-10-09",
       "end": "2027-10-09",

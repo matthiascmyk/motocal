@@ -24,7 +24,7 @@
       "/inland-empire", "/inland-empire/*", "/san-diego", "/san-diego/*", "/central-valley", "/central-valley/*", "/central-coast", "/central-coast/*",
       "/northern-california", "/northern-california/*", "/southern-california", "/southern-california/*",
       "/swap-meets", "/swap-meets/*", "/bike-nights", "/bike-nights/*", "/group-rides", "/group-rides/*", "/charity-rides", "/charity-rides/*",
-      "/bike-shows", "/bike-shows/*", "/rallies", "/rallies/*", "/campouts", "/campouts/*", "/races", "/races/*"
+      "/bike-shows", "/bike-shows/*", "/rallies", "/rallies/*", "/campouts", "/campouts/*", "/races", "/races/*", "/vans-and-buses", "/vans-and-buses/*"
     ]
   },
   "d1_databases": [
