@@ -8,12 +8,12 @@ on:
     - cron: "20 9 * * *"
     - cron: "20 10 * * *"
   workflow_dispatch:
-  # Refresh right away when the watchlist or the reader changes.
+  # Refresh right away when the watchlist or the reader changes. (Not on every events.json change: the daily
+  # run checks the flyers, and push runs on each scout commit used up the month's Actions minutes in December.)
   push:
     branches: [main]
     paths:
       - scout/sources.json
-      - public/data/events.json
       - scripts/check-flyers.mjs
       - scripts/ig-sync.mjs
       - .github/workflows/instagram.yml
@@ -29,15 +29,27 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      # The second schedule time is a backup: if the first one already read Instagram, stop here and save the minutes.
+      - name: Skip if today's read already happened
+        id: fresh
+        if: github.event_name == 'schedule'
+        run: |
+          git fetch -q origin ig-cache || exit 0
+          age=$(git show FETCH_HEAD:latest.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(Math.round((Date.now()-Date.parse(JSON.parse(s).fetched))/3600000))}catch{console.log(99)}})')
+          echo "Last read ${age} hours ago."
+          [ "$age" -lt 6 ] && echo "skip=1" >> "$GITHUB_OUTPUT" || true
       - uses: actions/setup-node@v4
+        if: steps.fresh.outputs.skip != '1'
         with:
           node-version: 22
       - name: Install the flyer reader (OCR, plus ImageMagick to clean up images first)
+        if: steps.fresh.outputs.skip != '1'
         run: sudo apt-get install -y -qq tesseract-ocr imagemagick > /dev/null
       - name: Keep the last cache in case Instagram refuses today
+        if: steps.fresh.outputs.skip != '1'
         run: |
           git fetch -q origin ig-cache || exit 0
           git show FETCH_HEAD:latest.json > /tmp/previous-cache.json || true
@@ -45,7 +57,7 @@ jobs:
       # A push only re-runs the flyer check, unless its commit message says [read instagram]
       # (a way to force a fresh read when the schedule skips and Run workflow isn't at hand).
       - name: Read the watchlist (once a day only, so Meta doesn't flag the account)
-        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[read instagram]')
+        if: steps.fresh.outputs.skip != '1' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[read instagram]'))
         run: node scripts/ig-sync.mjs /tmp/ig
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -53,14 +65,18 @@ jobs:
           OCR: "1"
           PREVIOUS_CACHE: /tmp/previous-cache.json
       - name: Use the last cache when Instagram wasn't read this run (push runs, or Instagram refused)
+        if: steps.fresh.outputs.skip != '1'
         run: mkdir -p /tmp/ig && { [ -f /tmp/ig/latest.json ] || cp /tmp/previous-cache.json /tmp/ig/latest.json 2>/dev/null || true; }
       - name: Check every attached flyer against its listing
+        if: steps.fresh.outputs.skip != '1'
         run: node scripts/check-flyers.mjs /tmp/ig
         env:
           PREVIOUS_OCR: /tmp/previous-ocr.json
       - name: Find flyers for listings that have none
+        if: steps.fresh.outputs.skip != '1'
         run: node scripts/find-flyers.mjs /tmp/ig
       - name: Replace the ig-cache branch
+        if: steps.fresh.outputs.skip != '1'
         run: |
           [ -f /tmp/ig/latest.json ] || cp /tmp/previous-cache.json /tmp/ig/latest.json 2>/dev/null || true
           ls /tmp/ig/*.json >/dev/null 2>&1 || exit 0

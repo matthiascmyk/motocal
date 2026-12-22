@@ -143,7 +143,10 @@ if (keptFromLast.length && keptFromLast.length === Object.keys(out.accounts).len
 const knownText = new Map();
 for (const a of Object.values((prevCache && prevCache.accounts) || {})) for (const p of a.posts || []) if (p.flyerText !== undefined) knownText.set(p.url, p.flyerText);
 for (const p of Object.values(out.accounts).flatMap((a) => a.posts)) if (p.flyerText === undefined && knownText.has(p.url)) p.flyerText = knownText.get(p.url);
-const queue = [...Object.values(out.accounts).flatMap((a) => a.posts), ...Object.values(out.hashtags).flat(), ...out.tagged].filter((p) => p.image && p.kind !== "VIDEO" && p.flyerText === undefined);
+// OCR only the watched accounts' new posts, newest first, at most 120 a day: GitHub Actions minutes are
+// limited, and OCR was most of them. Hashtag and tagged posts are leads; their captions are enough.
+const queue = Object.values(out.accounts).flatMap((a) => a.posts).filter((p) => p.image && p.kind !== "VIDEO" && p.flyerText === undefined)
+  .sort((a, b) => String(b.when).localeCompare(String(a.when))).slice(0, 120);
 await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) { const p = queue.shift(); p.flyerText = await ocr(p.image); } }));
 
 mkdirSync(outDir, { recursive: true });
