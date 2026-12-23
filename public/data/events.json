@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:55:55.000Z",
+  "updated": "2026-12-23T11:53:48.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -6119,7 +6119,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
     },
     {
@@ -6169,7 +6169,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-17"
     },
@@ -6217,7 +6217,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6234,7 +6234,7 @@
       "end": "2026-12-24",
       "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Breakfast and ride pins 7 to 8:30 am at the Elks Lodge, group photo at 8:45, staging at 9:15, kickstands up at 10 am. Passengers: bring wrapped candy to hand out along the route.",
+      "timeNote": "Breakfast and ride pins 7 to 8:30 am at the Elks Lodge, group photo at 8:45, staging at 9:15, kickstands up at 10 am. Passengers: bring wrapped candy to hand out along the route. California Motorcycle Community holds a pre-ride meetup at 7 am at the Coffee Bean on La Palma Ave in La Palma.",
       "venue": "Huntington Beach Elks Lodge #1959",
       "address": "7711 Talbert Ave, Huntington Beach, CA 92647",
       "city": "Huntington Beach",
@@ -6274,9 +6274,14 @@
           "url": "https://stateride.info/events/2027-huntington-beach-santa-charity-ride-huntington-beach-ca-2026-12-24",
           "label": "StateRide listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227585116",
+          "label": "Adam's SoCal Moto Calendar: HB Santa Claus Ride pre-ride meetup (CMC La Palma)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website",
       "flyerPending": null,
       "flyerSource": "https://hbsantaclausride.com/",
@@ -6324,8 +6329,65 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "bikers4fun-christmas-day-run-2026-12-25",
+      "series": "bikers4fun-christmas-day-run",
+      "title": "Christmas Day Palos Verdes Coast Run (Bikers4Fun)",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "startTime": "10:30",
+      "endTime": "14:00",
+      "timeNote": "Meet 10 to 10:30 am at the Jack in the Box on PCH in Lomita, then a local loop along the Palos Verdes coast. The host asks riders to check the Bikers4Fun calendar the morning of the ride. Open to all bikes.",
+      "venue": "Jack in the Box (start)",
+      "address": "1724 Pacific Coast Hwy, Lomita, CA 90717",
+      "city": "Lomita",
+      "region": "greater-la",
+      "lat": 33.792,
+      "lng": -118.315,
+      "geo": "city",
+      "meetup": "Jack in the Box, 1724 Pacific Coast Hwy, Lomita",
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bikers4Fun",
+      "organizerInstagram": null,
+      "website": "https://www.bikers4fun.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A free Christmas morning ride for any make, looping the Palos Verdes Peninsula coast from Lomita.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bikers4fun.com/event/merry-christmas-day-with-a-possible-local-bike-run/",
+          "label": "Bikers4Fun: Christmas Day local bike run",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226773203",
+          "label": "Adam's SoCal Moto Calendar: Christmas Day Run",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/103075/xmas-day-open-to-all-bikes-pv-coast-run",
+          "label": "CycleFish: Xmas Day Open to All Bikes PV Coast Run",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, CycleFish)"
     },
     {
       "id": "bike-shed-la-british-bike-day-2026-12-26",
@@ -6379,8 +6441,53 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
+    },
+    {
+      "id": "hd-riders-chips-birthday-ride-2026-12-26",
+      "series": "hd-riders-breakfast-ride",
+      "title": "Chip's Birthday Breakfast Ride (HD Riders)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "startTime": "08:45",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am at the gas station at Ortega Hwy and Antonio Pkwy (30801 Gateway Pl, Mission Viejo), kickstands up 8:45. Breakfast at the Lookout Roadhouse above Lake Elsinore. The flyer says all riders welcome. Details from the group's flyer on Adam's SoCal Moto Calendar.",
+      "venue": "Gas station at Ortega Hwy and Antonio Pkwy (start)",
+      "address": "30801 Gateway Pl, Mission Viejo, CA 92694",
+      "city": "Mission Viejo",
+      "region": "greater-la",
+      "lat": 33.6,
+      "lng": -117.672,
+      "geo": "city",
+      "meetup": "30801 Gateway Pl, Mission Viejo",
+      "destination": "The Lookout Roadhouse, Lake Elsinore",
+      "admission": null,
+      "free": false,
+      "organizer": "HD Riders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Saturday breakfast ride over the Ortega Highway from Mission Viejo to the Lookout Roadhouse, held for a member's birthday and open to all riders.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227588741",
+          "label": "Adam's SoCal Moto Calendar: Chip's Birthday Breakfast Ride (with the group's flyer)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
     },
     {
       "id": "biggs-hog-christmas-story-ride-2026-12-26",
@@ -6426,8 +6533,65 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "bikers4fun-jalama-beach-run-2026-12-26",
+      "series": "bikers4fun-jalama-beach-run",
+      "title": "Jalama Beach Burger Run (Bikers4Fun)",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "startTime": "09:15",
+      "endTime": "16:30",
+      "timeNote": "Meet 9 to 9:15 am at Harley-Davidson of Santa Clarita; second meet 10 to 10:15 am at the Chevron at 507 E Thompson Blvd, Ventura. Lunch at the Jalama Beach Burger stand (pay your own). Open to all bikes.",
+      "venue": "Harley-Davidson of Santa Clarita (start)",
+      "address": "28656 The Old Road, Santa Clarita, CA 91355",
+      "city": "Santa Clarita",
+      "region": "greater-la",
+      "lat": 34.392,
+      "lng": -118.542,
+      "geo": "city",
+      "meetup": "Harley-Davidson of Santa Clarita; Chevron, 507 E Thompson Blvd, Ventura",
+      "destination": "Jalama Beach Burger, 9991 Jalama Rd, Lompoc",
+      "admission": "Free (lunch on your own)",
+      "free": true,
+      "organizer": "Bikers4Fun",
+      "organizerInstagram": null,
+      "website": "https://www.bikers4fun.com/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A day ride up the coast from Santa Clarita and Ventura to burgers at Jalama Beach, west of Lompoc.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227334771",
+          "label": "Adam's SoCal Moto Calendar: Jalama Beach Burger Run",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/103076/the-jalama-beach-open-to-all-bikes-run",
+          "label": "CycleFish: The Jalama Beach Open To All Bikes Run",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.bikers4fun.com/",
+          "label": "Bikers4Fun",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, CycleFish)"
     },
     {
       "id": "ccbr-skaggs-springs-ride-2026-12-27",
@@ -6476,8 +6640,55 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-21",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "barf-grief-ride-2026-12-27",
+      "series": "barf-grief-ride",
+      "title": "Grief Ride to Limantour Beach (BARF)",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "12:20",
+      "endTime": null,
+      "timeNote": "Meet at noon at Big Rock Mini Mart on Lucas Valley Rd, kickstands up 12:20. No gas on the way: arrive with a full tank. A chill pace out to Limantour Beach, a circle on the sand, then lunch at Nick's Cove. If rain looks likely the host will reschedule; check the forum thread the morning of the ride.",
+      "venue": "Big Rock Mini Mart (start)",
+      "address": "1500 Lucas Valley Rd, San Rafael, CA",
+      "city": "San Rafael",
+      "region": "bay-area",
+      "lat": 37.974,
+      "lng": -122.531,
+      "geo": "city",
+      "meetup": "Big Rock Mini Mart, 1500 Lucas Valley Rd, San Rafael",
+      "destination": "Limantour Beach, Point Reyes",
+      "admission": "Free",
+      "free": true,
+      "organizer": "Bay Area Riders Forum (flying_hun)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An easy-paced ride from Lucas Valley to Limantour Beach for riders who are grieving any kind of loss, with time on the beach to talk and lunch after. You don't need to know anyone to come.",
+      "ageLimit": null,
+      "rainPlan": "Rescheduled if rain is forecast; the forum thread will say.",
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/grief-ride-december-27th-2026-if-it-rains-ill-reschedule.568355/",
+          "label": "BARF thread: Grief Ride, December 27th, 2026",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's forum thread (BARF)"
     },
     {
       "id": "speed-kings-kickstands-coffee-2026-12-27",
@@ -6526,8 +6737,58 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "la-bike-set-winter-ride-2026-12-27",
+      "series": "la-bike-set-ride",
+      "title": "LA Bike Set End of the Year Winter Ride",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Meet 9:30 am in the Starbucks lot at Crenshaw and 120th, kickstands up 10. The ride ends at a spot to watch Sunday football. MCs, RCs and solo riders all welcome.",
+      "venue": "Starbucks parking lot (start)",
+      "address": "2909 W 120th St, Hawthorne, CA 90250",
+      "city": "Hawthorne",
+      "region": "greater-la",
+      "lat": 33.916,
+      "lng": -118.353,
+      "geo": "city",
+      "meetup": "Starbucks, Crenshaw and 120th, Hawthorne",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "LA Bike Set (hosted by Black Widow's Prince Dee and Lil EJ)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The LA Bike Set's last group ride of 2026, from Hawthorne out to watch Sunday football together. Open to every rider and every club.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226935610",
+          "label": "Adam's SoCal Moto Calendar: LA Bike Set End of the Year Winter Ride",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhOvwT9ts6I/",
+          "label": "Organizer's Instagram post (via Adam's calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "lifestyle-cycles-bike-shed-breakfast-ride-2026-12-27",
@@ -6581,8 +6842,108 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "familia-viclera-varsity-ventura-ride-2026-12-27",
+      "series": "familia-viclera-ride",
+      "title": "Ride to The Varsity in Ventura (Familia Viclera)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "08:45",
+      "endTime": null,
+      "timeNote": "Meet 8:30 am at the 7-Eleven at 842 S Inland Center Dr, San Bernardino (kickstands up 8:45); second stop In-N-Out, 1261 S Lone Hill Ave, Glendora (meet 9:30, KSU 9:45); third stop ARCO, 445 E Walnut St, Pasadena (meet 10:15, KSU 10:30). Ends at The Varsity in Ventura.",
+      "venue": "7-Eleven (start)",
+      "address": "842 S Inland Center Dr, San Bernardino, CA 92408",
+      "city": "San Bernardino",
+      "region": "inland-desert",
+      "lat": 34.108,
+      "lng": -117.29,
+      "geo": "city",
+      "meetup": "San Bernardino, Glendora and Pasadena (three stops)",
+      "destination": "The Varsity, Ventura",
+      "admission": null,
+      "free": false,
+      "organizer": "Familia Viclera with LA Nacion",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A Sunday ride from San Bernardino through Glendora and Pasadena to Ventura, to support a friend's business. Riders can join at any of the three stops.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227375775",
+          "label": "Adam's SoCal Moto Calendar: Ride to The Varsity in Ventura",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhPL_RPA9W9/",
+          "label": "Organizer's Instagram post (via Adam's calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "loside-ride-to-kickstands-coffee-2026-12-27",
+      "series": "loside-group-ride",
+      "title": "Ride with Loside to Kickstands & Coffee",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at the Chevron at 1601 N Coast Hwy, Oceanside; kickstands up 8:30 am. Ends at the Speed Kings' Kickstands and Coffee in Brea.",
+      "venue": "Chevron (start)",
+      "address": "1601 N Coast Hwy, Oceanside, CA 92054",
+      "city": "Oceanside",
+      "region": "san-diego",
+      "lat": 33.196,
+      "lng": -117.379,
+      "geo": "city",
+      "meetup": "Chevron, 1601 N Coast Hwy, Oceanside",
+      "destination": "Kickstands and Coffee at Carbon Canyon Coffee Co, Brea",
+      "admission": null,
+      "free": false,
+      "organizer": "Loside Clothing Co",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Loside's end-of-year group ride from Oceanside up to the Speed Kings' Sunday coffee meet in Brea.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226951895",
+          "label": "Adam's SoCal Moto Calendar: Ride with Loside to Kickstands & Coffees",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "socal-cycle-swap-2026-12-27",
@@ -6645,7 +7006,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Listing sites (Rippin', CycleFish)",
       "flyerSource": "https://www.instagram.com/socalcycleswap/",
       "flyerVerified": "2026-12-14"
@@ -6692,7 +7053,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's forum thread (BARF)"
     },
     {
@@ -6747,8 +7108,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing site (California Motorcycle Rider)"
     },
     {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
@@ -6792,7 +7153,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -7501,7 +7862,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -7556,7 +7917,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -7656,7 +8017,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-15"
     },
@@ -8119,8 +8480,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "guzzi-bay-area-dinner-2027-01-05",
@@ -8289,11 +8650,11 @@
       "admission": null,
       "free": true,
       "organizer": "Beachside Moto Club",
-      "organizerInstagram": null,
+      "organizerInstagram": "beachsidemotoclub",
       "website": null,
       "ticketUrl": null,
       "flyer": null,
-      "instagramPost": null,
+      "instagramPost": "https://www.instagram.com/p/DgsaxYfRP5i/",
       "summary": "Beachside Moto Club's first ride of 2027: a Saturday morning run from Thunder Road Cafe in West Hollywood to Brewyard Beer Co. in Glendale. Everyone is welcome.",
       "ageLimit": null,
       "rainPlan": null,
@@ -8313,12 +8674,10 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-21",
-      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)",
-      "flyerPending": {
-        "instagramPost": "https://www.instagram.com/p/DgsaxYfRP5i/",
-        "flyerSource": "https://www.instagram.com/p/DgsaxYfRP5i/"
-      }
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's Instagram",
+      "flyerPending": null,
+      "flyerVerified": "2026-12-23"
     },
     {
       "id": "biltwell-parts-labor-2027-01-09",
@@ -8496,8 +8855,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "changedAt": "2026-12-15"
     },
     {
@@ -8550,6 +8909,56 @@
       "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerVerified": "2026-12-19"
+    },
+    {
+      "id": "ocimrg-joshua-tree-ride-2027-01-10",
+      "series": "ocimrg-joshua-tree-ride",
+      "title": "Annual Joshua Tree Ride (OC Indian Motorcycle Riders Group)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "07:30",
+      "endTime": null,
+      "timeNote": "Meet 7 am at Indian Motorcycle of Orange County, safety briefing 7:15 (required), kickstands up 7:30. About 310 miles round trip; first gas at the Indian Canyon Chevron in North Palm Springs (around 9:15). Picnic lunch in the park: bring your own. Joshua Tree charges $25 per motorcycle (cards only). You don't have to be a member.",
+      "venue": "Indian Motorcycle of Orange County (start)",
+      "address": "13031 Goldenwest St, Westminster, CA",
+      "city": "Westminster",
+      "region": "greater-la",
+      "lat": 33.759,
+      "lng": -117.994,
+      "geo": "city",
+      "meetup": "Indian Motorcycle of Orange County, Westminster",
+      "destination": "Joshua Tree National Park",
+      "admission": "Free ride; park entry $25 per motorcycle",
+      "free": false,
+      "organizer": "OC Indian Motorcycle Riders Group",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The OC Indian riders group's annual New Year ride out to Joshua Tree National Park and back, an all-day trip open to any brand.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/ocimrg/events/317818501/",
+          "label": "OC IMRG on Meetup: Joshua Tree Ride",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2226132031",
+          "label": "Adam's SoCal Moto Calendar: Joshua Tree Ride",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's Meetup page (via Adam's SoCal Moto Calendar)"
     },
     {
       "id": "biker-babes-workshop-2027-01-10",
@@ -8791,7 +9200,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8889,7 +9298,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8937,7 +9346,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8985,7 +9394,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9033,7 +9442,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9081,7 +9490,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9129,7 +9538,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9177,7 +9586,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9225,7 +9634,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9283,7 +9692,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9338,8 +9747,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "revzilla-newport-bike-night-2027-01-13",
@@ -9393,8 +9802,109 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "buses-by-the-bridge-2027-01-14",
+      "series": "buses-by-the-bridge",
+      "title": "Buses by the Bridge XXX",
+      "type": "campout",
+      "tags": [
+        "camping",
+        "vans-buses",
+        "food"
+      ],
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Bus campers drive in Thursday. Public gates: Friday 9 am to 6 pm, Saturday 8:30 am to 7 pm, Sunday 7 am to noon. Chili cook-off and a Sunday pancake breakfast.",
+      "venue": "Lake Havasu State Park, Windsor 4",
+      "address": "171 London Bridge Rd, Lake Havasu City, AZ",
+      "city": "Lake Havasu City, AZ",
+      "region": "out-of-state",
+      "lat": 34.484,
+      "lng": -114.322,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$5 public admission; bus camping fees on the organizer's site",
+      "free": false,
+      "organizer": "London Bridge Bullis",
+      "organizerInstagram": null,
+      "website": "https://www.busesbythebridge.com/",
+      "ticketUrl": null,
+      "flyer": "https://static.wixstatic.com/media/e4809e_6b240a6baf73496b9caf9be5eab75a42~mv2.jpg",
+      "instagramPost": null,
+      "summary": "The 30th Buses by the Bridge: hundreds of VW buses camp together on the lake at Lake Havasu State Park for a long weekend, with a chili cook-off and a pancake breakfast. Proceeds go to charity.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": "Bus camping on site (Thursday to Sunday).",
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.busesbythebridge.com/",
+          "label": "Buses by the Bridge (poster: Jan 14-17, 2027)",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://allaircooled.com/events.html",
+          "label": "All Aircooled events calendar",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.busesbythebridge.com/",
+      "flyerVerified": "2026-12-23"
+    },
+    {
+      "id": "roadcats-am-shift-2027-01-16",
+      "series": "roadcats-am-shift",
+      "title": "AM Shift: Roadcats Morning Coffee Meetup",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "09:30",
+      "endTime": "11:30",
+      "timeNote": "9:30 to 11:30 am. Street parking in the neighborhood; the adjacent lot belongs to Northgate Market. Moved from Jan 9 to Jan 16 on the club's Meetup page.",
+      "venue": "Dedo Coffee",
+      "address": "2156 Pacific Ave, Long Beach, CA 90806",
+      "city": "Long Beach",
+      "region": "greater-la",
+      "lat": 33.77,
+      "lng": -118.194,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Roadcats Moto Club",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Long Beach's LGBTQIA+ moto club Roadcats hosts a Saturday morning coffee social for queer riders and allies at Dedo Coffee.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/roadcats-moto-club/events/317917160/",
+          "label": "Roadcats Moto Club on Meetup: AM Shift",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's Meetup page"
     },
     {
       "id": "cerberus-kickstands-coffee-2027-01-16",
@@ -9597,7 +10107,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9795,8 +10305,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "ducati-little-italy-bike-night-2027-01-21",
@@ -9840,7 +10350,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -9885,7 +10395,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -10196,6 +10706,51 @@
       ],
       "verifiedVia": "Organizer's website",
       "series": "bmw-norcal-january-campout"
+    },
+    {
+      "id": "veteran-front-clear-horizons-run-2027-01-30",
+      "series": "veteran-front-clear-horizons-run",
+      "title": "Clear Horizons Run (Veteran Front)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "startTime": "09:15",
+      "endTime": null,
+      "timeNote": "Link up 9 am at Palm Springs Harley-Davidson, kickstands up 9:15. Breakfast at Carolyn's Cafe in Redlands. The flyer says all riders and vehicles welcome. Details from the organizer's flyer on Adam's SoCal Moto Calendar.",
+      "venue": "Palm Springs Harley-Davidson (start)",
+      "address": "19465 N Indian Canyon Dr, North Palm Springs, CA 92258",
+      "city": "North Palm Springs",
+      "region": "inland-desert",
+      "lat": 33.925,
+      "lng": -116.545,
+      "geo": "city",
+      "meetup": "Palm Springs Harley-Davidson, North Palm Springs",
+      "destination": "Carolyn's Cafe, Redlands",
+      "admission": null,
+      "free": false,
+      "organizer": "Veteran Front",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Veteran Front's first monthly Clear Horizons Run, a breakfast ride from North Palm Springs to Redlands to build camaraderie and raise awareness for veterans.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227105641",
+          "label": "Adam's SoCal Moto Calendar: Clear Horizons Run (with the organizer's flyer)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
     },
     {
       "id": "hi-desert-250-2027-01-30",
@@ -13411,7 +13966,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-23",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-10",
       "flyerSource": "https://azbikeweek.com/",
@@ -15621,6 +16176,51 @@
       "lastVerified": "2026-12-21",
       "verifiedVia": "Searched for 2027 dates (not posted)",
       "flyerPending": null
+    },
+    {
+      "id": "pmc-birthday-party-2027-05-20",
+      "series": "pmc-birthday-party",
+      "title": "Pasadena Motorcycle Club Birthday Party",
+      "type": "club-party",
+      "tags": [],
+      "start": "2027-05-20",
+      "end": "2027-05-20",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Time not posted yet. The club says more details are coming.",
+      "venue": "Old Town Pub",
+      "address": null,
+      "city": "Pasadena",
+      "region": "greater-la",
+      "lat": 34.148,
+      "lng": -118.144,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Pasadena Motorcycle Club",
+      "organizerInstagram": "pmc1907",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Pasadena Motorcycle Club, founded in 1907, throws its birthday party at the Old Town Pub. Riders are invited along with the club's 2027 Greenhorn and poker run.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DhOcJZgGKCl/",
+          "label": "Pasadena MC on Instagram: 2027 save-the-dates",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "verifiedVia": "Organizer's Instagram"
     },
     {
       "id": "banner-run-campout-2027-05-21",

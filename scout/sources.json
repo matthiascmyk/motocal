@@ -322,6 +322,42 @@
       "active": true
     },
     {
+      "id": "ocimrg-meetup",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/ocimrg/",
+      "label": "OC Indian Motorcycle Riders Group on Meetup (Westminster rides, all brands)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-23",
+      "active": true
+    },
+    {
+      "id": "bikers4fun",
+      "kind": "organizer",
+      "url": "https://www.bikers4fun.com/",
+      "label": "Bikers4Fun (free open-to-all rides from Lomita and Santa Clarita)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-23",
+      "active": true
+    },
+    {
+      "id": "allaircooled-events",
+      "kind": "aggregator",
+      "url": "https://allaircooled.com/events.html",
+      "label": "All Aircooled VW events calendar (bus meets, swaps and campouts; California entries for the vans-buses page)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-23",
+      "active": true
+    },
+    {
+      "id": "buses-by-the-bridge",
+      "kind": "organizer",
+      "url": "https://www.busesbythebridge.com/",
+      "label": "Buses by the Bridge (VW bus campout, Lake Havasu, mid-January)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-23",
+      "active": true
+    },
+    {
       "id": "q-chopper-runs",
       "kind": "search",
       "query": "motorcycle chopper run California {month} {year}",
@@ -1656,7 +1692,10 @@
     "california_choppers",
     "whothefuckiseric",
     "eastoaklandmotorcycles",
-    "definitionofthechopper"
+    "definitionofthechopper",
+    "losideclothingcompany",
+    "familia_viclera",
+    "speedkings_cycle"
   ],
   "hashtags": [
     "motorcycleswapmeet",
