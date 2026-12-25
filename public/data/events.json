@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:53:48.000Z",
+  "updated": "2026-12-25T12:30:00.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -6360,7 +6360,7 @@
       "organizerInstagram": null,
       "website": "https://www.bikers4fun.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.bikers4fun.com/wp-content/uploads/2024/12/Xmas-Day-Sat-dec-run.png",
       "instagramPost": null,
       "summary": "A free Christmas morning ride for any make, looping the Palos Verdes Peninsula coast from Lomita.",
       "ageLimit": null,
@@ -6386,8 +6386,10 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, CycleFish)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.bikers4fun.com/event/merry-christmas-day-with-a-possible-local-bike-run/",
+      "flyerVerified": "2026-12-25"
     },
     {
       "id": "bike-shed-la-british-bike-day-2026-12-26",
@@ -6441,8 +6443,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "hd-riders-chips-birthday-ride-2026-12-26",
@@ -6486,8 +6488,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "biggs-hog-christmas-story-ride-2026-12-26",
@@ -6533,7 +6535,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -6564,7 +6566,7 @@
       "organizerInstagram": null,
       "website": "https://www.bikers4fun.com/",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.bikers4fun.com/wp-content/uploads/2024/03/Jalama-Beach-Run-December.png",
       "instagramPost": null,
       "summary": "A day ride up the coast from Santa Clarita and Ventura to burgers at Jalama Beach, west of Lompoc.",
       "ageLimit": null,
@@ -6575,6 +6577,11 @@
       "grassroots": true,
       "sources": [
         {
+          "url": "https://www.bikers4fun.com/event/3-30-ride-cancelled/",
+          "label": "Bikers4Fun: Sat Dec 26 Jalama Beach Burger Run (event page and flyer)",
+          "kind": "organizer"
+        },
+        {
           "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227334771",
           "label": "Adam's SoCal Moto Calendar: Jalama Beach Burger Run",
           "kind": "aggregator"
@@ -6583,15 +6590,12 @@
           "url": "https://www.cyclefish.com/motorcycle_event/103076/the-jalama-beach-open-to-all-bikes-run",
           "label": "CycleFish: The Jalama Beach Open To All Bikes Run",
           "kind": "aggregator"
-        },
-        {
-          "url": "https://www.bikers4fun.com/",
-          "label": "Bikers4Fun",
-          "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, CycleFish)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.bikers4fun.com/event/3-30-ride-cancelled/",
+      "flyerVerified": "2026-12-25"
     },
     {
       "id": "ccbr-skaggs-springs-ride-2026-12-27",
@@ -6640,8 +6644,58 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's Meetup page"
+    },
+    {
+      "id": "bad-boyz-christmas-ride-rock-inn-2026-12-27",
+      "series": "bad-boyz-christmas-ride-rock-inn",
+      "title": "Christmas Ride to the Rock Inn (Bad Boyz Ride 4 Life)",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "09:45",
+      "endTime": null,
+      "timeNote": "Meet 9:15 am in the back alley parking lot of the Starbucks at 8274 Sunland Blvd, Sun Valley; kickstands up 9:45 am. Lunch at the Rock Inn in Lake Hughes.",
+      "venue": "Starbucks, back alley lot (start)",
+      "address": "8274 Sunland Blvd, Sun Valley, CA 91352",
+      "city": "Sun Valley",
+      "region": "greater-la",
+      "lat": 34.217,
+      "lng": -118.37,
+      "geo": "city",
+      "meetup": "Starbucks back alley parking lot, 8274 Sunland Blvd, Sun Valley",
+      "destination": "The Rock Inn, Lake Hughes",
+      "admission": null,
+      "free": false,
+      "organizer": "Bad Boyz Ride 4 Life RC",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A holiday ride from Sun Valley up to lunch at the Rock Inn in Lake Hughes.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227518725",
+          "label": "Adam's SoCal Moto Calendar: Christmas Ride to the Rock Inn (with the club's flyer)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/california/",
+          "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin'), with the club's flyer"
     },
     {
       "id": "barf-grief-ride-2026-12-27",
@@ -6687,7 +6741,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's forum thread (BARF)"
     },
     {
@@ -6737,7 +6791,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
@@ -6787,8 +6841,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "lifestyle-cycles-bike-shed-breakfast-ride-2026-12-27",
@@ -6842,8 +6896,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's Meetup page"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "familia-viclera-varsity-ventura-ride-2026-12-27",
@@ -6892,8 +6946,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "loside-ride-to-kickstands-coffee-2026-12-27",
@@ -6942,8 +6996,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "socal-cycle-swap-2026-12-27",
@@ -7006,10 +7060,60 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing sites (Rippin', CycleFish)",
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)",
       "flyerSource": "https://www.instagram.com/socalcycleswap/",
       "flyerVerified": "2026-12-14"
+    },
+    {
+      "id": "tamale-smugglers-run-2026-12-27",
+      "series": "tamale-smugglers-run",
+      "title": "Tamale Smugglers Run: Riverside to Rosarito",
+      "type": "run",
+      "tags": [],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "timeNote": "Meet 7:30 am at R Burger (The Lot) in Riverside, kickstands up 8 am. Second meet 8:30 am (out at 9) at the Shell, 29115 Old Town Front St, Temecula; then the Shell and money exchange at 314 E San Ysidro Blvd, and The Last Ride (Jr. Revs) at 10 am (out at 11). Lobster in Puerto Nuevo, tamales in Rosarito, back at the San Ysidro border by about 5 pm. Bring your passport or other border documents.",
+      "venue": "R Burger (start)",
+      "address": "6253 Valley Springs Pkwy, Riverside, CA 92507",
+      "city": "Riverside",
+      "region": "inland-desert",
+      "lat": 33.953,
+      "lng": -117.396,
+      "geo": "city",
+      "meetup": "R Burger (The Lot), 6253 Valley Springs Pkwy, Riverside; Shell, 29115 Old Town Front St, Temecula; San Ysidro",
+      "destination": "Puerto Nuevo and Rosarito, Baja California",
+      "admission": null,
+      "free": false,
+      "organizer": "GSX-Blim with Jr. Revs",
+      "organizerInstagram": "gsx_blim",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A sportbike-crew day run from Riverside through Temecula and across the border at San Ysidro for lobster in Puerto Nuevo and tamales in Rosarito. All riders welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227559288",
+          "label": "Adam's SoCal Moto Calendar: Tamale Smugglers Run (with the organizer's flyer)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://rippin.app/motorcycle-meets/event/tamale-smugglers-run-riverside-to-mexico-r-burger-6253-valley-springs-pkwy-riverside-ca-92507/",
+          "label": "Rippin': Tamale Smugglers Run",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin'), with the organizer's flyer"
     },
     {
       "id": "barf-nerdcon-2026-12-28",
@@ -7053,7 +7157,7 @@
           "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's forum thread (BARF)"
     },
     {
@@ -7108,8 +7212,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (California Motorcycle Rider)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
@@ -7153,7 +7257,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -7188,8 +7292,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "changed",
-      "statusNote": "Start corrected from 11 am to 8 am sign-up, per the organizer's own calendar and flyer.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
@@ -7208,9 +7312,9 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website",
-      "changedAt": "2026-12-21",
+      "changedAt": null,
       "flyerSource": "https://www.pozoriders.com/events-1-1-1/event-one-rg2bh-mx2wm-3ea3j-khawa",
       "flyerVerified": "2026-12-21",
       "flyerPending": null
@@ -7259,7 +7363,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's Meetup page",
       "changedAt": "2026-12-17"
     },
@@ -7361,8 +7465,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (CycleFish)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin')"
     },
     {
       "id": "redding-dirt-riders-new-years-poker-run-2027-01-01",
@@ -7411,8 +7515,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin')"
     },
     {
       "id": "lomita-new-years-day-ride-2027-01-01",
@@ -7458,8 +7562,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
-      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "omc-new-years-day-run-2027-01-01",
@@ -7505,7 +7609,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's calendar"
     },
     {
@@ -7555,8 +7659,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-21",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "ridn-free-polar-bear-ride-2027-01-01",
@@ -7607,8 +7711,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (CycleFish)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin')"
     },
     {
       "id": "ridge-runners-new-years-dual-sport-2027-01-01",
@@ -7657,8 +7761,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Oakland MC club calendar, Rippin'"
     },
     {
       "id": "el-cajon-hog-new-years-day-ride-2027-01-01",
@@ -7707,8 +7811,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-19",
-      "verifiedVia": "Listing site (Pops N Bangs)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Organizer's website, Rippin'"
     },
     {
       "id": "viclasos-new-years-day-ride-2027-01-01",
@@ -7757,8 +7861,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-19",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar)"
     },
     {
       "tags": [],
@@ -7783,7 +7887,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "id": "imrg-san-diego-new-year-ride-2027-01-02",
       "series": "imrg-san-diego-group-ride",
       "title": "Indian Motorcycle Riders Group Ride (All Bikes Welcome)",
@@ -7808,7 +7912,7 @@
           "kind": "aggregator"
         }
       ],
-      "verifiedVia": "Listing site (CycleFish)"
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "bike-shed-la-italian-bikes-2027-01-02",
@@ -7962,7 +8066,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8065,7 +8169,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8117,8 +8221,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Organizer's Instagram",
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar)",
       "flyerVerified": "2026-12-17"
     },
     {
@@ -8163,7 +8267,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -8208,7 +8312,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8313,8 +8417,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "sd-sportriders-campo-ride-2027-01-03",
@@ -8365,6 +8469,61 @@
       ],
       "lastVerified": "2026-12-21",
       "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar, CMR)"
+    },
+    {
+      "id": "socal-slow-ride-2027-01-03",
+      "series": "socal-slow-ride",
+      "title": "SoCal Slow Ride #15 (California Street Vans)",
+      "type": "run",
+      "tags": [
+        "vans-buses",
+        "rain-or-shine"
+      ],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "Meet 10 am at the front of the Sprouts lot, Vista Plaza, 4230 Pacific Coast Hwy, Torrance (backup: the Ralphs lot at Plaza Mayor, 5035 PCH). The convoy leaves about 11 am, stops along Paseo del Mar in Palos Verdes Estates around noon and usually ends at the Cabrillo Beach lot in San Pedro around 2 pm. No food stops, so pack a lunch. Dash plaques $5 cash. Rain or shine.",
+      "venue": "Sprouts, Vista Plaza (start)",
+      "address": "4230 Pacific Coast Hwy, Torrance, CA 90505",
+      "city": "Torrance",
+      "region": "greater-la",
+      "lat": 33.808,
+      "lng": -118.351,
+      "geo": "city",
+      "meetup": "Sprouts, Vista Plaza, 4230 Pacific Coast Hwy, Torrance",
+      "destination": "Cabrillo Beach, San Pedro",
+      "admission": "Free to join; dash plaques $5",
+      "free": true,
+      "organizer": "California Street Vans",
+      "organizerInstagram": "californiastreetvans",
+      "website": "https://www.californiastreetvans.com/so-cal-slow-ride",
+      "ticketUrl": null,
+      "flyer": "https://static.wixstatic.com/media/3cb0a2_84372d9ac5af4b9db4e433926ebf216a~mv2.png",
+      "instagramPost": null,
+      "summary": "The 15th SoCal Slow Ride: a one-day caravan of custom vans from Torrance around the Palos Verdes coast to San Pedro. Billed as the biggest van cruise in Southern California.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.californiastreetvans.com/so-cal-slow-ride",
+          "label": "California Street Vans: So-Cal Slow Ride",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgbCGjUSQ2Z/",
+          "label": "California Street Vans on Instagram (save the date)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.californiastreetvans.com/so-cal-slow-ride",
+      "flyerVerified": "2026-12-25"
     },
     {
       "id": "westside-motorcycle-collective-hq-party-2027-01-03",
@@ -8527,7 +8686,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9005,8 +9164,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Ticket page"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "coast-to-desert-stumpy-meadows-2027-01-10",
@@ -9052,7 +9211,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -9105,8 +9264,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (CycleFish)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin')"
     },
     {
       "id": "lifestyle-cycles-flos-airport-cafe-ride-2027-01-10",
@@ -9250,8 +9409,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "Listing site (LightningCustoms)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "cycle-gear-bike-night-inland-desert-2027-01-12",
@@ -10289,7 +10448,7 @@
       "organizerInstagram": "venicevintagemotoclub",
       "website": "https://venicevintagemotorcycleclub.com/events",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://images.squarespace-cdn.com/content/v1/55ac8f0de4b04299231b7f81/1578185984685-QXFBIM4745ESKS8DU95U/vvmc_3rdsundayride_600.jpg",
       "instagramPost": null,
       "summary": "The Venice Vintage Motorcycle Club's monthly group ride from Abbot Kinney Boulevard. Vintage bikes are the club's thing, but anything that runs can come.",
       "ageLimit": null,
@@ -10306,7 +10465,9 @@
         }
       ],
       "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
+      "flyerSource": "https://venicevintagemotorcycleclub.com/",
+      "flyerVerified": "2026-12-25"
     },
     {
       "id": "ducati-little-italy-bike-night-2027-01-21",
@@ -10450,7 +10611,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -10495,8 +10656,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
       "id": "paradise-road-show-2027-01-23",
@@ -10607,7 +10768,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -10954,8 +11115,8 @@
       "lastVerified": "2026-12-19",
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": {
-        "flyer": "https://static.wixstatic.com/media/c581a4_08cb31b0494040f9bc879f8202d3c26b~mv2.jpeg",
-        "flyerSource": "https://www.jcracingproductions.com/2026-flat-track-points-race-series"
+        "instagramPost": "https://www.instagram.com/reel/DhDdDQgIb1A/",
+        "flyerSource": "https://www.instagram.com/reel/DhDdDQgIb1A/"
       }
     },
     {
@@ -12435,7 +12596,7 @@
       "organizerInstagram": "venicevintagemotoclub",
       "website": "https://venicevintagemotorcycleclub.com/events",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://images.squarespace-cdn.com/content/v1/55ac8f0de4b04299231b7f81/1578185984685-QXFBIM4745ESKS8DU95U/vvmc_3rdsundayride_600.jpg",
       "instagramPost": null,
       "summary": "The Venice Vintage Motorcycle Club's monthly group ride from Abbot Kinney Boulevard. Vintage bikes are the club's thing, but anything that runs can come.",
       "ageLimit": null,
@@ -12452,7 +12613,9 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://venicevintagemotorcycleclub.com/",
+      "flyerVerified": "2026-12-25"
     },
     {
       "id": "high-rollers-scooter-rally-2027-02-25",
@@ -13912,9 +14075,9 @@
       ],
       "start": "2027-03-31",
       "end": "2027-04-04",
-      "startTime": null,
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Five days, March 31 to April 4 (30th anniversary), with RockYard concerts each night: Yelawolf (Mar 31), Everclear and Candlebox (Apr 1), Midland with Paul Cauthen (Apr 2), Lynyrd Skynyrd and P.O.D. (Apr 3). Stage opens 6:30 pm, headliner 8:30 pm; concerts are included with admission. Ticket resellers listing April 8-12 are wrong.",
+      "timeNote": "Five days, March 31 to April 4 (30th anniversary). Gates from 10 am, a swap meet Sunday 8 am to 2 pm, and RockYard concerts each night: Yelawolf (Mar 31), Everclear and Candlebox (Apr 1), Midland with Paul Cauthen (Apr 2), Lynyrd Skynyrd and P.O.D. (Apr 3). Stage opens 6:30 pm, headliner 8:30 pm; concerts are included with admission. Ticket resellers listing April 8-12 are wrong.",
       "venue": "WestWorld of Scottsdale",
       "address": "16601 N Pima Rd, Scottsdale, AZ 85260",
       "city": "Scottsdale, AZ",
@@ -13924,7 +14087,7 @@
       "geo": null,
       "meetup": null,
       "destination": null,
-      "admission": "Single-day passes and a multi-day Rally Pass (prices not posted); kids 12 and under free",
+      "admission": "Rally Pass $126 for all five days; single days $34 (Wed), $61 (Thu), $64 (Fri), $71 (Sat), fees included; on-site camping from $583 with two Rally Passes; kids 12 and under free",
       "free": false,
       "organizer": "Arizona Bike Week",
       "organizerInstagram": null,
@@ -13966,7 +14129,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-10",
       "flyerSource": "https://azbikeweek.com/",
@@ -14281,6 +14444,56 @@
       "verifiedVia": "Organizer's Instagram",
       "flyerPending": null,
       "flyerVerified": "2026-12-06"
+    },
+    {
+      "id": "sd-sportriders-campo-ride-2027-04-04",
+      "series": "sd-sportriders-campo-ride",
+      "title": "San Diego Sportriders Monthly Ride to Campo",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-04",
+      "end": "2027-04-04",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at 8:30 am at the Starbucks on Jamacha Road. A monthly first-Sunday ride. Details from listing sites (California Motorcycle Rider, Rippin').",
+      "venue": "Starbucks (start)",
+      "address": "2986 Jamacha Rd, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "Starbucks, 2986 Jamacha Rd, El Cajon",
+      "destination": "Campo",
+      "admission": null,
+      "free": false,
+      "organizer": "San Diego Sportriders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego Sportriders' monthly first-Sunday sportbike ride from El Cajon out the backroads to Campo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://californiamotorcyclerider.com/events/group-rides",
+          "label": "California Motorcycle Rider: group rides",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca-cb33bc",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing site (California Motorcycle Rider)"
     },
     {
       "tags": [],
@@ -15507,6 +15720,56 @@
       ],
       "lastVerified": "2026-12-17",
       "verifiedVia": "District 36 road calendar"
+    },
+    {
+      "id": "sd-sportriders-campo-ride-2027-05-02",
+      "series": "sd-sportriders-campo-ride",
+      "title": "San Diego Sportriders Monthly Ride to Campo",
+      "type": "run",
+      "tags": [],
+      "start": "2027-05-02",
+      "end": "2027-05-02",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at 8:30 am at the Starbucks on Jamacha Road. A monthly first-Sunday ride. Details from listing sites (California Motorcycle Rider, Rippin').",
+      "venue": "Starbucks (start)",
+      "address": "2986 Jamacha Rd, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "Starbucks, 2986 Jamacha Rd, El Cajon",
+      "destination": "Campo",
+      "admission": null,
+      "free": false,
+      "organizer": "San Diego Sportriders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego Sportriders' monthly first-Sunday sportbike ride from El Cajon out the backroads to Campo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://californiamotorcyclerider.com/events/group-rides",
+          "label": "California Motorcycle Rider: group rides",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca-cb33bc",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing site (California Motorcycle Rider)"
     },
     {
       "id": "myrtle-beach-bike-week-spring-2027-05-07",
@@ -16927,6 +17190,56 @@
       "flyerPending": null,
       "flyerSource": "https://octo.org/",
       "flyerVerified": "2026-12-11"
+    },
+    {
+      "id": "sd-sportriders-campo-ride-2027-06-06",
+      "series": "sd-sportriders-campo-ride",
+      "title": "San Diego Sportriders Monthly Ride to Campo",
+      "type": "run",
+      "tags": [],
+      "start": "2027-06-06",
+      "end": "2027-06-06",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at 8:30 am at the Starbucks on Jamacha Road. A monthly first-Sunday ride. Details from listing sites (California Motorcycle Rider, Rippin').",
+      "venue": "Starbucks (start)",
+      "address": "2986 Jamacha Rd, El Cajon, CA",
+      "city": "El Cajon",
+      "region": "san-diego",
+      "lat": 32.795,
+      "lng": -116.962,
+      "geo": "city",
+      "meetup": "Starbucks, 2986 Jamacha Rd, El Cajon",
+      "destination": "Campo",
+      "admission": null,
+      "free": false,
+      "organizer": "San Diego Sportriders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "San Diego Sportriders' monthly first-Sunday sportbike ride from El Cajon out the backroads to Campo.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://californiamotorcyclerider.com/events/group-rides",
+          "label": "California Motorcycle Rider: group rides",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://live.rippin.app/meets/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca-cb33bc",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing site (California Motorcycle Rider)"
     },
     {
       "id": "motoblot-2027-06-11",
@@ -19622,10 +19935,7 @@
       ],
       "lastVerified": "2026-12-10",
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://sites.google.com/sitesv-images-rt/APXyLQcyEgjO-kG1XMOBQA_SBvZBDGN915vRZK5UgBn2K3nXiHvYc6al9Tg647gt6WyfzN1NvK_9PeD79uLDQnejOHqSEeAwmvG-Fj5UVoYVNm3XGOnrSDG1O0Wa5Q4SErQEXVHsNalk6vkd5NdCHvLswpYM-GtyGQONOH-9KqukPPz5g83SwJpqklUH9ReoWmFDkhcGTpJgl2LLDaJvnrpcTuBtw2ZCSFt7rBQUz61q=w1280",
-        "flyerSource": "https://sites.google.com/view/norcalchoppershow/about"
-      }
+      "flyerPending": null
     },
     {
       "id": "blue-star-ranch-poker-ride-2027-09-18",
@@ -20504,7 +20814,7 @@
       "organizerInstagram": null,
       "website": "https://rawhydeadventures.com/2027-wildcard-rally-zakar",
       "ticketUrl": "https://rawhydeadventures.rezdy.com/788989/2027-wildcard-rally-at-zakar",
-      "flyer": null,
+      "flyer": "https://rawhydeadventures.com/wp-content/uploads/2026/06/wild-card-rally-2.png",
       "instagramPost": null,
       "ageLimit": null,
       "rainPlan": null,
@@ -20547,10 +20857,9 @@
         }
       ],
       "verifiedVia": "Organizer's website",
-      "flyerPending": {
-        "flyer": "https://rawhydeadventures.com/wp-content/uploads/2026/06/wild-card-rally-2.png",
-        "flyerSource": "https://rawhydeadventures.com/2027-wildcard-rally-zakar"
-      }
+      "flyerPending": null,
+      "flyerSource": "https://rawhydeadventures.com/2027-wildcard-rally-zakar",
+      "flyerVerified": "2026-12-25"
     },
     {
       "id": "ccmc-tombstone-run-2027-10-23",
