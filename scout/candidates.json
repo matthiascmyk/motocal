@@ -1120,6 +1120,69 @@
       ],
       "note": "List each ride once its meeting spot is posted.",
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "vandenberg-road-ride-2027-01-10",
+      "title": "Road Ride to Vandenberg Space Force Base",
+      "type": "run",
+      "start": "2027-01-10",
+      "end": null,
+      "city": "Lompoc",
+      "region": "central-coast",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/event/road-ride-to-vandenberg-space-force-base-lompoc-ca/",
+          "seen": "2026-12-25",
+          "details": "Group ride in Lompoc on Sun Jan 10, 2027; no organizer, meeting spot or start time given."
+        }
+      ],
+      "note": "A ride onto a military base may be members-only or need base access; list it once an organizer page shows it's open to the public.",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "otb-zela-m80-2027-01-23",
+      "title": "OTB Zela M80",
+      "type": "race",
+      "start": "2027-01-23",
+      "end": null,
+      "city": "Imperial",
+      "region": "inland-desert",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/event/otb-zela-m80-imperial-ca/",
+          "seen": "2026-12-25",
+          "details": "Listed for Sat Jan 23, 2027 in Imperial, CA with no description, place or time."
+        }
+      ],
+      "note": "Unknown what this is (possibly a race); find the organizer before listing.",
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "socal-lambrettas-new-year-ride-2027",
+      "title": "So Cal Lambrettas New Year's ride",
+      "type": "run",
+      "start": "2027-01-02",
+      "end": null,
+      "city": "Riverside",
+      "region": "inland-desert",
+      "venue": null,
+      "organizer": "So Cal Lambrettas",
+      "sightings": [
+        {
+          "source": "Scooter Speed events list",
+          "url": "https://scooter-speed.com/scooter-events/",
+          "seen": "2026-12-25",
+          "details": "'New Years Eve Ride (So Cal Lambrettas), Riverside CA, 01/02/2026, vintage Vespa/Lambretta' (the year looks like a typo; links only to a Facebook event)."
+        }
+      ],
+      "note": "Date unclear (title says New Year's Eve, listing says Jan 2). Needs a second source.",
+      "firstSeen": "2026-12-25"
     }
   ]
 }

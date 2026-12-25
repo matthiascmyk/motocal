@@ -1501,6 +1501,24 @@
       "addedBy": "matthias",
       "addedOn": "2026-12-22",
       "active": true
+    },
+    {
+      "id": "omc-club-calendar-ics",
+      "kind": "organizer",
+      "url": "https://calendar.google.com/calendar/ical/c_e0a3utda2voesv3ej72qs79tf0%40group.calendar.google.com/public/basic.ics",
+      "label": "Oakland MC club calendar (public Google Calendar feed, also lists BMW NorCal and AMA D36 events)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-25",
+      "active": true
+    },
+    {
+      "id": "california-street-vans-slow-ride",
+      "kind": "organizer",
+      "url": "https://www.californiastreetvans.com/so-cal-slow-ride",
+      "label": "California Street Vans: So-Cal Slow Ride (custom vans)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-25",
+      "active": true
     }
   ],
   "instagram": [
@@ -1695,7 +1713,8 @@
     "definitionofthechopper",
     "losideclothingcompany",
     "familia_viclera",
-    "speedkings_cycle"
+    "speedkings_cycle",
+    "gsx_blim"
   ],
   "hashtags": [
     "motorcycleswapmeet",

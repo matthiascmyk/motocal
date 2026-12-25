@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:30:00.000Z",
+  "updated": "2026-12-25T12:04:30.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -10558,6 +10558,51 @@
       ],
       "lastVerified": "2026-12-23",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "vacaville-polar-bear-run-2027-01-23",
+      "series": "vacaville-polar-bear-run",
+      "title": "18th Annual Polar Bear Run (Vacaville)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "startTime": "10:00",
+      "endTime": null,
+      "timeNote": "Listed for 10 am from 100 Auto Center Dr, Vacaville. Date, time and place come from one listing site (District 76 Riders); check with the organizer for the route and any fee.",
+      "venue": null,
+      "address": "100 Auto Center Dr, Vacaville, CA",
+      "city": "Vacaville",
+      "region": "sacramento",
+      "lat": 38.357,
+      "lng": -121.988,
+      "geo": "city",
+      "meetup": "100 Auto Center Dr, Vacaville",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 18th annual winter Polar Bear Run, starting from Vacaville's auto center.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://d76riders.com/events/in/california",
+          "label": "District 76 Riders: California events (18th Annual Polar Bear Run, Jan 23)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "verifiedVia": "Listing site (District 76 Riders)"
     },
     {
       "id": "bike-shed-la-british-bike-day-2027-01-23",
