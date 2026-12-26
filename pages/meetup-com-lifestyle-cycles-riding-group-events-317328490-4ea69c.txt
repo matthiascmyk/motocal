@@ -1,0 +1,216 @@
+URL: https://www.meetup.com/lifestyle-cycles-riding-group/events/317328490/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days lifestyle-cycles-bike-shed-breakfast-ride-2026-12-27
+Title: Bike Shed Breakfast Ride, Sun, Dec 27, 2026, 8:30 AM | Meetup
+
+== Page metadata ==
+description: This Ride is hosted by JC (Maverick) Villatoro...
+
+Since 2011, The Bike Shed has been the ultimate Common Ground—where outlaws, misfits, suits, artists, weekend warriors, a
+og:title: Bike Shed Breakfast Ride, Sun, Dec 27, 2026, 8:30 AM   | Meetup
+og:description: This Ride is hosted by JC (Maverick) Villatoro...
+
+Since 2011, The Bike Shed has been the ultimate Common Ground—where outlaws, misfits, suits, artists, weekend warriors, a
+og:url: https://www.meetup.com/lifestyle-cycles-riding-group/events/317328490/
+og:image: https://secure.meetupstatic.com/photos/event/1/a/5/7/600_509406743.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/1/a/5/7/600_509406743.jpeg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "VisualArtsEvent",
+ "name": "Bike Shed Breakfast Ride",
+ "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317328490/",
+ "description": "This Ride is hosted by JC (Maverick) Villatoro...\n\nSince 2011, The Bike Shed has been the ultimate Common Ground—where outlaws, misfits, suits, artists, we",
+ "startDate": "2026-12-27T08:30:00-08:00",
+ "endDate": "2026-12-27T11:30:00-08:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "image": [
+  "https://secure-content.meetupstatic.com/images/classic-events/509406743/676x676.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/509406743/676x507.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/509406743/676x380.jpg"
+ ],
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "Lifestyle Cycles",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Anaheim",
+   "addressRegion": "CA",
+   "addressCountry": "us",
+   "streetAddress": "1510 N State College Blvd, Anaheim, CA"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Lifestyle Cycles Riding Group",
+  "url": "https://www.meetup.com/lifestyle-cycles-riding-group/"
+ }
+}
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+Bike Shed Breakfast Ride
+
+[image: Photo of the user JC “Maverick” Villatoro | https://secure.meetupstatic.com/photos/member/7/f/b/9/thumb_325892697.jpeg?w=64] Hosted by JC “Maverick” V. and Darrin (BULL) P. [link: https://www.meetup.com/lifestyle-cycles-riding-group/events/317328490/attendees/]
+
+[image: Photo of Lifestyle Cycles Riding Group group | https://secure.meetupstatic.com/photos/event/1/3/5/7/event_466204951.jpeg?w=3840] Lifestyle Cycles Riding Group [link: https://www.meetup.com/lifestyle-cycles-riding-group/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64]
+
+Sunday, Dec 27 · 8:30 AM to 11:30 AM PST
+
+[image: pin icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pin.webp?w=64]
+
+Lifestyle Cycles
+
+1510 N State College Blvd · Anaheim, CA
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Bike Shed Breakfast Ride
+
+[image: Photo of the user JC “Maverick” Villatoro | https://secure.meetupstatic.com/photos/member/7/f/b/9/thumb_325892697.jpeg?w=64] Hosted by JC “Maverick” V. and Darrin (BULL) P. [link: https://www.meetup.com/lifestyle-cycles-riding-group/events/317328490/attendees/]
+
+[image: Photo of Lifestyle Cycles Riding Group group | https://secure.meetupstatic.com/photos/event/1/3/5/7/event_466204951.jpeg?w=3840] Lifestyle Cycles Riding Group [link: https://www.meetup.com/lifestyle-cycles-riding-group/]
+
+Details
+
+This Ride is hosted by JC (Maverick) Villatoro...
+
+Since 2011, The Bike Shed has been the ultimate Common Ground—where outlaws, misfits, suits, artists, weekend warriors, and full-throttle lifers all collide over one thing: two damn wheels.
+
+You ride? Perfect.
+
+You don’t ride but love the chaos and chrome? Even better.
+
+This place is for the people who love motorcycles… and the people who love people who love motorcycles. Leave the ego at the curb. Bring the throttle.
+
+On April 8, 2022, they kicked open the doors in the LA Arts District and dropped a 30,000 sq ft two-wheeled cathedral on the city.
+
+We’re talking:
+
+– 325-seat café/bar/restaurant to fuel the beast
+
+– Massive emporium stacked with Belstaff, Bremont, Indian, Ducati, Royal Enfield and more
+
+– Barbershop to clean you up
+
+– Tattoo studio to mark you up
+
+– Huge gallery space
+
+– Private members areas for the elite
+
+It’s basically Disneyland for bikers… but louder, meaner, and with better coffee.
+
+It's a Destination Ride, so the ride ends at the Bike Shed.
+
+LISTEN UP – RSVP LIKE YOU MEAN IT
+
+Do NOT click RSVP unless your throttle hand is actually twisting that morning.
+
+I’m working directly with Bike Shed management to lock down seating for breakfast.
+
+If your spouse/partner is rolling with you, ADD THEM.
+
+I NEED A REAL HEADCOUNT.
+
+No flakes. No “maybe.” If you say you’re in, you’re IN.
+
+SKILL LEVEL:
+
+All bikes. All riders.
+
+If it’s got two wheels and a pulse, it’s welcome.
+
+SAFETY (Yeah, yeah… but seriously.)
+
+For your safety and that of the group, we require that you show up with a DOT-approved helmet, full tank of gas and tires in good condition. It is imperative that you show up at Lifestyle Cycles in Anaheim for the pre-ride safety meeting to ride with the group.
+
+Meet-Up Details:
+
+Lifestyles Cycles @ 8:30am
+
+Pre-ride meeting @ 8:45am
+
+KSU (Kick Stands Up) @ 9:00am sharp
+
+Questions? Hit me up...
+
+JC (Maverick) Villatoro – (909)438-1534
+
+Let’s make noise.
+
+Let’s own the morning.
+
+Let’s ride.
+
+Related topics
+
+Events in Anaheim, CA [link: https://www.meetup.com/find/us--ca--anaheim/]
+Bikers
+
+Report event
+
+You may also like
+See all
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Flifestyle-cycles-riding-group%2Fevents%2F317328490%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Flifestyle-cycles-riding-group%2Fevents%2F317328490%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

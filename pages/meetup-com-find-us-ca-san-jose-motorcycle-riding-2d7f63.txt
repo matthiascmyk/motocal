@@ -1,0 +1,366 @@
+URL: https://www.meetup.com/find/us--ca--san-jose/motorcycle-riding/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source meetup-san-jose-moto (aggregator)
+Title: Find Events & Groups in San Jose, CA
+
+== Page metadata ==
+description: Find groups in San Jose, CA to connect with people who share your interests. Join now to attend online or in person events.
+og:title: Find Events & Groups in San Jose, CA
+og:description: Find groups in San Jose, CA to connect with people who share your interests. Join now to attend online or in person events.
+og:url: https://www.meetup.com/find/us--ca--san-jose/motorcycle-riding/
+og:image: https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png
+twitter:image: https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Mid-Winter Mingle - Paso Robles (3 Days)",
+  "url": "https://www.meetup.com/homoto-motorcycle-club/events/316831089/",
+  "description": "",
+  "startDate": "2027-02-13T17:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Homoto Motorcycle Club",
+   "url": "https://www.meetup.com/homoto-motorcycle-club/"
+  },
+  "performer": "Homoto Motorcycle Club"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Velo Girls JOY Ride",
+  "url": "https://www.meetup.com/velogirls/events/317637011/",
+  "description": "Let's go on a JOY Ride! Join Velo Girls for a social-paced road ride where fun, conversation, and coffee are mandatory. Routes will vary between 20 and 40 miles with maybe a bit of climbing. This is not intended to be a beginner ride, but it's a great bridge between Melo Velo and our longer endurance rides. If you haven't ridden with Velo Girls yet, we highly recommend you start there. All those who identify as girls or women are welcome.",
+  "startDate": "2027-01-03T18:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Savvy Bike",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Campbell",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "259 E Campbell Ave #1, Campbell, CA 95008, USA, Campbell, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Velo Girls (women's cycling in the SF Bay Area)",
+   "url": "https://www.meetup.com/velogirls/"
+  },
+  "performer": "Velo Girls (women's cycling in the SF Bay Area)"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Learn to Unicycle",
+  "url": "https://www.meetup.com/anythingfun/events/317912517/",
+  "description": "",
+  "startDate": "2027-01-10T18:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Bay Area Hiking And Anything Fun",
+   "url": "https://www.meetup.com/anythingfun/"
+  },
+  "performer": "Bay Area Hiking And Anything Fun"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Doc Wong Street Riding Clinic!",
+  "url": "https://www.meetup.com/docwong/events/317804402/",
+  "description": "You're invited to:\n\nDoc Wong Street Riding Clinic - January 17, 2027 Sun!\n\nYou're invited to:\n\nDoc Wong Riding Clinic: **“Cornering Confidence - Stable Body Position and Anchor Points“** Sunday, January 17 9am-2:30pm\n\nWhen: January 17, 2027! 9am-2:30pm\nWhere: Full Motion Chiropractic [http://tinyurl.com/6vp36k3](http://tinyurl.com/6vp36k3)\nCarlmont Shopping Center (Next to Baskin Robbins)\n1021 Alameda De Las Pulgas\nBelmont, CA 94002\nHow to register: just e-mail me at: docwong@aol.com\nCost: $0.00\n\nI'm very excited about this month's topic! It's a key topic designed to not only improve your riding skills resulting in being a better, smoother and faster rider, but to also make you a safer rider!\n\nI am also proud to say that thanks to all our riders and our ride volunteers, that the Doc Wong Riding Clinics have been going nonstop for 32 years and helping over 60,000 riders!\n\nRide street, ride track, ride dirt, trials.....ride.....well!\n\nDoc Wong\nFull Motion Chiropractic\nCarlmont Shopping Center\n1021 Alameda De Las Pulgas\nBelmont, CA 94002\nwww.docwong.com\n\nTo get the latest announcements on my Riding Clinics subscribe to the Doc-Ride Mail-list!\nEmail me at [docwong@aol.com](docwong@aol.com) to subscribe to the email list.\nGo to: [www.docwong.com](www.docwong.com) for\n--more info of my other motorcycling clinics [http://www.docwong.com/st-clinc/index.htm](http://www.docwong.com/st-clinc/index.htm)\n--Back Exercises that I recommend everyone do [http://www.docwong.com/health/stretch/index.htm](http://www.docwong.com/health/stretch/index.htm)\n--\"Doc Wong Crashes\" [http://www.docwong.com/st-clinc/crash-1.htm](http://www.docwong.com/st-clinc/crash-1.htm)\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\n\nDr. Harry Wong, a prominent Belmont chiropractor and extremely knowledgeable sport rider, is holding a monthly series of Motorcycle Riding Clinics. These seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.\n\nThe Doc Wong Riding Clinics are now in it's 32nd year!\n\nPURPOSE: Enhance your riding skills, increase your enjoyment, and learn better riding survival reflexes.\n\nThese seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.\n\nTYPE OF MOTORCYCLE: If it has 2 wheels and a motor, you're invited.\n\nSKILL LEVEL REQUIRED: The bottom line is that if you can safely negotiate the mountainous roads off Skyline Blvd, then you do have the minimum skills for the ride. Since these are not fast sport rides, any reasonably competent rider should be able to participate. We recommend that you be comfortable with your bike and knowledgeable about your (and your bike's) limitations and capabilities. If you have been riding for at least six months you've probably got the minimum level of expertise required.\n\nEQUIPMENT REQUIRED: A motorcycle in good mechanical condition, helmet,gloves, heavy jacket (leather or heavy material), heavy pants, boots...in other words, sensible riding attire. If you show up in shorts, tank top, Oakley blades and flip flops on your feet, you _may_be invited to go home. You must also have a valid motorcycle license and insurance. Full leathers are encouraged but not required. You are responsible for your own safety.\n\nWORKSHOP FORMAT: (Each month is a different riding skills topic)\n\n1. Meet at Doc Wong's chiropractic office in Carlmont Shopping Center at 9 AM. After signing wavers, Doc Wong gives an hour lecture on the day's riding topic. He'll also go over Riding Within Your Abilities, Group Riding, and Road Manners. You'll be asked to fill out an optional survey for riding feedback and health issues. Then we will be split up into small groups with ride leader volunteers to lead you thru the hills.\n2. The Ride: You can ride at a slower pace, you don't need to feel like you have to keep up with the riders in front of you.\n\nWe'll have volunteer ride leaders leading you on the route thru the hills. Those riders will be designated to you prior to beginning the ride. As volunteer riders, they are often very willing to help you in any way they can. So feel free to ask them questions on riding, the route, etc.\n\nWe try to ride at a moderate pace, and we hold the speed down on the straights to allow slower riders to catch up. We stop at any intersection where we're turning off to another road and we don'tcontinue until everyone has arrived.\n\nWe'll try to make rest stops long enough so that the slower riders will get a rest, too.\n\nFrom Dr. Wong's office up to Woodside Road, up Kings Mountain Road, down Tunitas Creek Road and a short stop at the San Gregorio Road. Continue on Stage Road to the town of Pescadero to Cloverdale, Gazos Creek Road to Hwy 1. Then down Hwy 1 to Davenport for lunch. After lunch, it's south on Highway 1 to Bonny Doone Road, right on Smith Grade to Empire Grade, down Jamison Creek Road to Boulder Creek, then up Hwy 9 to the corner of Hwy 9 and Skyline at the rest stop for a final meeting. After our meeting and bull session, the group breaks up and everyone is on their own. Hope you can find your way home from there!",
+  "startDate": "2027-01-17T17:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-5-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Full Motion Chiropractic",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Belmont",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "1021 Alameda de las Pulgas, Belmont, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Doc Wong Riding Clinics-SF Bay Area",
+   "url": "https://www.meetup.com/docwong/"
+  },
+  "performer": "Doc Wong Riding Clinics-SF Bay Area"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Early Registration: 12-Week Winter/Spring Progressive Series",
+  "url": "https://www.meetup.com/velogirls/events/317638782/",
+  "description": "We're back and better than ever! Register by December 31st and save $100!\n\n[12-Week Spring Series Registration ](https://velogirls_springseries_2027.eventbrite.com)\n\nJoin Velo Girls to ride the [Wine Country Century](https://www.winecountrycentury.com/ \"https://www.winecountrycentury.com\") on May 1st or the [Grizzly Peak Century](https://www.grizz.org/century/home/index.php \"https://www.grizz.org/century/home/index.php\") (or Grizzly Gravel) on May 2nd. This 12-week series of clinics and progressive training rides will prepare you for your **first** or your **best** century.\n\nThe series starts with two 4-hour skills clinics, combining the best skills from our Bike Skills modules to help you ride safely and confidently. Next, join us for 10 weeks of progressive training rides, designed to meet you where you're at now and increase in duration each week. Series registration includes two 4-hour skills clinics, 10 weeks of progressive training rides, and a limited edition Velo Girls jersey from Voler.\n\nFAQ:\n\n*When and where are the clinics and training rides located?*\n\nAll training for this series are on Saturdays, beginning at 9am early in the series and 8am later in the series (as our rides get longer). We train at a variety of locations in the San Francisco Bay Area (Marin County, Redwood City, Woodside, Portola Valley, Los Gatos, Campbell, and East Bay).\n\n*What type of bicycle will I need?*\n\nA road bike is recommend as it will be more comfortable and efficient for longer rides, but any bicycle in safe operating condition will be okay. If you plan to ride the Grizzly Gravel event, you will need a gravel or mountain bike.\n\n*Are eBikes allowed?*\n\nClass 1 and Class 3 eBikes are allowed at both events. Class 2 (throttle) eBikes are not allowed. For the gravel events at Grizzly Peak, only Class 1 eBikes are allowed.\n\n*Can my male friend, partner, co-worker, riding buddy participate in this series?*\n\nNo, we designed this series just for those who identify as women. Our goal is to create an environment that empowers women to challenge themselves in a supportive and fun atmosphere.\n\n*Do I have to complete a century ride?*\n\nNo, both events have a variety of distances available. While the goal of this program is to prepare you for a century, you may choose any distance. You may also choose not to participate in either event.\n\n*Does my series registration fee include registration to Wine Country or Grizzly Peak?*\n\nNo, you are responsible for registering for either event on your own.",
+  "startDate": "2026-12-31T16:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Velo Girls",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Campbell",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "259 E. Campbell Avenue Suite #1, Campbell, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Velo Girls (women's cycling in the SF Bay Area)",
+   "url": "https://www.meetup.com/velogirls/"
+  },
+  "performer": "Velo Girls (women's cycling in the SF Bay Area)"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Velo Girls ZWIFT Club Ride",
+  "url": "https://www.meetup.com/velogirls/events/317784302/",
+  "description": "Join Velo Girls founder, Coach Lorri Lee Lown, on this weekly VIRTUAL ride on [Zwift](https://www.zwift.com)! All you need is a bike and an indoor trainer to join in the fun. No one gets dropped on this 1-hour ride!\n\nOur first rides of the season will be fun, getting-to-know-you rides. Feel free to bring your own workout or just free ride. Later in the winter training season, we'll plan some group workouts to help boost your fitness.\n\n***How to:***\n\n*Download both the Zwift app and the Zwift Companion app. Log into the Zwift Companion app and join the Velo Girls club. You'll find upcoming Velo Girls events on the club page. You can join the event from the club page (just click the orange arrow).*\n\nBefore the start of the ride, *log in to both Zwift Companion and your Zwift App. Late join is enabled, meaning you can join the group until 6:29pm. On your Zwift app, navigate to the events section and choose the Velo Girls event. All that's left to do is pedal!*\n\nIf you need help with your Zwift setup, post your questions in the comments below.",
+  "startDate": "2026-12-31T02:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+  "location": {
+   "@type": "VirtualLocation",
+   "url": "https://www.meetup.com/velogirls/events/317784302/"
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Velo Girls (women's cycling in the SF Bay Area)",
+   "url": "https://www.meetup.com/velogirls/"
+  },
+  "performer": "Velo Girls (women's cycling in the SF Bay Area)"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "BaseCamp Group Workout",
+  "url": "https://www.meetup.com/velogirls/events/317767730/",
+  "description": "**Join us for a FREE series of Tuesday/Thursday workouts coached by BaseCamp. There are multiple times to join each day. I coach the 2:45pm pacific workout, but you can join any of the workout times.**\n\n[http://www.zwift.com/events/tag/basecamp](http://www.zwift.com/events/tag/basecamp)",
+  "startDate": "2026-12-29T22:45:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Velo Girls (women's cycling in the SF Bay Area)",
+   "url": "https://www.meetup.com/velogirls/"
+  },
+  "performer": "Velo Girls (women's cycling in the SF Bay Area)"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Uni Social/Beginner Meetup (read important notes before RSVP)",
+  "url": "https://www.meetup.com/silicon-valley-unicycle-group/events/317912506/",
+  "description": "**IMPORTANT:**\n\n**1\\. RSVP closes at 6pm the day before the meetup\\.**\n\n**2\\. Do not attend without an RSVP\\, as we require your agreement to the release and waiver of liability below\\. Signing up as a member alone does not mean you have RSVP'd for this particular event\\.**\n\n**3\\. A helmet is required while riding\\.**\n\n**4\\. If you need to borrow a unicycle or protective gear\\, leave a comment indicating what you need\\. We'll do our best to get you rolling\\! First comment\\, first serve\\.**\n\n**EVENT DESCRIPTION**\nThis is a unicycle social. It's a stay-in-place event for learning and sharing, held within the school ground. Riders of any skill levels are welcome even if you’ve never been on a unicycle before. Experienced riders are encouraged to come hang out and help beginners.\n\n**PARK & MEET**\nUse the school’s main parking lot. Enter through the front gate and walk straight ahead. Look for unicyclists in the school ground near the basketball court.\n\n**RESTROOM**\nA public restroom is available.\n\n**THE MOST FREQUENTLY ASKED QUESTION**\nHow long does it take to learn to ride a unicycle?\n**Answer**: It depends. This might give you some ideas:\n[https://klaasbil.home.xs4all.nl/agelearn.htm](https://klaasbil.home.xs4all.nl/agelearn.htm)\n\n**AGE REQUIREMENT**\nIf you are under 18, you may attend this meetup only if accompanied by a parent or legal guardian, who must also sign up as a participant.\n\n**PHOTO & VIDEO RELEASE**\nYou and your guest(s) understand that photos and videos of you may be shared by SUVG members on this site or other social media platforms.\n\n**LEGAL STUFF**\nIn consideration of being allowed to participate in a Silicon Valley Unicycle Group (“SVUG”) meetup activity, you agree to the following.\n\n*ASSUMPTION OF RISK*\n*By signing up for this meetup, you and your guest(s) acknowledge that you have voluntarily chosen to participate. You understand that this meetup may involve hazards and risks, and you fully assume all risks associated with riding a unicycle, participating in related activities, or being around others doing the same.*\n\n*RELEASE OF LIABILITIES*\n*By signing up for this meetup, you and your guest(s) agree to release SVUG’s organizer, co-organizers, and assistant organizers from all claims, demands, and damages (actual and consequential) of every kind and nature--known or unknown, suspected or unsuspected, disclosed or undisclosed—now and in the future, arising out of or in any way connected with your participation in, transportation to or from, or attendance at this meetup. You and your guest(s) also agree to bear full responsibility for any injury to a person (such as another participant, passerby, or bystander) or damage to property caused by your actions. Furthermore, you waive any and all rights and benefits otherwise conferred by any statutory or non-statutory law of any jurisdiction that would limit the scope of this release or waiver. You specifically waive and relinquish all rights and benefits you have or may have under Section 1542 of the California Civil Code, or any similar provision in the statutory or non-statutory law of any other jurisdiction, to the fullest extent permitted by law.*",
+  "startDate": "2027-01-10T18:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Landels Elementary School",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mountain View",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "115 W Dana St, Mountain View, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Silicon Valley Unicycle Group",
+   "url": "https://www.meetup.
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+English
+
+Log in Sign up
+
+Events Groups
+
+Motorcycle riding events near San Jose, CA
+
+Any day
+
+Any size
+
+Any type
+
+Within 18 miles
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64]
+
+All events
+
+[image: people1 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-1-2.webp?w=64]
+
+New Groups
+
+[image: pizza icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pizza.webp?w=64]
+
+Social Activities
+
+[image: toy icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/toy.webp?w=64]
+
+Hobbies & Passions
+
+[image: ball icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/ball.webp?w=64]
+
+Sports & Fitness
+
+[image: tree icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/tree.webp?w=64]
+
+Travel & Outdoor
+
+[image: suitcase icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/suitcase.webp?w=64]
+
+Career & Business
+
+[image: computer icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/computer.webp?w=64]
+
+Technology
+
+[image: building icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/building.webp?w=64]
+
+Community & Environment
+
+[image: world icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/world.webp?w=64]
+
+Identity & Language
+
+[image: videogame icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/videogame.webp?w=64]
+
+Games
+
+[image: dancing icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/dancing.webp?w=64]
+
+Dancing
+
+[image: heart icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/heart.webp?w=64]
+
+Support & Coaching
+
+[image: music icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/music.webp?w=64]
+
+Music
+
+[image: mentalHealth icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/mental-health.webp?w=64]
+
+Health & Wellbeing
+
+[image: painting icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/painting.webp?w=64]
+
+Art & Culture
+
+[image: potion icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/potion.webp?w=64]
+
+Science & Education
+
+[image: cat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/cat.webp?w=64]
+
+Pets & Animals
+
+[image: pray icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pray.webp?w=64]
+
+Religion & Spirituality
+
+[image: writing icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/writing.webp?w=64]
+
+Writing
+
+[image: child icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/child.webp?w=64]
+
+Parents & Family
+
+[image: fist icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/fist.webp?w=64]
+
+Movements & Politics
+
+[image: Mid-Winter Mingle - Paso Robles (3 Days) | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-3.webp?w=828] Mid-Winter Mingle - Paso Robles (3 Days) Sat, Feb 13, 2027 · 9:00 AM PST by Homoto Motorcycle Club 4.9 6 attendees [link: https://www.meetup.com/homoto-motorcycle-club/events/316831089/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+[image: Velo Girls JOY Ride | https://secure.meetupstatic.com/photos/event/5/4/4/highres_537361348.jpeg] Velo Girls JOY Ride Every Sun · Jan 3, 2027 · 10:00 AM PST by Velo Girls (women's cycling in the SF Bay Area) 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/d/6/4/thumb_325811620.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/c/4/f/1/thumb_326810417.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/4/e/0/thumb_326777632.jpeg?w=48] 8 attendees [link: https://www.meetup.com/velogirls/events/317637011/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+2 seats left [image: Learn to Unicycle | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-4.webp?w=828] Learn to Unicycle Sun, Jan 10, 2027 · 10:00 AM PST by Bay Area Hiking And Anything Fun 4.8 1 attendee [link: https://www.meetup.com/anythingfun/events/317912517/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+[image: Doc Wong Street Riding Clinic! | https://secure.meetupstatic.com/photos/event/c/e/3/d/highres_477892797.jpeg] Doc Wong Street Riding Clinic! Sun, Jan 17, 2027 · 9:00 AM PST by Doc Wong Riding Clinics-SF Bay Area 4.8 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/4/9/3/thumb_5001651.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/d/f/b/thumb_325724539.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/c/1/a/thumb_322519482.jpeg?w=48] 6 attendees [link: https://www.meetup.com/docwong/events/317804402/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+[image: Early Registration: 12-Week Winter/Spring Progressive Series | https://secure.meetupstatic.com/photos/event/e/f/5/highres_537363829.jpeg] Early Registration: 12-Week Winter/Spring Progressive Series Thu, Dec 31 · 8:00 AM PST by Velo Girls (women's cycling in the SF Bay Area) 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/d/6/4/thumb_325811620.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/9/3/c/thumb_325907420.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/b/1/8/thumb_322771512.jpeg?w=48] 9 attendees [link: https://www.meetup.com/velogirls/events/317638782/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+[image: Velo Girls ZWIFT Club Ride | https://secure.meetupstatic.com/photos/event/d/9/a/7/highres_536935719.jpeg] Velo Girls ZWIFT Club Ride Every Wed · Dec 30 · 6:00 PM PST · Online by Velo Girls (women's cycling in the SF Bay Area) 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/d/6/4/thumb_325811620.jpeg?w=48] 1 attendee [link: https://www.meetup.com/velogirls/events/317784302/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+[image: BaseCamp Group Workout | https://secure.meetupstatic.com/photos/event/1/8/3/8/highres_537486200.jpeg] BaseCamp Group Workout Every Tue, Thu · Dec 29 · 2:45 PM PST by Velo Girls (women's cycling in the SF Bay Area) 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/d/6/4/thumb_325811620.jpeg?w=48] 1 attendee [link: https://www.meetup.com/velogirls/events/317767730/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+[image: Uni Social/Beginner Meetup (read important notes before RSVP) | https://secure.meetupstatic.com/photos/event/9/d/3/1/highres_536260241.jpeg] Uni Social/Beginner Meetup (read important notes before RSVP) Sun, Jan 10, 2027 · 10:00 AM PST by Silicon Valley Unicycle Group 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/d/a/5/a/thumb_302875898.jpeg?w=48] 1 attendee [link: https://www.meetup.com/silicon-valley-unicycle-group/events/317912506/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+7 seats left [image: OPEN TO SUGGESTIONS | https://secure.meetupstatic.com/photos/event/2/6/9/highres_533700617.jpeg] OPEN TO SUGGESTIONS Every Sat · Dec 26 · 8:30 AM PST by Bay Area Road Biking - Sunnyvale/Los Altos 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/a/4/thumb_303932420.jpeg?w=48] 1 attendee [link: https://www.meetup.com/sunnyvale-los-altos-road-biking/events/317725564/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+Waitlist [image: Pickleball (Mountain View) | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-3.webp?w=828] Pickleball (Mountain View) Sat, Jan 9, 2027 · 9:00 AM PST by Bay Area Hiking And Anything Fun 4.8 14 attendees [link: https://www.meetup.com/anythingfun/events/317407819/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+[image: New Year's Resolution Run-walk workouts (Campbell) | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-1.webp?w=828] New Year's Resolution Run-walk workouts (Campbell) Tue, Jan 5, 2027 · 6:30 PM PST by Bay Area Hiking And Anything Fun 4.8 1 attendee [link: https://www.meetup.com/anythingfun/events/317822664/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]
+
+1 seat left [image: Batting Practice | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-5.webp?w=828] Batting Practice Every Sun · Dec 27 · 9:00 AM PST by South Bay Softball 4.9 14 attendees [link: https://www.meetup.com/southbaysoftball/events/317737748/?recId=09baeab7-59df-4380-b553-b7cf3b01020e&recSource=event-search&searchId=02c59b8c-4375-47f1-99a8-ff9afc4447b8&eventOrigin=find_page%24all]

@@ -1,0 +1,164 @@
+URL: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days ccmc-new-year-ride-2027-01-01
+Title: 2027 CCMC Annual New Year Meetup, Fri, Jan 1, 2027, 10:00 AM | Meetup
+
+== Page metadata ==
+description: **New Year. New Roads. First Ride of 2027!**
+
+Join the **Capital City Motorcycle Club** for our first ride of the year as we gather at a local historic restaurant for a del
+og:title: 2027 CCMC Annual New Year Meetup, Fri, Jan 1, 2027, 10:00 AM   | Meetup
+og:description: **New Year. New Roads. First Ride of 2027!**
+
+Join the **Capital City Motorcycle Club** for our first ride of the year as we gather at a local historic restaurant for a del
+og:url: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/
+og:image: https://secure.meetupstatic.com/photos/event/2/d/1/c/600_537491548.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/2/d/1/c/600_537491548.jpeg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "VisualArtsEvent",
+ "name": "2027 CCMC Annual New Year Meetup",
+ "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/",
+ "description": "**New Year. New Roads. First Ride of 2027!**\n\nJoin the **Capital City Motorcycle Club** for our first ride of the year as we gather at a local historic res",
+ "startDate": "2027-01-01T10:00:00-08:00",
+ "endDate": "2027-01-01T12:00:00-08:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "image": [
+  "https://secure-content.meetupstatic.com/images/classic-events/537491548/676x676.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537491548/676x507.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537491548/676x380.jpg"
+ ],
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "2414 13th Street",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Sacramento",
+   "addressRegion": "CA",
+   "addressCountry": "us",
+   "streetAddress": "2414 13th St, Sacramento, CA 95818, USA, Sacramento, CA"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Capital City Motorcycle Club Rides and Events",
+  "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/"
+ }
+}
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+2027 CCMC Annual New Year Meetup
+
+[image: Photo of the user Doug Phillips | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=64] Hosted by Doug P. [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/attendees/]
+
+[image: Photo of Capital City Motorcycle Club Rides and Events group | https://secure.meetupstatic.com/photos/event/8/9/a/1/event_493775233.jpeg?w=3840] Capital City Motorcycle Club Rides and Events [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64]
+
+Fri, Jan 1, 2027 · 10:00 AM to 12:00 PM PST
+
+[image: pin icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pin.webp?w=64]
+
+2414 13th Street
+
+2414 13th St, Sacramento, CA 95818, USA · Sacramento, CA
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+2027 CCMC Annual New Year Meetup
+
+[image: Photo of the user Doug Phillips | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=64] Hosted by Doug P. [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/attendees/]
+
+[image: Photo of Capital City Motorcycle Club Rides and Events group | https://secure.meetupstatic.com/photos/event/8/9/a/1/event_493775233.jpeg?w=3840] Capital City Motorcycle Club Rides and Events [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/]
+
+Details
+
+New Year. New Roads. First Ride of 2027!
+
+Join the Capital City Motorcycle Club for our first ride of the year as we gather at a local historic restaurant for a delicious breakfast and great fellowship.
+
+Whether you're a longtime member or joining us for the first time, we'd love to have you along for the ride to enjoy a local breakfast.
+
+KU: 10 am
+
+Bring your appetite, your smile, and your motorcycle. See you there! 🏍️☕🥞
+
+Related topics
+
+Events in Sacramento, CA [link: https://www.meetup.com/find/us--ca--sacramento/]
+Beginner Motorcycle Riders
+
+Cruiser Bikes
+
+Harley-Davidson
+
+Motorcycle Touring
+
+Yamaha Motorcycles, Honda Motorcycles, Kawasaki
+
+Report event
+
+You may also like
+See all
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcapital-city-motorcycle-club-rides-and-events%2Fevents%2F317754282%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcapital-city-motorcycle-club-rides-and-events%2Fevents%2F317754282%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

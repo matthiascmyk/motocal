@@ -1,0 +1,412 @@
+URL: https://www.meetup.com/find/us--ca--oakland/motorcycle-riding/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source meetup-oakland-moto (aggregator)
+Title: Find Events & Groups in Oakland, CA
+
+== Page metadata ==
+description: Find groups in Oakland, CA to connect with people who share your interests. Join now to attend online or in person events.
+og:title: Find Events & Groups in Oakland, CA
+og:description: Find groups in Oakland, CA to connect with people who share your interests. Join now to attend online or in person events.
+og:url: https://www.meetup.com/find/us--ca--oakland/motorcycle-riding/
+og:image: https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png
+twitter:image: https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Doc Wong Street Riding Clinic!",
+  "url": "https://www.meetup.com/docwong/events/317804402/",
+  "description": "You're invited to:\n\nDoc Wong Street Riding Clinic - January 17, 2027 Sun!\n\nYou're invited to:\n\nDoc Wong Riding Clinic: **“Cornering Confidence - Stable Body Position and Anchor Points“** Sunday, January 17 9am-2:30pm\n\nWhen: January 17, 2027! 9am-2:30pm\nWhere: Full Motion Chiropractic [http://tinyurl.com/6vp36k3](http://tinyurl.com/6vp36k3)\nCarlmont Shopping Center (Next to Baskin Robbins)\n1021 Alameda De Las Pulgas\nBelmont, CA 94002\nHow to register: just e-mail me at: docwong@aol.com\nCost: $0.00\n\nI'm very excited about this month's topic! It's a key topic designed to not only improve your riding skills resulting in being a better, smoother and faster rider, but to also make you a safer rider!\n\nI am also proud to say that thanks to all our riders and our ride volunteers, that the Doc Wong Riding Clinics have been going nonstop for 32 years and helping over 60,000 riders!\n\nRide street, ride track, ride dirt, trials.....ride.....well!\n\nDoc Wong\nFull Motion Chiropractic\nCarlmont Shopping Center\n1021 Alameda De Las Pulgas\nBelmont, CA 94002\nwww.docwong.com\n\nTo get the latest announcements on my Riding Clinics subscribe to the Doc-Ride Mail-list!\nEmail me at [docwong@aol.com](docwong@aol.com) to subscribe to the email list.\nGo to: [www.docwong.com](www.docwong.com) for\n--more info of my other motorcycling clinics [http://www.docwong.com/st-clinc/index.htm](http://www.docwong.com/st-clinc/index.htm)\n--Back Exercises that I recommend everyone do [http://www.docwong.com/health/stretch/index.htm](http://www.docwong.com/health/stretch/index.htm)\n--\"Doc Wong Crashes\" [http://www.docwong.com/st-clinc/crash-1.htm](http://www.docwong.com/st-clinc/crash-1.htm)\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\n\nDr. Harry Wong, a prominent Belmont chiropractor and extremely knowledgeable sport rider, is holding a monthly series of Motorcycle Riding Clinics. These seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.\n\nThe Doc Wong Riding Clinics are now in it's 32nd year!\n\nPURPOSE: Enhance your riding skills, increase your enjoyment, and learn better riding survival reflexes.\n\nThese seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.\n\nTYPE OF MOTORCYCLE: If it has 2 wheels and a motor, you're invited.\n\nSKILL LEVEL REQUIRED: The bottom line is that if you can safely negotiate the mountainous roads off Skyline Blvd, then you do have the minimum skills for the ride. Since these are not fast sport rides, any reasonably competent rider should be able to participate. We recommend that you be comfortable with your bike and knowledgeable about your (and your bike's) limitations and capabilities. If you have been riding for at least six months you've probably got the minimum level of expertise required.\n\nEQUIPMENT REQUIRED: A motorcycle in good mechanical condition, helmet,gloves, heavy jacket (leather or heavy material), heavy pants, boots...in other words, sensible riding attire. If you show up in shorts, tank top, Oakley blades and flip flops on your feet, you _may_be invited to go home. You must also have a valid motorcycle license and insurance. Full leathers are encouraged but not required. You are responsible for your own safety.\n\nWORKSHOP FORMAT: (Each month is a different riding skills topic)\n\n1. Meet at Doc Wong's chiropractic office in Carlmont Shopping Center at 9 AM. After signing wavers, Doc Wong gives an hour lecture on the day's riding topic. He'll also go over Riding Within Your Abilities, Group Riding, and Road Manners. You'll be asked to fill out an optional survey for riding feedback and health issues. Then we will be split up into small groups with ride leader volunteers to lead you thru the hills.\n2. The Ride: You can ride at a slower pace, you don't need to feel like you have to keep up with the riders in front of you.\n\nWe'll have volunteer ride leaders leading you on the route thru the hills. Those riders will be designated to you prior to beginning the ride. As volunteer riders, they are often very willing to help you in any way they can. So feel free to ask them questions on riding, the route, etc.\n\nWe try to ride at a moderate pace, and we hold the speed down on the straights to allow slower riders to catch up. We stop at any intersection where we're turning off to another road and we don'tcontinue until everyone has arrived.\n\nWe'll try to make rest stops long enough so that the slower riders will get a rest, too.\n\nFrom Dr. Wong's office up to Woodside Road, up Kings Mountain Road, down Tunitas Creek Road and a short stop at the San Gregorio Road. Continue on Stage Road to the town of Pescadero to Cloverdale, Gazos Creek Road to Hwy 1. Then down Hwy 1 to Davenport for lunch. After lunch, it's south on Highway 1 to Bonny Doone Road, right on Smith Grade to Empire Grade, down Jamison Creek Road to Boulder Creek, then up Hwy 9 to the corner of Hwy 9 and Skyline at the rest stop for a final meeting. After our meeting and bull session, the group breaks up and everyone is on their own. Hope you can find your way home from there!",
+  "startDate": "2027-01-17T17:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-5-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Full Motion Chiropractic",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Belmont",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "1021 Alameda de las Pulgas, Belmont, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Doc Wong Riding Clinics-SF Bay Area",
+   "url": "https://www.meetup.com/docwong/"
+  },
+  "performer": "Doc Wong Riding Clinics-SF Bay Area"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Skaggs Spring Road ride",
+  "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/",
+  "description": "Skaggs Spring Road ride\n\nMeet at Starbucks at 7:30 am with a full tank:\n2922 N Main St, Walnut Creek, CA 94597\n\nRide to Chevron in Cloverdale:\n1165 S Cloverdale Blvd, Cloverdale, CA 95425\n(You can meet us here between 9:10 - 9:20ish)\n\nTake Skaggs to Stewart’s Port and then follow the coast to lunch at Dinucci's Restaurant\n(14485 Valley Ford Rd, Valley Ford, CA 94972).\n\nhttps://maps.app.goo.gl/TQFBc2VDZ4szuHE36\n\nCCBR group ride guidelines:\nhttps://www.ccbr.org/docs.ashx?id=1484948",
+  "startDate": "2026-12-27T15:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Starbucks",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Walnut Creek",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2922 N Main St (Main & Treat - Walnut Creek), Walnut Creek, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Central Cal BMW Riders CCBR",
+   "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/"
+  },
+  "performer": "Central Cal BMW Riders CCBR"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Mens Walnut Creek Cycling Group",
+  "url": "https://www.meetup.com/55-sir146-walnut-creek-mens-social-club-28-activities/events/317763751/",
+  "description": "If you are interested, then please contact me at glennbreslin@gmail.com. We limit the rides to 10 participant and the rides fill up\n\nWe are a group of bike riders of all types. We have various bikes from road to mountain to cross. Our goal is to stay fit and keep healthy. We have no trophies, tee shirts or awards. We just ride to ride. We wait for everyone regardless of speed or endurance. Most of us are from Branch 146. However, some Branch 8 riders also join us.. Our rides vary as to where, how far, and when. We ride every week, weather permitting, and explore new territories on each trip. Join us by letting me know your desire to partake.",
+  "startDate": "2026-12-29T17:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Walnut Creek",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Walnut Creek",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "Walnut Creek, CA, USA, Walnut Creek, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "55+ - SIR146 - Walnut Creek Men's Social Club- 28 Activities",
+   "url": "https://www.meetup.com/55-sir146-walnut-creek-mens-social-club-28-activities/"
+  },
+  "performer": "55+ - SIR146 - Walnut Creek Men's Social Club- 28 Activities"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Monthly Saturdirt - Weather Permitting",
+  "url": "https://www.meetup.com/homoto-motorcycle-club/events/317959889/",
+  "description": "",
+  "startDate": "2027-01-09T18:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Homoto Motorcycle Club",
+   "url": "https://www.meetup.com/homoto-motorcycle-club/"
+  },
+  "performer": "Homoto Motorcycle Club"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Velo Girls ZWIFT Club Ride",
+  "url": "https://www.meetup.com/velogirls/events/317784302/",
+  "description": "Join Velo Girls founder, Coach Lorri Lee Lown, on this weekly VIRTUAL ride on [Zwift](https://www.zwift.com)! All you need is a bike and an indoor trainer to join in the fun. No one gets dropped on this 1-hour ride!\n\nOur first rides of the season will be fun, getting-to-know-you rides. Feel free to bring your own workout or just free ride. Later in the winter training season, we'll plan some group workouts to help boost your fitness.\n\n***How to:***\n\n*Download both the Zwift app and the Zwift Companion app. Log into the Zwift Companion app and join the Velo Girls club. You'll find upcoming Velo Girls events on the club page. You can join the event from the club page (just click the orange arrow).*\n\nBefore the start of the ride, *log in to both Zwift Companion and your Zwift App. Late join is enabled, meaning you can join the group until 6:29pm. On your Zwift app, navigate to the events section and choose the Velo Girls event. All that's left to do is pedal!*\n\nIf you need help with your Zwift setup, post your questions in the comments below.",
+  "startDate": "2026-12-31T02:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+  "location": {
+   "@type": "VirtualLocation",
+   "url": "https://www.meetup.com/velogirls/events/317784302/"
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Velo Girls (women's cycling in the SF Bay Area)",
+   "url": "https://www.meetup.com/velogirls/"
+  },
+  "performer": "Velo Girls (women's cycling in the SF Bay Area)"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Roaming Around Cow Hollow",
+  "url": "https://www.meetup.com/roaming-zen/events/317587503/",
+  "description": "The last roam of the year will be a new route. I was thinking about Cow Hollow, but as I planned where we would go, we will mostly be looping around its borders, climbing up to the top of Pacific Heights, and descending close to the Presidio.\n\nOn the way we will visit the McElroy octagonal House on Gough (it is one of their scheduled days for opening, and I hope they are not closed for the holidays), and some other noteworthy buildings in the neighbourhood.\n\nThe main climb will be significant.\n\n*Bringing water, snacks, and layers for all the microclimates is the way to go. Please check the forecast and look out for updates if it is going to be rainy. We may go ahead, depending on the conditions.*\n\n*These roams are offered by donation. They are one way I am able to pay my rent in San Francisco.*\n\n*Punctuality is always appreciated, for the sake of everybody's time. Please send a message on the app before the start if you are running late, and we will either wait (up to ten minutes) or I will direct you on how to catch up. Once we get underway I have to focus on those who are there, and most likely won't respond.*\n\n*Generally half the people who sign up don't actually show up on the day. I do track flakiness and remove people who have a poor attendance record. It is discourteous to those on the waitlist who would like to attend.* *Sending me a message explaining that you can't make it is always appreciated.*",
+  "startDate": "2026-12-27T21:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Marina Branch Library",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "1890 Chestnut St, San Francisco, CA 94123, USA, San Francisco, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Roaming Zen",
+   "url": "https://www.meetup.com/roaming-zen/"
+  },
+  "performer": "Roaming Zen"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Las Trampas Rocky Ridge View Trail, 4,3 miles, 1,339 feet elevation, dog ok ",
+  "url": "https://www.meetup.com/casual-hikers-of-the-sf-east-bay/events/317903144/",
+  "description": "",
+  "startDate": "2026-12-27T17:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-5-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Casual Hikers of the East Bay",
+   "url": "https://www.meetup.com/casual-hikers-of-the-sf-east-bay/"
+  },
+  "performer": "Casual Hikers of the East Bay"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Scenic, Flat Group Ride - 30miles RT",
+  "url": "https://www.meetup.com/redwood-shores-cycling-meetup/events/317737773/",
+  "description": "[Octennial Civilized Century Photos](https://www.yogile.com/civilizedcentury2026)\n\nLeisurely Group Ride - no rider left behind. Bring water and snack(s). Rest-stops as needed. Rain cancels, usually. Lunch and/or Jamba Juice afterwards if there's interest.\n\nPOPULAR DESTINATION CHOICES:\n\n1. SFO and beyond\n2. Facebook/Meta Campus and beyond\n3. Camp Sawyer Trail South Entrance and beyond\n\nWE ROLL OUT AT 9AM.\n\nEQUIPMENT: Go light! Helmet, eye protection, spare tube, water bottle(s), phone, snack, moolah, and sunscreen.",
+  "startDate": "2026-12-27T17:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Oracle Parking/Restroom/Bridge",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Redwood City",
+    "addressRegion": "ca",
+    "addressCountry": "us",
+    "streetAddress": "Public Park Parking Lot Near Oracle, Public Restroom Near Oracle, Redwood City, ca"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Redwood Shores Cycling Meetup",
+   "url": "https://www.meetup.com/redwood-shores-cycling-meetup/"
+  },
+  "performer": "Redwood Shores Cycling Meetup"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "The Staircases of Noe Valley",
+  "url": "https://www.meetup.com/roaming-zen/events/317818972/",
+  "description": "We started 2026 with a tough roam that took in all the staircases in Forest Hill and Golden Gate Heights. I am not in a hurry to repeat that route in its entirety, but I thought to bring another stair-heavy route in to start 2027.\n\nWe will tackle many of the staircases in Noe Valley, and extending to Diamond Heights. The good news for those who know the area is that we will go down the longest set of stairs in Diamond Heights rather than up as we have on previous visits.\n\nHowever, that still leaves a lot of climbing, and some dirt to navigate, so don't sign up if that is not your thing. Do sign up if you want to start 2027 with a strong workout.\n\n*Bringing water, snacks, and layers for all the microclimates is the way to go. Please check the forecast and look out for updates if it is going to be rainy. We may go ahead, depending on the conditions.*\n\n*These roams are offered by donation. They are one way I am able to pay my rent in San Francisco.*\n\n*Punctuality is always appreciated, for the sake of everybody's time. Please send a message on the app before the start if you are running late, and we will either wait (up to ten minutes) or I will direct you on how to catch up. Once we get underway I have to focus on those who are there, and most likely won't respond.*\n\n*Generally half the people who sign up don't actually show up on the day. I do track flakiness and remove people who have a poor attendance record. It is discourteous to those on the waitlist who would like to attend.* *Sending me a message explaining that you can't make it is always appreciated.*",
+  "startDate": "2027-01-02T21:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-2-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "St Paul's Catholic Church",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Francisco",
+    "addressRegion": "CA",
+    "addressCountry": "US",
+    "streetAddress": "221 Valley Street, San Francisco, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Roaming Zen",
+   "url": "https://www.meetup.com/roaming-zen/"
+  },
+  "performer": "Roaming Zen"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Year-End Wrap Party: Christmas + New Year’s at Chicken Pie Shop! 🎉🎄",
+  "url": "https://www.meetup.com/walnut-creekactivefunfriends/events/317288559/",
+  "description": "",
+  "startDate": "2026-12-28T00:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+English
+
+Log in Sign up
+
+Events Groups
+
+Motorcycle riding events near Oakland, CA
+
+Any day
+
+Any size
+
+Any type
+
+Within 18 miles
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64]
+
+All events
+
+[image: people1 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-1-2.webp?w=64]
+
+New Groups
+
+[image: pizza icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pizza.webp?w=64]
+
+Social Activities
+
+[image: toy icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/toy.webp?w=64]
+
+Hobbies & Passions
+
+[image: ball icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/ball.webp?w=64]
+
+Sports & Fitness
+
+[image: tree icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/tree.webp?w=64]
+
+Travel & Outdoor
+
+[image: suitcase icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/suitcase.webp?w=64]
+
+Career & Business
+
+[image: computer icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/computer.webp?w=64]
+
+Technology
+
+[image: building icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/building.webp?w=64]
+
+Community & Environment
+
+[image: world icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/world.webp?w=64]
+
+Identity & Language
+
+[image: videogame icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/videogame.webp?w=64]
+
+Games
+
+[image: dancing icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/dancing.webp?w=64]
+
+Dancing
+
+[image: heart icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/heart.webp?w=64]
+
+Support & Coaching
+
+[image: music icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/music.webp?w=64]
+
+Music
+
+[image: mentalHealth icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/mental-health.webp?w=64]
+
+Health & Wellbeing
+
+[image: painting icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/painting.webp?w=64]
+
+Art & Culture
+
+[image: potion icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/potion.webp?w=64]
+
+Science & Education
+
+[image: cat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/cat.webp?w=64]
+
+Pets & Animals
+
+[image: pray icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pray.webp?w=64]
+
+Religion & Spirituality
+
+[image: writing icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/writing.webp?w=64]
+
+Writing
+
+[image: child icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/child.webp?w=64]
+
+Parents & Family
+
+[image: fist icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/fist.webp?w=64]
+
+Movements & Politics
+
+[image: Doc Wong Street Riding Clinic! | https://secure.meetupstatic.com/photos/event/c/e/3/d/highres_477892797.jpeg] Doc Wong Street Riding Clinic! Sun, Jan 17, 2027 · 9:00 AM PST by Doc Wong Riding Clinics-SF Bay Area 4.8 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/4/9/3/thumb_5001651.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/d/f/b/thumb_325724539.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/c/1/a/thumb_322519482.jpeg?w=48] 6 attendees [link: https://www.meetup.com/docwong/events/317804402/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+[image: Skaggs Spring Road ride | https://secure.meetupstatic.com/photos/event/1/9/2/2/highres_528486434.jpeg] Skaggs Spring Road ride Sun, Dec 27 · 7:30 AM PST by Central Cal BMW Riders CCBR 4.8 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=48] 1 attendee [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+9 seats left [image: Mens Walnut Creek Cycling Group | https://secure.meetupstatic.com/photos/event/4/1/c/8/highres_537376840.jpeg] Mens Walnut Creek Cycling Group Every Tue · Dec 29 · 9:00 AM PST by 55+ - SIR146 - Walnut Creek Men's Social Club- 28 Activities [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/f/a/thumb_326703066.jpeg?w=48] 1 attendee [link: https://www.meetup.com/55-sir146-walnut-creek-mens-social-club-28-activities/events/317763751/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+[image: Monthly Saturdirt - Weather Permitting | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-4.webp?w=828] Monthly Saturdirt - Weather Permitting Monthly · Sat, Jan 9, 2027 · 10:00 AM PST by Homoto Motorcycle Club 4.9 1 attendee [link: https://www.meetup.com/homoto-motorcycle-club/events/317959889/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+[image: Velo Girls ZWIFT Club Ride | https://secure.meetupstatic.com/photos/event/d/9/a/7/highres_536935719.jpeg] Velo Girls ZWIFT Club Ride Every Wed · Dec 30 · 6:00 PM PST · Online by Velo Girls (women's cycling in the SF Bay Area) 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/d/6/4/thumb_325811620.jpeg?w=48] 1 attendee [link: https://www.meetup.com/velogirls/events/317784302/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+Waitlist [image: Roaming Around Cow Hollow | https://secure.meetupstatic.com/photos/event/1/6/8/9/highres_537305769.jpeg] Roaming Around Cow Hollow Sun, Dec 27 · 1:30 PM PST by Roaming Zen 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/4/b/a/thumb_320829402.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/6/b/e/7/thumb_244887623.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/5/4/4/thumb_320765444.jpeg?w=48] 20 attendees [link: https://www.meetup.com/roaming-zen/events/317587503/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+Waitlist [image: Las Trampas Rocky Ridge View Trail, 4,3 miles, 1,339 feet elevation, dog ok | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-5.webp?w=828] Las Trampas Rocky Ridge View Trail, 4,3 miles, 1,339 feet elevation, dog ok Sun, Dec 27 · 9:30 AM PST by Casual Hikers of the East Bay 4.9 40 attendees [link: https://www.meetup.com/casual-hikers-of-the-sf-east-bay/events/317903144/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+[image: Scenic, Flat Group Ride - 30miles RT | https://secure.meetupstatic.com/photos/event/c/f/3/3/highres_535553043.jpeg] Scenic, Flat Group Ride - 30miles RT Every Sun · Dec 27 · 9:00 AM PST by Redwood Shores Cycling Meetup 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/c/6/5/thumb_248671845.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/9/e/8/thumb_283723496.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/e/d/d/thumb_326596093.jpeg?w=48] 6 attendees [link: https://www.meetup.com/redwood-shores-cycling-meetup/events/317737773/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+Waitlist [image: The Staircases of Noe Valley | https://secure.meetupstatic.com/photos/event/6/a/7/2/highres_521907250.jpeg] The Staircases of Noe Valley Sat, Jan 2, 2027 · 1:30 PM PST by Roaming Zen 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/4/b/a/thumb_320829402.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/6/b/e/7/thumb_244887623.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/8/0/7/thumb_293623015.jpeg?w=48] 20 attendees [link: https://www.meetup.com/roaming-zen/events/317818972/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+[image: Year-End Wrap Party: Christmas + New Year’s at Chicken Pie Shop! 🎉🎄 | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-2.webp?w=828] Year-End Wrap Party: Christmas + New Year’s at Chicken Pie Shop! 🎉🎄 Sun, Dec 27 · 4:30 PM PST by Walnut Creek - Hiking, Biking, Happy Hour 4.8 113 attendees [link: https://www.meetup.com/walnut-creekactivefunfriends/events/317288559/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+Waitlist [image: Encinal to Yerba Buena Island- Rated L3 - DIFFICULT, waves, windy, 12 miles. | https://secure.meetupstatic.com/photos/event/a/1/d/7/highres_537401431.jpeg] Encinal to Yerba Buena Island- Rated L3 - DIFFICULT, waves, windy, 12 miles. Sat, Jan 2, 2027 · 9:45 AM PST by Canoe and Kayak Paddlers 4.8 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/c/3/6/thumb_317287222.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/4/a/7/thumb_326421671.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/2/4/e/thumb_304868782.jpeg?w=48] 6 attendees [link: https://www.meetup.com/canoe-and-kayak-paddlers/events/317680149/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]
+
+[image: Golden Gate to 2027 Hike | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-2.webp?w=828] Golden Gate to 2027 Hike Fri, Jan 1, 2027 · 11:30 AM PST by San Francisco Bay Area Outings 4.9 232 attendees [link: https://www.meetup.com/san-francisco-bay-area-outings/events/317363189/?recId=b2d00d06-6e3f-43fe-8d5b-c7233ae0e7d8&recSource=event-search&searchId=2d26b8c6-a3b0-47f4-9f83-643ae042946a&eventOrigin=find_page%24all]

@@ -1,0 +1,182 @@
+URL: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days ccbr-skaggs-springs-ride-2026-12-27
+Title: Skaggs Spring Road ride, Sun, Dec 27, 2026, 7:30 AM | Meetup
+
+== Page metadata ==
+description: Skaggs Spring Road ride
+
+Meet at Starbucks at 7:30 am with a full tank:
+2922 N Main St, Walnut Creek, CA 94597
+
+Ride to Chevron in Cloverdale:
+1165 S Cloverdale Blvd, Clove
+og:title: Skaggs Spring Road ride, Sun, Dec 27, 2026, 7:30 AM   | Meetup
+og:description: Skaggs Spring Road ride
+
+Meet at Starbucks at 7:30 am with a full tank:
+2922 N Main St, Walnut Creek, CA 94597
+
+Ride to Chevron in Cloverdale:
+1165 S Cloverdale Blvd, Clove
+og:url: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/
+og:image: https://secure.meetupstatic.com/photos/event/1/9/2/2/600_528486434.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/1/9/2/2/600_528486434.jpeg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "VisualArtsEvent",
+ "name": "Skaggs Spring Road ride",
+ "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/",
+ "description": "Skaggs Spring Road ride\n\nMeet at Starbucks at 7:30 am with a full tank:\n2922 N Main St, Walnut Creek, CA 94597\n\nRide to Chevron in Cloverdale:\n1165 S Clove",
+ "startDate": "2026-12-27T07:30:00-08:00",
+ "endDate": "2026-12-27T17:00:00-08:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "image": [
+  "https://secure-content.meetupstatic.com/images/classic-events/528486434/676x676.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/528486434/676x507.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/528486434/676x380.jpg"
+ ],
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "Starbucks",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Walnut Creek",
+   "addressRegion": "CA",
+   "addressCountry": "us",
+   "streetAddress": "2922 N Main St (Main & Treat - Walnut Creek), Walnut Creek, CA"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Central Cal BMW Riders CCBR",
+  "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/"
+ }
+}
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+Skaggs Spring Road ride
+
+[image: Photo of the user Scott Wynter | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=64] Hosted by Scott W. [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/attendees/]
+
+[image: Photo of Central Cal BMW Riders CCBR group | https://secure.meetupstatic.com/photos/event/7/b/6/d/event_467491597.jpeg?w=3840] Central Cal BMW Riders CCBR [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64]
+
+Sunday, Dec 27, 7:30 AM to Sunday, Dec 27, 5:00 PM PST
+
+[image: pin icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pin.webp?w=64]
+
+Starbucks
+
+2922 N Main St (Main & Treat - Walnut Creek) · Walnut Creek, CA
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Skaggs Spring Road ride
+
+[image: Photo of the user Scott Wynter | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=64] Hosted by Scott W. [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/attendees/]
+
+[image: Photo of Central Cal BMW Riders CCBR group | https://secure.meetupstatic.com/photos/event/7/b/6/d/event_467491597.jpeg?w=3840] Central Cal BMW Riders CCBR [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/]
+
+Details
+
+Skaggs Spring Road ride
+
+Meet at Starbucks at 7:30 am with a full tank:
+
+2922 N Main St, Walnut Creek, CA 94597
+
+Ride to Chevron in Cloverdale:
+
+1165 S Cloverdale Blvd, Cloverdale, CA 95425
+
+(You can meet us here between 9:10 - 9:20ish)
+
+Take Skaggs to Stewart’s Port and then follow the coast to lunch at Dinucci's Restaurant
+
+(14485 Valley Ford Rd, Valley Ford, CA 94972).
+
+https://maps.app.goo.gl/TQFBc2VDZ4szuHE36 [link: https://maps.app.goo.gl/TQFBc2VDZ4szuHE36]
+
+CCBR group ride guidelines:
+
+https://www.ccbr.org/docs.ashx?id=1484948 [link: https://www.ccbr.org/docs.ashx?id=1484948]
+
+Related topics
+
+Events in Walnut Creek, CA [link: https://www.meetup.com/find/us--ca--walnut-creek/]
+BMW Motorcycles
+
+Female Bikers
+
+Motorcycle Riding
+
+Motorcycle Touring
+
+Report event
+
+You may also like
+See all
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcentral-cal-bmw-riders-ccbr%2Fevents%2F317829331%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcentral-cal-bmw-riders-ccbr%2Fevents%2F317829331%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

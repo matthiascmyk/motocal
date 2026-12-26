@@ -1,0 +1,196 @@
+URL: https://www.meetup.com/lascootergroup/events/317675900/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days la-scooter-group-mulholland-2027-01-03
+Title: 2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's, Sun, Jan 3, 2027, 8:30 AM | Meetup
+
+== Page metadata ==
+description: Let's Start 2027 off right, with a beautiful and enjoyable cruise from Griffith Park & Hollywood, all the way to the Ocean, taking Mulholland Dr./Mulholland Hwy. (ALMOST) t
+og:title: 2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's, Sun, Jan 3, 2027, 8:30 AM   | Meetup
+og:description: Let's Start 2027 off right, with a beautiful and enjoyable cruise from Griffith Park & Hollywood, all the way to the Ocean, taking Mulholland Dr./Mulholland Hwy. (ALMOST) t
+og:url: https://www.meetup.com/lascootergroup/events/317675900/
+og:image: https://secure.meetupstatic.com/photos/event/2/e/d/d/600_500831997.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/2/e/d/d/600_500831997.jpeg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "VisualArtsEvent",
+ "name": "2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's",
+ "url": "https://www.meetup.com/lascootergroup/events/317675900/",
+ "description": "Let's Start 2027 off right, with a beautiful and enjoyable cruise from Griffith Park & Hollywood, all the way to the Ocean, taking Mulholland Dr./Mulhollan",
+ "startDate": "2027-01-03T08:30:00-08:00",
+ "endDate": "2027-01-03T13:00:00-08:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "image": [
+  "https://secure-content.meetupstatic.com/images/classic-events/500831997/676x676.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/500831997/676x507.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/500831997/676x380.jpg"
+ ],
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "Trails Cafe",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Los Angeles",
+   "addressRegion": "CA",
+   "addressCountry": "us",
+   "streetAddress": "2333 Fern Dell Drive, Griffith Park, Los Angeles, CA"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Los Angeles Scooter Group",
+  "url": "https://www.meetup.com/lascootergroup/"
+ }
+}
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's
+
+[image: Photo of the user Stephen Benson | https://secure.meetupstatic.com/photos/member/1/7/b/0/thumb_310926064.jpeg?w=64] Hosted by Stephen B. and 2 others [link: https://www.meetup.com/lascootergroup/events/317675900/attendees/]
+
+[image: Photo of Los Angeles Scooter Group group | https://secure.meetupstatic.com/photos/event/8/7/d/3/event_504994771.jpeg?w=3840] Los Angeles Scooter Group [link: https://www.meetup.com/lascootergroup/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64]
+
+Sun, Jan 3, 2027 · 8:30 AM to 1:00 PM PST
+
+[image: pin icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pin.webp?w=64]
+
+Trails Cafe
+
+2333 Fern Dell Drive, Griffith Park · Los Angeles, CA
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's
+
+[image: Photo of the user Stephen Benson | https://secure.meetupstatic.com/photos/member/1/7/b/0/thumb_310926064.jpeg?w=64] Hosted by Stephen B. and 2 others [link: https://www.meetup.com/lascootergroup/events/317675900/attendees/]
+
+[image: Photo of Los Angeles Scooter Group group | https://secure.meetupstatic.com/photos/event/8/7/d/3/event_504994771.jpeg?w=3840] Los Angeles Scooter Group [link: https://www.meetup.com/lascootergroup/]
+
+Details
+
+Let's Start 2027 off right, with a beautiful and enjoyable cruise from Griffith Park & Hollywood, all the way to the Ocean, taking Mulholland Dr./Mulholland Hwy. (ALMOST) the entire way!
+
+This will be a longer, half-day's ride, route is more than 60 miles.
+
+It's suited for experienced riders (lots of twisties!) and we recommend scooters over 110cc.
+
+Basic Ride Description:
+
+Starting at Trails Café, we'll ride Mulholland all the way to Hayvenhurst Ave; then we will cut over to Reseda Blvd on Ventura Blvd for the gas stop. Following the GAS STOP, the route continues on the back streets off Ventura through the neighborhood until we get over to Topanga Cyn. Blvd., then again onto Mulholland to the Rock Store for a brief snack/potty break. Then back onto Mulholland Hwy and finally, a quick bit of Encinal Canyon Rd., down to PCH.
+
+We'll then head down to PCH to have lunch at Spruzzo's Malibu Restaurant.
+
+The ride will end at the restaurant and you will be on your own to get home from there.
+
+Please meet everyone at Trails in Griffith Park at 8:30 - 9 am.
+
+AND
+
+Please come early if you want coffee or breakfast as there may be a line.
+
+Scheduled departure / KSU @ ~9:30 AM.
+
+[Tentative/Planned] Route: https://maps.app.goo.gl/ALhoynhsbhSSFEEt5 [link: https://maps.app.goo.gl/ALhoynhsbhSSFEEt5]
+
+FYI, We are going to be taking backstreets parallel to and just south of Ventura Blvd. to avoid getting the group split up by stoplights.
+
+LUNCH STOP:
+
+We will stop for a "QUICK" snack break at the Rock Store but will also be ending the ride at Spruzzo's Restaurant & Bar with their great tasting food and coastal views. For more info, check out their website below.
+
+Restaurant Website: https://spruzzomalibu.com/ [link: https://spruzzomalibu.com/]
+
+Please remember to arrive at the start point with as close to a full tank of gas as you can. We will not punish folks who come from a greater distance to arrive at the ride, and we will be making a stop for gas along Ventura Blvd in Encino. (Likely @ Reseda Blvd.)
+
+Again, this ride is suited for riders experienced with canyons and twisties. We'll have shorter and less technical rides scheduled soon.
+
+Foul weather will result in a cancellation/postponement.
+
+We'll post any changes here to let everyone know.
+
+Any Questions or comments? Email or post on the ride page, below!
+
+Thanks,
+
+LASG Leadership Team!
+
+Related topics
+
+Events in Los Angeles, CA [link: https://www.meetup.com/find/us--ca--los-angeles/]
+Adventure
+
+Riding Motorcycles
+
+Scooter
+
+Travel
+
+Vespa
+
+Report event
+
+You may also like
+See all
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Flascootergroup%2Fevents%2F317675900%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Flascootergroup%2Fevents%2F317675900%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

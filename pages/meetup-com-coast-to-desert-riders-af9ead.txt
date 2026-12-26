@@ -1,0 +1,230 @@
+URL: https://www.meetup.com/coast-to-desert-riders/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source coast-to-desert-riders (organizer); listing in the next 30 days coast-to-desert-stumpy-meadows-2027-01-10
+Title: Coast to Desert Riders | Meetup
+
+== Page metadata ==
+description: We are a motorcycle riding club based in the Sacramento area. Northern California to Eastern Nevada is our playground. Club rides will be a chance to share the great backroads of our area with friends and fellow riders. Preference is for lightly travelled roads that let us explore places that few pe
+og:title: Coast to Desert Riders | Meetup
+og:description: We are a motorcycle riding club based in the Sacramento area. Northern California to Eastern Nevada is our playground. Club rides will be a chance to share the great backroads of our area with friends and fellow riders. Preference is for lightly travelled roads that let us explore places that few pe
+og:url: https://www.meetup.com/coast-to-desert-riders/
+og:image: https://secure.meetupstatic.com/photos/event/8/d/f/0/600_449076336.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/8/d/f/0/600_449076336.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Stumpy Meadows - The Long Way",
+  "url": "https://www.meetup.com/coast-to-desert-riders/events/317841454/",
+  "description": "Start off the New Year with a fun short ride to Stumpy Meadows from Shingle Springs. But wait, not the direct way, We will go via Plymouth, Camino, Mosquito, Rock Creek road (recently resurfaced) Hwy 193 and Shoo Fly road, Grey Eagle road and finally Wentworth Springs Road to stumpy meadows (assuming no snow) .\nThis ride is lots of twisties with uphill switchbacks , so is for experienced riders.\n\nThis is the first part of a 2 part ride, the 2nd part will be later in the year after the snow has gone.\n\nStarting at the Crepe Town Cafe and Grill for Breakfast, there are plenty of gas stations here to fill up, I prefer the red Hawk Travel Center off Hwy 50.\n\nThe ride is about 100 miles and will take about 4 hours. I have no plans for Lunch so might want to pick up a sandwich or eat a hearty breakfast , meet me at the Cafe and Grill at 8:30 am",
+  "startDate": "2027-01-10T17:30:00.000Z",
+  "endDate": "2027-01-10T21:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Crepe Town Cafe and Grill",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "shingle springs",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "4068 Mother Lode Dr, shingle springs, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Coast to Desert Riders",
+   "url": "https://www.meetup.com/coast-to-desert-riders/"
+  },
+  "performer": "Coast to Desert Riders"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Coast to Desert Riders cover photo | https://secure.meetupstatic.com/photos/event/8/d/f/0/clean_449076336.webp]
+
+Coast to Desert Riders [link: https://www.meetup.com/coast-to-desert-riders/]
+
+4.9 • 232 ratings [link: https://www.meetup.com/coast-to-desert-riders/feedback-overview/]
+
+Sacramento, CA, US [link: https://www.meetup.com/find/us--ca--sacramento/]
+
+75 members [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/coast-to-desert-riders/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/coast-to-desert-riders/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/coast-to-desert-riders/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/coast-to-desert-riders/discussions/]
+
+About us
+
+We are a motorcycle riding club based in the Sacramento area. Northern California to Eastern Nevada is our playground. Club rides will be a chance to share the great backroads of our area with friends and fellow riders. Preference is for lightly travelled roads that let us explore places that few people ever see.
+
+Club riding style is best described as sport-touring. Sport does not mean that we try to keep up with sportbike clubs, we don't. Speeds around towns, on the freeway and easy country roads, or places with great scenery might about the same as an average car. Maybe the 70th or 80th percentile, but generally not fast enough to get unwanted attention. When the road starts to turn and get more challenging we might go a little faster than an average Winnebago.
+
+Touring does not necessarily mean multi-day, multi-state jaunts, although some members may get together and do those tours, but more the length of our rides. Most rides are one day, with a few two or three day rides each year. Typical days might be 250 to 400 miles. We might ride a few event, or destination, rides a year, but most of our rides are about the roads we will travel, not the destination.
+
+Any group riding adds difficulty that is not appropriate for beginning riders. Riding at a sport-touring pace adds more, as you will find us going faster than a “cruiser” club. At least several years of experience is strongly suggested to join our club. Training above the basic MFS class is also encouraged, as is any reading which will increase your understanding of riding theory or techniques to improve your riding skills.
+
+You should be comfortable with tight uphill switchbacks, narrow one lane roads, and for those times that we do go on a freeway riding at highway speeds so we don't get run over by traffic. You should also be comfortable in exceeding the speed advisory signs on curvy roads by at least 30% when conditions are good. Many of our riders will go faster than that, but the 30% rule is a reasonable level of skill to ride with our club. If you can’t comfortably handle a turn with a corner with a speed advisory of 30 mph at something around 40 mph, you need to think of joining a different club.
+
+As much as we may like to ride in a spirited fashion at times, we are not trying to show how fast we can go on public highways. Save that for track days, or racing. We are a group of friends who like to ride together, as much for the camaraderie, and adventure of finding new roads, and to challenge our own skills. If some riders go ahead on a twisty section don’t worry, we always wait up the road.
+
+Upcoming events
+
+1
+
+See all [link: https://www.meetup.com/coast-to-desert-riders/events/]
+
+-
+[image: Stumpy Meadows - The Long Way | https://secure.meetupstatic.com/photos/event/7/d/4/7/highres_537632071.jpeg] Stumpy Meadows - The Long Way Sun, Jan 10, 2027 · 9:30 AM PST Crepe Town Cafe and Grill, 4068 Mother Lode Dr, shingle springs, CA, US Start off the New Year with a fun short ride to Stumpy Meadows from Shingle Springs. But wait, not the direct way, We will go via Plymouth, Camino, Mosquito, Rock Creek road (recently resurfaced) Hwy 193 and Shoo Fly road, Grey Eagle road and finally Wentworth Springs Road to stumpy meadows (assuming no snow) .
+This ride is lots of twisties with uphill switchbacks , so is for experienced riders.
+This is the first part of a 2 part ride, the 2nd part will be later in the year after the snow has gone.
+Starting at the Crepe Town Cafe and Grill for Breakfast, there are plenty of gas stations here to fill up, I prefer the red Hawk Travel Center off Hwy 50.
+The ride is about 100 miles and will take about 4 hours. I have no plans for Lunch so might want to pick up a sandwich or eat a hearty breakfast , meet me at the Cafe and Grill at 8:30 am [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/9/6/3/thumb_324767459.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/5/e/8/thumb_302181992.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/7/f/9/thumb_317478425.jpeg?w=48] 3 attendees [link: https://www.meetup.com/coast-to-desert-riders/events/317841454/?eventOrigin=group_upcoming_events]
+
+Past events
+
+197
+
+See all [link: https://www.meetup.com/coast-to-desert-riders/events/past/]
+
+-
+[image: Bob’s Birthday Ride | https://secure.meetupstatic.com/photos/event/6/8/3/4/highres_536966676.jpeg] Bob’s Birthday Ride Sun, Nov 8 · 8:30 AM PST Shell, 800 Ikea Ct, West Sacramento, CA 95605, USA, West Sacramento, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/5/e/8/thumb_302181992.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/6/e/b/thumb_274458155.jpeg?w=48] 2 attendees [link: https://www.meetup.com/coast-to-desert-riders/events/317274717/?eventOrigin=group_past_events]
+
+-
+[image: 6 day Camping and Hotel Trip to Astoria , Oregon | https://secure.meetupstatic.com/photos/event/8/a/a/a/highres_535415498.jpeg] 6 day Camping and Hotel Trip to Astoria , Oregon Sun, Sep 20 · 8:00 AM PDT 10021 Combie Rd, 10021 Combie Rd, Auburn, CA 95602, USA, Auburn, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/9/6/3/thumb_324767459.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/7/f/9/thumb_317478425.jpeg?w=48] 2 attendees [link: https://www.meetup.com/coast-to-desert-riders/events/315878319/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user Bob K | https://secure.meetupstatic.com/photos/member/5/5/e/8/highres_302181992.jpeg?w=96] [link: https://www.meetup.com/coast-to-desert-riders/members/?op=leaders]
+Bob K and 4 others [link: https://www.meetup.com/coast-to-desert-riders/members/?op=leaders] Message
+
+Members
+75
+See all [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+J [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+K [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+M [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+C [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+B [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+T [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+T [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+E [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+R [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+R [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+F [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+P [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+Related topics
+
+Sport Touring Motorcycles [link: https://www.meetup.com/find/?keywords=Sport+Touring+Motorcycles] Motorcycle Touring [link: https://www.meetup.com/find/?keywords=Motorcycle+Touring] Motorcycle Riding [link: https://www.meetup.com/find/?keywords=Motorcycle+Riding]
+
+Organizers
+
+[image: Photo of the user Bob K | https://secure.meetupstatic.com/photos/member/5/5/e/8/highres_302181992.jpeg?w=96] [link: https://www.meetup.com/coast-to-desert-riders/members/?op=leaders]
+Bob K and 4 others [link: https://www.meetup.com/coast-to-desert-riders/members/?op=leaders] Message
+
+Members
+75
+See all [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+J [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+K [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+M [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+C [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+B [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+T [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+T [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+E [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+R [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+R [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+F [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+P [link: https://www.meetup.com/coast-to-desert-riders/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcoast-to-desert-riders%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcoast-to-desert-riders%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

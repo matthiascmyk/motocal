@@ -1,0 +1,276 @@
+URL: https://www.meetup.com/ocimrg/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source ocimrg-meetup (organizer)
+Title: Orange County Indian Motorcycle Riders Group | Meetup
+
+== Page metadata ==
+description: We are a group of Motorcycle Riders that get together for monthly group rides.  We are primarily Indian Motorcycle owners, but we welcome riders on any make of motorcycle.  We are a social riding group meeting at least once a month for rides and social events. We also host multi-day rides and other 
+og:title: Orange County Indian Motorcycle Riders Group | Meetup
+og:description: We are a group of Motorcycle Riders that get together for monthly group rides.  We are primarily Indian Motorcycle owners, but we welcome riders on any make of motorcycle.  We are a social riding group meeting at least once a month for rides and social events. We also host multi-day rides and other 
+og:url: https://www.meetup.com/ocimrg/
+og:image: https://secure.meetupstatic.com/photos/event/1/0/2/c/600_530044140.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/1/0/2/c/600_530044140.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "2nd Sunday Ride - Joshua Tree Ride",
+  "url": "https://www.meetup.com/ocimrg/events/317818501/",
+  "description": "Kick off the new year with us on our annual ride to **Joshua Tree National Park**! Big desert views, giant boulders, and Joshua trees as far as you can see.\n\nThis is an **all-day ride** of about **310 miles** round-trip from the dealership.\n\nWe'll stop for a picnic lunch inside the park, so **bring a packed lunch** and water. We will do our best to find picnic tables, but maybe bring a blanket, just in case.\n\nThis is a reminder that the park charges an entrance fee of **$25 per motorcycle**, and the entrance stations take **credit/debit cards only**. We strongly recommend getting a park annual pass ($55) or an **America the Beautiful** pass ($80/year, good at all National Parks; Senior passes for 62+ are $20/year or $80 lifetime). We encourage you to purchase your pass before we arrive to streamline park entry. You can buy one online, at the park, or at an REI Outdoor Store. This is the link to the park's information regarding fees:\n[https://www.nps.gov/jotr/planyourvisit/fees.htm](https://www.nps.gov/jotr/planyourvisit/fees.htm)\n\n**Skill Level:** Intermediate, due to the long distance. Always ride within your skill level.\n\n**Meetup: 7:00am at Indian Motorcycle of OC**\n**Safety Briefing: 7:15am** (**All riders must attend the Safety Briefing**)\n**KSU: 7:30am**\nThere's no gas inside the park, so please arrive with a full tank. Our first gas stop will be at **Indian Canyon Chevron** (6600 N Indian Canyon Dr, North Palm Springs, off the 10 Freeway at N. Indian Canyon Dr — ETA 9:15–9:35am).\n\n**You do not have to be a member to join this ride**. If you would like to become a member, you can join at: [https://www.ocimrg.com/memberships/](https://www.ocimrg.com/memberships/)\n\n***A waiver is required for every rider.*** Please visit our website and **fill out our waiver** form: [https://www.ocimrg.com/waiver/](https://www.ocimrg.com/waiver/)\n\nFirst time riding with a group? Check out our Group Riding Tips page: [https://www.ocimrg.com/group-riding-tips/](https://www.ocimrg.com/group-riding-tips/)\n\nDon’t forget to do a safety check on your bike & gear before the ride. Read more here: [https://www.ocimrg.com/t-clock/](https://www.ocimrg.com/t-clock/)\n\nWe typically take the Express Lanes or Toll Roads for longer, out-of-town rides like this. Make sure you have a **FasTrak** or Express Lanes account ahead of time. If you're on the Toll Roads without one, you can pay the toll within 5 days following the ride.\n[https://91expresslanes.com/](https://91expresslanes.com/)\n[https://www.thetollroads.com/](https://www.thetollroads.com/)",
+  "startDate": "2027-01-10T15:00:00.000Z",
+  "endDate": "2027-01-11T01:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Indian Motorcycle of Orange County",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Westminster",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "13031 Goldenwest St, Westminster, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Orange County Indian Motorcycle Riders Group",
+   "url": "https://www.meetup.com/ocimrg/"
+  },
+  "performer": "Orange County Indian Motorcycle Riders Group"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Orange County Indian Motorcycle Riders Group cover photo | https://secure.meetupstatic.com/photos/event/1/0/2/c/clean_530044140.webp]
+
+Orange County Indian Motorcycle Riders Group [link: https://www.meetup.com/ocimrg/]
+
+4.9 • 1167 ratings [link: https://www.meetup.com/ocimrg/feedback-overview/]
+
+Westminster, CA, US [link: https://www.meetup.com/find/us--ca--westminster/]
+
+429 members [link: https://www.meetup.com/ocimrg/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/ocimrg/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/ocimrg/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/ocimrg/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/ocimrg/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/ocimrg/discussions/]
+
+About us
+
+We are a group of Motorcycle Riders that get together for monthly group rides. We are primarily Indian Motorcycle owners, but we welcome riders on any make of motorcycle. We are a social riding group meeting at least once a month for rides and social events. We also host multi-day rides and other events for our Chapter Members. We are hosted by Orange County Indian Motorcycle out of Westminster, CA.
+
+If you ride and want to experience group riding at its finest, join us on our next adventure.
+
+For more information about our Chapter, please visit https://www.ocimrg.com [link: https://www.ocimrg.com/].
+
+Please follow us on YouTube at https://www.youtube.com/@OrangeCountyIMRG [link: https://www.youtube.com/@OrangeCountyIMRG]
+
+Upcoming events
+
+1
+
+See all [link: https://www.meetup.com/ocimrg/events/]
+
+-
+[image: 2nd Sunday Ride - Joshua Tree Ride | https://secure.meetupstatic.com/photos/event/c/1/d/0/highres_537589616.jpeg] 2nd Sunday Ride - Joshua Tree Ride Sun, Jan 10, 2027 · 7:00 AM PST Indian Motorcycle of Orange County, 13031 Goldenwest St, Westminster, CA, US Kick off the new year with us on our annual ride to Joshua Tree National Park ! Big desert views, giant boulders, and Joshua trees as far as you can see.
+This is an all-day ride of about 310 miles round-trip from the dealership.
+We'll stop for a picnic lunch inside the park, so bring a packed lunch and water. We will do our best to find picnic tables, but maybe bring a blanket, just in case.
+This is a reminder that the park charges an entrance fee of $25 per motorcycle , and the entrance stations take credit/debit cards only . We strongly recommend getting a park annual pass ($55) or an America the Beautiful pass ($80/year, good at all National Parks; Senior passes for 62+ are $20/year or $80 lifetime). We encourage you to purchase your pass before we arrive to streamline park entry. You can buy one online, at the park, or at an REI Outdoor Store. This is the link to the park's information regarding fees:
+https://www.nps.gov/jotr/planyourvisit/fees.htm [link: https://www.meetup.com/ocimrg/events/317818501/?eventOrigin=group_upcoming_events]
+
+Skill Level: Intermediate, due to the long distance. Always ride within your skill level.
+
+Meetup: 7:00am at Indian Motorcycle of OC
+
+Safety Briefing: 7:15am ( All riders must attend the Safety Briefing )
+
+KSU: 7:30am
+
+There's no gas inside the park, so please arrive with a full tank. Our first gas stop will be at Indian Canyon Chevron (6600 N Indian Canyon Dr, North Palm Springs, off the 10 Freeway at N. Indian Canyon Dr — ETA 9:15–9:35am).
+
+You do not have to be a member to join this ride . If you would like to become a member, you can join at: https://www.ocimrg.com/memberships/ [link: https://www.ocimrg.com/memberships/]
+
+A waiver is required for every rider. Please visit our website and fill out our waiver form: https://www.ocimrg.com/waiver/ [link: https://www.ocimrg.com/waiver/]
+
+First time riding with a group? Check out our Group Riding Tips page: https://www.ocimrg.com/group-riding-tips/ [link: https://www.ocimrg.com/group-riding-tips/]
+
+Don’t forget to do a safety check on your bike & gear before the ride. Read more here: https://www.ocimrg.com/t-clock/ [link: https://www.ocimrg.com/t-clock/]
+
+We typically take the Express Lanes or Toll Roads for longer, out-of-town rides like this. Make sure you have a FasTrak or Express Lanes account ahead of time. If you're on the Toll Roads without one, you can pay the toll within 5 days following the ride.
+
+https://91expresslanes.com/ [link: https://91expresslanes.com/]
+
+https://www.thetollroads.com/ [link: https://www.thetollroads.com/]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/0/6/thumb_326821798.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/6/7/2/thumb_308070322.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/9/3/e/thumb_324883326.jpeg?w=48]
+
+8 attendees
+
+Past events
+
+427
+
+See all [link: https://www.meetup.com/ocimrg/events/past/]
+
+-
+[image: 2026 Annual Santa Ride! Benefiting Orangewood Children's Home | https://secure.meetupstatic.com/photos/event/a/6/0/4/highres_509142500.jpeg] 2026 Annual Santa Ride! Benefiting Orangewood Children's Home Thu, Dec 24 · 7:00 AM PST Huntington Beach Elks Lodge No 1959, 7711 Talbert Avenue, Huntington Beach, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/0/8/a/thumb_297732426.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/3/5/4/thumb_293685908.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/8/b/3/0/thumb_326855632.jpeg?w=48] 9 attendees [link: https://www.meetup.com/ocimrg/events/317867694/?eventOrigin=group_past_events]
+
+-
+[image: FREE Petting Zoo at IMOC | https://secure.meetupstatic.com/photos/event/e/1/0/e/highres_536997614.jpeg] FREE Petting Zoo at IMOC Sat, Dec 19 · 11:00 AM PST Indian Motorcycle of Orange County, 13031 Goldenwest St, Westminster, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/0/8/a/thumb_297732426.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/3/5/4/thumb_293685908.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/8/e/5/6/thumb_319536438.jpeg?w=48] 8 attendees [link: https://www.meetup.com/ocimrg/events/317307133/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user Rick "Porkchop" Freeman | https://secure.meetupstatic.com/photos/member/7/0/6/highres_326821798.jpeg?w=96] [link: https://www.meetup.com/ocimrg/members/?op=leaders]
+Rick "Porkchop" Freeman and 5 others [link: https://www.meetup.com/ocimrg/members/?op=leaders] Message
+
+[image | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48]
+
+James "Greybeard" C. is a Super Organizer
+
+Members
+429
+See all [link: https://www.meetup.com/ocimrg/members/]
+
+K [link: https://www.meetup.com/ocimrg/members/]
+
+K [link: https://www.meetup.com/ocimrg/members/]
+
+R [link: https://www.meetup.com/ocimrg/members/]
+
+G [link: https://www.meetup.com/ocimrg/members/]
+
+D [link: https://www.meetup.com/ocimrg/members/]
+
+A [link: https://www.meetup.com/ocimrg/members/]
+
+L [link: https://www.meetup.com/ocimrg/members/]
+
+V [link: https://www.meetup.com/ocimrg/members/]
+
+A [link: https://www.meetup.com/ocimrg/members/]
+
+R [link: https://www.meetup.com/ocimrg/members/]
+
+S [link: https://www.meetup.com/ocimrg/members/]
+
+A [link: https://www.meetup.com/ocimrg/members/]
+
+Find us also at
+
+Facebook [link: https://www.facebook.com/ocimrg] X [link: http://twitter.com/ocimrg/] Instagram [link: http://instagram.com/ocimrg/] www.ocimrg.com [link: https://www.ocimrg.com/]
+
+Related topics
+
+Motorcycle Touring [link: https://www.meetup.com/find/?keywords=Motorcycle+Touring] Motorcycle Riding [link: https://www.meetup.com/find/?keywords=Motorcycle+Riding] Indian Motorcycles [link: https://www.meetup.com/find/?keywords=Indian+Motorcycles] Bikers [link: https://www.meetup.com/find/?keywords=Bikers] Female Bikers [link: https://www.meetup.com/find/?keywords=Female+Bikers] Motorcycles [link: https://www.meetup.com/find/?keywords=Motorcycles]
+
+Organizers
+
+[image: Photo of the user Rick "Porkchop" Freeman | https://secure.meetupstatic.com/photos/member/7/0/6/highres_326821798.jpeg?w=96] [link: https://www.meetup.com/ocimrg/members/?op=leaders]
+Rick "Porkchop" Freeman and 5 others [link: https://www.meetup.com/ocimrg/members/?op=leaders] Message
+
+[image | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48]
+
+James "Greybeard" C. is a Super Organizer
+
+Members
+429
+See all [link: https://www.meetup.com/ocimrg/members/]
+
+K [link: https://www.meetup.com/ocimrg/members/]
+
+K [link: https://www.meetup.com/ocimrg/members/]
+
+R [link: https://www.meetup.com/ocimrg/members/]
+
+G [link: https://www.meetup.com/ocimrg/members/]
+
+D [link: https://www.meetup.com/ocimrg/members/]
+
+A [link: https://www.meetup.com/ocimrg/members/]
+
+L [link: https://www.meetup.com/ocimrg/members/]
+
+V [link: https://www.meetup.com/ocimrg/members/]
+
+A [link: https://www.meetup.com/ocimrg/members/]
+
+R [link: https://www.meetup.com/ocimrg/members/]
+
+S [link: https://www.meetup.com/ocimrg/members/]
+
+A [link: https://www.meetup.com/ocimrg/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Focimrg%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Focimrg%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

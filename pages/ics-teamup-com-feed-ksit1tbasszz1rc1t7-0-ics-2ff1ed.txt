@@ -1,0 +1,3226 @@
+URL: https://ics.teamup.com/feed/ksit1tbasszz1rc1t7/0.ics
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source adams-socal-moto-calendar (aggregator)
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Teamup Solutions AG//Teamup Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+DESCRIPTION:Adam's SoCal Motorcycle Calendar.-0
+X-WR-CALDESC:Adam's SoCal Motorcycle Calendar.-0
+X-WR-CALNAME:Adam's SoCal Moto Calendar
+X-PUBLISHED-TTL:PT15M
+SUMMARY:Adam's SoCal Moto Calendar
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+LAST-MODIFIED:20261012T193105Z
+TZURL:https://www.tzurl.org/zoneinfo-outlook/America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZNAME:PDT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZNAME:PST
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:TU2150920336
+DTSTAMP:20261226T155708Z
+SUMMARY:Senior Grubby’s Bike Night
+DESCRIPTION:MONDAY AUGUST 17TH. JOIN US FOR A PACKED OUT EXCLUSIVE LOT FOR 
+ BIKES ONLY OVERLOOKING A BEAUTIFUL SUNSET OFF THE COAST OF SAN DIEGO‼️
+ ‼️  \n  \nDO NOT BRING YOUR TRICKS HERE. NO REV BOMBS\, WHEELIES\, BUR
+ NOUTS\, ETC… yall know the deal  \n  \nPHOTOGRAPHERS\, VIDEOGRAPHERS\, F
+ REE SHOOTS\, ETC…  \n  \n@daygomoto: https://www.instagram.com/daygomoto
+ /\n\nhttps://www.instagram.com/daygomoto/\n\n
+LOCATION:377 Carlsbad Village Dr\, Carlsbad\, CA 92008
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260817T193000
+DTEND;TZID=America/Los_Angeles:20260817T220000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T035715Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920336
+X-TEAMUP-WHERE:377 Carlsbad Village Dr\, Carlsbad\, CA 92008
+ATTACH:https://files.teamup.com/23007541/attachment/01M06XVM9JENJSMR36SDR9X
+ M13/Senor%20Grubbys.jpg?hash=078f1574cae6cf5263b22096f0529331042a435e150dc
+ c70886c4e2bef30e54b
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920337
+DTSTAMP:20261226T155708Z
+SUMMARY:Seaward Brewing Bike Night - Throttled Roots
+DESCRIPTION:https://www.instagram.com/throttled\\_roots/: https://www.insta
+ gram.com/throttled_roots/\n\nSeaward Brewing\n\nAll Bikes Welcome\n\nEvery
+  3rd Tuesday of the Month\n\nMusic\, Beer\, Food\, Slow Races\, Games\, Gi
+ veaways\n\n$50 Slow Race Prize\n\n!https://files.teamup.com/23007541/attac
+ hment/01M0TCF29E3BZNSAM9A4VTJGP0/preview/image.png?hash=0df76780afd2c7f217
+ 3793b2342c99ea45fa50d88bcc2768f79b279a996ed491\n\n
+LOCATION:Seaward Brewing\, 1920 Goodyear Ave STE D\, Ventura\, CA 93003
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260818T180000
+DTEND;TZID=America/Los_Angeles:20260818T210000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260917T133635Z
+RRULE:FREQ=MONTHLY;BYDAY=3TU;UNTIL=20260819T040000Z
+X-TEAMUP-WHERE:Seaward Brewing\, 1920 Goodyear Ave STE D\, Ventura\, CA 930
+ 03
+ATTACH:https://files.teamup.com/23007541/attachment/01M09QTCHDSX98N3BPQ8CDD
+ ESR/Seaward%20Bike%20night.jpg?hash=b60e315aa57f6c4f1a7a6f796d09625535ff18
+ 1d089bd5299df7fe79c824115b
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920338
+DTSTAMP:20261226T155708Z
+SUMMARY:SF Taco Tuesday
+DESCRIPTION:Taco Tuesday / motorcycle meetup\n\nGood Food\, Good People\, G
+ ood Vibes\n\nhttps://www.instagram.com/sanfranciscofnr/\n\n
+LOCATION:3600 Taraval St\, San Francisco\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260818T193000
+DTEND;TZID=America/Los_Angeles:20260818T213000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T031327Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920338
+X-TEAMUP-WHERE:3600 Taraval St\, San Francisco\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06VBDK9NFZF46RM86XGR
+ V1K/Taco%20Tuesday%20.jpg?hash=71f727dbf3180585c6a5c7fb653cbf3bfd146544143
+ 33272541ce282cc19ccc4
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920339
+DTSTAMP:20261226T155708Z
+SUMMARY:Hooters Wing Wednesday + Bike Night
+DESCRIPTION:Come join us on Wednesday\, August 19th\, for another Wing Wedn
+ esday Bike Night at Hooters San Marcos! Bring your bike\, grab some wings\
+ , hang out with fellow riders\, and enjoy a great night with the motorcycl
+ e community. See you there!\n\nhttps://www.instagram.com/san.marcoshooters
+ /\n\nhttps://www.instagram.com/ncmotoconcepts/\n\n
+LOCATION:Hooters\, San Marcos\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260819T170000
+DTEND;TZID=America/Los_Angeles:20260819T210000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T044527Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920339
+X-TEAMUP-WHERE:Hooters\, San Marcos\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M070KVTA7V26ZGDD91WXM
+ PEP/Wing%20Wednesday%20.jpg?hash=abbed32fc30e6b14c6e4bf00bad314f42aa8f8529
+ 8bd41afd22f669422587daa
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920340
+DTSTAMP:20261226T155708Z
+SUMMARY:Moto United BELLFLOWER 3rd Thursday
+DESCRIPTION:https://www.instagram.com/p/DcMPNvDiOeO/\n\n🏍️🔥 MOTO UN
+ ITED SUMMER BIKE NIGHTS 🔥🏍️  \nThis summer\, we're taking over Mot
+ o United with TWO monthly Bike Nights that you won't want to miss! Whether
+  you ride\, drive\, or just love the community\, everyone is invited!  \n 
+  \n🗓️ MONTHLY BIKE NIGHT SCHEDULE  \n  \n🏍️ 1st Thursday of Ever
+ y Month�📍 Moto United La Habra�321 E. Imperial Hwy\, La Habra\, CA 
+ 90631  \n  \n🏍️ 3rd Thursday of Every Month�  \n📍 Moto United Be
+ llflower�17152 Bellflower Blvd\, Bellflower\, CA 90706  \n  \n🕕 Time:
+  6:00 PM – 9:00 PM  \n  \nBring your crew and enjoy an evening packed wi
+ th:  \n🎶 Music�  \n🍔 Food�  \n🎮 Games�  \n🎁 FREE Giveawa
+ ys�  \n🏍️ Incredible Motorcycles�  \n🚗 Awesome Cars�  \n🤝
+  Great People &amp\; Good Vibes  \n  \n✨ Everyone is welcome! Whether yo
+ u ride a sportbike\, cruiser\, Harley\, Grom\, mini bike\, or drive a show
+  car\, this is your community. Come meet fellow enthusiasts\, make new fri
+ ends\, and enjoy Southern California's newest monthly Bike Night tradition
+ .  \n  \n📅 Don't miss our first Bike Night on August 6th at Moto United
+  La Habra! We'll see you there!  \n  \n@motounitedlahabra: https://www.ins
+ tagram.com/motounitedlahabra/\n\n!https://files.teamup.com/23007541/attach
+ ment/01M0TBHXN46DA33ANSWMQN855J/preview/image.png?hash=e377e78717d5b8945f8
+ 7771c87f915746653dce8cf42b80ca13b1bd4109ccb1f\n\n
+LOCATION:17152 Bellflower Blvd\, Bellflower\, CA 90706
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260820T180000
+DTEND;TZID=America/Los_Angeles:20260820T210000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20261015T203706Z
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20261119T075959Z
+EXDATE;TZID=America/Los_Angeles:20260917T180000,20261015T180000
+X-TEAMUP-WHERE:17152 Bellflower Blvd\, Bellflower\, CA 90706
+ATTACH:https://files.teamup.com/23007541/attachment/01M06WYNJ6HEEVHWYD029P6
+ YR6/Moto%20United%20.jpg?hash=0b0ff1bd6b4e2df9d1c506ec97c4bc200e4567180c1c
+ 7b5dc7d58eab17e1e4f2
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920342
+DTSTAMP:20261226T155708Z
+SUMMARY:Bikers for Christ Inland Empire Bike Night
+DESCRIPTION:3rd Thursday of each month\, March–September\n\n!https://file
+ s.teamup.com/23007541/attachment/01M0TBGR4NXSBK7QM71RDBG67P/preview/image.
+ png?hash=7ada72aef8ae8c4a4c4b74e44829622ec93e382b2f611e77577e52052647a001\
+ n\n
+LOCATION:Del Mar Mexican Bar & Grill\, 17509 Foothill Blvd\, Fontana\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260820T180000
+DTEND;TZID=America/Los_Angeles:20260820T210000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T170133Z
+RRULE:FREQ=MONTHLY;BYDAY=3TH;UNTIL=20260930T235959Z
+X-TEAMUP-WHERE:Del Mar Mexican Bar & Grill\, 17509 Foothill Blvd\, Fontana\
+ , CA
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920344
+DTSTAMP:20261226T155708Z
+SUMMARY:GOONIEZ OC Takeover
+DESCRIPTION:This year has been a trying one. That being said the Gooniez st
+ ill want to show some love and do our yearly ride. The Oc Takeover 2K26 wi
+ ll happen August 21-23\, I’m sorry for the short notice\, thank you guys
+  for always showing support and love. Absolutely no e-bikes\, quads or dir
+ t bikes for the ride\, only street legal 2 wheel fun.  \nHope to see you t
+ here 👊🏻  \nA friendly reminder if you see police put it down and res
+ pect the police. The last thing we need is more heat\, thank you. God Bles
+ s 🙏  \n  \n**Friday night LA streets**  \n**Meeting up at 1010 W. 1st S
+ treet**  \n**Los Angels\, CA**  \n  \n**Saturday OC ride out**  \n**Meetin
+ g up 7711 Beach Blvd.**  \n**Buena Park\, Ca**  \n  \n**Sunday a lot day**
+   \n**C spot**  \n**Commerce\, CA**  \n  \nFor any questions for the event
+ \,vendors and more contact the page we tag below  \n@gooniez\\_ocgromsquad
+ : https://www.instagram.com/gooniez_ocgromsquad/ (https://www.instagram.co
+ m/gooniez\\_ocgromsquad/: https://www.instagram.com/gooniez_ocgromsquad/)\
+ n\n
+LOCATION:1687 Lewis Brown Dr\, Vallejo\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260824
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T052812Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920344
+X-TEAMUP-WHERE:1687 Lewis Brown Dr\, Vallejo\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M0731B3S1XDH0CZYA92BV
+ NV9/Gooniez%20OC%20Takeover%20.jpg?hash=090fadd18bf6e6168a2503ce3c79a4949d
+ ca7fd02723a7918f86b072ede21e3d
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920345
+DTSTAMP:20261226T155708Z
+SUMMARY:Ghost Birds Bike Night
+DESCRIPTION:https://www.instagram.com/p/Db\\_xw-lyQDv/: https://www.instagr
+ am.com/p/Db_xw-lyQDv/\n\nEvery Thursday\n\n**Always verify the event is co
+ nfirmed before riding out**\n\nLink to full Motorcycle Calendar: https://
+ linktr.ee/AdamsSportChief\n\n!https://files.teamup.com/23007541/attachment
+ /01M0TAN67XTAN2FS324QK6DXXW/preview/image.png?hash=6ff02837dd1019a09dbb3ac
+ 2643fa70bc46c71412f085e08d52567c647159058\n\n
+LOCATION:1544 E 1st St\, Pomona\, CA 91766
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260820T200000
+DTEND;TZID=America/Los_Angeles:20260820T235500
+CREATED:20260817T014957Z
+LAST-MODIFIED:20261212T155155Z
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20261211T040100Z
+EXDATE;TZID=America/Los_Angeles:20261008T200000,20261022T200000
+X-TEAMUP-WHERE:1544 E 1st St\, Pomona\, CA 91766
+ATTACH:https://files.teamup.com/23007541/attachment/01M074A1J5MZNZZX70PNGR6
+ X2H/Ghost%20Birds%20Bike%20Night%20.jpg?hash=620ed85c4a13b0dec5209d3076c3f
+ d12567e51d30ba49c25e62470747fcbe257
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920347
+DTSTAMP:20261226T155708Z
+SUMMARY:Summer Unity Jam
+DESCRIPTION:AV Rare Breed MC and AV Chosen Few MC event.\n\nFree Shot 8pm -
+  9pm\n\n$5 w/ colors\, $10 w/o colors\n\nWET T SHIRT CONTEST WITH CASH PRI
+ ZE\n\nSee picture for more details\n\n
+LOCATION:507 W Ave H\, Lancaster\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260821T200000
+DTEND;TZID=America/Los_Angeles:20260821T235900
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T024842Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920347
+X-TEAMUP-WHERE:507 W Ave H\, Lancaster\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06SY3CZ6KMYEAE06GGAB
+ TVV/Summer%20Unity%20Jam%20.jpg?hash=b724a46fd7d40ada8bc58cb48f0bf509ff8a4
+ 9dae4130565c8d4d9d2e7a76563
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920348
+DTSTAMP:20261226T155708Z
+SUMMARY:Ride to Live – Chino Police Department
+DESCRIPTION:🚨 Ride to Live 🚨  \n📅 Date: August 22\, 2026  \n⏰ Ti
+ me: 7:30 AM - 2:00 PM  \nReady to level up your riding skills? Join us for
+  an action-packed day of motorcycle safety training! 🏍️  \nWhat you
+ ’ll learn:  \n✔️ Braking techniques  \n✔️ Maneuvering at slow sp
+ eeds  \n✔️ Accident avoidance strategies  \n✔️ Cornering like a pr
+ o  \n✔️ Proper manipulation of clutch &amp\; throttle  \n  \nWhether y
+ ou’re a beginner or a seasoned rider\, this course will make you more co
+ nfident and safe on the road.  \n  \nDon’t miss out! Tag your riding bud
+ dies and sign up now!  \nhttps://chinopd.wufoo.com/forms/ride-to-live-fall
+ -2026/\n\n
+LOCATION:Chino\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260822T073000
+DTEND;TZID=America/Los_Angeles:20260822T140000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T035938Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920348
+X-TEAMUP-WHERE:Chino\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06XZZE1K29G0TXFF9R7Z
+ XVK/CHINO%20PD.jpg?hash=17bccafe6d134de2199da938be22018b2d8539f56aec25a60c
+ 1085ff2d6a27c5
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920349
+DTSTAMP:20261226T155708Z
+SUMMARY:Marine Riders Poker Run
+DESCRIPTION:Saturn August 22nd\, 2026  \n  \nMARINE RIDERS POKER RUN  \n  \
+ nStarting point for Poker Run is at  \n  \nLifestyle Cycles  \n1510 N Stat
+ e College Blvd\,  \nAnaheim\, CA 92806  \n  \nStarting at Lifestyle Cycles
+   \n  \nEnding at Beans\, Bikes\, &amp\; Brothers Chilli Cook Off  \n  \nA
+ ll registration funds will go to Patriots and Paws!  \n  \nRegistration 8:
+ 00am to 9:30am.  \n  \nLast Bike out 9:30am  \nHighest hand wins $300  \nL
+ owest hand wins $100  \n  \nCoffee and Donuts Provided by Lifestyle  \nSin
+ gle Rider $30 / Double Rider $45  \nIncludes Chili Taster.\n\n
+LOCATION:Lifestyle Cycles\, Anaheim\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T052131Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920349
+X-TEAMUP-WHERE:Lifestyle Cycles\, Anaheim\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M072NXAYMHHCWWV16H9RN
+ PY6/Marine%20Riders%20Poker%20Run%20.jpg?hash=1c01b8db9520af3fd16e4287a2e3
+ f0e5112d4acc537c8be19e0194b7a5fe0271
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920350
+DTSTAMP:20261226T155708Z
+SUMMARY:After Hours Showdown
+DESCRIPTION:After Hours Showdown  \n  \nSaturday August 22nd\, 2026  \n  \n
+ Contra Costa Fairgrounds 1201 W 10th St\, Antioch\, CA 94509  \n  \nFamily
+  Friendly Event  \n  \nAll Builds Welcome  \n  \nTrucks  \nCars  \nLowride
+ rs  \nMotorcycles  \nLowrider Bikes  \nKid Builds  \nCan-Ams  \nClassics  
+ \n  \nTickets on sale now. Click the link in our bio @afterhoursshowdown:
+  https://www.instagram.com/afterhoursshowdown/ (https://www.eventbrite.com
+ /e/after-hours-showdown-tickets-1991922054486?aff=oddtdtcreator)to purchas
+ e yours today.  \n  \nRoll in 1pm-4pm  \n  \nEvent hours 4pm-11pm\n\nhttps
+ ://www.instagram.com/afterhoursshowdown/\n\n
+LOCATION:Contra Costa Fairgrounds\, 1201 W 10th St\, Antiocn\, CA 94509
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260822T130000
+DTEND;TZID=America/Los_Angeles:20260822T160000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T040316Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920350
+X-TEAMUP-WHERE:Contra Costa Fairgrounds\, 1201 W 10th St\, Antiocn\, CA 945
+ 09
+ATTACH:https://files.teamup.com/23007541/attachment/01M06Y6MMC7AVETJ4C1HTR7
+ GPK/After%20Hours%20Showdown%20.jpg?hash=06f7db7086e1f72e7a3fd23a53189dd20
+ 52de08cbaed80c66bc4acdd5f50ebaf
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920351
+DTSTAMP:20261226T155708Z
+SUMMARY:C&M Foreign Motorcycle Parts Swap Meet
+DESCRIPTION:2026 swap meet date listed on flyer. Flyer-sourced from Califor
+ nia Motorcycle Community screenshots. Verify with organizer before riding.
+ \n\n
+LOCATION:725 N Benson Ave\, Upland\, CA 91786
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260822T090000
+DTEND;TZID=America/Los_Angeles:20260822T130000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T062433Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920351
+X-TEAMUP-WHERE:725 N Benson Ave\, Upland\, CA 91786
+ATTACH:https://files.teamup.com/23007541/attachment/01M0769AZWWW61ZFVZW7CJ7
+ ZJ2/Upland%20Moto%20Swap%20meet%20.jpg?hash=439272cc83bb1c375a4ee914276a0f
+ a1cc6dded5b542c4ef27f254e3aae7b460
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920353
+DTSTAMP:20261226T155708Z
+SUMMARY:Ruthless Ryders Car & Bike Show
+DESCRIPTION:Ruthless Ryderz\n\nCar and bike show\n\n
+LOCATION:Oxnard Beach Park\, 1601 Harbor Blvd\, Oxnard\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260817T043110Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920353
+X-TEAMUP-WHERE:Oxnard Beach Park\, 1601 Harbor Blvd\, Oxnard\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06ZSQ80YSNJ2WBDKSVHK
+ KG9/Ruthless%20Riderz.jpg?hash=b0f4d38cb54111ddbe06f98762ea6846cc1e0bc17a7
+ 278aa1376b58120b50e69
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920354
+DTSTAMP:20261226T155708Z
+SUMMARY:Absolution Brewing / CVMA Bike Night
+DESCRIPTION:https://www.instagram.com/p/DXceEYYj5fx/\n\nCVMA 33.12 Bike Nig
+ ht @ Absolution Brewing\n\nALL BIKES WELCOME\n\nBiker games\, Raffle\, Foo
+ d Truck\n\nCold Beer\, Good Times\, Great Cause\n\nhttps://www.combatvets-
+ 12.com\n\n!https://files.teamup.com/23007541/attachment/01M386XRB8XP6EBZBP
+ C2Q6C60Y/preview/image.png?hash=280c5e44b4f569ff093a841aeb3cf511b2807b7df9
+ 9b1d51d78e8279ab0c949a\n\n
+LOCATION:Absolution Brewing Company\, 2878 Columbia St\, Torrance\, CA 9050
+ 3
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260826T180000
+DTEND;TZID=America/Los_Angeles:20260826T200000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20261007T033134Z
+RRULE:FREQ=MONTHLY;BYDAY=4WE;UNTIL=20260827T030000Z
+X-TEAMUP-WHERE:Absolution Brewing Company\, 2878 Columbia St\, Torrance\, C
+ A 90503
+ATTACH:https://files.teamup.com/23007541/attachment/01M06TG2RMJAPJHX77D6FNS
+ 1NF/CVMA%2033.12%20Absolution%20Brewery.jpg?hash=be8a17ae3a82c3f65cd57c161
+ a441eeaeca2cf13662414a4520cd3f088bb8356
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920355
+DTSTAMP:20261226T155708Z
+SUMMARY:SFFNR Annual Memorial Ride
+DESCRIPTION:https://www.instagram.com/sanfranciscofnr/\n\nAugust 28th SFFNR
+  Annual Memorial Ride  \n💐Gone But Never Forgotten💐  \n  \n~ Chris a
+ ka Price Tag ~ Aug. 2009  \n~ Danny: Fam Founder ~ Sept. 2020  \n~ Noel ak
+ a Yammie ~ Oct. 2023  \n~ Mike aka Panda ~ April 2026  \n  \nAll riders\, 
+ family and friends are welcome to join!  \nRiding in memory of our friends
+  that supported\,  \nshaped and grew this motorcycle community.  \n  \nAug
+ ust is typically the largest group ride of the year.  \nThere will be a mi
+ x of beginners to advanced riders.  \n  \n\\*\\*\\* RIDE IS SLOW PACED TO 
+ KEEP EVERYONE TOGETHER  \nPlease NO stunts or wheelies during the ride (Th
+ ere is another time and place for that) \\*\\*\\*\n\n!https://files.teamup
+ .com/23007541/attachment/01M0TAPQ0E4CXVPFJSCBP0HF5R/preview/image.png?hash
+ =f47da71de40c64cbae415256011cd5ce8dd8a3de742ae3de5d1f97c3ab62f378\n\n
+LOCATION:3950 Scott St\, San Francisco\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260828T190000
+DTEND;TZID=America/Los_Angeles:20260828T220000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260827T122943Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920355
+X-TEAMUP-WHERE:3950 Scott St\, San Francisco\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06XYMW6RZF4VQXJ2Z8YC
+ 70C/SFFNR.jpg?hash=437c5eb6c634868ea613e367111eb9f6be012dde71389cbad27e6f0
+ 3b042c3e0
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920357
+DTSTAMP:20261226T155708Z
+SUMMARY:Black Sheep Teen Challenge Fundraiser
+DESCRIPTION:Save the Date \, NEW LOCATION this year\n\n!https://files.teamu
+ p.com/23007541/attachment/01M0TAZH7ZZVH0HWNTGEV3S6QZ/preview/image.png?has
+ h=c4415c80daffa86ebc60544be23ba6b75ff1e90fdf12e2ca868f1051108026f4\n\n
+LOCATION:6790 N Ventura Ave\, Ventura\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T113000
+DTEND;TZID=America/Los_Angeles:20260829T143000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T165209Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920357
+X-TEAMUP-WHERE:6790 N Ventura Ave\, Ventura\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M071YKZCBDK4YAP6M05EJ
+ 6R9/Black%20Sheep%20Fundraiser%20.jpg?hash=7bbb6b5bd7bd09106adf54893a5f0b8
+ a74fb921fa65462c89ca9bbe90433e5ef
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920358
+DTSTAMP:20261226T155708Z
+SUMMARY:BMW Demo Truck – Burbank
+DESCRIPTION:Want to get one step closer to riding the BMW Motorcycle of you
+ r dreams at BMW Motorcycles of Burbank Demo Event?  \n  \nPreregister now 
+ so that when you arrive\, all that’s left is selecting a time to ride on
+ e of our available bikes! Just fill out the form now and check in with a m
+ ember of our demo team when you arrive. They’ll walk you through the fin
+ al steps\, ensure you have a valid motorcycle endorsement and proper ridin
+ g gear\, and be able to answer any questions about finding the right bike 
+ for you.  \n  \nDemo rides are first-come\, first-served and can only be b
+ ooked the day of the ride\, so we recommend you come early for the best ch
+ ance to ride the bike you’ve got your eye on. Bike selection and availab
+ ility during the event is subject to change and is not guaranteed.  \n  \n
+ BMW Motorrad Demos at BMW Motorcycles of Burbank Demo Event  \n  \nDATE: A
+ ugust 29 - 30\, 2026  \n  \nLOCATION: BMW Motorcycles of Burbank  \n  \nAD
+ DRESS: 2913 N Ontario St\, Burbank\, CA 91504\n\n!https://files.teamup.com
+ /23007541/attachment/01M0TASH9E3CFVN50DAN9WVGTK/preview/image.png?hash=9da
+ 8abd07a00b71dabf24a9322b0410aaf5f83816a6fa92b0d5c91d8233c2ee0\n\n
+LOCATION:2913 N Ontario St\, Burbank\, CA 91504
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T080000
+DTEND;TZID=America/Los_Angeles:20260830T170000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T164853Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920358
+X-TEAMUP-WHERE:2913 N Ontario St\, Burbank\, CA 91504
+ATTACH:https://files.teamup.com/23007541/attachment/01M070WWRW0KFM0XXM1CZ4R
+ 24G/Burbank%20BMW%20demo.jpg?hash=752894806da01dad722a9a9abee99de2519cf986
+ 8cd8235ba135942dda71b9be
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920359
+DTSTAMP:20261226T155708Z
+SUMMARY:Fallen Heroes Memorial Ride
+DESCRIPTION:🔥 HONOR. RIDE. REMEMBER. 🔥  \n  \nJoin us for the \\*\\*2
+ 8th Annual Fallen Heroes Memorial Ride\\*\\* as we come together to honor 
+ the brave firefighters who made the ultimate sacrifice.  \n  \n🏍️ \\*
+ \\*Saturday\, August 29\, 2026\\*\\*  \n📍 \\*\\*LAFD Museum\\*\\*  \n13
+ 55 N. Cahuenga Blvd\, Los Angeles\, CA  \n  \nThis incredible event benefi
+ ts the \\*\\*Widows\, Orphans &amp\; Disabled Firefighter’s Fund\\*\\* 
+ ❤️  \n  \n🎸 \\*\\*LIVE MUSIC by V-Time Band Firemen Band\\*\\*  \n
+ 🎤 Special Guests  \n🎟 Door Prizes • Live Auction • Entertainment
+   \n🍽 Can’t make the scenic ride? Join us for the \\*\\*12PM Luncheon
+  at Sagebrush Cantina\\*\\*  \n  \n⏰ EVENT SCHEDULE:  \n• 8:00 AM – 
+ Registration  \n• 9:30 AM – Ceremonies  \n• 10:00 AM – KSU  \n• 
+ 12:00 PM – Luncheon  \n  \nWhether you ride or not\, \\*\\*ALL are welco
+ me\\*\\*. Come support our fallen heroes\, their families\, and the firefi
+ ghter community.  \n  \n🎟 Get your tickets now: \\*\\*http://FireHogs.o
+ rg\\*\\*  \n!https://files.teamup.com/23007541/attachment/01M0TATA4395X4NA
+ BPZMC1259V/preview/image.png?hash=0ce55dc896230e288153479a3c2d40a256c87de4
+ efd4107cabb40f1f554ef477\n\n
+LOCATION:1355 N. Cahuenga Blvd\, Los Angeles\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T080000
+DTEND;TZID=America/Los_Angeles:20260829T235900
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T164918Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920359
+X-TEAMUP-WHERE:1355 N. Cahuenga Blvd\, Los Angeles\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M0768Y977ZC0T602C3SA0
+ W40/Fallen%20Heroes%20Memorial%20Ride%202%20.jpg?hash=4622999463b01120b183
+ 70093bd9a2bb5db01974b904c2fc26f4af936513aed3
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920361
+DTSTAMP:20261226T155708Z
+SUMMARY:Wolvez Family BBQ
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TB4DJT304735H
+ 91CVRKNQP/preview/image.png?hash=126d434553399eca444650afe1d6a1d583f2eba00
+ 4c58bc4e9606ab22893d1a3\n\n
+LOCATION:43063 Tenth St W\, Lancaster\, CA 93534
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260830T140000
+DTEND;TZID=America/Los_Angeles:20260830T200000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T165449Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920361
+X-TEAMUP-WHERE:43063 Tenth St W\, Lancaster\, CA 93534
+ATTACH:https://files.teamup.com/23007541/attachment/01M06T5345VRFG9TP1P10TM
+ 1KX/Wolves%20MC%20BBQ.jpg?hash=5832cf2f65ce142e2d5b1787553037fd886a6b23591
+ 589120d5c5b65d1004253
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920362
+DTSTAMP:20261226T155708Z
+SUMMARY:South 40 & Riverside IMRG Bike night
+DESCRIPTION:Contact: 951-734-4090\n\n!https://files.teamup.com/23007541/att
+ achment/01M0TB4Y307VGVW3GMH07M66M4/preview/image.png?hash=07f5b86f47f16bc8
+ 67c4728ce68d0f281bc8e03079a30631287ecd287f936bab\n\n
+LOCATION:6339 Etiwanda Ave\, Mira Loma\, CA 91752
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260830T160000
+DTEND;TZID=America/Los_Angeles:20260830T200000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T165506Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920362
+X-TEAMUP-WHERE:6339 Etiwanda Ave\, Mira Loma\, CA 91752
+ATTACH:https://files.teamup.com/23007541/attachment/01M06TYZA5D1HPQWC7NVHW6
+ WYJ/IMRG%20Bike%20night%20.jpg?hash=b2c5e8b35a4396535b17fa371c187f75185371
+ f6c61d70e350ebe19094d0bc4c
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920363
+DTSTAMP:20261226T155708Z
+SUMMARY:Bikers for Christ Bike Night – Carson
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TB5RDC20GE2RT
+ 7F2V7HVMY/preview/image.png?hash=ed812564dc6f587982199bc0995c822e5aa796a51
+ 2ac91a2d2b0e54004dd8820\n\n
+LOCATION:501 Albertoni St.\, Carson\, CA 90746
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260901T180000
+DTEND;TZID=America/Los_Angeles:20260901T210000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T165533Z
+RRULE:FREQ=MONTHLY;BYDAY=1TU;UNTIL=20261031T235959Z
+X-TEAMUP-WHERE:501 Albertoni St.\, Carson\, CA 90746
+ATTACH:https://files.teamup.com/23007541/attachment/01M0722D76BANH2F03TRDXD
+ 3J2/Bikers%20for%20Christ%20.jpg?hash=33ef19be354965abfa2792e20aebb9cb714e
+ 7eb9aca999f2082b060646adb45e
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920365
+DTSTAMP:20261226T155708Z
+SUMMARY:Palmdale Elks Riders Bike Night
+DESCRIPTION:**See Attachment for Details**\n\n**Always verify the event is 
+ confirmed before riding out**\n\nLink to full Motorcycle Calendar: https:
+ //linktr.ee/AdamsSportChief\n\n**!image&amp\;#95\;1.png: https://files.tea
+ mup.com/23007541/attachment/01M0TAGMXHJWK9NWF4G2XDRAWV/preview/image_1.png
+ ?hash=55bbf78846749d538fcf10b5d3164ed6e993446470b1ce9f302ba27740efca4f**\n
+ \n
+LOCATION:Palmdale Elks Lodge\, Palmdale\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260904T180000
+DTEND;TZID=America/Los_Angeles:20260904T220000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20261205T192955Z
+RRULE:FREQ=MONTHLY;BYDAY=1FR
+X-TEAMUP-WHERE:Palmdale Elks Lodge\, Palmdale\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M0TAF56JEZS18G7QXC9C3
+ Q3T/image.png?hash=432823ef8ce3acd356882948f3d0daa0422798f0da91198662aaeb4
+ 99f201f3d
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920366
+DTSTAMP:20261226T155708Z
+SUMMARY:ALR Chapter 149 Charity Run
+DESCRIPTION:Registration starts 8 AM\; last bike out 10 AM.\n\nGrilling sta
+ rts at noon.\n\n$30 Rider\, $25 Passenger\, $20 MEAL ONLY\n\n!https://file
+ s.teamup.com/23007541/attachment/01M0TB9EPPHAN8THHNT3XJA4PB/preview/image.
+ png?hash=813ae44bd50d1393d0c48cbc128c2a986287cb753506e65d60a8804b50b188ee\
+ n\n
+LOCATION:230 E. Park Ave\, Escondido\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260905T083000
+DTEND;TZID=America/Los_Angeles:20260905T103000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T165734Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920366
+X-TEAMUP-WHERE:230 E. Park Ave\, Escondido\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06T83ZSXPS560A7Z4FHY
+ XGN/ALR%20149.jpg?hash=15993e4250bd5d66bd74fc235e24cf4d362ebcbddb6bb494c8b
+ 9268d84e8f4d4
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920367
+DTSTAMP:20261226T155708Z
+SUMMARY:NorCal Cycle & Car Swap
+DESCRIPTION:September 6th\, next swap\, get it on the books!\n\nthecycleswa
+ p.com 951-852-3800\n\n@thecycleswap\n\nhttps://www.instagram.com/thecycles
+ wap/\n\n!https://files.teamup.com/23007541/attachment/01M0TBAMFNGPTQ8FF84Z
+ 7D3RN3/preview/image.png?hash=667e585c432c10e7afc4bf68e50ba0ef30ce35a4b308
+ 83a8b31b69889809a891\n\n
+LOCATION:West Wind Sacramento 6 Drive-In\, 9616 Oates Dr\, Sacramento\, CA 
+ 95827
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260906T080000
+DTEND;TZID=America/Los_Angeles:20260906T140000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T165813Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920367
+X-TEAMUP-WHERE:West Wind Sacramento 6 Drive-In\, 9616 Oates Dr\, Sacramento
+ \, CA 95827
+ATTACH:https://files.teamup.com/23007541/attachment/01M06X4BZ9XH5MAQ2RQRZCV
+ JTK/Norcal%20Cycle%20%26%20Car%20swap%20.jpg?hash=6b6dda80558b79e4241a62b5
+ 57b46c55c09b213945d1a5b5bdb5e9bbc07f8b97
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920368
+DTSTAMP:20261226T155708Z
+SUMMARY:Grand Fathers MC Pancake Breakfast
+DESCRIPTION:🥞 Pancake Breakfast\, Sept 6th 🥞  \n⏰ 8:00 AM – 11:00
+  AM  \n📍 American Legion Post 200\, Lake Elsinore  \nSponsored by: www.
+ sharklawmotorcycleattorneys.com  \nGood food\, good people\, and a perfect
+  morning to ride.  \n  \n@gfmc\\_elsinore: https://www.instagram.com/gfmc_
+ elsinore/\n\n!https://files.teamup.com/23007541/attachment/01M0TBBQ06EGSNZ
+ V6TCW96BTPJ/preview/image.png?hash=54bfcf2e8f7760c7b766313caedb1b2091d059b
+ 0f6d9317161eb9920fff9bc78\n\n
+LOCATION:18871 Grand Ave\, Lake Elsinore\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260906T080000
+DTEND;TZID=America/Los_Angeles:20260906T110000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T165848Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920368
+X-TEAMUP-WHERE:18871 Grand Ave\, Lake Elsinore\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06QR55NXAK7RCHW55E8F
+ SBW/GFMC%20Pancake%20breakfast%20.jpg?hash=a99773089fedcde4a22dede1c295b77
+ 4796524b69fb1f491d1df771acd67d593
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920369
+DTSTAMP:20261226T155708Z
+SUMMARY:Police Motorcycle Training & Skills Competition
+DESCRIPTION:🏍️ SAVE THE DATE! 🏍️  \n  \nThe Southern California T
+ raffic Officers’ Association proudly presents its 54th Annual Police Mot
+ orcycle Training and Skills Competition—Southern California’s premier 
+ Motor Rodeo!  \n  \n📅 Wednesday\, September 9\, 2026  \n📍 Huntington
+  State Beach — Lots 2 &amp\; 3  \n⏰ 0700–1700 hours  \n💵 Competit
+ or entry: $45  \n👕 Includes event T-shirt and catered lunch  \n  \nThis
+  year’s competition will feature:  \n  \n🔹 Individual Competition  \n
+ 🔹 Team Competition  \n🔹 Top Gun Competition  \n🔹 All-new riding p
+ atterns  \n🔹 Competitor and achievement awards  \n🔹 Raffle and prize
+ s  \n🔹 Exhibitors and vendors  \n  \nSpectators are welcome—come watc
+ h some of the finest police motor officers from across the western states 
+ put their training and riding skills to the test!  \n  \nInterested in bec
+ oming an exhibitor or sponsor? Contact Joshua Balos at Jbalos@cityofirvine
+ .org  \n  \n!https://files.teamup.com/23007541/attachment/01M0TBD827F4A5T2
+ 5ZQW7FZ0C3/preview/image.png?hash=3e1bd97bf56cd5d540d90050885b860531b8cb55
+ 59df36caa793865b40282004   !https://files.teamup.com/23007541/attachment/
+ 01M0WH8PERM7NKSH9N08BG9EDX/preview/image.png?hash=b11308db5b2a9ad42d4225f5
+ 85586d01f7fd0a9cc04843652c06615f8ee77c6c\n\n
+LOCATION:Huntington State Beach\, Huntington Beach\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260909T070000
+DTEND;TZID=America/Los_Angeles:20260909T170000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260825T132030Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920369
+X-TEAMUP-WHERE:Huntington State Beach\, Huntington Beach\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06TJFG9E6R7WJCHDCGAY
+ 4ES/SOCAL%20Traffic%20Officers%20Association%20.jpg?hash=ec62b094fc930cd9f
+ c6eb7aa7c34a505c30b0d76eeb4f0796fc1c17b13e31b43
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920370
+DTSTAMP:20261226T155708Z
+SUMMARY:Rosarito Run
+DESCRIPTION:You know what time it is! 🔥🏍️🇲🇽  \n  \nSAVE THE D
+ ATE for our 5th Annual Official Thursday Crew Ride to the Rosarito Run!  \
+ n  \nWe’re heading south again\, and this year we’ve got two convenien
+ t meet spots\, raffles from our amazing sponsors\, and once everyone gets 
+ checked into their rooms\, we’re keeping the day going with a ride into 
+ Puerto Nuevo! 🌊  \n  \nA HUGE thank you to Baja Bound Mexican Insurance
+  for sponsoring our ride again this year!  \n  \n🙌 Mexico motorcycle in
+ surance is highly encouraged\, and Baja Bound makes it quick and easy to g
+ et covered before you cross the border. They offer great rates and\, most 
+ importantly\, they continue to show up and support the motorcycle communit
+ y and our Thursday Crew year after year.  \n  \n👉 Click the link in our
+  bio and get your bike Rosarito-ready with Baja Bound Mexico Insurance!  \
+ n  \n**📍 TEMECULA MEET SPOT**  \n**Shell – 29115 Old Town Front St.**
+   \n**Meet: 9:30 AM \\| KSU: 10:00 AM**  \n  \n**📍 SAN YSIDRO MEET SPOT
+ **  \n**Shell – 314 San Ysidro Blvd.**  \n**Meet: 11:30 AM \\| KSU: 12:0
+ 0 PM**  \n  \nALL RIDERS WELCOME. ALL BIKES WELCOME.  \n  \n!https://files
+ .teamup.com/23007541/attachment/01M0TBE28TDF7AENZ07045T9WM/preview/image.p
+ ng?hash=0e4da51c307272f61ce9829cb3f88a85a657a0fb03d102f5b2c427ade667aca0\n
+ \n
+LOCATION:SEE DESCRIPTION
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T170005Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920370
+X-TEAMUP-WHERE:SEE DESCRIPTION
+ATTACH:https://files.teamup.com/23007541/attachment/01M06V481KT6J6H0FHA83FG
+ EYP/Rosarito%20Run%20.jpg?hash=9335106a53459e56549cb21c130fef5db3148b20fc8
+ 424ffae479e3c45cf9bd3
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920372
+DTSTAMP:20261226T155708Z
+SUMMARY:Redwood River Rally
+DESCRIPTION:View Instagram page for more information\n\nhttps://www.instagr
+ am.com/redwood\\_river\\_rally/: https://www.instagram.com/redwood_river_r
+ ally/\n\n!https://files.teamup.com/23007541/attachment/01M0TEF94W3JJYW5QR7
+ TYN6TY7/preview/image.png?hash=7fb20ed29c7e8042c77ee59744ab2a5d1b9cf9870bd
+ acbc91b2dc6b145dbb824\n\n
+LOCATION:Dean Creek Resort\, Redway\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T175311Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920372
+X-TEAMUP-WHERE:Dean Creek Resort\, Redway\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M075RB39QSV63QT9M468E
+ T5W/Redwood%20River%20Rally%20.jpg?hash=fcb9c68d41ae36037338deca6c304b9146
+ f0b3c84aaa9148365e45cedeb089b5
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920373
+DTSTAMP:20261226T155708Z
+SUMMARY:Inland Empire Black Sheep MMFC Breakfast
+DESCRIPTION:https://www.instagram.com/p/Dftnhb1hu4Z/?exln=dDhvdGg1cXd3YTc%3
+ D\n\n**Always verify the event is confirmed before riding out**\n\nLink to
+  full SoCal Motorcycle Calendar: https://linktr.ee/AdamsSportChief\n\n!ht
+ tps://files.teamup.com/23007541/attachment/01M0TCD1RK3YXBC1SPJFD29TRG/prev
+ iew/image.png?hash=6d9f0397b82f7649db613b771538f62647b021120d8c9848b6edb60
+ 05a7717c3\n\n
+LOCATION:Golden Corral San Bernardino\, 325 E Hospitality Ln\, San Bernardi
+ no\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260912T090000
+DTEND;TZID=America/Los_Angeles:20260912T110000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20261211T175527Z
+RRULE:FREQ=MONTHLY;BYDAY=2SA;UNTIL=20261212T075959Z
+X-TEAMUP-WHERE:Golden Corral San Bernardino\, 325 E Hospitality Ln\, San Be
+ rnardino\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06W42H6NYP0X19E3TVWB
+ 26J/IE%20Black%20Sheep%20MC%20.jpg?hash=3595fae29c15ab0bbbf19bcb52182f0c68
+ e94539ced6d7bcf717ce53497b68bf
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920374
+DTSTAMP:20261226T155708Z
+SUMMARY:7th Annual Sgt John Barcellano Memorial Ride
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TBXQWC1X1SWQB
+ MVQ4CG580/preview/image.png?hash=e4a6d87f9649cc7f391a33561054061118000cc98
+ d3e4a72085ab916f771b760   !https://files.teamup.com/23007541/attachment/0
+ 1M0YBKAZFKG05XM6V82S09S2F/preview/image.png?hash=45733ca675b953365f8b566bf
+ a0e602096b25cba91cff3c86fa45ed6bf4f2a8d\n\n
+LOCATION:Cooks Corner\, Trabuco Canyon\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260912T090000
+DTEND;TZID=America/Los_Angeles:20260912T150000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260826T061956Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920374
+X-TEAMUP-WHERE:Cooks Corner\, Trabuco Canyon\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M074M6E97JYN32Q314G3T
+ CYG/7th%20Annual%20Sgt%20John%20Barcellano%20Memorial%20Ride%20.jpg?hash=f
+ 04b24f373f0c887a56b9214d6938d701f679cd32407e88045eccd7258edfcfd
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920375
+DTSTAMP:20261226T155708Z
+SUMMARY:Car & Bike Show by the Lake
+DESCRIPTION:Classic cars &amp\; Motorcycles\n\nhttps://ranchorvresort.com/c
+ ar-show\n\n!https://files.teamup.com/23007541/attachment/01M0YGPG39KPDJKV5
+ 6NSTKP87D/preview/image.jpeg?hash=4fe975163051d52f4a240375d3e56d05f4816e7a
+ ac6e2b897b3d0faf79b5a8da\n\n
+LOCATION:45525 Hwy 79 South Aguanga\, CA 92536
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260913T090000
+DTEND;TZID=America/Los_Angeles:20260913T150000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260826T074902Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920375
+X-TEAMUP-WHERE:45525 Hwy 79 South Aguanga\, CA 92536
+ATTACH:https://files.teamup.com/23007541/attachment/01M06V276A76N0QF7H3AV31
+ 3YA/Car%20show%20by%20the%20lake%20.jpg?hash=d5597a38c572295e46d110f8accd1
+ 8d59510c862156ce8f719691c09effab195
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920376
+DTSTAMP:20261226T155708Z
+SUMMARY:Valley Vixens End of Summer Bike Night
+DESCRIPTION:Make sure to come out and join us for a great end of summer par
+ ty! We will have lots of new vendors\, some of our old favorites see the t
+ ags just to name a few\, we will be adding more in the upcoming months.  \
+ nAnd we are teaming up @withpurposenp: https://www.instagram.com/withpurp
+ osenp/ to give the kids free back to school haircuts @sanjosehd: https:/
+ /www.instagram.com/sanjosehd/ @sharklawattorneys: https://www.instagram.c
+ om/sharklawattorneys/  \nThis is a family free event.  \n!https://files.te
+ amup.com/23007541/attachment/01M0TBKHMG9EGXVZ1NT8DMSY6F/preview/image.png?
+ hash=d0f6772b6750149181290f6dd8736048a44da1549f0ce5bfd2ce1d2edde69b78\n\n
+LOCATION:San Jose Harley-Davidson\, San Jose\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260918T170000
+DTEND;TZID=America/Los_Angeles:20260918T210000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T170305Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920376
+X-TEAMUP-WHERE:San Jose Harley-Davidson\, San Jose\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06ZJG7ADZMPNBY0T1Q74
+ J91/Valley%20Vixens%20.jpg?hash=c34133627210894fb1609632b139848851ec203893
+ 7e3ffdefa3118e3cde7de7
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920378
+DTSTAMP:20261226T155708Z
+SUMMARY:Coyote Pop-Up Market
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TC0CSTA7GRT5D
+ WWNVKQBKX/preview/image.png?hash=c613fb7d82ba7e62074feb08d0cbdcfeb2c10f5f3
+ 2487f2afb6d53a07831f2b1\n\n
+LOCATION:Buena Park High School\, Buena Park\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260919T110000
+DTEND;TZID=America/Los_Angeles:20260919T160000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171006Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920378
+X-TEAMUP-WHERE:Buena Park High School\, Buena Park\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06SSDQJR3G9AP972YRNM
+ 1M7/Coyote%20Pop%20Up%20Market%20.jpg?hash=846bf307c55fd92e2cb40dd9bb129bd
+ bf293d7c885913846b198c8c58c1cc9e3
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920379
+DTSTAMP:20261226T155708Z
+SUMMARY:Lifestyle Cycles Bike Night
+DESCRIPTION:https://www.instagram.com/p/DbWjspYBxeP/\n\nBike Night -Sept. 1
+ 9th 💥  \n✅ 30+ American Vtwin vendors  \n💰 $10\,000+ Raffle  \n
+ 🎲 Games &amp\; Contests  \n🍻 Beer  \n🍔 BBQ &amp\; Snacks  \n🎸 
+ Music  \n☠️ Harley Community  \nOur bike nights are more like motorcyc
+ le rallys. If you’ve been to one in the past then you know what we’re 
+ talking about.  \nThis bike night will be our biggest ever. Don’t miss i
+ t. All bikes welcome.  \n5pm - 9pm  \nStay tuned for more details.  \nSpon
+ sored by Shark Law Motorcycle Attorneys @sharklawattorneys: https://www.i
+ nstagram.com/sharklawattorneys/\n\n!https://files.teamup.com/23007541/atta
+ chment/01M0TC1EB4Y57G3SVY8SCW3JZ2/preview/image.png?hash=0693d1eb07e30d0ec
+ 3035a07a31f92778c08a4439131b5081fec4c70641fc4a4\n\n
+LOCATION:Lifestyle Cycles\, Anaheim\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260919T170000
+DTEND;TZID=America/Los_Angeles:20260919T210000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260916T063722Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920379
+X-TEAMUP-WHERE:Lifestyle Cycles\, Anaheim\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06YCVZXCMQWJZ9ECTKCN
+ WH3/Lifestyle%20Cycles%20Bike%20night%20.jpg?hash=4b7e919eb685254be88520b7
+ 6ce9292136dc92d52a51d441d19a6ef98f7dd306
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920380
+DTSTAMP:20261226T155708Z
+SUMMARY:Widows Sons Poker Run
+DESCRIPTION:Registration 7:00am - 8:45am. KSU 9:00am. Rider $25 Passenger $
+ 5 (includes raffle ticket &amp\; challenge coin). Sign in: Vesper Masonic 
+ Hall\, Red Bluff. Bring a new\, unwrapped toy for the Widows Sons Toy Driv
+ e &amp\; receive raffle ticket for free (see image below for stops &amp\; 
+ contact info)\n\n!https://files.teamup.com/23007541/attachment/01M0TBZEQZ6
+ EDN12B3XA6GN1E1/preview/image.png?hash=58982d7931c4984a983c880f0ebfff70410
+ 4b964474b0c25032460ac23e2c86d\n\n
+LOCATION:Vesper Masonic Hall 822 Main Street
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260919T070000
+DTEND;TZID=America/Los_Angeles:20260919T090000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T170935Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920380
+X-TEAMUP-WHERE:Vesper Masonic Hall 822 Main Street
+ATTACH:https://files.teamup.com/23007541/attachment/01M06R0VT0QDTN7XMQCDBPR
+ 8VQ/Widow%20Sons%20Poker%20Run%20.jpg?hash=0e8b497f15efd8cd315ccd3336f1387
+ 7e8af9384f464b52e266d358997632aa0
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920381
+DTSTAMP:20261226T155708Z
+SUMMARY:POSTPONED Long Beach Oldies & Lowriders
+DESCRIPTION:https://www.instagram.com/vp.premiumexperiences?stkn=NTc4MTIwNj
+ Q2YQ\n\n🚘 LONG BEACH OLDIES\, LOWRIDERS &amp\; TEQUILA TASTING 🥃\n\n
+ Oldies • Lowriders • Tequila Tasting • Food • Vendors\n\n🏆 CAR 
+ COMPETITION AWARDS  \n🎨 Best Paint  \n🚘 Best Classic  \n🏍️ Best
+  Vicla  \n🔥 Best Lowrider  \n🏆 Best of Show — Plaque + $300 C&amp\
+ ;M Tires Voucher\n\n📅 Sept. 19 \\| 12–6PM  \n📍 C&amp\;M Tires — 
+ Long Beach  \n🎟️ Admission $25 \\| Car Registration $40  \n🚘 ALL R
+ IDES • ALL CLUBS WELCOME\n\nTickets + Car Registration → Eventbrite Li
+ nk in @vp.premiumexperiences: https://www.instagram.com/vp.premiumexperien
+ ces/ Bio\n\nhttps://www.eventbrite.com/e/long-beach-oldies-lowriders-tequi
+ la-tasting-tickets-1996075571768?utm\\_experiment=test\\_share\\_listing&a
+ mp\;aff=ebdsshios&amp\;utm\\_source=ig&amp\;utm\\_medium=social&amp\;utm\\
+ _content=link\\_in\\_bio&amp\;fbclid=PAdGRleAUYrWNwZG9mAmZkaWQWUOlRqVoOk\\
+ _dVQ312oFQw-ZLKwbkAymV4dG4DYWVtAjExAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAB
+ zdGhjZf47K2u61SABp6MLBPA7r7Nz3Uyrm4-IIiFJpssvWiFDNCD-kseeQ-4fmf52Qe0jOm284
+ -BO\\_aem\\_SKkjDrUo3f0hFeL5HnAGcQ: https://www.eventbrite.com/e/long-beac
+ h-oldies-lowriders-tequila-tasting-tickets-1996075571768?utm_experiment=te
+ st_share_listing&aff=ebdsshios&utm_source=ig&utm_medium=social&utm_content
+ =link_in_bio&fbclid=PAdGRleAUYrWNwZG9mAmZkaWQWUOlRqVoOk_dVQ312oFQw-ZLKwbkA
+ ymV4dG4DYWVtAjExAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNABzdGhjZf47K2u61SABp6
+ MLBPA7r7Nz3Uyrm4-IIiFJpssvWiFDNCD-kseeQ-4fmf52Qe0jOm284-BO_aem_SKkjDrUo3f0
+ hFeL5HnAGcQ\n\n!https://files.teamup.com/23007541/attachment/01M0TC0ZM8AZT
+ 9H3R79B7E53BF/preview/image.png?hash=94098446c2250c2a597af1cd9c91129a6e0b7
+ 9620bac79ad29b7d163571d5778\n\n
+LOCATION:5105 Atlantic Blvd\, Long Beach\, CA 90805
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260919T120000
+DTEND;TZID=America/Los_Angeles:20260919T180000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260919T080729Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920381
+X-TEAMUP-WHERE:5105 Atlantic Blvd\, Long Beach\, CA 90805
+ATTACH:https://files.teamup.com/23007541/attachment/01M06WGK3N2WX7WAVF38PBM
+ Z1V/Long%20Beach%20Oldies%20%26%20Lowriders%20.jpg?hash=594816ea5afcbef86d
+ b767562cf126a61bdd8a96ee0614b4036b298551276052
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920382
+DTSTAMP:20261226T155708Z
+SUMMARY:Marine Riders Breakfast
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TC2FYNZ3RKYWR
+ S9S0JX62J/preview/image.png?hash=99538be92abe88ff2ee741677b1be32ba68eea451
+ 19accd32683cd5137aefe56\n\n
+LOCATION:American Legion Post 295\, 5646 Corporate Ave\, Cypress\, CA 90630
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260920T090000
+DTEND;TZID=America/Los_Angeles:20260920T120000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171115Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920382
+X-TEAMUP-WHERE:American Legion Post 295\, 5646 Corporate Ave\, Cypress\, CA
+  90630
+ATTACH:https://files.teamup.com/23007541/attachment/01M06ZGE5YZM7QQ8KW0AASR
+ HV9/Marine%20Riders%20Breakfast%20.jpg?hash=26fd0c47d59fad7ce07a4412f255d9
+ 821d75e55f8c5abee02a843d28adce05b4
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920383
+DTSTAMP:20261226T155708Z
+SUMMARY:On the Mountain with Gevin Fax
+DESCRIPTION:All Women’s Campout &amp\; Show\, Sept 25–27\n\nOPEN to Pub
+ lic on Saturday September 26th "Including the bros"\n\nParade\, Live Music
+ \, Vendors &amp\; More\n\n!https://files.teamup.com/23007541/attachment/01
+ M0TC3REMN0GB9CF7C5N6510K/preview/image.png?hash=e72a234f080d46b1d815d27dae
+ 5dcc5d2c932910ff8a74fabb1be56ce2c9f12c\n\n
+LOCATION:Pine Mountain Club\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171156Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920383
+X-TEAMUP-WHERE:Pine Mountain Club\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06RACB7QXDYMBY4V50RC
+ 089/On%20The%20Mountain%20ALL%20WOMENS%20.jpg?hash=9954b661b6f8fa26957b0f6
+ 050770f6c6b66d156bb511b6e17a37226a93b0510
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920384
+DTSTAMP:20261226T155708Z
+SUMMARY:Fall Open House – Southern California Motorcycles
+DESCRIPTION:https://www.instagram.com/socalmotobrea/\n\nJoin us for the Sou
+ thern California Motorcycles Fall Open House on Saturday\, September 26th 
+ from 10:00 AM to 4:30 PM!  \n  \nSpend the day with fellow riders and enjo
+ y vendors\, food and drinks\, music\, demo rides\, bike games\, contests\,
+  and more.  \n  \nBring your friends\, check out the bikes\, and enjoy a f
+ ull day of motorcycle fun at Southern California Motorcycles in Brea. We h
+ ope to see you there!  \n  \nWhere: 515 W. Lambert Rd.\, Brea\, CA 92821  
+ \n  \nDate &amp\; Time: Saturday\, September 26\, 2026  \n10:00am - 04:30p
+ m  \n  \n@socalmotobrea: https://www.instagram.com/socalmotobrea/  \n@navi
+ tv\\_: https://www.instagram.com/navitv_/\n\n!https://files.teamup.com/230
+ 07541/attachment/01M0TC5VX0JM65QBYAHNQVXBB3/preview/image.png?hash=2a29de8
+ 2fa78c83d6b2917d2403f987943d210aca6e4e272d0debf9d8c2343f4\n\n
+LOCATION:515 W. Lambert Rd.\, Brea\, CA 92821
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260926T100000
+DTEND;TZID=America/Los_Angeles:20260926T163000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260902T215439Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920384
+X-TEAMUP-WHERE:515 W. Lambert Rd.\, Brea\, CA 92821
+ATTACH:https://files.teamup.com/23007541/attachment/01M06SPZQK0KF5CSDBKZK6D
+ N63/Fall%20Open%20House%20.jpg?hash=7042ca54cd22d04e7df0f695f258b69819d5fa
+ 2cfce3af84fe18a180aed26794
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920385
+DTSTAMP:20261226T155708Z
+SUMMARY:Moving Parts Show
+DESCRIPTION:⛓️Hanford Cycle Swap at Moving Parts!⛓️  \n  \nIf you a
+ re interested in vending at the swap meet at Moving Parts this September\,
+  hosted by Hanford Cycle Swap get in touch with @hanfordcycleswap: https:
+ //www.instagram.com/hanfordcycleswap/ directly at hanfordswap@gmail.com  
+ \n  \nLimited spaces so don’t snooze on it!\n\n!https://files.teamup.com
+ /23007541/attachment/01M0TC4X0WMRDTYE9YY2W9C34Z/preview/image.png?hash=1b2
+ 35902f46cd492a656c4edddca4b3425035ec41d2d52a817c7a3cbaa2ac4a8\n\n
+LOCATION:Cayucos Landing\, Cayucos\, CA 93430
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171234Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920385
+X-TEAMUP-WHERE:Cayucos Landing\, Cayucos\, CA 93430
+ATTACH:https://files.teamup.com/23007541/attachment/01M06Y22VQ9EGKDX5N8ECXY
+ P2D/Vintage%20Moto%20Swap%20Meet%20.jpg?hash=45d087d1aeef8a9f145e802e0a892
+ b4f743c72684e1152a158b772514f670b42
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920386
+DTSTAMP:20261226T155708Z
+SUMMARY:Bakunawa Tribe Bike Night & Car Meet
+DESCRIPTION:https://www.instagram.com/psmc\\_bakunawa/\n\n📣📣 SAVE THE
+  DATE 📣📣  \n  \n🚨 SEPTEMBER 26\, 2026 🚨  \n  \n➡️BIKE NIGH
+ T AND CAR MEET⬅️  \nHosted by: @psmc\\_bakunawa: https://www.instagra
+ m.com/psmc_bakunawa/ tribe  \n  \n!https://files.teamup.com/23007541/atta
+ chment/01M0TC4H3C6N0S2R7RSPK61PT2/preview/image.png?hash=7c50ce128a94cc852
+ aa36efe73578f70d09a80655ee286c70f58807d3031474d\n\n
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171221Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920386
+ATTACH:https://files.teamup.com/23007541/attachment/01M06ZC5G28RJ84ZMZ8ZNSG
+ 9Q4/Bakunawa%20Tribe.jpg?hash=04ba1fb9c2ac8126a2bc586435633dacdc59f7e91e3c
+ 45a75484892ebc26c612
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920387
+DTSTAMP:20261226T155708Z
+SUMMARY:FishTailz Motorcycle Super Show
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TC90Y3YQ5PQT6
+ 6FSQECC5T/preview/image.png?hash=3764b655271df4d42d46ace52c94aa33031eb5634
+ c57f75760d2ce6a538ae7b9\n\n
+LOCATION:2451 Signal St\, San Pedro\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261003T110000
+DTEND;TZID=America/Los_Angeles:20261003T190000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171449Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920387
+X-TEAMUP-WHERE:2451 Signal St\, San Pedro\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M072S8FV066XKNTSEQX3H
+ 8EV/Fishtails.jpg?hash=fab6072bf3db1a1a8fe2ac68858880d4360088b56dcffe8cf7e
+ 3fa488aaad7de
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920388
+DTSTAMP:20261226T155708Z
+SUMMARY:VNMC Bike Night
+DESCRIPTION:NEW UPDATE. Tattoos by Spooky!! @spookytat222: https://www.ins
+ tagram.com/spookytat222/ (https://www.instagram.com/spookytat222/)  \n  \n
+ @countyline\\_vnmc: https://www.instagram.com/countyline_vnmc/ (https://ww
+ w.instagram.com/countyline\\_vnmc/): https://www.instagram.com/countyline_
+ vnmc/%29\n\n!https://files.teamup.com/23007541/attachment/01M0TCAMVJ62JZSJ
+ ZV9ZQ4D640/preview/image.png?hash=b7c9200a8cdc53c137309d0135da5fef2b18074e
+ 630d54719a7a7f470542e412\n\n
+LOCATION:Fallbrook VFW Post 1924\, 1175 Old Stage Rd\, Fallbrook\, CA 92028
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261003T160000
+DTEND;TZID=America/Los_Angeles:20261003T200000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171542Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920388
+X-TEAMUP-WHERE:Fallbrook VFW Post 1924\, 1175 Old Stage Rd\, Fallbrook\, CA
+  92028
+ATTACH:https://files.teamup.com/23007541/attachment/01M06Z8FWRNW3S1HE7QP8H4
+ 6ZY/VNMC%20Bike%20Night%20.jpg?hash=25d7933f77e4c1b969ba6c8920a301796f9627
+ 046117cd90dcffd1c56d86c9b3
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920389
+DTSTAMP:20261226T155708Z
+SUMMARY:Motorcycle Festival & Super Show
+DESCRIPTION:🔥The Ultimate Custom Motorcycle Show Returns for Its 6th Ann
+ ual Event! 🔥 October 3rd \\| San Pedro California. 11AM-7PM. 2451 Signa
+ l St. San Pedro\, Ca. For motorcycle entry\, vendors &amp\; tickets go to 
+ WWW.FISHTAILZ.SHOP  \n🔥This premier custom motorcycle showcase has beco
+ me one of the nation’s must-attend events for builders\, riders\, and en
+ thusiasts. Every year\, the country’s finest custom motorcycles roll in 
+ from more than 15 states\, creating an incredible display of craftsmanship
+ \, creativity\, and passion.\n\n!https://files.teamup.com/23007541/attachm
+ ent/01M0TC9M5RFTBWRKJNK03SK3JN/preview/image.png?hash=ab09d4f992f49605eb4d
+ fae55e3aad968cffb511cb3111427ae925894a855868\n\n
+LOCATION:2451 Signal St\, San Pedro\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261003T110000
+DTEND;TZID=America/Los_Angeles:20261003T190000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171508Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920389
+X-TEAMUP-WHERE:2451 Signal St\, San Pedro\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06RHPD51N8MWBPJ761SE
+ 35Q/Espinozas%20.jpg?hash=b54fc6e7e56015691b718e200f295ab24bdefd8aee46c421
+ f5eb8d4f30673231
+ATTACH:https://files.teamup.com/23007541/attachment/01M0JFEPR8878GFZY3T3740
+ 4SB/IMG_4416.jpeg?hash=3ad705df1f7c86eff0bf61e7d811ed0a626b695c4cf07d24b20
+ b0d9aca4f148b
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920390
+DTSTAMP:20261226T155708Z
+SUMMARY:Santa Margaret Mary 11th Annual Car Show
+DESCRIPTION:11th Annual Car show\n\nALL CARS\, TRUCKS\, MOTORCYCLES &amp\; 
+ WORKING TRUCKS WELCOME!\n\nSee image for more details\n\nhttps://www.insta
+ gram.com/st.margaretmaryschool.carshow/?hl=en\n\n!https://files.teamup.com
+ /23007541/attachment/01M0TCBY1SXW3XV436CB5DP4QS/preview/image.png?hash=65e
+ 351a9c9ed96453a3378b8832b8c3fe4bd1817b4a78efeaaff494319a49d48\n\n
+LOCATION:12664 Central Ave\, Chino\, CA 91710
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261010T080000
+DTEND;TZID=America/Los_Angeles:20261010T140000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171624Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920390
+X-TEAMUP-WHERE:12664 Central Ave\, Chino\, CA 91710
+ATTACH:https://files.teamup.com/23007541/attachment/01M06WRH7WHTJ6B5K7P6PBW
+ Y84/St%20Margaret%20Mary%20Car%20%26%20Bike%20show%20.jpg?hash=e0f9cef73b2
+ 08cda5fe2946041f69fa171f11d1c5cb59d7d94d00b84a9e70262
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920391
+DTSTAMP:20261226T155708Z
+SUMMARY:C&F Foreign Motorcycle Parts Swap Meet
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TCQT8810KDZED
+ NDRG6MEDD/preview/image.png?hash=c8f4c0fc732b9b71ce9727f56792badff0873ada2
+ 43cdd2a9a05f8fa97af9c1f\n\n
+LOCATION:725 N Benson Ave\, Upland\, CA 91786
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261017T090000
+DTEND;TZID=America/Los_Angeles:20261017T130000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T172314Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920391
+X-TEAMUP-WHERE:725 N Benson Ave\, Upland\, CA 91786
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920393
+DTSTAMP:20261226T155708Z
+SUMMARY:Rev & Rally for Special Olympics SoCal
+DESCRIPTION:🏍️ NEW DATE! 🏍️  \n  \nDue to excessive heat warnings
+ \, we've moved the 2nd Annual Rev &amp\; Rally Ride for Inclusion to Satur
+ day\, October 17\, 2026. Mark your calendars\, you won’t want to miss it
+ !  \n  \nJoin riders\, community leaders\, law enforcement\, Special Olymp
+ ics athletes\, and supporters for an unforgettable day of scenic roads\, g
+ reat food\, camaraderie\, and purpose — all benefiting Special Olympics 
+ Southern California athletes.  \n  \n✨ Sponsorship opportunities are now
+  available!  \nPut your business in front of hundreds of passionate riders
+  and supporters while making a meaningful impact in the lives of local ath
+ letes with intellectual disabilities.  \n  \n📅 Save the Date: October 1
+ 7\, 2026  \n📍 Indian Motorcycle El Cajon → Heroes Wood fired Pizza &a
+ mp\; Grill  \n🏍️ Scenic Ride • Athlete Fundraiser• Community Conn
+ ection  \n  \nMore details\, registration\, and sponsorship information av
+ ailable online!\n\nContact: Chloe Petch mailto:cpetch@sosc.org 619-309-872
+ 7\n\nRegister sosc.org/revandrally  \n!https://files.teamup.com/23007541/a
+ ttachment/01M0TCDYRRWVBD93FVWTW7XAC2/preview/image.png?hash=765c09f624aeca
+ ba8c9da2ea8d224d94b922bdbd066ceb0899213bfaae50b326\n\n
+LOCATION:Indian Motorcycle of El Cajon\, 315 N Magnolia Ave\, El Cajon\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261017T090000
+DTEND;TZID=America/Los_Angeles:20261017T110000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T171730Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920393
+X-TEAMUP-WHERE:Indian Motorcycle of El Cajon\, 315 N Magnolia Ave\, El Cajo
+ n\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06X9KC7Y6CWD2FZSY0P9
+ H69/Revs%20%26%20rally.jpg?hash=bfaae340d21390ff9c2e7398db5ccc4b020dcf3517
+ 0171cb3aa2b448d9577905
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920394
+DTSTAMP:20261226T155708Z
+SUMMARY:Blessing of the Bikers
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TCWBS3GK8ZBZR
+ ERAXDVTNC/preview/image.png?hash=6a395425085d4326f7747cf40483f864ed09f66d3
+ ca9e4ebf734280948fff6e9\n\n
+LOCATION:Centerpoint Church\, 2369 Royal Ave\, Simi Valley\, CA 93065
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261024T100000
+DTEND;TZID=America/Los_Angeles:20261024T150000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T172522Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920394
+X-TEAMUP-WHERE:Centerpoint Church\, 2369 Royal Ave\, Simi Valley\, CA 93065
+ATTACH:https://files.teamup.com/23007541/attachment/01M072EJDC9H0FVWNATSNS7
+ 6XH/Blessing%20of%20the%20Riders%20.jpg?hash=19a92c4124384f13c8f4a0af3ac17
+ 80e439ff04308ed22f789f6894d9e139416
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920395
+DTSTAMP:20261226T155708Z
+SUMMARY:29th Annual Poker Run – Blue Knights
+DESCRIPTION:EVERYONE WELCOME\n\nRegistration 8–10 AM\; single $30\, doubl
+ e $40\, extra hand $10.\n\nWe thank all bikers and welcome you to particip
+ ate\, sponsor\, or donate to our club to help us raise funds for scholarsh
+ ips supporting our students' education.\n\nContact: BlueKnightsCA\\_X@Yaho
+ o.com: mailto:BlueKnightsCA_X@Yahoo.com\n\n!https://files.teamup.com/23007
+ 541/attachment/01M0TCTAPZJFVMGQSXKEXA8TKD/preview/image.png?hash=8c056a875
+ 5c8184c9b223f99f26e461bd0af9441808f69133d6bd125681f68ba\n\n
+LOCATION:Coyne Powersports\, 2351 S 4th St\, El Centro\, CA 92243
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261024T080000
+DTEND;TZID=America/Los_Angeles:20261024T100000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T172416Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920395
+X-TEAMUP-WHERE:Coyne Powersports\, 2351 S 4th St\, El Centro\, CA 92243
+ATTACH:https://files.teamup.com/23007541/attachment/01M06XCKH5SNA4MVSW63XSF
+ GHW/Blue%20Knights%20Poker%20Run%20.jpg?hash=5f0dd179624e2f9b5b65c83e3a6f8
+ d9d28f0f8f9e01fc67aa2d2cde443950b39
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920397
+DTSTAMP:20261226T155708Z
+SUMMARY:Danny's Classic Car & Motorcycle Show
+DESCRIPTION:https://www.instagram.com/p/DaLan4tpVYA/\n\nDanny's Classic Car
+  &amp\; Motorcycle Show\n\nBenefiting Teddy Bear Cancer Foundation\n\nhttp
+ s://www.instagram.com/dannys\\_custom\\_cycles/: https://www.instagram.com
+ /dannys_custom_cycles/\n\n!https://files.teamup.com/23007541/attachment/01
+ M0TCZC2YQCP6YZR3Q84XEFFF/preview/image.png?hash=3a7c1f557753219bc9be607216
+ 8562e3220d548b37f395f3d0035d5e2cfa8a58\n\n
+LOCATION:Ventura Harley-Davidson\, Ventura\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261025T100000
+DTEND;TZID=America/Los_Angeles:20261025T150000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260930T143314Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920397
+X-TEAMUP-WHERE:Ventura Harley-Davidson\, Ventura\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920398
+DTSTAMP:20261226T155708Z
+SUMMARY:47th Annual Hansen Dam Rally
+DESCRIPTION:https://allevents.in/pacoima/47th-annual-hansen-dam-rally/20002
+ 9681297930\n\n!https://files.teamup.com/23007541/attachment/01M0TD61EST9BH
+ XQDJN6AZYM4D/preview/image.png?hash=880a4e27df874dcdef707ae325fab0c1a47e53
+ 76789453af03af4d2b9ce41967\n\n
+LOCATION:Hansen Dam Recreation Area\, Los Angeles\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261101T080000
+DTEND;TZID=America/Los_Angeles:20261101T140000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20260824T173039Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920398
+X-TEAMUP-WHERE:Hansen Dam Recreation Area\, Los Angeles\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150920403
+DTSTAMP:20261226T155708Z
+SUMMARY:FINALE C&F Foreign Motorcycle Parts Swap Meet
+DESCRIPTION:https://www.facebook.com/cfmotorcycleparts/posts/were-blowing-o
+ ut-a-lot-of-parts-more-than-50-off-lots-of-inventory-we-dont-want-/1759226
+ 832875292/\n\nWe’re blowing out a lot of parts. More than 50% off. Lots 
+ of inventory we don’t want to take home. Call the shop or our cell phone
+ s Wyatt 909-224-7110. Call Chris 909-816-2187. SWAP MEET OCTOBER 17th.Call
+  to reserve your spot!! Bikes for sale!! Motorcycle Parts for sale!!\n\n**
+ Always verify the event is confirmed before riding out**\n\nLink to full S
+ oCal Motorcycle Calendar: https://linktr.ee/AdamsSportChief\n\n!https://f
+ iles.teamup.com/23007541/attachment/01M7JYGG97KY4DNEN5SA7ZK1E4/preview/ima
+ ge.png?hash=32734dfff2bb16178b5892700a7ad899e4deda4bda524f7704f1b5e0e621ff
+ 50\n\n
+LOCATION:725 N Benson Ave\, Upland\, CA 91786
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261219T090000
+DTEND;TZID=America/Los_Angeles:20261219T130000
+CREATED:20260817T014957Z
+LAST-MODIFIED:20261205T185843Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150920403
+X-TEAMUP-WHERE:725 N Benson Ave\, Upland\, CA 91786
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150923070
+DTSTAMP:20261226T155708Z
+SUMMARY:Mexicanos MC Fundraiser
+DESCRIPTION:Fundraiser for our injured brother and sister. $10 Solo Riders 
+ | $15 Couples. ALL RIDERS WELCOME\n\n
+LOCATION:1250 E Mission Blvd\, Pomona\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260823T120000
+DTEND;TZID=America/Los_Angeles:20260823T160000
+CREATED:20260817T020154Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150923070
+X-TEAMUP-WHERE:1250 E Mission Blvd\, Pomona\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06Q8CZHK7VCXK8W0259M
+ WE0/Mexicanos%20Fundraiser%20.jpg?hash=b3e7b275b7aa0520f1732ea9f3022bbd9da
+ 3ed1a48151683b89b7db97872b3af
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150925090
+DTSTAMP:20261226T155708Z
+SUMMARY:Dainese LA Bikes & Coffee
+DESCRIPTION:\\*FREE EVENT\\* We’re looking forward to welcoming you to an
+  in-store meet-up dedicated to the two-wheel community — a chance to con
+ nect\, get hands-on with the latest products\, and experience the Dainese 
+ world. Saturday\, September 5  \n9:00 AM – 12:00 PMStart your morning ea
+ rly and ride in before the heat kicks in.During the event\, you’ll be ab
+ le to:- Discover the latest from the Dainese world\, including the Custom 
+ Works leather customization service\;  \n\\- Experience a live Smart Air a
+ ctivation\, featuring D-air® road airbag technology\;  \n\\- Enjoy a grea
+ t breakfast with Donuts and coffee.See you there! FREE EVENT. Follow Daine
+ se Los Angeles on its official channels for all updates!  \n\\#dainese: ht
+ tps://www.facebook.com/hashtag/dainese?__cft__%5B0%5D=AZat247YUVYQMq3uWIQa
+ PYTaK9_Uc18N8JtayCnoOMgqV-2GHyqC7VWMxmuiMzmS8v6Vr9jhQqAP3X-8F_WRvL1v9NyCi3
+ NJdIVFXEoEEJ60MduS5f3dh-R4kSUdFoKGK7NVRpGCTHc4T7Oz_f-4dSF1&__tn__=q \\#da
+ ineseLA: https://www.facebook.com/hashtag/dainesela?__cft__%5B0%5D=AZat247
+ YUVYQMq3uWIQaPYTaK9_Uc18N8JtayCnoOMgqV-2GHyqC7VWMxmuiMzmS8v6Vr9jhQqAP3X-8F
+ _WRvL1v9NyCi3NJdIVFXEoEEJ60MduS5f3dh-R4kSUdFoKGK7NVRpGCTHc4T7Oz_f-4dSF1&__
+ tn__=q See less\n\n!https://files.teamup.com/23007541/attachment/01M0TB9VV
+ SFEFQNCBPEZ7117QT/preview/image.png?hash=8b9fe481cddc9500c1401418b33c18f99
+ b81fa2e7673324ccfb49566e3fbc165\n\n
+LOCATION:1418 Lincoln Blvd\, Los Angeles\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260905T090000
+DTEND;TZID=America/Los_Angeles:20260905T120000
+CREATED:20260817T020744Z
+LAST-MODIFIED:20260824T165748Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150925090
+X-TEAMUP-WHERE:1418 Lincoln Blvd\, Los Angeles\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06QK2HT0PA7P30R9DTY6
+ 9WF/Dainese%20In%20Store%20Meetup.jpg?hash=274e5649a902dea7b164cad480f8ddc
+ 699ba6b8b3a30e68b16af25f998512329
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150926871
+DTSTAMP:20261226T155708Z
+SUMMARY:Compadres MC Get Together
+DESCRIPTION:Havana Cigar Lounge\n\nLOW RIDERS WELCOME\n\nRaffle/Music/Vendo
+ rs\n\nEntry Fee $10 Couples $15\n\n!https://files.teamup.com/23007541/atta
+ chment/01M0TC2VMP0VSNG5W3W5VXE4R0/preview/image.png?hash=3a40dfd76df53efe2
+ 212feefc68dc0f9d1aa1bba0e33de682e4be4d00f245543\n\n
+LOCATION:12221 Poplar St\, Ste 16\, Hesperia\, CA 92344
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260920T110000
+DTEND;TZID=America/Los_Angeles:20260920T160000
+CREATED:20260817T021752Z
+LAST-MODIFIED:20260824T171127Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150926871
+X-TEAMUP-WHERE:12221 Poplar St\, Ste 16\, Hesperia\, CA 92344
+ATTACH:https://files.teamup.com/23007541/attachment/01M06VDCMQZVZFEZVC3NNJ8
+ 9N9/Compadres%20Get%20Together.jpg?hash=e9d97e6dfa22a3fa6ff3d2fda898a4274f
+ c051f19b04bd28446c05497c73548b
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150929571
+DTSTAMP:20261226T155708Z
+SUMMARY:Route 66 Bike Night
+DESCRIPTION:https://route66classicgrill.com/events?source=social&amp\;spot\
+ \_id=238986&amp\;destination=events&amp\;promotion=custom\\_promotion&amp\
+ ;fb\\_post\\_id=73573595: https://route66classicgrill.com/events?source=so
+ cial&spot_id=238986&destination=events&promotion=custom_promotion&fb_post_
+ id=73573595\n\nEVERY WEDNESDAY THROUGH OCTOBER\n\nLive Music\, Raffle\, BB
+ Q\, Drink Specials\n\n!https://files.teamup.com/23007541/attachment/01M0TA
+ HQH3KXHGQXWSMBVH7H2P/preview/image.png?hash=3371c07e699e5d5cd81405c97f920d
+ a8c23323ee0424ad05aa1603869120d568\n\n
+LOCATION:18730 Soledad Canyon Rd\, Santa Clarita\, CA 91351
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260819T180000
+DTEND;TZID=America/Los_Angeles:20260819T213000
+CREATED:20260817T022700Z
+LAST-MODIFIED:20261013T012529Z
+RRULE:FREQ=WEEKLY;UNTIL=20261029T065959Z
+EXDATE;TZID=America/Los_Angeles:20260930T180000,20261014T180000
+X-TEAMUP-WHERE:18730 Soledad Canyon Rd\, Santa Clarita\, CA 91351
+ATTACH:https://files.teamup.com/23007541/attachment/01M06RPBGD5HVDJKMV33MF0
+ J3Y/Route%2066%20Classic%20Grill%20EVERY%20Wednesday%20.jpg?hash=84d9eacb6
+ 140c45f12e7575de12a0160c9495daa16d075ed4b88a50ec53a81ef
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150931654
+DTSTAMP:20261226T155708Z
+SUMMARY:Devils Diciples Bike Night
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TC1ZXJENTAS23
+ G6TW09SGR/preview/image.png?hash=ce55322a236d5178fdec3420fed79940925388f8b
+ a99fce5f1365a5f9bcd881d\n\n
+LOCATION:540 E. Foothill Blvd\, Pomona\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260919T180000
+DTEND;TZID=America/Los_Angeles:20260919T190000
+CREATED:20260817T023600Z
+LAST-MODIFIED:20260824T171058Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150931654
+X-TEAMUP-WHERE:540 E. Foothill Blvd\, Pomona\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06S6V9K091MZ4PPSQ55H
+ W1X/Devils%20Diciples%20.jpg?hash=0366c3f29536a58a22d3111a7e5ba8a2f231bcdf
+ 265ae87be15721bc7165ee15
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150934863
+DTSTAMP:20261226T155708Z
+SUMMARY:Viclas on the BLVD
+DESCRIPTION:The 3rd Annual cruise happening in Modesto\, California! Family
+  friendly event! Pick up after yourself please. We’ll have our Fishtailz
+  pop up booth set up! Come see us! Great Mexican restaurant right next doo
+ r with full bar. August 22nd. 6pm sharp! ✌️Ride safe\, join in unity
+ 🫡 ALL MOTORCYCLES WELCOME!  \n\\#fishtailzmagazine: https://www.instagr
+ am.com/explore/tags/fishtailzmagazine/ \\#vicla: https://www.instagram.co
+ m/explore/tags/vicla/ \\#viclas: https://www.instagram.com/explore/tags/v
+ iclas/ \\#harleydavidson: https://www.instagram.com/explore/tags/harleyda
+ vidson/ \\#lowrider: https://www.instagram.com/explore/tags/lowrider/\n\n
+LOCATION:1340 McHenry Ave\, Modesto\, CA 95350
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260822T180000
+DTEND;TZID=America/Los_Angeles:20260822T210000
+CREATED:20260817T024142Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150934863
+X-TEAMUP-WHERE:1340 McHenry Ave\, Modesto\, CA 95350
+ATTACH:https://files.teamup.com/23007541/attachment/01M06SH9HE3NKX67BABP6HR
+ 92V/Viclas%20on%20the%20Blvd.jpg?hash=f57cea26144ad662088b01ced3301ca7c3f6
+ 3dd827eadfd8077712fdc1a89e2a
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150935420
+DTSTAMP:20261226T155708Z
+SUMMARY:EC Riders Bike Night
+DESCRIPTION:💥 EC RIDERS STREET LEGAL – BIKES WANTED! 💥  \nCalling a
+ ll Riders! We’re taking our bikes to the drags and going head-to-head. T
+ his event is going to be what we make it\, so let’s show up big and make
+  it the best event yet! 🏁🔥  \n📅 WHEN: Friday\, August 21st  \n⏱
+  GATES OPEN: 4:00 PM  \n🏁 RACING: 6:00 PM – 11:00 PM  \n🎟 SPECTATO
+ RS: $15…KIDS: Free  \n🚗 RACERS: $35  \n📍 TICKETS: All tickets sold
+  at the gate on race day!  \n📍 PRE-MEET &amp\; KICKSTANDS UP  \nLocatio
+ n: Valero Gas Station (12106 Woodside Ave)  \nPre-Meet Time: 5:00 PM  \nKS
+ U: 5:30 PM!  \n🔥 EVENT DETAILS &amp\; TAILGATING  \nTest &amp\; Tune La
+ ne: Open ALL night 🚗🚙🚐🛻  \nLoaner Helmets: Available in the to
+ wer  \nStaging / Tailgate Crew: We’re looking for people with RVs or tra
+ ilers so we can set up a solid staging area for the night!  \nGrill &amp\;
+  Eats: If anyone wants to contribute burgers or hotdogs\, donations are we
+ lcome so we can grill up food for the crew! 🌭🍔  \n⚠️ RACE / TECH
+  REQUIREMENTS  \nTo hit the track\, you will need:  \n✅ Helmet  \n✅ Le
+ ather or textile jacket (leather vest with a hoodie will do)  \n✅ Gloves
+   \n✅ Long pants  \n✅ Boots preferred  \nLet’s pack the track and ma
+ ke it a night to remember.  \n  \n!!PLEASE NO DRINKING AND RACING!!#\n\n
+LOCATION:1750 Wildcat Canyon Rd\, Lakeside\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260821T160000
+DTEND;TZID=America/Los_Angeles:20260821T170000
+CREATED:20260817T024322Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150935420
+X-TEAMUP-WHERE:1750 Wildcat Canyon Rd\, Lakeside\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06SMB0SF41FK6GTR8J3E
+ 1CC/EC%20Riders%20.jpg?hash=acf7fde524aa85c0646d30ed65dd64f359f309e1c24af8
+ a4521fe1290deee5ce
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150937686
+DTSTAMP:20261226T155708Z
+SUMMARY:Grand Fathers Bikini Bike Wash
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TAW53DDTJBDS9
+ KXSKGHSG9/preview/image.png?hash=06e9f034d314256d1a1ea8249dd83ef2d1ee6c495
+ af063a52f141a9594427f24\n\n
+LOCATION:623 S. D Street\, Perris\, CA 92570
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T100000
+DTEND;TZID=America/Los_Angeles:20260829T140000
+CREATED:20260817T025620Z
+LAST-MODIFIED:20260824T165018Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150937686
+X-TEAMUP-WHERE:623 S. D Street\, Perris\, CA 92570
+ATTACH:https://files.teamup.com/23007541/attachment/01M06TC2K8PMCM2XZXK5ASB
+ ZWJ/GFMC%20Bikini%20%26%20Bike%20wash%20.jpg?hash=7e912f1a8e2a38e2a3696d0e
+ 537f5078e37530c56d636319cfca536fbcebed0d
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150938074
+DTSTAMP:20261226T155708Z
+SUMMARY:Vet's Rally in Cali
+DESCRIPTION:The spot will be hopping with VENGANCE! See you at Bike Night a
+ t your friendly neighborhood beer and wine dive bar! South Forty\, 6339 Et
+ iwanda Ave.\, Mira Loma (Limonite &amp\; Etiwanda)\n\n!https://files.teamu
+ p.com/23007541/attachment/01M0TCA6VAEJT3NTQK612CWJMJ/preview/image.png?has
+ h=3fe9bbf7a1cbc8d1f48bda829d61c868c8eddd0ef67dcf972d29fa98cafde382\n\n
+LOCATION:TBA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261003T113000
+DTEND;TZID=America/Los_Angeles:20261003T153000
+CREATED:20260817T030021Z
+LAST-MODIFIED:20260824T171527Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150938074
+X-TEAMUP-WHERE:TBA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06TN83KW9EN7JYDHCGK5
+ FXE/Vet-s%20Rally%20in%20Cali.jpg?hash=365848662eb101185f8578a88735ebecd17
+ 7f71c69f1a7e611544b05e955d3b9
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150939710
+DTSTAMP:20261226T155708Z
+SUMMARY:Born 2 Ride
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0YGNEH5VK39V8H
+ SVWFX16NF/preview/image.jpeg?hash=81ec211e333a4d52f3463b5c84ff106237621964
+ ed21e16ca1ae53f6dfc6cba3   Not an official motorcycle event\, just a mom 
+ hoping to make my son's wish come true  \nHello everyone 🤗 I have asked
+  my baby boy if he wanted a Spider-Man birthday or a motorcycle birthday a
+ nd he said MOTORCYCLE! 🏍️  \n  \nI'm posting to see if I can get as m
+ any riders to pull up for him as possible\n\nhttps://www.instagram.com/p/D
+ b2Ej8JBKCo/\n\n
+LOCATION:2950 Pierport Blvd\, Ventura\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260913T140000
+DTEND;TZID=America/Los_Angeles:20260913T160000
+CREATED:20260817T030503Z
+LAST-MODIFIED:20260826T074828Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150939710
+X-TEAMUP-WHERE:2950 Pierport Blvd\, Ventura\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06TW1P6XNTV7A2KSXE9R
+ 16X/Born%202%20ride%20.jpg?hash=654986d1ab126d45b756737d76444d6a20f5a1895e
+ b1f2a3582a0691091d4ad5
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150941666
+DTSTAMP:20261226T155708Z
+SUMMARY:American Cruisers MC Bike Night
+DESCRIPTION:Aug 21st! Barstow American LegionPPost324...food..venders..50/5
+ 0\, "opportunity" drawings and games  \nVenders welcome to set up!  \n  \n
+ Come out for a good time. All funds raised support our local scholarship f
+ und.\n\nInfo: BigJohn@mojaveriver149.com\n\n
+LOCATION:2180 Armory Rd\, Barstow\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+CREATED:20260817T031134Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150941666
+X-TEAMUP-WHERE:2180 Armory Rd\, Barstow\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06V7ZDJT2RJ930VC8V5X
+ 2GE/ACMC%20.jpg?hash=c0f732af82effca2cc52737b9bc5ed9b8a2f47b2e052f8cbcc740
+ c8146b9a1f5
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150943371
+DTSTAMP:20261226T155708Z
+SUMMARY:Jay's Birthday Ride
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TAVCAAJZR872K
+ NBZ3SJJ4C/preview/image.png?hash=f6a74e85862732f261cd75a65a182265ebe02d8c1
+ dd66a0df0cf74d5124d9d18\n\n
+LOCATION:3950 Tyler St\, Riverside\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T090000
+DTEND;TZID=America/Los_Angeles:20260829T140000
+CREATED:20260817T032035Z
+LAST-MODIFIED:20260824T164953Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150943371
+X-TEAMUP-WHERE:3950 Tyler St\, Riverside\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06VRF2ZGPQN041YFX40Z
+ BTA/Jay-s%20Birthday%20Ride.jpg?hash=51449c87a1bd1dc66af66bde905ae3e631a10
+ d06938a98c540710dc834306985
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150944228
+DTSTAMP:20261226T155708Z
+SUMMARY:Nugget Night
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TBXBY5112720H
+ FQGNK6SPH/preview/image.png?hash=4ef50b856277be4ab22c45e3e757f181bd8da4b89
+ 0d282c02243671ecabd4a03\n\n
+LOCATION:1457 E Philadelphia St\, Ontario\, CA 91761
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+CREATED:20260817T032522Z
+LAST-MODIFIED:20260824T170827Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150944228
+X-TEAMUP-WHERE:1457 E Philadelphia St\, Ontario\, CA 91761
+ATTACH:https://files.teamup.com/23007541/attachment/01M06W17MKN2H297HTF2GNK
+ RH8/Nugget%20Night%20.jpg?hash=ef594a9b573c47cbe2fc1a811608e924796052bdca4
+ fe62394cc21f185cfb3fe
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150950211
+DTSTAMP:20261226T155708Z
+SUMMARY:Beauty\, Bikers & Boots
+DESCRIPTION:The time is fast approaching!! 🏍💨 bring them motorcycles 
+ out and come join us on our 1st Lady 4s Annual  \n  \nCome out and meet th
+ e beautiful Ladys\, Friday August 28th at the H-Lounge in Vallejo\, CA  \n
+   \nSaturday August 29th for our 4th Annual 5 Bridges Ride. KSU at 9a for 
+ a nice tour and great sites of the Bay..... or meet us back at the H-Loung
+ e at 2p for more fellowship  \n  \nSaturday nite..... IT GOES DOWN!! 🔥
+ 🔥\n\n!https://files.teamup.com/23007541/attachment/01M0TAQMGHH5SC920MHV
+ QCWQDT/preview/image.png?hash=4a9125d954182aca7bf6c986abbf13ed9b511db2daee
+ 918d5224ffce663cdd72\n\n
+LOCATION:472 Benicia Rd\, Vallejo\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260828T210000
+DTEND;TZID=America/Los_Angeles:20260828T235900
+CREATED:20260817T032953Z
+LAST-MODIFIED:20260824T164750Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150950211
+X-TEAMUP-WHERE:472 Benicia Rd\, Vallejo\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06W9G4V7EHEH8DZQ91RN
+ 16M/Beauty\,%20Bikers%20%26%20Boots.jpg?hash=4336a04fdfdc5068fc41b3e58ffe8
+ 17c42d665e68036b472ad1474b6734f8dcf
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150950554
+DTSTAMP:20261226T155708Z
+SUMMARY:Quaid Bike Wash
+DESCRIPTION:🧼🏍️ Your bike deserves a spa day.  \n  \nJoin us Friday
+ \, August 22 \\| 11 AM to 3 PM for our FREE Bike Wash at Quaid Harley-Davi
+ dson  \n  \n✔️ Complimentary bike wash  \n✔️ BBQ by your H.O.G. Ch
+ apter  \n✔️ Self-wash station available  \n✔️ Good vibes and great
+  company  \n  \nSkip the wait by reserving your spot with the QR code on t
+ he flyer. Walk-ins are welcome as availability allows!  \n  \n@quaidharley
+ davidson: https://www.instagram.com/quaidharleydavidson/\n\nhttps://www.in
+ stagram.com/quaidharleydavidson/\n\n
+LOCATION:Quaid Harley Davidson\, Loma Linda\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260822T110000
+DTEND;TZID=America/Los_Angeles:20260822T150000
+CREATED:20260817T033202Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150950554
+X-TEAMUP-WHERE:Quaid Harley Davidson\, Loma Linda\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06WDE44CKQ0NGBTEWRH1
+ CP1/Quaid%20Bike%20Wash%20.jpg?hash=886eb8ebf915eea69fcf800e7fef5ab55ad194
+ cd4bfb872455be43385f9e0588
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150952966
+DTSTAMP:20261226T155708Z
+SUMMARY:Moto United LA HABRA 1st Thursday
+DESCRIPTION:https://www.instagram.com/p/DbmzydXii4h/\n\n🏍️🔥 MOTO UN
+ ITED SUMMER BIKE NIGHTS 🔥🏍️  \nThis summer\, we're taking over Mot
+ o United with TWO monthly Bike Nights that you won't want to miss! Whether
+  you ride\, drive\, or just love the community\, everyone is invited!  \n 
+  \n🗓️ MONTHLY BIKE NIGHT SCHEDULE  \n  \n🏍️ 1st Thursday of Ever
+ y Month�📍 Moto United La Habra�321 E. Imperial Hwy\, La Habra\, CA 
+ 90631  \n  \n🏍️ 3rd Thursday of Every Month�  \n📍 Moto United Be
+ llflower�17152 Bellflower Blvd\, Bellflower\, CA 90706  \n  \n🕕 Time:
+  6:00 PM – 9:00 PM  \n!https://files.teamup.com/23007541/attachment/01M0
+ TB7RP5D3AQV1KJSMNK5D4D/preview/image.png?hash=7a6064347a8f491c741770a1caca
+ 88c6f858705cbf0e6929809e430944b174fc\n\n
+LOCATION:321 E Imperial HWY\, La Habra\, CA 90631
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260903T180000
+DTEND;TZID=America/Los_Angeles:20260903T210000
+CREATED:20260817T034232Z
+LAST-MODIFIED:20261101T221221Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH;UNTIL=20261105T075959Z
+X-TEAMUP-WHERE:321 E Imperial HWY\, La Habra\, CA 90631
+ATTACH:https://files.teamup.com/23007541/attachment/01M06X0N4GKG7057X43M767
+ HND/Moto%20United%20.jpg?hash=04a60a560c76335e723295483568783fa896aba33291
+ 796d898a68b98dbcf639
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150954272
+DTSTAMP:20261226T155708Z
+SUMMARY:CHUCK "Chief" Memorial Ride
+DESCRIPTION:💥 Join us as we ride for Chuck — a brother who lit up ever
+ y road he touched.  \nThis isn’t just a memorial… it’s a celebration
+  of the miles\, the memories\, and the man.  \nMeet up at Azar’s Sports 
+ Bar &amp\; Grill  \nGrab breakfast\, say hi\, share a laugh — let’s pa
+ ck the lot with bikes and good energy.  \nKickstands up at 11 AM sharp —
+  we roll as one.  \nWe’ll ride out together and finish strong at The Dee
+ r Lodge\, where the stories get louder\, the hugs get tighter\, and Chuck
+ ’s spirit rides right alongside us.  \nBring your bike. Bring your frien
+ ds. Bring your heart.  \nLet’s make this a ride Chuck would be proud of.
+ 💥 Join us as we ride for Chuck — a brother who lit up every road he t
+ ouched.  \nThis isn’t just a memorial… it’s a celebration of the mil
+ es\, the memories\, and the man.  \nMeet up at Azar’s Sports Bar &amp\; 
+ Grill  \nGrab breakfast\, say hi\, share a laugh — let’s pack the lot 
+ with bikes and good energy.  \nKickstands up at 11 AM sharp — we roll as
+  one.  \nWe’ll ride out together and finish strong at The Deer Lodge\, w
+ here the stories get louder\, the hugs get tighter\, and Chuck’s spirit 
+ rides right alongside us.  \nBring your bike. Bring your friends. Bring yo
+ ur heart.  \nLet’s make this a ride Chuck would be proud of.\n\n!https:/
+ /files.teamup.com/23007541/attachment/01M0TDFHEGZNK68RDZ4Y8CPK8B/preview/i
+ mage.png?hash=b8f920399fdc4f266e44b886e1e915410b367851a3d32ca5e776c171168d
+ 9109\n\n
+LOCATION:2215 Michael Dr.\, Thousand Oaks\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261108T110000
+DTEND;TZID=America/Los_Angeles:20261108T120000
+CREATED:20260817T035049Z
+LAST-MODIFIED:20260824T173551Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150954272
+X-TEAMUP-WHERE:2215 Michael Dr.\, Thousand Oaks\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06XFTR7GP58Z4Y7STQZ6
+ 5NC/Chuck%20Memorial%20Ride%20.jpg?hash=c3ae42f79b59e78b6822fea16756737705
+ b84f7ab031c1f81453da93325ccef4
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150955184
+DTSTAMP:20261226T155708Z
+SUMMARY:PMC Poker Run
+DESCRIPTION:https://www.instagram.com/p/DbbuD4JS9bR/\n\n\\*UPDATE- Oct3 rar
+ e local LA County ride by the PMC. Starting at the motorcycle themed Rev'd
+  Up Coffee. We ride through the seldom seen but always thrilling foothill 
+ canyons and back down for food trucks and brews at Alosta Brewing Co.  \n 
+  \nFree custom pint glass while supplies last!  \n  \nManned check points 
+ along the route. Free ride pins at the start after you sign in and registe
+ r. That's when the route will be revealed to you. Ride alone at your own p
+ ace or with friends.  \n  \nFREE to join. Open to all motorcyclists. 9a-1p
+ .  \n  \nGREAT prizes given out thanks to @nelsonrigg: https://www.instag
+ ram.com/nelsonrigg/ @espinozasleather: https://www.instagram.com/espinoza
+ sleather/ @torchelmets: https://www.instagram.com/torchelmets/ @russbrow
+ nmotorcycleattorneys: https://www.instagram.com/russbrownmotorcycleattorne
+ ys/ @tobaccomotorwearco: https://www.instagram.com/tobaccomotorwearco/ 6
+ 650cc\\_apparel @alosta\\_brewing: https://www.instagram.com/alosta_brewi
+ ng/ @ama\\_riding: https://www.instagram.com/ama_riding/  \n  \nfor more 
+ details contact the ride chairman @pmcswoop: https://www.instagram.com/pm
+ cswoop/ or @pmc1907: https://www.instagram.com/pmc1907/\n\nhttps://www.i
+ nstagram.com/pmc1907/\n\n!https://files.teamup.com/23007541/attachment/01M
+ 0TC8F0RZ1TNBBDYBJQK5QSK/preview/image.png?hash=eb0fd43bca857ebda525b1dc114
+ 9369453d388ec04ee292b43467d0906efa067\n\n
+LOCATION:212 W Foothill Blvd\, Claremont\, CA 91711
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261003T090000
+DTEND;TZID=America/Los_Angeles:20261003T130000
+CREATED:20260817T035400Z
+LAST-MODIFIED:20260917T132035Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150955184
+X-TEAMUP-WHERE:212 W Foothill Blvd\, Claremont\, CA 91711
+ATTACH:https://files.teamup.com/23007541/attachment/01M06XNNXQ2BD6DTE8V35NH
+ 7SH/PMC%20Poker%20Run%20.jpg?hash=d7c78f53b37c5a286b7264532c3107b7b88b5b85
+ 5813c8c1bfcac0284741d91c
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150955470
+DTSTAMP:20261226T155708Z
+SUMMARY:Shakedown Pre-Party Bike Night
+DESCRIPTION:https://www.instagram.com/p/DdHnUfZyd8M/\n\nGet ready for the o
+ fficial Shakedown Pre-Party Bike Night 🔥 Friday\, Sept.11 from 4p-7p at
+  Iron Steed H-D! Join us for a stunt show @bagdraggin\\_37: https://www.in
+ stagram.com/bagdraggin_37/ \, food truck\, beer\, vendors\, @carquinezqu
+ adsquad: https://www.instagram.com/carquinezquadsquad/ roller derby girls
+ \, live demo pinstriping by @dplineart: https://www.instagram.com/dplinea
+ rt/ and get your bike photo with pinup girls by @coastal.cowgirl.photogr
+ aphy: https://www.instagram.com/coastal.cowgirl.photography/ 📸 We’re
+  kicking off the Downtown Shakedown Car &amp\; Bike Show that will be on S
+ at. 9/12. Register your bike with promo code: VVISHD and get $3 off your r
+ egistration! @downtownvaca: https://www.instagram.com/downtownvaca/ Than
+ ks to our sponsor @sharklawattorneys: https://www.instagram.com/sharklawa
+ ttorneys/  \n@ironsteedhd: https://www.instagram.com/ironsteedhd/\n\n!http
+ s://files.teamup.com/23007541/attachment/01M1JYPDFFASWBZGEGRCC75MVZ/previe
+ w/image.png?hash=71771bd8030d5c55c15b5bf9664fdf6b9ba9a8c484f80b492c260181f
+ 543c525\n\n
+LOCATION:Iron Steed HD\, 100 Auto Center Dr\, Vacaville\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260911T160000
+DTEND;TZID=America/Los_Angeles:20260911T190000
+CREATED:20260817T035620Z
+LAST-MODIFIED:20260911T221748Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150955470
+X-TEAMUP-WHERE:Iron Steed HD\, 100 Auto Center Dr\, Vacaville\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06XSYC7WEK4SGQGXX508
+ PZW/Iron%20Steed%20HD%20Shakedown%20.jpg?hash=7fe767f67f3a7d6c2255747ac1de
+ a89c2bf5cfcfd71f83e7599e356514b273a2
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150961860
+DTSTAMP:20261226T155708Z
+SUMMARY:Westside Moto Collective POKER RUN
+DESCRIPTION:Join us for our 1st ever Poker Run as we join forces with the R
+ onald McDonald House Charities of San Diego &amp\; other local riding crew
+ s to rip backroads &amp\; raise money for kiddos.  \n  \nSaturday\, August
+  22  \n⏰ Meet: 8:30 AM  \nKSU: 9:30 AM  \n📍 Ronald McDonald House  \n
+ 2929 Children’s Way  \nSan Diego\, CA 92123  \n  \nNever done a poker ri
+ de?! Here’s how it works:  \n  \nMeetup at the RMH for breakfast where w
+ e’ll take off together on a scenic ride 85 mile ride with stops where yo
+ u’ll draw a playing card at each time to complete a 5 card hand of poker
+ . Finish at the RMH for lunch\, prizes\, raffles\, &amp\; a chance to meet
+  some of the amazing kiddos whose families are staying there to support th
+ em.  \n  \nRegister at RMHPokerRide.com and come ride with us. Tix are $25
+  in advance or $30 at the door &amp\; include breakfast\, lunch\, goodie b
+ ag sponsored by @legaleaglelawfirm: https://www.instagram.com/legaleaglel
+ awfirm/ &amp\; 1 poker hand! 🃏 Plus raffle\, door prizes\, &amp\; all 
+ sorts of fun! 100% of the proceeds go to the Ronald McDonald House of San 
+ Diego 💯  \n  \nSee You Soon ⚡️ Stay Rad\, Folks  \n  \n@westside\\_
+ motorcycle\\_collective: https://www.instagram.com/westside_motorcycle_col
+ lective/\n\nhttps://www.instagram.com/westside\\_motorcycle\\_collective/\
+ n\n
+LOCATION:2929 Children's Way\, San Diego\, CA 92123
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+CREATED:20260817T040552Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150961860
+X-TEAMUP-WHERE:2929 Children's Way\, San Diego\, CA 92123
+ATTACH:https://files.teamup.com/23007541/attachment/01M06YBCDSKV65RFEHYDPJN
+ 3QS/Westside%20Moto%20Collective%20.jpg?hash=82d4a792f9c14de2a21eeab3e824d
+ de86775521c5e64dddd73f326b2ada22270
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150966380
+DTSTAMP:20261226T155708Z
+SUMMARY:Garage Rods Car + Moto Show
+DESCRIPTION:Live Music\, DJ\, Raffles\, Car Giveaway\n\n$30 Motos - $40 Veh
+ icles\n\n100% Entry donated to American Cancer Society\n\n!https://files.t
+ eamup.com/23007541/attachment/01M0TCDFZYDQMHM9AFN9CK1YQA/preview/image.png
+ ?hash=693bee771e1f97759f385aa55f951b901ea4249240193b0d71da0a6d00e81675\n\n
+LOCATION:1749  W 13th St\, Upland CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261010T100000
+DTEND;TZID=America/Los_Angeles:20261010T160000
+CREATED:20260817T040840Z
+LAST-MODIFIED:20260824T171715Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150966380
+X-TEAMUP-WHERE:1749  W 13th St\, Upland CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M06YGH0R664GCDPV31Y2N
+ Z9F/Garage%20Rods.jpg?hash=372738d6b91604f981bc619766b51a4f0aeee4d5016ae0d
+ ea8293609db9e6cc8
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150966811
+DTSTAMP:20261226T155708Z
+SUMMARY:CMM Bike Night
+DESCRIPTION:R Burgers Drive Thru\n\nSee Image\n\nContact Danny 951-581-4910
+  or Cyndi 951-241-3485\n\n
+LOCATION:23750 Alessandro Blvd\, Suite B\, Moreno Valley\, CA 92553
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260822T180000
+DTEND;TZID=America/Los_Angeles:20260822T203000
+CREATED:20260817T041157Z
+LAST-MODIFIED:20260817T041407Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150966811
+X-TEAMUP-WHERE:23750 Alessandro Blvd\, Suite B\, Moreno Valley\, CA 92553
+ATTACH:https://files.teamup.com/23007541/attachment/01M06YPGT9J8P3RYE8VS0DE
+ E8F/CMM%20Bike%20night%20.jpg?hash=339ad38393f6cc69156c41c9100f6db5f25eb3e
+ 48ec43ab43cc5c80735576b90
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150967383
+DTSTAMP:20261226T155708Z
+SUMMARY:CMM Bike Night
+DESCRIPTION:R Burgers Drive Thru\n\nSee Image\n\nContact Danny 951-581-4910
+  or Cyndi 951-241-3485\n\n!https://files.teamup.com/23007541/attachment/01
+ M0TC6VHR4QSRX3Z8EQAS6BX1/preview/image.png?hash=353f696e15ed8a1346bfc4cbdf
+ 34c36b9cd57689fab25aee7d1a47a05ffed341\n\n
+LOCATION:23750 Alessandro Blvd\, Suite B\, Moreno Valley\, CA 92553
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260926T180000
+DTEND;TZID=America/Los_Angeles:20260926T203000
+CREATED:20260817T041359Z
+LAST-MODIFIED:20260824T171338Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150967383
+X-TEAMUP-WHERE:23750 Alessandro Blvd\, Suite B\, Moreno Valley\, CA 92553
+ATTACH:https://files.teamup.com/23007541/attachment/01M06YT8BWDY2GS3E6W5YC1
+ CMZ/CMM%20Bike%20night%20.jpg?hash=89fadac931b22df5603459bb52875babcb10799
+ f150428cdb874b26c4479f9c9
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150968162
+DTSTAMP:20261226T155708Z
+SUMMARY:PTSD & Suicide RIDE2ZERO Fundraiser
+DESCRIPTION:We cordially invite you to participate in the 5th Annual 122 Mi
+ le Invisible Wounds Fundraiser\, presented by Veteran Front Inc. and hoste
+ d by Dillon's Burgers and Beer and Chapter 519 ALR\, taking place on Octob
+ er 17th\, 2026. As we unite for this meaningful event\, Ride2Zero\, we are
+  now welcoming sponsors and donors to support this worthy cause. Additiona
+ lly\, we offer the opportunity to honor a veteran's memory or demonstrate 
+ your organization's commitment to PTSD Awareness and Suicide Prevention by
+  purchasing a flag for $100\, featuring your name\, a veteran's name\, or 
+ your business name. Registered non-profit organizations can benefit from t
+ his event by selling 22 flags and retaining 50% of the proceeds from each 
+ sale (up to $1100). The funds raised will benefit Mission 22 and other org
+ anizations sharing Veteran Front Inc.'s mission. For inquiries regarding s
+ ponsorship\, donations\, remembrance flags\, or participation opportunitie
+ s for non-profits\, please contact us via Facebook Messenger or email at v
+ eteranfrontinc@gmail.com.  \n  \n!https://files.teamup.com/23007541/attach
+ ment/01M0TCRZDVTEMX55941MPC3YKC/preview/image.png?hash=bfe0ea45e2ad968b2ee
+ 1728c54bf3a83f412ca554f3e0164e4a741ad007c2a08\n\n
+LOCATION:64647 Dillon Rd\, Desert Hot Springs\, CA 92240
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261017T090000
+DTEND;TZID=America/Los_Angeles:20261017T160000
+CREATED:20260817T041949Z
+LAST-MODIFIED:20260824T172331Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150968162
+X-TEAMUP-WHERE:64647 Dillon Rd\, Desert Hot Springs\, CA 92240
+ATTACH:https://files.teamup.com/23007541/attachment/01M06Z4Y64R46KQMKP1RY73
+ FW9/PTSD%20Suidide%20Fundraiser%20.jpg?hash=cd10cd9ed3e8b15456732c52617186
+ 55ce51713326a2aaf1dd2f312822f723a4
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150971097
+DTSTAMP:20261226T155708Z
+SUMMARY:Antique Moto Club Swap Meet
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0YGQ960S3AQPD7
+ AEXKT512W/preview/image.jpeg?hash=48bebb10e9d8e4f539dc22b4835d236ffcace7c8
+ a5a0f64e4f6d4f3f3697ffbd\n\n
+LOCATION:16 Legion Rd\, Pine Island\, NY 10969
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+CREATED:20260817T042839Z
+LAST-MODIFIED:20260826T074928Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150971097
+X-TEAMUP-WHERE:16 Legion Rd\, Pine Island\, NY 10969
+ATTACH:https://files.teamup.com/23007541/attachment/01M06ZN46DYFR0Z4KRS8MDW
+ 0VW/Antique%20Moto%20Club%20.jpg?hash=cfd375ad70602cceb139b9ea54cf364226fb
+ 94c1d4bc62c800ebeb1f08c50065
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150971956
+DTSTAMP:20261226T155708Z
+SUMMARY:Ventura Nationals Car & Moto Show
+DESCRIPTION:https://www.instagram.com/ventura\\_nationals/\n\nFRIDAY SEPT 4
+ TH - Sunset Social Cruise &amp\; Local Shop Open Hours\n\nSATURDAY SEPT 5T
+ H CAR &amp\; MOTORCYCLE SHOW\n\nSUNDAY SEPT 6TH RELIABILITY RUN &amp\; NOB
+ LE FABRICATION OPEN HOUSE\n\n!https://files.teamup.com/23007541/attachment
+ /01M0TB8ZT58EPKSW2VQYEV02VT/preview/image.png?hash=f12d7d00386a5b048fe9f12
+ 74e9cfaf4160ab49efe6508cbed5316191cb503d8\n\n
+LOCATION:Ventura Fairgrounds
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260907
+CREATED:20260817T043404Z
+LAST-MODIFIED:20260903T055223Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150971956
+X-TEAMUP-WHERE:Ventura Fairgrounds
+ATTACH:https://files.teamup.com/23007541/attachment/01M06ZZ0PTQ0W4J25BXPYD1
+ G1T/VENTURA%20NATIONALS.jpg?hash=40f7ade9519ba3866ea0202cf375bf9a5640232d9
+ ed013d886d69cd18845a929
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150973525
+DTSTAMP:20261226T155708Z
+SUMMARY:Abate of CA Monthly Meet
+DESCRIPTION:Whether you’re a long-time member or just interested in learn
+ ing more about rider advo  \nLearn more about ABATE and the mission:  \nht
+ tps://www.abate.org/\n\n**Always verify the event is confirmed before ridi
+ ng out**\n\nLink to full Motorcycle Calendar: https://linktr.ee/AdamsSpor
+ tChief\n\n!https://files.teamup.com/23007541/attachment/01M0TAMQ0HEG9EC40K
+ E83M6JAT/preview/image.png?hash=43bc721ba078c664479797382dfe293e55c6bae3d4
+ e3f861826d7980ca25568b\n\n
+LOCATION:1445 Ocotillo Dr\, El Centro\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260827T183000
+DTEND;TZID=America/Los_Angeles:20260827T193000
+CREATED:20260817T043728Z
+LAST-MODIFIED:20261205T192826Z
+RRULE:FREQ=MONTHLY;BYDAY=-1TH
+X-TEAMUP-WHERE:1445 Ocotillo Dr\, El Centro\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M07058JTNFCZ7GHP20QSG
+ 0R0/Abate%20of%20CA%20.jpg?hash=cc6fe82bdc34032aa9d1cb0ddea833004485eac0f6
+ b5703156cf2d3f041f357d
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150973810
+DTSTAMP:20261226T155708Z
+SUMMARY:R|World
+DESCRIPTION:🚨 REGISTRATION IS LIVE! 🚨  \n🏁 \\#RWorld: https://www
+ .instagram.com/explore/tags/rworld/ returns to Sonoma Raceway • August 
+ 24–25\, 2026  \n🔥 Two days. One legendary event.  \n💰 Discounted p
+ rices are already applied — no promo code needed!  \n🏠 Garage rentals
+  exclusively for 2-day riders.  \n  \n👇 Here's everything you need to k
+ now:  \n  \n🏍️ R/WORLD 2026  \n📅 Monday &amp\; Tuesday • August 
+ 24 &amp\; 25\, 2026  \n📍 Sonoma Raceway  \n  \nNo matter what you ride\
+ , you're welcome at R/WORLD. Yamaha\, Honda\, Kawasaki\, Suzuki\, Ducati\,
+  BMW\, Aprilia\, KTM\, Triumph\, MV Agusta—or any other motorcycle brand
+ —all bikes are welcome.  \n  \nChoose the option that works best for you
+ : https://z2trackdays.com/z2\\_events/list/  \n✅ Ride Monday only: https
+ ://z2trackdays.com/z2\\_event/rworld26-monday/  \n✅ Ride Tuesday only: h
+ ttps://z2trackdays.com/z2\\_event/rworld26-tuesday/  \n✅ Ride both days 
+ for our best pricing: https://z2trackdays.com/z2\\_event/rworld26-2day/  \
+ n  \n💸 Discounted prices are already applied to every registration opti
+ on—no promo code needed. Just choose your day(s)\, and if you register f
+ or both Monday and Tuesday\, you'll automatically receive the best availab
+ le pricing.  \n  \n🏠 Garage rentals are available exclusively to riders
+  registered for both days.  \n  \n⭐ Tuesday also features RoadRider 2.0
+ —our advanced street rider program designed to help experienced street r
+ iders refine their skills\, build confidence\, and become smoother\, safer
+  riders on the road.  \n  \nWhether you're joining us for one day or makin
+ g it a full two-day experience\, R/WORLD is one of the premier events on t
+ he Z2 Track Days calendar. We can't wait to welcome riders from every bran
+ d to Sonoma Raceway.  \n  \n🎟️ Register today\, secure your spot\, an
+ d we'll see you at Sonoma!\n\n!https://files.teamup.com/23007541/attachmen
+ t/01M0TARE2EKTZK8P30KWH83D6G/preview/image.png?hash=c964ea12b222acccffafbf
+ 70a2c9f30b66ae1608c642fb24485b8fcb499d40a1\n\n
+LOCATION:Sonoma Raceway
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260826
+CREATED:20260817T043910Z
+LAST-MODIFIED:20260824T164816Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150973810
+X-TEAMUP-WHERE:Sonoma Raceway
+ATTACH:https://files.teamup.com/23007541/attachment/01M0708BRFRG18KMFTSHDA7
+ WXM/R%20World.jpg?hash=5cdb25dfcf416ecc62fea7f58a14fdee23b18a1659f279d1299
+ a5f11454cb096
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150974080
+DTSTAMP:20261226T155708Z
+SUMMARY:Moose Riders
+DESCRIPTION:All Riders Welcome!\n\nSee Image\n\nInfo Ron 951-505-3991\n\n
+LOCATION:4249 N. Peck Rd\, El Monte\, CA 91732
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260820T160000
+DTEND;TZID=America/Los_Angeles:20260820T200000
+CREATED:20260817T044033Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150974080
+X-TEAMUP-WHERE:4249 N. Peck Rd\, El Monte\, CA 91732
+ATTACH:https://files.teamup.com/23007541/attachment/01M070AXFASH4SS008E05KV
+ 3KP/Moose%20Riders%20.jpg?hash=6b467c8fe0fdd5dd033a4282724b665ef6a43c69de8
+ 52750f4e97435ec346b10
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150974420
+DTSTAMP:20261226T155708Z
+SUMMARY:Ride & Glide
+DESCRIPTION:https://www.instagram.com/p/Da4Te1mhUmf/\n\n9/19/26 - Paraglidi
+ ng @ Torrey Pines\, La Jolla  \nRide and glide - Join us as we ride down P
+ CH to La Jolla for some throttle and wind therapy\, lunch to recoup and th
+ en a ride back home.  \n  \nAll are welcome. For intermediate to advanced 
+ riders. Safety first. First aid kit will be on hand. Disclaimer: You are p
+ articipating at your own risk. As with any activity\, there is risk of inj
+ ury or worse.  \n  \nParagliding:  \nCost: $200/$190 (cash) - NO RESERVATI
+ ONS NEEDED. CALLING DAY OF TO CONFIRM BASED ON WEATHER CONDITIONS. See inf
+ ormation below.  \n  \nWith nearly 100 years of flying history\, the Torre
+ y Pines Gliderport is the most historic aviation site in North America\, a
+ nd Southern California’s premiere location for paragliding\, hang glidin
+ g\, remote control models and sailplanes. The Gliderport provides a world 
+ class flying site\, flight lessons\, certifications\, tandem flights\, equ
+ ipment sales\, and repair services. We seek to promote all forms of flight
+  and to make Southern California a destination for flight enthusiasts from
+  around the world.  \nhttps://www.flytorrey.com/  \n  \n**Tentative Route:
+ **  \n**https://maps.app.goo.gl/EKVNkzuunJfMEowa7**  \n  \n**1. 8:30am/KSU
+  8:40am - 1300 Pacific Coast Hwy\, Seal Beach\, CA 90740 (Gas station)**  
+ \n**2. 9:25am/KSU 9:40am - 104 N Coast Hwy\, Laguna Beach\, CA 92651 (Gas 
+ station)**  \n**3. 10:20am/KSU 11:20 - BRUNCH - Windmill Food Hall\, 890 P
+ alomar Airport Rd\, Carlsbad\, CA 92011**  \n**4. 12pm/KSU 4pm - Torrey Pi
+ nes Gliderport\, 2800 Torrey Pines Scenic Dr\, La Jolla\, CA 92037**  \n**
+ 5. 4:30pm - Shore Rider Bar\, 2168 Avenida De La Playa\, La Jolla\, CA 920
+ 37**  \n  \nTandem Flights are simple – here’s how they work!  \nhttps
+ ://www.flytorrey.com/faqs/  \nCALL – We do not take reservations because
+  our tandem flights depend on weather! If we are flying it is a first come
+ \, first serve basis. Call the morning you want to fly or check the weathe
+ r conditions on our website to determine if we are flying tandems. Torrey 
+ Pines is lucky enough to enjoy flyable weather about 300 days out of the y
+ ear\, so there’s a good chance we are flying! If it’s flyable\, then c
+ ome on down.  \nWRITE – When you arrive\, you’ll fill out some written
+  waivers and a video waiver\, which generally takes 10-15 minutes\n\n!http
+ s://files.teamup.com/23007541/attachment/01M0TBYYR52PJFN3PCBVARCFWZ/previe
+ w/image.png?hash=d7d2842eead7d72119ad4c960521c3ff1dccb62883880ed59209d0f16
+ bf6f6aa\n\n
+LOCATION:1300 Pacific Coast Hwy\, Seal Beach\, CA 90740
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+CREATED:20260817T044242Z
+LAST-MODIFIED:20260916T063310Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150974420
+X-TEAMUP-WHERE:1300 Pacific Coast Hwy\, Seal Beach\, CA 90740
+ATTACH:https://files.teamup.com/23007541/attachment/01M070ETJNBG1EZGWRP0A7G
+ WDA/Ride%20%26%20Glide.jpg?hash=bf5de6533b704cda1ffdbd22f65063caf23875c427
+ 9b7b60db3f35a35ce8f29f
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150975297
+DTSTAMP:20261226T155708Z
+SUMMARY:Paint the Town Green Dance
+DESCRIPTION:PAINT THE TOWN GREEN! 🖤💚  \nPull up and show love at the 
+ LOS BANOS LFTBros 1st Annual Dance!  \n  \n📍 East Bay Dragons MC – Oa
+ kland\, CA  \n📅 Friday\, October 23rd  \n⏰ 9:00 PM – 1:30 AM  \n
+ 🎧 Beats by DJ Dresnacks \\| Bikes\, VIP tables\, and good vibes.  \n  \
+ n🟢 Wear GREEN for a discount! Come represent your club\, your city\, an
+ d your people.  \n  \n29 years of sisterhood &amp\; counting.  \nHeavy’s
+  Forever Hearts 💚💚💚💚  \n\\#PaintTheTownGreen: https://www.inst
+ agram.com/explore/tags/paintthetowngreen/ \\#LFTBros: https://www.instagr
+ am.com/explore/tags/lftbros/ \\#LosBanos: https://www.instagram.com/explo
+ re/tags/losbanos/ \\#BikeLife: https://www.instagram.com/explore/tags/bik
+ elife/ \\#GREENHEARTNATION: https://www.instagram.com/explore/tags/greenh
+ eartnation/\n\n!https://files.teamup.com/23007541/attachment/01M0TCFP35B1E
+ 8G39PC3WW7GZC/preview/image.png?hash=5d21791c3b2d9a9ad17be0720ab58a4192364
+ 6cbabdfecb82b5cbaff6c0e64a7\n\n
+LOCATION:8731 International Blvd\, Oakland\, CA 94621
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+CREATED:20260817T044648Z
+LAST-MODIFIED:20260824T171827Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150975297
+X-TEAMUP-WHERE:8731 International Blvd\, Oakland\, CA 94621
+ATTACH:https://files.teamup.com/23007541/attachment/01M070PB50ZTJKXGT7XSM6N
+ V5B/Paint%20the%20town%20Green%20.jpg?hash=5bf2b8c996e552f3039d74f005980b6
+ 0355c4bd9a28e11c5e2c7ad092a2f6ca6
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150977876
+DTSTAMP:20261226T155708Z
+SUMMARY:Rohnert Park Car & Bike Show
+DESCRIPTION:Rohnert Park’s 3rd Annual Downtown Car Show &amp\; Festival i
+ s back Labor DAY WEEKEND with more great music\, entertainment and beautif
+ ul cars. Registration is now open for cars and vendors. Don’t miss out o
+ n one of Northern Californias best shows !\n\n!https://files.teamup.com/23
+ 007541/attachment/01M0TBC5PB1A79ZDC5D62FVRE3/preview/image.png?hash=cd564f
+ 4b389c9dac1f70e6e5a52ce5855149c0aefba280a6ed91aa9f15fc1488\n\n
+LOCATION:6400 State Farm Dr\, Rohnert Park\, CA 94928
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260906T110000
+DTEND;TZID=America/Los_Angeles:20260906T170000
+CREATED:20260817T044849Z
+LAST-MODIFIED:20260824T165903Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150977876
+X-TEAMUP-WHERE:6400 State Farm Dr\, Rohnert Park\, CA 94928
+ATTACH:https://files.teamup.com/23007541/attachment/01M070T17E9HQ3QMRJS0XQS
+ 2XG/Rohnert.jpg?hash=c52fbe9f09360316246feed6511e4d3a6df8882e8f0bd2bbb137e
+ 8ce6a2f0f3a
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150978312
+DTSTAMP:20261226T155708Z
+SUMMARY:Wheels & Heels
+DESCRIPTION:https://www.instagram.com/p/Db7HIGdAmOt/?stkn=NTc4MTIwNjQ2YQ\n\
+ n🔥 REGISTRATION IS OPEN! 🔥\n\nThe 15th Annual Heels and Wheels\, pre
+ sented by Rowdy Ones MC\, is officially rolling! 🏍️💗\n\nJoin us Oc
+ tober 10th for a ride with purpose\, starting at Route 66 Classic Grill an
+ d ending at Ventura Harley-Davidson for an afternoon of community\, surviv
+ or recognition\, a bike show\, raffles\, awards and more.\n\n🎟️ Early
+  Registration: $40 Rider \\| $10 Passenger  \nEarly registration includes 
+ your event shirt + swag bag + ride participation!\n\nDon’t wait until ri
+ de day. Register early and secure your shirt!\n\n👉 http://heelsandwheel
+ sevent.org\n\nOne Ride. One Purpose.  \nEmpowering women. Building communi
+ ty. Changing lives. 💗\n\n\\#HeelsAndWheels: https://www.instagram.com/e
+ xplore/tags/heelsandwheels/ \\#RowdyOnesMC: https://www.instagram.com/expl
+ ore/tags/rowdyonesmc/ \\#RideWithPurpose: https://www.instagram.com/explor
+ e/tags/ridewithpurpose/ \\#WomenWhoRide: https://www.instagram.com/explore
+ /tags/womenwhoride/ \\#MotorcycleEvents: https://www.instagram.com/explore
+ /tags/motorcycleevents/ BikerWomen BreastCancerAwareness\n\nFor any questi
+ ons for the event\,vendors and more contact the page we tag below:  \n@row
+ dyonesmc: https://www.instagram.com/rowdyonesmc/ https://www.instagram.com
+ /rowdyonesmc/\n\n!https://files.teamup.com/23007541/attachment/01M0TCCH7K2
+ 7ETXS0TA7585JD3/preview/image.png?hash=0fc3f088632469dbae0e5aaae7a697f4b4b
+ ff3f6f7e00c5c760686024baa9896\n\n
+LOCATION:18730 Soledad Canyon Rd\, Santa Clarita\, CA 91351
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261010T080000
+DTEND;TZID=America/Los_Angeles:20261010T090000
+CREATED:20260817T045302Z
+LAST-MODIFIED:20260924T140435Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150978312
+X-TEAMUP-WHERE:18730 Soledad Canyon Rd\, Santa Clarita\, CA 91351
+ATTACH:https://files.teamup.com/23007541/attachment/01M0711R4NC92H65P6YZTNJ
+ RYY/Wheels%20%26%20heels%20.jpg?hash=a396d3d9dcaa9106bddc7789f38996befe013
+ 10ab7be4349aa295d77df55d292
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150978537
+DTSTAMP:20261226T155708Z
+SUMMARY:Rideout to the Hideout for Autism
+DESCRIPTION:!IMG&#95\;5044.JPG: https://files.teamup.com/23007541/attachmen
+ t/01M1HE2H29NYJXJ9XY7S0RBWZH/preview/IMG_5044.JPG?hash=161a2a8c5a9fdf6eb8b
+ 5b80a46322341b92d7357a38edfa4a50234fdf096cea5\n\n
+LOCATION:Josies Hideout Salon
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260913T110000
+DTEND;TZID=America/Los_Angeles:20260913T170000
+CREATED:20260817T045505Z
+LAST-MODIFIED:20260902T160845Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150978537
+X-TEAMUP-WHERE:Josies Hideout Salon
+ATTACH:https://files.teamup.com/23007541/attachment/01M0715G3PJN3DKKQR4AGFP
+ 9NV/Rideout%20to%20the%20Hideout%20.jpg?hash=4f5be54b8b47a19a017e8710d7189
+ a7ad62c955d664871f910592e1797ea24d3
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150978738
+DTSTAMP:20261226T155708Z
+SUMMARY:Shoot\, Loot & Scoot 15
+DESCRIPTION:https://www.instagram.com/p/DdRh2i5yAT9/\n\n🚨 THE COUNTDOWN 
+ IS ON! 🚨  \nWe are officially 5 DAYS AWAY from the Annual Shoot\, Loot 
+ &amp\; Scoot 15! 🏍️🎯  \n🎟️ PRE-SALES ARE OFFICIALLY CLOSED!  
+ \nDidn’t get your pre-sale? No worries—you can still join the fun!  \n
+ 💵 Day-Of Registration: $30 per person (CASH ONLY) at the door.  \n📍 
+ Sign-in: Quaid Harley-Davidson \\| 9:00 AM  \n🎯 Activities: Clay pigeon
+ s\, horseshoes\, darts\, bowling\, cornhole\, live music\, prizes\, and ra
+ ffles!  \n❤️ Benefitting: Ronald McDonald House Inland Empire  \nGet y
+ our cash ready\, rally the crew\, and we’ll see you Saturday\, September
+  19th!\n\n   !https://files.teamup.com/23007541/attachment/01M2MET1A5MMW
+ KCE2P7SG7Z5FR/preview/image.png?hash=d6f3f62da9fd6226795f791cc5f48d46f8bb6
+ e84ee9fc8af6a92ea22145021aa\n\n
+LOCATION:Quaid Harley Davidson
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260919T090000
+DTEND;TZID=America/Los_Angeles:20260919T100000
+CREATED:20260817T045623Z
+LAST-MODIFIED:20260916T063500Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150978738
+X-TEAMUP-WHERE:Quaid Harley Davidson
+ATTACH:https://files.teamup.com/23007541/attachment/01M0717WE3ERC7AP946YNG5
+ 02J/Shoot\,%20Loot%20%26%20Scoot%2015.jpg?hash=674a4bfd0e73c5514904259b4ff
+ 1253378023e1a4759369ec5c9dbcc2e5a7fb8
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150980265
+DTSTAMP:20261226T155708Z
+SUMMARY:CVMA 33-8 POKER RUN BIG BEAR
+DESCRIPTION:**AUG 28 - MEET &amp\; GREET 6PM - 9PM**\n\n**AUG 29 - POKER RU
+ N**\n\nhttps://www.combatveteran33-8.com/\n\n!https://files.teamup.com/230
+ 07541/attachment/01M0TANT1T33VJNQF57R20YVD4/preview/image.png?hash=88a656b
+ 824702ee6199f8c4b9c0e876c79e8b0525c998010619155dc8f3ff86f\n\n
+LOCATION:Whiskey Dave's\, 40740 Village Dr\, Big Bear Lake\, CA 92315
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260830
+CREATED:20260817T050023Z
+LAST-MODIFIED:20260824T164650Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150980265
+X-TEAMUP-WHERE:Whiskey Dave's\, 40740 Village Dr\, Big Bear Lake\, CA 92315
+ATTACH:https://files.teamup.com/23007541/attachment/01M071F7HRFGETNXAH6QQBR
+ ZH7/CVMA%20Poker%20Run%20.jpg?hash=0fc7edcb45540da852158f98c3dfe78649842e9
+ 67ba7e455dd7acf92a52257af
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150981004
+DTSTAMP:20261226T155708Z
+SUMMARY:ADV Rally
+DESCRIPTION:It started as an idea. Today\, it has a home.  \n  \nI’m exci
+ ted to officially announce Rivers End RV Park in Soledad Canyon as the Bas
+ ecamp for the California ADV Rally + Campout \\| Los Angeles Edition 2026.
+   \n  \nNestled between the mountains and just minutes from Angeles Nation
+ al Forest\, it’s the perfect place to unwind after a full day of explori
+ ng Southern California’s scenic roads and backcountry trails. Campfires\
+ , great food\, live music\, and good company will be waiting at the end of
+  every ride.  \n  \nThe website and registration are coming soon. For now\
+ , I just wanted to share this milestone with all of you.  \n  \nAdventure 
+ begins here.  \n  \nRide Your Own Ride.  \n  \n📲 Questions? WhatsApp li
+ nk in our bio @est\\_1981ca: https://www.instagram.com/est_1981ca/ (https
+ ://www.instagram.com/est\\_1981ca/: https://www.instagram.com/est_1981ca/)
+ \n\n!https://files.teamup.com/23007541/attachment/01M0YGT01ZRP347YPC431FR0
+ YT/preview/image.jpeg?hash=17c4ea3e52db23988d681889bd19411f73071b1421daba5
+ 5c1d14e41b2122c92\n\n
+LOCATION:Rivers End RV Park\, Soledad Canyon
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+CREATED:20260817T050248Z
+LAST-MODIFIED:20260826T075057Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150981004
+X-TEAMUP-WHERE:Rivers End RV Park\, Soledad Canyon
+ATTACH:https://files.teamup.com/23007541/attachment/01M071KMX0WYMBTP901CQHD
+ KNA/ADV%20Rally%20.jpg?hash=bb9918e9fea85b187db15e0fa3966967306b13b5f9c026
+ 161e3ec52ffc862520
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150982361
+DTSTAMP:20261226T155708Z
+SUMMARY:HD Yuba City Bike Night
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TB02TJKSX7VCG
+ GY6J8WN4X/preview/image.png?hash=090aaf4f12f48e96121d3b33a93b62864d95ba822
+ 1fadcafe3a2f685f187aaba\n\n
+LOCATION:Harley Davidson of Yuba City
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T150000
+DTEND;TZID=America/Los_Angeles:20260829T190000
+CREATED:20260817T050715Z
+LAST-MODIFIED:20260824T165227Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150982361
+X-TEAMUP-WHERE:Harley Davidson of Yuba City
+ATTACH:https://files.teamup.com/23007541/attachment/01M071VSF8YTSH227XT33SP
+ ATV/Yuba%20HD%20.jpg?hash=56343b7427db11db5fa2ffdd6465685aecb9dafcccfb3986
+ 9e2629c34002f087
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150983636
+DTSTAMP:20261226T155708Z
+SUMMARY:Blue Star Ride
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TC590HQ1M6EK9
+ 9WJP7W7Z7/preview/image.png?hash=0991193d89d948d074734840c108a923994c9c2cd
+ 961793ba1f8617941e75ce7\n\n
+LOCATION:30256 Woodford-Tehachapi Rd\, Keene\, CA 93531
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260926T090000
+DTEND;TZID=America/Los_Angeles:20260926T100000
+CREATED:20260817T051328Z
+LAST-MODIFIED:20260824T171246Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150983636
+X-TEAMUP-WHERE:30256 Woodford-Tehachapi Rd\, Keene\, CA 93531
+ATTACH:https://files.teamup.com/23007541/attachment/01M07275VG930DWPHXWBR8M
+ Q42/Blue%20Star%20Ride%20.jpg?hash=7f1aaf4b559c49f0c82eb9e8d53cea751b08ec0
+ 27422242587e5e6e37a188af7
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150986498
+DTSTAMP:20261226T155708Z
+SUMMARY:FAF Meet
+DESCRIPTION:Most Fridays\, we are out here to meet new riders and to find n
+ ew people to ride with. If you are in the area\, come on by and hang out. 
+  \nThis is a protected lot where you can practice your wheelies safely.  \
+ n  \nRespect the lot by picking up your trash.  \n  \nEvent sponsored by 
+ @sharklawattorneys: https://www.instagram.com/sharklawattorneys/  \n  \nIf
+  you need an attorney for an accident\, car or motorcycle\, reach out to S
+ harkLaw.  \n  \nFor any questions for the event\,vendors and more contact 
+ the page we tag below:  \n@cerberusontwo: https://www.instagram.com/cerber
+ usontwo/ (https://www.instagram.com/cerberusontwo/)\n\n!https://files.team
+ up.com/23007541/attachment/01M0TAP84M7ZM518VES50XC12N/preview/image.png?ha
+ sh=f5a8d56f4522d3ac64bb9ad5e23f1f062db84430c806d1eca293adcdf1ab4f29\n\n
+LOCATION:6253 Valley Springs Pkwy\, Riverside\, CA 92507
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260821T180000
+DTEND;TZID=America/Los_Angeles:20260821T235900
+CREATED:20260817T052547Z
+LAST-MODIFIED:20260923T201851Z
+RRULE:FREQ=WEEKLY;UNTIL=20260926T010100Z
+EXDATE;TZID=America/Los_Angeles:20260911T180000,20260918T180000,20260925T18
+ 0000
+X-TEAMUP-WHERE:6253 Valley Springs Pkwy\, Riverside\, CA 92507
+ATTACH:https://files.teamup.com/23007541/attachment/01M072XQDWAK5GWZGMBTCFV
+ WWF/FAF%20.jpg?hash=e4076073e079e04846d065478ecd607d67eaecbbee82ec99881c07
+ 12c03ce0fd
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150988056
+DTSTAMP:20261226T155708Z
+SUMMARY:TSR
+DESCRIPTION:Contact https://www.instagram.com/royaltybikers/ : https://www
+ .instagram.com/royaltybikers/\n\n!https://files.teamup.com/23007541/attach
+ ment/01M0TB3BZB06SZZRJ914MW4294/preview/image.png?hash=b7a9fa496e3024bda87
+ 35b7e8e9d8f6f7ea9470e78d15570ff1c4435088e451e\n\n
+LOCATION:Morelos Park @ Los Tacos Poblanos
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260830T120000
+DTEND;TZID=America/Los_Angeles:20260830T235900
+CREATED:20260817T052950Z
+LAST-MODIFIED:20260824T165415Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150988056
+X-TEAMUP-WHERE:Morelos Park @ Los Tacos Poblanos
+ATTACH:https://files.teamup.com/23007541/attachment/01M07354GMT80230HAN0WMW
+ 6B9/TSR%20.jpg?hash=27ce5c45199261a371f68450806d123ffe2e26179535bd56260960
+ 2fa5fc2d3c
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150988526
+DTSTAMP:20261226T155708Z
+SUMMARY:Early Riders Poker Run
+DESCRIPTION:See Image \n\n
+LOCATION:872 Chamber Ln\, Simi Valley\, CA 93065
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260822T090000
+DTEND;TZID=America/Los_Angeles:20260822T113000
+CREATED:20260817T053205Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150988526
+X-TEAMUP-WHERE:872 Chamber Ln\, Simi Valley\, CA 93065
+ATTACH:https://files.teamup.com/23007541/attachment/01M07398CYCKSN9G458ZZX3
+ K2K/Early%20Riders%20.jpg?hash=3e3ad0f624177a7303207665ea4e8bd2bcda8ff6599
+ f08254e6c93b5985d59e4
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150991200
+DTSTAMP:20261226T155708Z
+SUMMARY:Wanderers MC NorCal Bike Night
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TBSAD6G4WZ9MH
+ BTWHPN9DW/preview/image.png?hash=33780ad4440869763556c97b8702b01ee6950536e
+ d0785a2387e3d483c4b41ad\n\n
+LOCATION:790 Boyer Rd\, Marysville
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260911T180000
+DTEND;TZID=America/Los_Angeles:20260911T234500
+CREATED:20260817T054320Z
+LAST-MODIFIED:20260824T170614Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150991200
+X-TEAMUP-WHERE:790 Boyer Rd\, Marysville
+ATTACH:https://files.teamup.com/23007541/attachment/01M073XVBSWKMP5V64KMVBP
+ Z50/Wanderers%20MC%20.jpg?hash=6de0ba35019df3910af816e339aec3484a1cd4be260
+ 7a6abe47280da7fbedd54
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150991817
+DTSTAMP:20261226T155708Z
+SUMMARY:Big Sur Motorcycle Private Screening
+DESCRIPTION:At the lighthouse Cinema theater in Pacific Grove. We will show
+ ing a private screening of Crusty Demons of Dirt one and two! Fun motorcyc
+ le movie. ADMISSION 🎟️ is FREE! Everyone is welcome. Bring your frien
+ ds!  \nPlease spread the word and share with your friends and riding buddi
+ es\n\n!https://files.teamup.com/23007541/attachment/01M0TBCK4VKWZBXRX8D3QA
+ 2EVW/preview/image.png?hash=06a40b1ba095f16a004ca9d2f2f9a95c550e62a26627eb
+ 4f3bb00923109153f4\n\n
+LOCATION:Lighthouse Cinema\, Pacific Grove
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260906T113000
+DTEND;TZID=America/Los_Angeles:20260906T123000
+CREATED:20260817T054515Z
+LAST-MODIFIED:20260824T165917Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150991817
+X-TEAMUP-WHERE:Lighthouse Cinema\, Pacific Grove
+ATTACH:https://files.teamup.com/23007541/attachment/01M0741BQ6PBBGW92R59THH
+ K00/Big%20Sur%20Motorcycle%20Adventure%20Tours.jpg?hash=10e68ba342f3cb0b9a
+ 7a0b81deb278a944647c815d955d51cbb66ca0eb76c74a
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150996206
+DTSTAMP:20261226T155708Z
+SUMMARY:2 Stroke Extravaganza
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TC7EQEB2VSYTF
+ MMXCXH6C2/preview/image.png?hash=6ac1ff871082065dc9303c54db8aec1d627a474d3
+ f685344e128a91447d2caca\n\n
+LOCATION:Advanced Motion Controls\, Camarillo\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260927T090000
+DTEND;TZID=America/Los_Angeles:20260927T100000
+CREATED:20260817T055333Z
+LAST-MODIFIED:20260824T171357Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150996206
+X-TEAMUP-WHERE:Advanced Motion Controls\, Camarillo\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M074GJQ65QJPRVNEFZV5P
+ 45S/2%20stroke%20Extravaganza.jpg?hash=c748ebbff78cb4f1f7bf8621b1286f5dc0a
+ b87477575fef83d50568bff61f5ed
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2150997960
+DTSTAMP:20261226T155708Z
+SUMMARY:Bay Area Bike Night
+DESCRIPTION:Contra Costa County 6 PM\n\n!https://files.teamup.com/23007541/
+ attachment/01M0TBRR6ET6VDEXYB0ZK0HPWN/preview/image.png?hash=cb2d90225af20
+ a7b440247e52fb6496f85ea32ededf674f80a8046fcf7f6522e\n\n
+LOCATION:Contra Costa County
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260911T180000
+DTEND;TZID=America/Los_Angeles:20260911T235900
+CREATED:20260817T060033Z
+LAST-MODIFIED:20260824T170555Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2150997960
+X-TEAMUP-WHERE:Contra Costa County
+ATTACH:https://files.teamup.com/23007541/attachment/01M074XCP3JVX57JRAE05ZH
+ GMQ/Bay%20Area%20Bike%20night%20.jpg?hash=b56857d8fccd5d0275e19ddef9df4559
+ 8b69b69a7b88378a752a5a085d0abd28
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151001809
+DTSTAMP:20261226T155708Z
+SUMMARY:Bikes N' BBQ by Ken & Joe's Powersports
+DESCRIPTION:Bikes N' BBQ\n\nOpen to All Vendors\n\nContact mailto:Jonesy@ke
+ nandjoes.com\n\n!https://files.teamup.com/23007541/attachment/01M0TAZ5JPP1
+ VM7F92XY7C1P6A/preview/image.png?hash=fc8e1451a49c0bd13ce1b1b5f47de3258fd5
+ 88ffa486af9e5d723c934383e8e7\n\n
+LOCATION:21618 Golden Triangle Rd\, Santa Clarita\, CA 91350
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T110000
+DTEND;TZID=America/Los_Angeles:20260829T150000
+CREATED:20260817T061048Z
+LAST-MODIFIED:20260824T165157Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151001809
+X-TEAMUP-WHERE:21618 Golden Triangle Rd\, Santa Clarita\, CA 91350
+ATTACH:https://files.teamup.com/23007541/attachment/01M075G4MNB43TBEPBC3M0A
+ AN1/Bikes%20N%20BBQ.jpg?hash=2c20b0fff7fb071e07667712a37cecabd51d819a9a248
+ 2e855cee790613a9bbe
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151001986
+DTSTAMP:20261226T155708Z
+SUMMARY:Bikes N' BBQ by Ken & Joe's Powersports
+DESCRIPTION:Bikes N' BBQ\n\nOpen to All Vendors\n\nContact mailto:Jonesy@ke
+ nandjoes.com\n\n!https://files.teamup.com/23007541/attachment/01M0TC69P10G
+ SRMJHEG6MCJEX2/preview/image.png?hash=837b45cc533d526dbf5ad815009918eeaba1
+ e0c654c64704c34582494a5cbdac\n\n
+LOCATION:21618 Golden Triangle Rd\, Santa Clarita\, CA 91350
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260926T110000
+DTEND;TZID=America/Los_Angeles:20260926T150000
+CREATED:20260817T061119Z
+LAST-MODIFIED:20260824T171319Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151001986
+X-TEAMUP-WHERE:21618 Golden Triangle Rd\, Santa Clarita\, CA 91350
+ATTACH:https://files.teamup.com/23007541/attachment/01M075H302WR7EA2S4FBKD3
+ WQJ/Bikes%20N%20BBQ.jpg?hash=a9cf2c0a6ec68fe84b8bd8bf25bf53c096c17f516d7bd
+ 0789228140e19f680d7
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151004140
+DTSTAMP:20261226T155708Z
+SUMMARY:Four Corners Motorcycle Rally
+DESCRIPTION:33rd Anniversary @progressive: https://www.instagram.com/progr
+ essive/ Four Corners Motorcycle Rally presented by @harleydavidson: http
+ s://www.instagram.com/harleydavidson/!!  \n  \nJoin us in Durango\, CO\, L
+ abor Day Weekend\, September 3-6\, 2026!  \n  \nDirt drag races. Rodeo. Fl
+ at track races. Mini Bike Mayhem. Bike shows. Wall of Death. Ball of Steel
+ . Live music. Over 100 vendors. Mechanical bull. Artists. Motorcycle Games
+ . AND SO MUCH MORE TO BE ANNOUNCED!  \nEarly bird pricing ends May 31st! G
+ et your tickets now and save at FourCornersMotorcycleRally.com\n\nView Ins
+ tagram Page for more information:  \n@fourcornersmotorcyclerally: https://
+ www.instagram.com/fourcornersmotorcyclerally/ (https://www.instagram.com/f
+ ourcornersmotorcyclerally/)\n\n!https://files.teamup.com/23007541/attachme
+ nt/01M0TB6DW7ZE2SY7D3JRRFC957/preview/image.png?hash=abbb4a4caaf03d3a3d53b
+ d0c5bdaca187d8a45cdd5892cff9405752ef321665b\n\n
+LOCATION:Durango\, Colorado
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260907
+CREATED:20260817T061349Z
+LAST-MODIFIED:20260824T165555Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151004140
+X-TEAMUP-WHERE:Durango\, Colorado
+ATTACH:https://files.teamup.com/23007541/attachment/01M075NNEFJ6YSFMW3DP3PK
+ T2F/Four%20Corners%20BIke%20Rally%20.jpg?hash=e8a405c703ddda5b0cdd0c4c0872
+ 1942282df480060a2b55288609e385ec6287
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151005386
+DTSTAMP:20261226T155708Z
+SUMMARY:Ramona Motorcycle Rally
+DESCRIPTION:https://www.instagram.com/p/DechDBtjG6N/\n\n🏍️🔥 GET REA
+ DY TO RALLY\, SOCAL! 🤘  \n  \nWe are spreading the word about the 10th 
+ Annual Ramona Motorcycle Rally\, presented by the Ramona Chamber of Commer
+ ce!  \n  \n📅 Sunday\, November 1\, 2026  \n⏰ 10 AM – 6 PM  \n📍 4
+ 21 Aqua Lane\, Ramona\, CA  \n  \n🔥 Biker Games &amp\; Bike Show  \n
+ 🎸 Live Music  \n🏁 Racing &amp\; More!  \n  \nBring your riding crew\
+ , bring the family\, and get ready for an action-packed day celebrating mo
+ torcycles and the riding community!  \n  \n🏍️ ALL BIKES WELCOME!\n\n!
+ https://files.teamup.com/23007541/attachment/01M4W72M9TZDM76SRP1T1A9B3P/pr
+ eview/image.png?hash=3ed37c52466ee0e76b69abcca6d2b8cad102736143cba311b55ac
+ ab09e15c6b9\n\n
+LOCATION:421 Aqua Ln\, Ramona\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261101T100000
+DTEND;TZID=America/Los_Angeles:20261101T170000
+CREATED:20260817T061850Z
+LAST-MODIFIED:20261014T032512Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151005386
+X-TEAMUP-WHERE:421 Aqua Ln\, Ramona\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M075YVJF8QASDYE1DJS86
+ Q9B/Ramona%20Moto%20Rally%20.jpg?hash=43d0e3d86b59bd6c4175cea4472cce4998fc
+ 55ec7a20f0fd1f01b704d83498a5
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151006003
+DTSTAMP:20261226T155708Z
+SUMMARY:Motorcycle Swap Meet Upland\, CA
+DESCRIPTION:Contact 909-579-6438\n\n!https://files.teamup.com/23007541/atta
+ chment/01M0TAVQKWRDAEGJRNS8W96B3B/preview/image.png?hash=6da7a046b0a640ba4
+ 65bc0609f60873ad6e53b778a9a18a0be277a92516aeaae\n\n
+LOCATION:C&F Motorcycle Parts\, 725 N. Benson Ave\, Upland\, CA 91786
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T090000
+DTEND;TZID=America/Los_Angeles:20260829T130000
+CREATED:20260817T062105Z
+LAST-MODIFIED:20260824T165005Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151006003
+X-TEAMUP-WHERE:C&F Motorcycle Parts\, 725 N. Benson Ave\, Upland\, CA 91786
+ATTACH:https://files.teamup.com/23007541/attachment/01M0762ZVSD1VDBCJB55B83
+ BWM/Upland%20Moto%20Swap%20meet%20.jpg?hash=eef2f1fd3dc9e6493af30e7401a586
+ bbb897cda7c424c1a3e94e114dbd6d8861
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151006047
+DTSTAMP:20261226T155708Z
+SUMMARY:Motorcycle Swap Meet Upland\, CA
+DESCRIPTION:Contact 909-579-6438\n\n
+LOCATION:C&F Motorcycle Parts\, 725 N. Benson Ave\, Upland\, CA 91786
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20261017T090000
+DTEND;TZID=America/Los_Angeles:20261017T130000
+CREATED:20260817T062121Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151006047
+X-TEAMUP-WHERE:C&F Motorcycle Parts\, 725 N. Benson Ave\, Upland\, CA 91786
+ATTACH:https://files.teamup.com/23007541/attachment/01M0763F6GPBAJCDDTM5BH1
+ 0F6/Upland%20Moto%20Swap%20meet%20.jpg?hash=6a263ddb4cc0e0d0c606efc1313ee3
+ 19cc03939a7c5c81dcbe9675da6bacd2a7
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151015137
+DTSTAMP:20261226T155708Z
+SUMMARY:THF Motorcycle Huntington Beach Ride
+DESCRIPTION:Monday August 17th @thf\\_motorcyclesociety: https://www.insta
+ gram.com/thf_motorcyclesociety/ will be hosting a cruise from the city of
+  industry to the local favorite in Huntington Beach. This day cruise is op
+ en to all riders  \nIf you ride solo\, 2 up \, or want to bring a backpack
+  come over.  \n  \nFree Gas for the First 5 bikers to show up to our meetu
+ p spot thanks to our sponsor @lawtigers.oc: https://www.instagram.com/law
+ tigers.oc/  \n  \nJoin us for a beautiful day of riding to the beach hangi
+ ng out with some great friends and enjoy enjoying some good food remember 
+ to support local businesses and Mom and pop shops.  \n  \nhttps://www.inst
+ agram.com/thf\\_motorcyclesociety/: https://www.instagram.com/thf_motorcyc
+ lesociety/\n\n
+LOCATION:13350 Crossroads Pkwy N\, City of Industry\, CA 91746
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260817T160000
+DTEND;TZID=America/Los_Angeles:20260817T235900
+CREATED:20260817T063747Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151015137
+X-TEAMUP-WHERE:13350 Crossroads Pkwy N\, City of Industry\, CA 91746
+ATTACH:https://files.teamup.com/23007541/attachment/01M0771JG92252KR8H22JH7
+ M1E/THF%20Huntington%20Beach%20Ride%20.jpg?hash=c1bf47d2ba72ee5614f9b330d9
+ 24863f882df4afba8c40892fb4ea5117620f98
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2151691656
+DTSTAMP:20261226T155708Z
+SUMMARY:Angelo Cancer Fundraiser Lunch @ Cooks Corner
+DESCRIPTION:https://www.instagram.com/p/DcJkApES5U5/\n\nSeptember 19\, 2026
+ ... SAVE THE DATE AND COME OUT AND SUPPORT our Brother ANGELO @angelo.mont
+ oya.560: https://www.instagram.com/angelo.montoya.560/  \n  \nRide is host
+ ed by the @the.lowdowns: https://www.instagram.com/the.lowdowns/ (https:/
+ /www.instagram.com/the.lowdowns/: https://www.instagram.com/the.lowdowns/)
+   \n  \nIt's on a Saturday\, leaving from Santa Fe springs headed to @coo
+ kscornerbar: https://www.instagram.com/cookscornerbar/ one stop on the way
+  off Chapman FUNDRAISER.\n\n!https://files.teamup.com/23007541/attachment/
+ 01M0TBYCS5AD13ZDQQZJRM7FKW/preview/image.png?hash=1643f78ceed2705df48eb509
+ 37df38840fcdadf9fb773798a161a1cbd54ca56b\n\n
+LOCATION:Cooks Corner\, Trabuco Canyon\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+CREATED:20260818T061457Z
+LAST-MODIFIED:20260916T063235Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2151691656
+X-TEAMUP-WHERE:Cooks Corner\, Trabuco Canyon\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M09R4F9TRJP6CHQ86DSQY
+ SZ1/Angelo%20Cancer%20Fundraiser.jpg?hash=a284286f32909fdd5d52189d81a83458
+ a86e61520dc10263638ac740b0838506
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2152213916
+DTSTAMP:20261226T155708Z
+SUMMARY:Brew Crew Rider Nation Bike Night
+DESCRIPTION:!Brew_Crew_aug_18_&#95\;1.jpg: https://files.teamup.com/2300754
+ 1/attachment/01M0BFFSXR36VV0QMRS0W6RR78/preview/Brew%20Crew%20aug%2018%20_
+ 1.jpg?hash=2daf9f1c794ecf6972f5a68c421a3c15e12444a286c6bae7b696e106252049d
+ 4\n\n
+LOCATION:SoCal Tacos & Beer 26957 Date St\, Murietta\, CA
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260818T173000
+DTEND;TZID=America/Los_Angeles:20260818T183000
+CREATED:20260818T222220Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2152213916
+X-TEAMUP-WHERE:SoCal Tacos & Beer 26957 Date St\, Murietta\, CA
+ATTACH:https://files.teamup.com/23007541/attachment/01M0BFFSWXTG5HRYT668CV2
+ PBB/Brew%20Crew%20aug%2018%20.jpg?hash=afed9d37ddb869d144c5eb5e07beb501ce6
+ dfddf9d72d9b5141f644c8aa128f6
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154046334
+DTSTAMP:20261226T155708Z
+SUMMARY:Sunset Ride
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TAKSCEWNHKMCX
+ APTZPA2Q5/preview/image.png?hash=63292674eeed8078c73dd3c6e07d040a8b1526017
+ 3bbb188bbf95eaa6e2c8f93\n\n
+LOCATION:Chevron 785 College Blvd\, Oceanside\, CA 92057
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+CREATED:20260821T145524Z
+LAST-MODIFIED:20260825T025239Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2154046334
+X-TEAMUP-WHERE:Chevron 785 College Blvd\, Oceanside\, CA 92057
+ATTACH:https://files.teamup.com/23007541/attachment/01M0JD3K31FJRG6V02RGZ8Y
+ ZGS/IMG_4402.jpeg?hash=8cef9e1777bf6033ada0fb673fbf99c8cf58e3e0ee33b7bfeb9
+ 692461f4b1d63
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154052411
+DTSTAMP:20261226T155708Z
+SUMMARY:NAVITV Big Bear Ride to Full Throttle Moto
+DESCRIPTION:More than just a ride — this is for the entire Southern Calif
+ ornia motorcycle community! 🤘🏽🏍️ We’re bringing together ride
+ rs\, groups\, businesses\, creators\, and anyone who loves to ride. Our go
+ al: adventure\, networking\, making memories\, and showcasing the vibrant 
+ SoCal motorcycle culture.\n\n🎥 NaviTV will be documenting the entire da
+ y\, from kickstands up to the epic Bike Night! This is about YOU — the r
+ iders\, the bikes\, the personalities\, and the community.\n\nRIDE DETAILS
+ :\n\n📍 6:30–7:00 AM MEETUP:  \nFull Throttle Moto  \n8768 Archibald A
+ ve #1\, Rancho Cucamonga\, CA\n\n☕ Donuts + Coffee  \n🏍️ 7:00 AM KI
+ CKSTANDS UP\n\n⛽ SECOND MEETUP/FUEL STOP:  \n4304 E Highland Ave\, Highl
+ and\, CA  \n(Law Tigers chase vehicle!)\n\n🏔️ NEXT STOP:  \nBig Bear 
+ Village  \n626 Pine Knot Ave\, Big Bear Lake\, CA\n\n— 1.5 hrs for food 
+ &amp\; exploring! We’ll be capturing amazing footage along the way!\n\nT
+ HEN BACK FOR THE PARTY! 🔥\n\nFULL THROTTLE MOTO BIKE NIGHT \\| 5 PM –
+  10 PM\n\n🏁 Slow Racing  \n🏆 Best Bike Trophy  \n🎁 Prizes  \n🎵
+  Music  \n🍔 Food  \n🏪 Vendors  \n🤝 Networking\n\nBring your Harle
+ y\, Ducati\, bagger\, sportbike\, adventure bike\, your crew\, and your ca
+ mera! Let’s ride\, let’s adventure\, let’s network\, and let’s sho
+ w the world what SoCal motorcycle culture is all about. 🤘🏽\n\n!https
+ ://files.teamup.com/23007541/attachment/01M0TB2Z24AC4MCWHPBY305752/preview
+ /image.png?hash=d656e15d951b085a5364d8b88b7b690c62382c080743b96c836dd5492d
+ 66a839\n\n
+LOCATION:Full throttle moto\, 8768 Archibald Ave #1\, Rancho Cucamonga\, CA
+  91730
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260830T063000
+DTEND;TZID=America/Los_Angeles:20260830T230000
+CREATED:20260821T150510Z
+LAST-MODIFIED:20260824T165402Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2154052411
+X-TEAMUP-WHERE:Full throttle moto\, 8768 Archibald Ave #1\, Rancho Cucamong
+ a\, CA 91730
+ATTACH:https://files.teamup.com/23007541/attachment/01M0JE25RNB5MV8T6JQC1A0
+ CPW/IMG_4404_1.jpeg?hash=7ef76e838d8cac3846f7193d8ca7dc7f7b0e600af5f67f5c2
+ 70b2637e1115f80
+ATTACH:https://files.teamup.com/23007541/attachment/01M0JE25SC2JSQDH9YEY45R
+ XSK/IMG_4405.jpeg?hash=7f6526a0f007ee2e3412aa98a4cd9e4477b5f9a579ee0f61ce8
+ 8999aac07b5e7
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154057863
+DTSTAMP:20261226T155708Z
+SUMMARY:CMC Founder Birthday ride
+DESCRIPTION:🏍️ BIRTHDAY RIDE FOR THE FOUNDER OF CMC TO COLD SPRINGS TA
+ VERN\n\nDate: Sunday\, August 23\, 2026\n\n🤝 Welcoming All Riders! Come
+  out for great company\, scenic roads\, and a birthday lunch for The Found
+ er of CMC Doug. Well will have 3 meetup spot to make it convenient for you
+  to join us depending where you live\, Ride through Mulholland Hwy to the 
+ Coast then start heading to the historical Hangout spot that was founded i
+ n 1941 Cold Springs Tavern. They are famous for their BBQ so dont skip out
+ . Will try to see if I can get you connected with some freebies for partic
+ ipating in my Ride!\n\nPlease arrive with a full tank of gas and ready to 
+ roll!\n\n📍 Meetup Locations &amp\; Ride Schedule\n\nMeetup Spot A: Jack
+  in the Box  \n5990 Orangethorpe Ave\, Buena Park\, CA  \nMeetup Time: 8:0
+ 0 AM  \nKSU: 8:40 AM\n\nMeetup Spot B: Arco  \n633 W Manchester Blvd\, Ing
+ lewood\, CA  \nMeetup Time: 8:45 AM  \nKSU: 9:00 AM\n\nMeetup Spot C: Shel
+ l  \n23201 Ventura Blvd\, Woodland Hills\, CA  \nMeetup Time: 9:45 AM  \nK
+ SU: 10:30 AM\n\nDestination: Cold Springs Tavern\n\n\\*\\*see attachment\\
+ *\\*\n\n
+LOCATION:See Description
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+CREATED:20260821T151500Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2154057863
+X-TEAMUP-WHERE:See Description
+ATTACH:https://files.teamup.com/23007541/attachment/01M0JE7FZAV81BSXG9Z04FK
+ Y7N/IMG_4407.jpeg?hash=bb653aa0a47b5e0d382fd2ce544f919a44eed927e626f7f00e4
+ fab912f5aa51a
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154067765
+DTSTAMP:20261226T155708Z
+SUMMARY:Back to School Classic Moto & Car Show
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TATR03F2S13CG
+ XW3FF6VJ0/preview/image.png?hash=306bdd0ced8a9b00ac9a8b7a88e2b8db79c7be091
+ c12d0ee233d8ef737dfeda7\n\n
+LOCATION:436 N. Hazard Ave\, Los Angeles\, CA 90063
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260829T090000
+DTEND;TZID=America/Los_Angeles:20260829T150000
+CREATED:20260821T153246Z
+LAST-MODIFIED:20260824T164932Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2154067765
+X-TEAMUP-WHERE:436 N. Hazard Ave\, Los Angeles\, CA 90063
+ATTACH:https://files.teamup.com/23007541/attachment/01M0JF80F67N9YDAYSF2827
+ 536/IMG_4414.jpeg?hash=f417b2a7d80f5a2cb16ad98e600bd359f1e96c98c4b05b587f5
+ d4c93f6c7892a
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154074573
+DTSTAMP:20261226T155708Z
+SUMMARY:Forever on Two Wheels canyon run
+DESCRIPTION:⚡ FTW — SoCal Canyon Run to Cold Springs Tavern\n\nDate: Su
+ nday\, August 30\, 2026\n\n🏍️ All Riders\, All Bikes Welcome!\n\nFTW 
+ is heading out for a SoCal Canyon Run to Cold Springs Tavern — good road
+ s\, good food\, and a perfectly reasonable excuse to disappear on two whee
+ ls for the day.\n\n📌 Multiple meet-up points + fuel stop — check the 
+ flyer for the full ride itinerary.\n\nAll riders. All bikes. All welcome. 
+ 🤝\n\n⚡ FTW ⚡ LFG 🔥🤘🏽\n\n!https://files.teamup.com/23007541
+ /attachment/01M0TB137SAHWBW19FHRN1XX0T/preview/image.png?hash=532fba551923
+ 71fa7542fcd18c6d360608f4f9506c84060e326542f0a31ceef1\n\n
+LOCATION:See Attachment
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+CREATED:20260821T154617Z
+LAST-MODIFIED:20260824T165300Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2154074573
+X-TEAMUP-WHERE:See Attachment
+ATTACH:https://files.teamup.com/23007541/attachment/01M0JG0RRDJYZ0NFBG82FM2
+ X2G/IMG_4417.jpeg?hash=57453fc75ec0e4f9e3878c6c47ca7c4785d1eafe9297dc3e9c9
+ 8fff136d28f28
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154305181
+DTSTAMP:20261226T155708Z
+SUMMARY:LA Gentlemen Bike Night
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TAH7J11DZWPT9
+ V1R2KHM5D/preview/image.png?hash=4063a254352be6610072c5afc066480f1cf326d95
+ 3d336df876252c57ba8ec4a\n\n
+LOCATION:6530 RITA AVENUE\, Huntington Park\, CA 90255
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260825T190000
+DTEND;TZID=America/Los_Angeles:20260825T230000
+CREATED:20260822T005131Z
+LAST-MODIFIED:20260824T164420Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2154305181
+X-TEAMUP-WHERE:6530 RITA AVENUE\, Huntington Park\, CA 90255
+ATTACH:https://files.teamup.com/23007541/attachment/01M0KF73XFBGK56Z529ZT7D
+ MHM/IMG_4518.jpeg?hash=2d9bc57765a5663897dc9e2e7cc17b6be8287cd8ee03b4c5305
+ f18f986833bef
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154306160
+DTSTAMP:20261226T155708Z
+SUMMARY:Street Queenz
+DESCRIPTION:!https://files.teamup.com/23007541/attachment/01M0TB3WS7RT7T2M1
+ E5FCCGX7G/preview/image.png?hash=c0557df9c409edcbfb4fd12e18389c5b3f1c39a0a
+ d904ba61dee98e252984558\n\n
+LOCATION:Ontario Convention Center
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260830T120000
+DTEND;TZID=America/Los_Angeles:20260830T180000
+CREATED:20260822T005347Z
+LAST-MODIFIED:20260824T165432Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2154306160
+X-TEAMUP-WHERE:Ontario Convention Center
+ATTACH:https://files.teamup.com/23007541/attachment/01M0KFB8MF0GTWFP0K6G2TZ
+ 2SM/IMG_4519.jpeg?hash=ce5b325dc5b41736b00c5bb6ade3d24d6e472ba041f239815c0
+ e781701a65c18
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2154336559
+DTSTAMP:20261226T155708Z
+SUMMARY:Abate of CA
+DESCRIPTION:1st Thursday of every month @ 6:30pm\n\n**Always verify the eve
+ nt is confirmed before riding out**\n\nLink to full Motorcycle Calendar: 
+ https://linktr.ee/AdamsSportChief\n\n!https://files.teamup.com/23007541/at
+ tachment/01M0TB87NHE26Q3PGZZBK5QBRW/preview/image.png?hash=5d5b8674795ce62
+ 73780426727e7c4a4c36926aedda25b4404c8f7e3fce91f42\n\n
+LOCATION:Azar’s sports bar & grill
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;TZID=America/Los_Angeles:20260903T183000
+DTEND;TZID=America/Los_Angeles:20260903T234500
+CREATED:20260822T030805Z
+LAST-MODIFIED:20261205T193123Z
+RRULE:FREQ=MONTHLY;BYDAY=1TH
+X-TEAMUP-WHERE:Azar’s sports bar & grill
+ATTACH:https://files.teamup.com/23007541/attachment/01M0KQ15T9JGNAKVGRYMT21
+ BDP/IMG_4528.jpeg?hash=711947a8e7192039c22377f1a056214beec6424115092432084
+ 2421d6523d772
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2155562316
+DTSTAMP:20261226T155708Z
+SUMMARY:2nd Annual Elks Riders POKER RUN & Car Show
+DESCRIPTION:Registration link: https://www.zeffy.com/en-US/ticketing/2nd-an
+ nual-elks-riders-poker-run\n\n!https://files.teamup.com/23007541/attachmen
+ t/01M0TDC9MWJPZKDYEX2SZ56P46/preview/image.png?hash=61440c306b505fece21032
+ 749e0e84f081f8f72b3e3f9cd33d71f0ed89f524e7\n\n
+LOCATION:2705 East Ave Q\, Palmdale\, CA
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+CATEGORIES:Adam’s SoCal Motorcycle Calendar
+CLASS:PUBLIC
+TRANSP:OPAQUE
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+CREATED:20260824T173404Z
+URL;VALUE=URI:https://teamup.com/ksit1tbasszz1rc1t7/events/2155562316
+X-TEAMUP-WHERE:2705 East Ave Q\, Palmdale\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:TU2155566362
+DTSTAMP:20261226T155708Z
+SUMMARY:FINALE Seaward Brewing Bike Night FINAL - Throttled Roots
+DESCRIPTION:https://www.instagram.com
+
+[cut: page longer than the cache keeps]

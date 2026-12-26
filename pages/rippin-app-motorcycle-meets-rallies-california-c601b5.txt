@@ -1,0 +1,337 @@
+URL: https://rippin.app/motorcycle-meets/rallies/california/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: extra listing page
+Title: Motorcycle Rallies & Bike Weeks in California 2027 | Rippin'
+
+== Page metadata ==
+description: 3 upcoming motorcycle rallies in California (Angels Camp, Mojave, Panamint Springs), updated live from the free Rippin' app. See dates and RSVP.
+og:title: Motorcycle Rallies & Bike Weeks in California 2027 | Rippin'
+og:description: 3 upcoming motorcycle rallies in California (Angels Camp, Mojave, Panamint Springs), updated live from the free Rippin' app. See dates and RSVP.
+og:url: https://rippin.app/motorcycle-meets/rallies/california/
+og:image: https://rippin.app/assets/og-site.png?v=20260917b
+twitter:image: https://rippin.app/assets/og-site.png?v=20260917b
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://rippin.app/motorcycle-meets/rallies/california/#webpage",
+   "url": "https://rippin.app/motorcycle-meets/rallies/california/",
+   "name": "Motorcycle Rallies & Bike Weeks in California 2027 | Rippin'",
+   "description": "3 upcoming motorcycle rallies in California (Angels Camp, Mojave, Panamint Springs), updated live from the free Rippin' app. See dates and RSVP.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Rippin' App",
+    "url": "https://rippin.app/"
+   },
+   "breadcrumb": {
+    "@id": "https://rippin.app/motorcycle-meets/rallies/california/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://rippin.app/motorcycle-meets/rallies/california/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://rippin.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Motorcycle meets",
+     "item": "https://rippin.app/motorcycle-meets/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Rallies",
+     "item": "https://rippin.app/motorcycle-meets/rallies/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "California",
+     "item": "https://rippin.app/motorcycle-meets/rallies/california/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://rippin.app/motorcycle-meets/rallies/california/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Where are the motorcycle rallies in California?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The next ones on the Rippin' map: Death Valley Noobs Rally 2027 (Wed, Mar 24, Panamint Springs); CMA National West Rally 2027 (Wed, Jun 16, Angels Camp); 2027 Wild Card Rally at ZAKAR (Fri, Oct 22, Mojave). This page lists all 3, in 3 towns."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When are rallies in California?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By month: March 2027: 1 · June 2027: 1 · October 2027: 1."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the biggest motorcycle rallies in the US?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Sturgis Motorcycle Rally in South Dakota every August, Daytona Bike Week in Florida in March and Laconia Motorcycle Week in New Hampshire in June are the best known. Brand and club rallies (BMW, V-Strom, Gold Wing and others) draw riders from across the country too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When is rally season?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Spring through fall. Florida and the desert Southwest run rallies in winter and early spring; the North and Mountain West run from June to September."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need tickets for a motorcycle rally?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends. Many bike weeks are free to walk around, with paid concerts and campgrounds. Club and brand rallies usually charge a registration fee. Check each listing."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://rippin.app/motorcycle-meets/rallies/california/#meets",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Event",
+      "name": "Death Valley Noobs Rally 2027",
+      "startDate": "2027-03-24",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/death-valley-noobs-rally-2027-panamint-springs-resort-camping-rally-120-camper-cap-registration-jan-3-feb-15-panamint-springs-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Panamint Springs Resort",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Panamint Springs",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Event",
+      "name": "CMA National West Rally 2027",
+      "startDate": "2027-06-16",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/cma-national-west-rally-2027-2465-gun-club-rd-angels-camp-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Angels Camp, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Angels Camp",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Event",
+      "name": "2027 Wild Card Rally at ZAKAR",
+      "startDate": "2027-10-22",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/2027-wild-card-rally-at-zakar-zakar-mojave-mojave-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "ZAKAR",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mojave",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
+
+== Page text ==
+Skip to main content
+
+[image | https://rippin.app/assets/app-icon.png]
+[link: https://rippin.app/]
+Why Rippin' [link: https://rippin.app/#why]How it works [link: https://rippin.app/how-it-works/]
+Explore ▾
+Features [link: https://rippin.app/features/]Best free app [link: https://rippin.app/best-free-motorcycle-app/]Blog [link: https://rippin.app/blog/]Rides [link: https://rippin.app/motorcycle-rides/]Meets near you [link: https://rippin.app/motorcycle-meets/]Motorcycle stops [link: https://rippin.app/motorcycle-stops/]States [link: https://rippin.app/states/]Arizona [link: https://rippin.app/arizona/]Built by riders [link: https://rippin.app/community/]
+
+Merch [link: https://rippin.shop/]
+Work with us ▾
+Partners [link: https://rippin.app/partners/]Ambassadors [link: https://rippin.app/ambassadors/]Advertise [link: https://rippin.app/advertise/]Poker Stops [link: https://rippin.app/poker-stops/]
+
+Goal [link: https://rippin.app/van/#founder] [link: https://www.instagram.com/rippin.app/] [link: https://www.youtube.com/@rippinapp] [link: https://www.tiktok.com/@rippin.app]
+
+Poker Stops [link: https://rippin.app/poker-stops/]
+App [link: https://live.rippin.app/]
+Download [link: https://rippin.app/download/]
+
+Home [link: https://rippin.app/] / Motorcycle meets [link: https://rippin.app/motorcycle-meets/] / Rallies [link: https://rippin.app/motorcycle-meets/rallies/] / California
+
+California rallies
+
+Motorcycle rallies in California, 2027.
+
+3 upcoming rallies in California on the Rippin' map, 0 in the next 30 days. The rallies, bike weeks, bike fests and motorcycle festivals on the Rippin' map, from the big national names to the small-town weekends, by state and by month. Plan your season here, then RSVP in the app so your crew knows you're going.
+
+Upcoming
+
+3
+
+Next 30 days
+
+0
+
+Towns
+
+3
+
+To find them
+
+Free
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+In short
+- Every rallies listing in California on the Rippin' map
+- Updated live from the app
+- Sort by distance from you
+- RSVP and see who's going in the app
+- Post your own for free
+
+Free on iPhone and Android [link: https://rippin.app/download/]. No credit card.
+
+Rallies in every state [link: https://rippin.app/motorcycle-meets/rallies/]Every California meet [link: https://rippin.app/motorcycle-meets/california/]California rallies and events [link: https://rippin.app/states/california/motorcycle-events/]California biker bars and stops [link: https://rippin.app/motorcycle-stops/california/]
+
+Coming up
+
+Upcoming rallies and bike weeks in California.
+
+Sort by distance from me
+- Wed, Mar 24 · Time TBA Death Valley Noobs Rally 2027 Panamint Springs [link: https://rippin.app/motorcycle-meets/event/death-valley-noobs-rally-2027-panamint-springs-resort-camping-rally-120-camper-cap-registration-jan-3-feb-15-panamint-springs-ca/] RSVP in the app [link: https://rippin.app/meet/e73054a2-a163-40f6-97f7-5a076fb8b57e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=e73054a2-a163-40f6-97f7-5a076fb8b57e]
+- Wed, Jun 16 · Time TBA CMA National West Rally 2027 Angels Camp [link: https://rippin.app/motorcycle-meets/event/cma-national-west-rally-2027-2465-gun-club-rd-angels-camp-ca/] RSVP in the app [link: https://rippin.app/meet/f3ce989f-505f-4422-bb55-f47452b8e653?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f3ce989f-505f-4422-bb55-f47452b8e653]
+- Fri, Oct 22 · Time TBA 2027 Wild Card Rally at ZAKAR Mojave [link: https://rippin.app/motorcycle-meets/event/2027-wild-card-rally-at-zakar-zakar-mojave-mojave-ca/] RSVP in the app [link: https://rippin.app/meet/c63b5f47-0f76-4cb1-a425-7f1b64180662?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=c63b5f47-0f76-4cb1-a425-7f1b64180662]
+
+March 2027: 1 · June 2027: 1 · October 2027: 1. Every listing opens on the live map [link: https://live.rippin.app/meets].
+
+Where
+
+Towns with rallies in California.
+- Angels Camp 1
+- Mojave 1
+- Panamint Springs 1
+
+Next door
+
+Rallies in nearby states.
+- Mon, Jan 18 · Time TBA St. George Rally (eveRide January 2027) St. George, UT [link: https://rippin.app/motorcycle-meets/event/st-george-rally-everide-january-2027-st-george-ut/] RSVP in the app [link: https://rippin.app/meet/d2238e08-4485-4291-bba6-52aa454c573e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=d2238e08-4485-4291-bba6-52aa454c573e]
+- Mon, Feb 22 · Time TBA February 22-27, 2027 St. George Rally (eveRide) St. George, UT [link: https://rippin.app/motorcycle-meets/event/february-22-27-2027-st-george-rally-everide-everide-moto-mansion-st-george-ut/] RSVP in the app [link: https://rippin.app/meet/68ac7bc1-6e86-4a96-8298-406e3a87117d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=68ac7bc1-6e86-4a96-8298-406e3a87117d]
+- Fri, Mar 26 · Time TBA Cave Creek Bike Week 2027 Cave Creek, AZ [link: https://rippin.app/motorcycle-meets/event/cave-creek-bike-week-2027-the-hideaway-grill-6746-e-cave-creek-rd-cave-creek-az/] RSVP in the app [link: https://rippin.app/meet/35d513a7-e738-4d98-96cd-e57616d95891?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=35d513a7-e738-4d98-96cd-e57616d95891]
+- Wed, Mar 31 · Time TBA Arizona Bike Week 2027 (30th Anniversary) Scottsdale, AZ [link: https://rippin.app/motorcycle-meets/event/arizona-bike-week-2027-30th-anniversary-westworld-of-scottsdale-scottsdale-az/] RSVP in the app [link: https://rippin.app/meet/2216ef20-c764-4b50-8c26-5c2e6da1bf83?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2216ef20-c764-4b50-8c26-5c2e6da1bf83]
+- Thu, Apr 15 · Time TBA Spring Heat H.O.G. Touring Rally 2027 Washington, UT [link: https://rippin.app/motorcycle-meets/event/spring-heat-h-o-g-touring-rally-2027-washington-ut-to-scottsdale-az-washington-ut/] RSVP in the app [link: https://rippin.app/meet/8f1f2213-8081-4496-be42-68868d996d5d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=8f1f2213-8081-4496-be42-68868d996d5d]
+- Wed, Apr 21 · Time TBA Mayhem Motorcycle Rally - Bullhead River Run 2027 (7th Annual) Bullhead City, AZ [link: https://rippin.app/motorcycle-meets/event/mayhem-motorcycle-rally-bullhead-river-run-2027-7th-annual-bullhead-city-bullhead-city-az/] RSVP in the app [link: https://rippin.app/meet/c0cd2679-f1e7-487b-b7ae-75da7482f667?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=c0cd2679-f1e7-487b-b7ae-75da7482f667]
+- Fri, May 14 · Time TBA Thunder-Rode BikeFest 2027 Kingman, AZ [link: https://rippin.app/motorcycle-meets/event/thunder-rode-bikefest-2027-thunder-rode-motorcycle-accessories-kingman-az/] RSVP in the app [link: https://rippin.app/meet/f01adf49-e2a2-4802-8511-9148132378c7?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f01adf49-e2a2-4802-8511-9148132378c7]
+- Fri, May 28 · Time TBA 50th Anniversary Fossil Rally Fossil, OR [link: https://rippin.app/motorcycle-meets/event/50th-anniversary-fossil-rally-bear-hollow-campground-fossil-or/] RSVP in the app [link: https://rippin.app/meet/f7a415ec-a54c-40a9-a84a-29ea4ec6090e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f7a415ec-a54c-40a9-a84a-29ea4ec6090e]
+- Fri, Jun 11 · Time TBA Great Northwest H.O.G. Rally 2027 Tigard, OR [link: https://rippin.app/motorcycle-meets/event/great-northwest-h-o-g-rally-2027-tigard-tigard-or/] RSVP in the app [link: https://rippin.app/meet/2a958e2d-1f24-4953-b9d7-65560edb215a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2a958e2d-1f24-4953-b9d7-65560edb215a]
+- Thu, Jun 24 · Time TBA BMWRO Ride Oregon Rally 2027 John Day, OR [link: https://rippin.app/motorcycle-meets/event/bmwro-ride-oregon-rally-2027-grant-county-fairgrounds-area-john-day-or/] RSVP in the app [link: https://rippin.app/meet/43699ab6-d86e-430f-ba72-07f76fc21516?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=43699ab6-d86e-430f-ba72-07f76fc21516]
+- Nevada [link: https://rippin.app/motorcycle-meets/nevada/] 1
+- Utah [link: https://rippin.app/motorcycle-meets/rallies/utah/] 4
+- Arizona [link: https://rippin.app/motorcycle-meets/rallies/arizona/] 4
+- Oregon [link: https://rippin.app/motorcycle-meets/rallies/oregon/] 3
+
+Good to know
+
+Before you go.
+
+Want the yearly rally calendar for your state, with when each one usually happens? Every state has one: start with riding guides by state [link: https://rippin.app/states/]. Riding in California the rest of the year? See the California riding guide [link: https://rippin.app/states/california/].
+
+FAQ
+
+Questions riders ask.
+
+Where are the motorcycle rallies in California?
+The next ones on the Rippin' map: Death Valley Noobs Rally 2027 (Wed, Mar 24, Panamint Springs); CMA National West Rally 2027 (Wed, Jun 16, Angels Camp); 2027 Wild Card Rally at ZAKAR (Fri, Oct 22, Mojave). This page lists all 3, in 3 towns.
+When are rallies in California?
+By month: March 2027: 1 · June 2027: 1 · October 2027: 1.
+What are the biggest motorcycle rallies in the US?
+The Sturgis Motorcycle Rally in South Dakota every August, Daytona Bike Week in Florida in March and Laconia Motorcycle Week in New Hampshire in June are the best known. Brand and club rallies (BMW, V-Strom, Gold Wing and others) draw riders from across the country too.
+When is rally season?
+Spring through fall. Florida and the desert Southwest run rallies in winter and early spring; the North and Mountain West run from June to September.
+Do I need tickets for a motorcycle rally?
+It depends. Many bike weeks are free to walk around, with paid concerts and campgrounds. Club and brand rallies usually charge a registration fee. Check each listing.
+
+Find rallies near you in California.
+
+Download Rippin' free, open Meets, and see what's near you with who's going.
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+Free on iPhone and Android. How Rippin' works [link: https://rippin.app/how-it-works/]
+
+[image: QR code that opens the Rippin' download page | https://rippin.app/assets/home/download-qr.svg]
+On a computer? Scan with your phone.
+
+Rippin' [link: https://rippin.app/]
+Get rewarded for rippin'.
+
+About [link: https://rippin.app/about/]
+Goal [link: https://rippin.app/van/#founder]
+How it works [link: https://rippin.app/how-it-works/]
+Features [link: https://rippin.app/features/]
+Best free motorcycle app [link: https://rippin.app/best-free-motorcycle-app/]
+Rides by state [link: https://rippin.app/states/]
+Motorcycle meets [link: https://rippin.app/motorcycle-meets/]
+Bike nights [link: https://rippin.app/motorcycle-meets/bike-nights/]
+Motorcycle rallies [link: https://rippin.app/motorcycle-meets/rallies/]
+Motorcycle track days [link: https://rippin.app/motorcycle-meets/track-days/]
+Motorcycle stops [link: https://rippin.app/motorcycle-stops/]
+Arizona riders [link: https://rippin.app/arizona/]
+Blog [link: https://rippin.app/blog/]
+Rides [link: https://rippin.app/motorcycle-rides/]
+Built by riders [link: https://rippin.app/community/]
+Merch [link: https://rippin.shop/]
+Partners [link: https://rippin.app/partners/]
+Ambassadors [link: https://rippin.app/ambassadors/]
+Advertise [link: https://rippin.app/advertise/]
+Gear drop rules [link: https://rippin.app/gear-drops/rules/]
+Instagram [link: https://www.instagram.com/rippin.app/]
+Support [link: https://rippin.app/support/]
+Privacy [link: https://rippin.app/privacy/]
+Terms [link: https://rippin.app/terms/]

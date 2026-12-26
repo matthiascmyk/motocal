@@ -1,0 +1,190 @@
+URL: https://www.pozoriders.com/events-1-1-1/event-one-rg2bh-mx2wm-3ea3j-khawa
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days ccma-new-years-hangover-ride-2027-01-01
+Title: Hangover Ride - Pozo **POSTPONED** — CCMA | Pozo Riders | Central Coast Trail Riders Association
+
+== Page metadata ==
+og:title: Hangover Ride - Pozo **POSTPONED** — CCMA | Pozo Riders | Central Coast Trail Riders Association
+og:url: https://www.pozoriders.com/events-1-1-1/event-one-rg2bh-mx2wm-3ea3j-khawa
+og:description: **POSTPONED**Hangover Ride - New Year’s Day (weather cancel).  CCMA NEW YEAR’S DAY RIDE “HANGOVER RIDE” DATE: TBD NAVAJO FLAT STAGING AREA (REDHILL RD. OFF HWY 58)  &nbsp; COST&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $60 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
+og:image: http://static1.squarespace.com/static/6a7b217e0f90e83040d087c5/6a7b304b34f24473bd296aa1/6a7b304b34f24473bd296aa6/1798211447367/Postponed+Hangover+Ride+Poster.png?format=1500w
+twitter:image: http://static1.squarespace.com/static/6a7b217e0f90e83040d087c5/6a7b304b34f24473bd296aa1/6a7b304b34f24473bd296aa6/1798211447367/Postponed+Hangover+Ride+Poster.png?format=1500w
+description:  **POSTPONED**Hangover Ride - New Year’s Day (weather cancel).  CCMA NEW YEAR’S DAY RIDE “HANGOVER RIDE” DATE: TBD NAVAJO FLAT STAGING AREA (REDHILL RD. OFF HWY 58)  &nbsp; COST&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $60 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -Includes: -CCMA membership, Event T-Shirt  YOUTH RIDE FREE  TRI TIP BBQ&nbsp; LUNCH - $15 &nbsp; &nbsp; Sign Up 8:00 a.m-10:30 a.m. &nbsp; Rider’s Meeting 10:30 a.m. &nbsp; RIDE STARTS AT&nbsp; 11:00 a.m., ENDS 1:00 p.m. &nbsp; Youth Ride&nbsp; (starts at the end of Adult Ride) &nbsp; BBQ&nbsp;&nbsp; 1:30 p.m. &nbsp; Awards Ceremony after BBQ &nbsp; +++++Dennis Law is looking for event volunteers+++++++++ Contact him at     Dennisdlaw1@gmail.com     or phone 805-801-8829  
+
+== Structured event data (JSON-LD) ==
+{
+ "name": "Hangover Ride - Pozo **POSTPONED** — CCMA | Pozo Riders | Central Coast Trail Riders Association",
+ "startDate": "2027-01-01T08:00:00-0800",
+ "endDate": "2027-01-01T14:00:00-0800",
+ "image": [
+  "http://static1.squarespace.com/static/6a7b217e0f90e83040d087c5/6a7b304b34f24473bd296aa1/6a7b304b34f24473bd296aa6/1798211447367/Postponed+Hangover+Ride+Poster.png?format=1500w"
+ ],
+ "location": {
+  "name": "Navajo Flat Campground",
+  "address": "11156 Red Hill Road\nSanta Margarita, California, 93453\nUnited States",
+  "@context": "http://schema.org",
+  "@type": "Place"
+ },
+ "@context": "http://schema.org",
+ "@type": "Event"
+}
+
+== Page text ==
+[link: https://www.pozoriders.com/events-1-1-1]
+
+POSTPONED: The Hangover Ride scheduled for New Year’s Day is POSTPONED due to impending weather.
+
+Skip to Content
+
+Open Menu
+Close Menu
+
+CCMA | Pozo Riders | Central Coast Trail Riders Association [link: https://www.pozoriders.com/]
+
+Home
+[link: https://www.pozoriders.com/]
+
+Calendar
+[link: https://www.pozoriders.com/events-1-1-1]
+
+Volunteer
+[link: https://www.pozoriders.com/volunteer]
+
+Contact
+[link: https://www.pozoriders.com/contact]
+
+Donate
+[link: https://www.pozoriders.com/donations-1]
+
+( 0 )
+
+[link: https://www.pozoriders.com/cart]
+
+Cart
+
+( 0 )
+
+[link: https://www.pozoriders.com/cart]
+
+Open Menu
+Close Menu
+
+CCMA | Pozo Riders | Central Coast Trail Riders Association [link: https://www.pozoriders.com/]
+
+Home
+[link: https://www.pozoriders.com/]
+
+Calendar
+[link: https://www.pozoriders.com/events-1-1-1]
+
+Volunteer
+[link: https://www.pozoriders.com/volunteer]
+
+Contact
+[link: https://www.pozoriders.com/contact]
+
+Donate
+[link: https://www.pozoriders.com/donations-1]
+
+( 0 )
+
+[link: https://www.pozoriders.com/cart]
+
+Cart
+
+( 0 )
+
+[link: https://www.pozoriders.com/cart]
+
+Home
+
+[link: https://www.pozoriders.com/]
+
+Calendar
+
+[link: https://www.pozoriders.com/events-1-1-1]
+
+Volunteer
+
+[link: https://www.pozoriders.com/volunteer]
+
+Contact
+
+[link: https://www.pozoriders.com/contact]
+
+Donate
+
+[link: https://www.pozoriders.com/donations-1]
+
+Back to All Events [link: https://www.pozoriders.com/events-1-1-1]
+
+Hangover Ride - Pozo **POSTPONED**
+
+-
+Friday, January 1, 2027
+
+-
+
+8:00 AM
+
+2:00 PM
+
+-
+Navajo Flat Campground
+11156 Red Hill Road
+Santa Margarita, California, 93453
+United States
+(map) [link: http://maps.google.com/?q=11156%20Red%20Hill%20Road%20Santa%20Margarita,%20California,%2093453%20United%20States]
+
+-
+Google Calendar [link: http://www.google.com/calendar/event?action=TEMPLATE&text=Hangover%20Ride%20-%20Pozo%20**POSTPONED**&dates=20270101T160000Z/20270101T220000Z&location=11156%20Red%20Hill%20Road%2C%20Santa%20Margarita%2C%20California%2C%2093453%2C%20United%20States]
+
+ICS [link: https://www.pozoriders.com/events-1-1-1/event-one-rg2bh-mx2wm-3ea3j-khawa?format=ical]
+
+CCMA NEW YEAR’S DAY RIDE
+“HANGOVER RIDE”
+** POSTPONED**
+NAVAJO FLAT STAGING AREA
+(REDHILL RD. OFF HWY 58)
+
+COST $60
+-Includes: -CCMA membership,
+Event T-Shirt
+
+YOUTH RIDE FREE
+
+TRI TIP BBQ
+LUNCH - $15
+
+Sign Up 8:00 a.m-10:30 a.m.
+
+Rider’s Meeting 10:30 a.m.
+
+RIDE STARTS AT 11:00 a.m. , ENDS 1:00 p.m.
+
+Youth Ride
+(starts at the end of Adult Ride)
+
+BBQ 1:30 p.m.
+
+Awards Ceremony after BBQ
+
++++++Dennis Law is looking for event volunteers+++++++++
+Contact him at Dennisdlaw1@gmail.com [link: mailto:Dennisdlaw1@gmail.com] or phone 805-801-8829
+
+Previous
+Previous
+November 7
+2 Day Ride: Mt Pinos. Camping at Chuchupate
+
+[link: https://www.pozoriders.com/events-1-1-1/2-day-ride-mt-pinos-camping-at-chuchupate]
+
+CCMA
+
+centralcoastmoto@gmail.com
+
+[link: http://www.instagram.com/centralcoastmoto]
+
+[link: https://www.facebook.com/pozoriders]
+
+P.O. Box 1586 Paso Robles, CA 93446

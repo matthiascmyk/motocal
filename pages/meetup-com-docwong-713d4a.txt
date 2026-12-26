@@ -1,0 +1,322 @@
+URL: https://www.meetup.com/docwong
+Final URL: https://www.meetup.com/docwong/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source doc-wong (organizer)
+Title: Doc Wong Riding Clinics-SF Bay Area | Meetup
+
+== Page metadata ==
+description: The ever popular Doc Wong (free) Riding Clinics have been going non-stop for the last 22 years and this Meetup Group is an extension of that. &nbsp;I now have had over 22,000 riders attending my various events during that time!!! &nbsp;This is a community meeting place for all those who have attende
+og:title: Doc Wong Riding Clinics-SF Bay Area | Meetup
+og:description: The ever popular Doc Wong (free) Riding Clinics have been going non-stop for the last 22 years and this Meetup Group is an extension of that. &nbsp;I now have had over 22,000 riders attending my various events during that time!!! &nbsp;This is a community meeting place for all those who have attende
+og:url: https://www.meetup.com/docwong/
+og:image: https://secure.meetupstatic.com/photos/event/c/e/3/d/600_477892797.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/c/e/3/d/600_477892797.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Doc Wong Street Riding Clinic!",
+  "url": "https://www.meetup.com/docwong/events/317804402/",
+  "description": "You're invited to:\n\nDoc Wong Street Riding Clinic - January 17, 2027 Sun!\n\nYou're invited to:\n\nDoc Wong Riding Clinic: **“Cornering Confidence - Stable Body Position and Anchor Points“** Sunday, January 17 9am-2:30pm\n\nWhen: January 17, 2027! 9am-2:30pm\nWhere: Full Motion Chiropractic [http://tinyurl.com/6vp36k3](http://tinyurl.com/6vp36k3)\nCarlmont Shopping Center (Next to Baskin Robbins)\n1021 Alameda De Las Pulgas\nBelmont, CA 94002\nHow to register: just e-mail me at: docwong@aol.com\nCost: $0.00\n\nI'm very excited about this month's topic! It's a key topic designed to not only improve your riding skills resulting in being a better, smoother and faster rider, but to also make you a safer rider!\n\nI am also proud to say that thanks to all our riders and our ride volunteers, that the Doc Wong Riding Clinics have been going nonstop for 32 years and helping over 60,000 riders!\n\nRide street, ride track, ride dirt, trials.....ride.....well!\n\nDoc Wong\nFull Motion Chiropractic\nCarlmont Shopping Center\n1021 Alameda De Las Pulgas\nBelmont, CA 94002\nwww.docwong.com\n\nTo get the latest announcements on my Riding Clinics subscribe to the Doc-Ride Mail-list!\nEmail me at [docwong@aol.com](docwong@aol.com) to subscribe to the email list.\nGo to: [www.docwong.com](www.docwong.com) for\n--more info of my other motorcycling clinics [http://www.docwong.com/st-clinc/index.htm](http://www.docwong.com/st-clinc/index.htm)\n--Back Exercises that I recommend everyone do [http://www.docwong.com/health/stretch/index.htm](http://www.docwong.com/health/stretch/index.htm)\n--\"Doc Wong Crashes\" [http://www.docwong.com/st-clinc/crash-1.htm](http://www.docwong.com/st-clinc/crash-1.htm)\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\n\nDr. Harry Wong, a prominent Belmont chiropractor and extremely knowledgeable sport rider, is holding a monthly series of Motorcycle Riding Clinics. These seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.\n\nThe Doc Wong Riding Clinics are now in it's 32nd year!\n\nPURPOSE: Enhance your riding skills, increase your enjoyment, and learn better riding survival reflexes.\n\nThese seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.\n\nTYPE OF MOTORCYCLE: If it has 2 wheels and a motor, you're invited.\n\nSKILL LEVEL REQUIRED: The bottom line is that if you can safely negotiate the mountainous roads off Skyline Blvd, then you do have the minimum skills for the ride. Since these are not fast sport rides, any reasonably competent rider should be able to participate. We recommend that you be comfortable with your bike and knowledgeable about your (and your bike's) limitations and capabilities. If you have been riding for at least six months you've probably got the minimum level of expertise required.\n\nEQUIPMENT REQUIRED: A motorcycle in good mechanical condition, helmet,gloves, heavy jacket (leather or heavy material), heavy pants, boots...in other words, sensible riding attire. If you show up in shorts, tank top, Oakley blades and flip flops on your feet, you _may_be invited to go home. You must also have a valid motorcycle license and insurance. Full leathers are encouraged but not required. You are responsible for your own safety.\n\nWORKSHOP FORMAT: (Each month is a different riding skills topic)\n\n1. Meet at Doc Wong's chiropractic office in Carlmont Shopping Center at 9 AM. After signing wavers, Doc Wong gives an hour lecture on the day's riding topic. He'll also go over Riding Within Your Abilities, Group Riding, and Road Manners. You'll be asked to fill out an optional survey for riding feedback and health issues. Then we will be split up into small groups with ride leader volunteers to lead you thru the hills.\n2. The Ride: You can ride at a slower pace, you don't need to feel like you have to keep up with the riders in front of you.\n\nWe'll have volunteer ride leaders leading you on the route thru the hills. Those riders will be designated to you prior to beginning the ride. As volunteer riders, they are often very willing to help you in any way they can. So feel free to ask them questions on riding, the route, etc.\n\nWe try to ride at a moderate pace, and we hold the speed down on the straights to allow slower riders to catch up. We stop at any intersection where we're turning off to another road and we don'tcontinue until everyone has arrived.\n\nWe'll try to make rest stops long enough so that the slower riders will get a rest, too.\n\nFrom Dr. Wong's office up to Woodside Road, up Kings Mountain Road, down Tunitas Creek Road and a short stop at the San Gregorio Road. Continue on Stage Road to the town of Pescadero to Cloverdale, Gazos Creek Road to Hwy 1. Then down Hwy 1 to Davenport for lunch. After lunch, it's south on Highway 1 to Bonny Doone Road, right on Smith Grade to Empire Grade, down Jamison Creek Road to Boulder Creek, then up Hwy 9 to the corner of Hwy 9 and Skyline at the rest stop for a final meeting. After our meeting and bull session, the group breaks up and everyone is on their own. Hope you can find your way home from there!",
+  "startDate": "2027-01-17T17:00:00.000Z",
+  "endDate": "2027-01-17T22:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Full Motion Chiropractic",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Belmont",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "1021 Alameda de las Pulgas, Belmont, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Doc Wong Riding Clinics-SF Bay Area",
+   "url": "https://www.meetup.com/docwong/"
+  },
+  "performer": "Doc Wong Riding Clinics-SF Bay Area"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Doc Wong Riding Clinics-SF Bay Area cover photo | https://secure.meetupstatic.com/photos/event/c/e/3/d/clean_477892797.webp]
+
+Doc Wong Riding Clinics-SF Bay Area [link: https://www.meetup.com/docwong/]
+
+4.8 • 975 ratings [link: https://www.meetup.com/docwong/feedback-overview/]
+
+Belmont, CA, US [link: https://www.meetup.com/find/us--ca--belmont/]
+
+1,879 members [link: https://www.meetup.com/docwong/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/docwong/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/docwong/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/docwong/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/docwong/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/docwong/discussions/]
+
+About us
+
+The ever popular Doc Wong (free) Riding Clinics have been going non-stop for the last 22 years and this Meetup Group is an extension of that. I now have had over 22,000 riders attending my various events during that time!!! This is a community meeting place for all those who have attended or want to attend any of my Doc Wong (FREE) Motorcycle Riding Clinics.
+
+The purpose is to help you improve your Cornering Confidence and to create a Doc Wong Riding Clinic Community where we can share ideas, improve your riding and go on some awesome rides. Also, please note that while there may be only 10 or so signups for an event, don't be surprised to see 50 riders present at the event as many riders find out about my clinics thru other sources.
+
+1. Find out and sign up for any of the different clinics and activities we have.
+
+2. Volunteers can meet and coordinate.
+
+3. Ask questions about riding tips and questions.
+
+4. Create meetups for day and multi-day rides and tours.
+
+Type of bikes: Sport Bikes, Cruisers, Dual Sport bikes, Dirt Bikes...any bikes are welcome. Experience levels from beginner to advanced. I personally own all of these different types of bikes and love riding them all! Riders feel free to create your own rides in addition to the ones I organize. If you want to improve your riding, come to some awesome riding activities and meet other riders in a fun environment, then please join! The goal is to have more confidence while cornering, making motorcycling more fun and safe!
+
+Doc Wong
+
+www.docwong.com [link: http://www.docwong.com/]
+
+www.fullmotionchiro.com
+
+Upcoming events
+
+1
+
+See all [link: https://www.meetup.com/docwong/events/]
+
+-
+[image: Doc Wong Street Riding Clinic! | https://secure.meetupstatic.com/photos/event/c/e/3/d/highres_477892797.jpeg] Doc Wong Street Riding Clinic! Sun, Jan 17, 2027 · 9:00 AM PST Full Motion Chiropractic, 1021 Alameda de las Pulgas, Belmont, CA, US You're invited to:
+Doc Wong Street Riding Clinic - January 17, 2027 Sun!
+You're invited to:
+Doc Wong Riding Clinic: “Cornering Confidence - Stable Body Position and Anchor Points“ Sunday, January 17 9am-2:30pm
+When: January 17, 2027! 9am-2:30pm
+Where: Full Motion Chiropractic http://tinyurl.com/6vp36k3 [link: https://www.meetup.com/docwong/events/317804402/?eventOrigin=group_upcoming_events]
+
+Carlmont Shopping Center (Next to Baskin Robbins)
+
+1021 Alameda De Las Pulgas
+
+Belmont, CA 94002
+
+How to register: just e-mail me at: docwong@aol.com
+
+Cost: $0.00
+
+I'm very excited about this month's topic! It's a key topic designed to not only improve your riding skills resulting in being a better, smoother and faster rider, but to also make you a safer rider!
+
+I am also proud to say that thanks to all our riders and our ride volunteers, that the Doc Wong Riding Clinics have been going nonstop for 32 years and helping over 60,000 riders!
+
+Ride street, ride track, ride dirt, trials.....ride.....well!
+
+Doc Wong
+
+Full Motion Chiropractic
+
+Carlmont Shopping Center
+
+1021 Alameda De Las Pulgas
+
+Belmont, CA 94002
+
+www.docwong.com
+
+To get the latest announcements on my Riding Clinics subscribe to the Doc-Ride Mail-list!
+
+Email me at docwong@aol.com [link: mailto:docwong@aol.com] to subscribe to the email list.
+
+Go to: www.docwong.com [link: http://www.docwong.com/] for
+
+--more info of my other motorcycling clinics http://www.docwong.com/st-clinc/index.htm [link: http://www.docwong.com/st-clinc/index.htm]
+
+--Back Exercises that I recommend everyone do http://www.docwong.com/health/stretch/index.htm [link: http://www.docwong.com/health/stretch/index.htm]
+
+--"Doc Wong Crashes" http://www.docwong.com/st-clinc/crash-1.htm [link: http://www.docwong.com/st-clinc/crash-1.htm]
+
+------------------------------------------------------------------------------------------
+
+Dr. Harry Wong, a prominent Belmont chiropractor and extremely knowledgeable sport rider, is holding a monthly series of Motorcycle Riding Clinics. These seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.
+
+The Doc Wong Riding Clinics are now in it's 32nd year!
+
+PURPOSE: Enhance your riding skills, increase your enjoyment, and learn better riding survival reflexes.
+
+These seminars are FREE, and consist of a one hour lecture followed by a three hour group ride in the beautiful Santa Cruz mountains.
+
+TYPE OF MOTORCYCLE: If it has 2 wheels and a motor, you're invited.
+
+SKILL LEVEL REQUIRED: The bottom line is that if you can safely negotiate the mountainous roads off Skyline Blvd, then you do have the minimum skills for the ride. Since these are not fast sport rides, any reasonably competent rider should be able to participate. We recommend that you be comfortable with your bike and knowledgeable about your (and your bike's) limitations and capabilities. If you have been riding for at least six months you've probably got the minimum level of expertise required.
+
+EQUIPMENT REQUIRED: A motorcycle in good mechanical condition, helmet,gloves, heavy jacket (leather or heavy material), heavy pants, boots...in other words, sensible riding attire. If you show up in shorts, tank top, Oakley blades and flip flops on your feet, you _may_be invited to go home. You must also have a valid motorcycle license and insurance. Full leathers are encouraged but not required. You are responsible for your own safety.
+
+WORKSHOP FORMAT: (Each month is a different riding skills topic)
+- Meet at Doc Wong's chiropractic office in Carlmont Shopping Center at 9 AM. After signing wavers, Doc Wong gives an hour lecture on the day's riding topic. He'll also go over Riding Within Your Abilities, Group Riding, and Road Manners. You'll be asked to fill out an optional survey for riding feedback and health issues. Then we will be split up into small groups with ride leader volunteers to lead you thru the hills.
+- The Ride: You can ride at a slower pace, you don't need to feel like you have to keep up with the riders in front of you.
+
+We'll have volunteer ride leaders leading you on the route thru the hills. Those riders will be designated to you prior to beginning the ride. As volunteer riders, they are often very willing to help you in any way they can. So feel free to ask them questions on riding, the route, etc.
+
+We try to ride at a moderate pace, and we hold the speed down on the straights to allow slower riders to catch up. We stop at any intersection where we're turning off to another road and we don'tcontinue until everyone has arrived.
+
+We'll try to make rest stops long enough so that the slower riders will get a rest, too.
+
+From Dr. Wong's office up to Woodside Road, up Kings Mountain Road, down Tunitas Creek Road and a short stop at the San Gregorio Road. Continue on Stage Road to the town of Pescadero to Cloverdale, Gazos Creek Road to Hwy 1. Then down Hwy 1 to Davenport for lunch. After lunch, it's south on Highway 1 to Bonny Doone Road, right on Smith Grade to Empire Grade, down Jamison Creek Road to Boulder Creek, then up Hwy 9 to the corner of Hwy 9 and Skyline at the rest stop for a final meeting. After our meeting and bull session, the group breaks up and everyone is on their own. Hope you can find your way home from there!
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/4/9/3/thumb_5001651.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/d/f/b/thumb_325724539.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/c/1/a/thumb_322519482.jpeg?w=48]
+
+6 attendees
+
+Past events
+
+695
+
+See all [link: https://www.meetup.com/docwong/events/past/]
+
+-
+[image: Doc Wong Street Riding Clinic! | https://secure.meetupstatic.com/photos/event/c/e/3/d/highres_477892797.jpeg] Doc Wong Street Riding Clinic! Sun, Nov 8 · 9:00 AM PST Full Motion Chiropractic, 1021 Alameda de las Pulgas, Belmont, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/4/9/3/thumb_5001651.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/f/d/5/thumb_300844053.jpeg?w=48] 3 attendees [link: https://www.meetup.com/docwong/events/317036568/?eventOrigin=group_past_events]
+
+-
+[image: Doc Wong Street Riding Clinic! | https://secure.meetupstatic.com/photos/event/c/e/3/d/highres_477892797.jpeg] Doc Wong Street Riding Clinic! Sun, Oct 18 · 9:00 AM PDT Full Motion Chiropractic, 1021 Alameda de las Pulgas, Belmont, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/4/9/3/thumb_5001651.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/d/f/b/thumb_325724539.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/2/c/9/a/thumb_315071418.jpeg?w=48] 6 attendees [link: https://www.meetup.com/docwong/events/316541050/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user Doc Wong | https://secure.meetupstatic.com/photos/member/5/4/9/3/highres_5001651.jpeg?w=96] [link: https://www.meetup.com/docwong/members/?op=leaders]
+Doc Wong and 3 others [link: https://www.meetup.com/docwong/members/?op=leaders] Message
+
+Members
+1,879
+See all [link: https://www.meetup.com/docwong/members/]
+
+J [link: https://www.meetup.com/docwong/members/]
+
+V [link: https://www.meetup.com/docwong/members/]
+
+M [link: https://www.meetup.com/docwong/members/]
+
+P [link: https://www.meetup.com/docwong/members/]
+
+I [link: https://www.meetup.com/docwong/members/]
+
+N [link: https://www.meetup.com/docwong/members/]
+
+M [link: https://www.meetup.com/docwong/members/]
+
+N [link: https://www.meetup.com/docwong/members/]
+
+D [link: https://www.meetup.com/docwong/members/]
+
+D [link: https://www.meetup.com/docwong/members/]
+
+[image: Photo of the user Clyde Jones | https://secure.meetupstatic.com/photos/member/c/b/a/e/highres_118072142.jpeg?w=96] [link: https://www.meetup.com/docwong/members/]
+
+G [link: https://www.meetup.com/docwong/members/]
+
+Related topics
+
+Motorcycle Riding [link: https://www.meetup.com/find/?keywords=Motorcycle+Riding] Honda Motorcycles [link: https://www.meetup.com/find/?keywords=Honda+Motorcycles] Victory Motorcycles [link: https://www.meetup.com/find/?keywords=Victory+Motorcycles] Sport Bikes [link: https://www.meetup.com/find/?keywords=Sport+Bikes]
+
+Organizers
+
+[image: Photo of the user Doc Wong | https://secure.meetupstatic.com/photos/member/5/4/9/3/highres_5001651.jpeg?w=96] [link: https://www.meetup.com/docwong/members/?op=leaders]
+Doc Wong and 3 others [link: https://www.meetup.com/docwong/members/?op=leaders] Message
+
+Members
+1,879
+See all [link: https://www.meetup.com/docwong/members/]
+
+J [link: https://www.meetup.com/docwong/members/]
+
+V [link: https://www.meetup.com/docwong/members/]
+
+M [link: https://www.meetup.com/docwong/members/]
+
+P [link: https://www.meetup.com/docwong/members/]
+
+I [link: https://www.meetup.com/docwong/members/]
+
+N [link: https://www.meetup.com/docwong/members/]
+
+M [link: https://www.meetup.com/docwong/members/]
+
+N [link: https://www.meetup.com/docwong/members/]
+
+D [link: https://www.meetup.com/docwong/members/]
+
+D [link: https://www.meetup.com/docwong/members/]
+
+[image: Photo of the user Clyde Jones | https://secure.meetupstatic.com/photos/member/c/b/a/e/highres_118072142.jpeg?w=96] [link: https://www.meetup.com/docwong/members/]
+
+G [link: https://www.meetup.com/docwong/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fdocwong%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fdocwong%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

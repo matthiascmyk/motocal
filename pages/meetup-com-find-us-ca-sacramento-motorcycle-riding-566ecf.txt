@@ -1,0 +1,494 @@
+URL: https://www.meetup.com/find/us--ca--sacramento/motorcycle-riding/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source meetup-sacramento-moto (aggregator)
+Title: Find Events & Groups in Sacramento, CA
+
+== Page metadata ==
+description: Find groups in Sacramento, CA to connect with people who share your interests. Join now to attend online or in person events.
+og:title: Find Events & Groups in Sacramento, CA
+og:description: Find groups in Sacramento, CA to connect with people who share your interests. Join now to attend online or in person events.
+og:url: https://www.meetup.com/find/us--ca--sacramento/motorcycle-riding/
+og:image: https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png
+twitter:image: https://secure.meetupstatic.com/next/images/shared/meetup-flyer.png
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Bike Night Meetup @ Cycle Gear in Rancho Cordova",
+  "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763365/",
+  "description": "\\# 🏍️ **Come Join CCMC at Bike Night!** 🏍️\n\nRev up your Tuesday night and join **CCMC** at the **Bike Night Meetup** hosted by **Cycle Gear in Rancho Cordova**!\n\n📅 **Tuesday, January 12, 2027, from 5 p.m. to 7 p.m.**\n\n📍 **Cycle Gear - Rancho Cordova**\n\n🤝 Connect with fellow riders, check out the latest gear, and enjoy a great evening of motorcycles and camaraderie.\n\nWhether you're a longtime rider or a new rider looking to meet the local motorcycle community, everyone is welcome!\n\nWe look forward to seeing you there. Ride safe and come out for a great night with CCMC! 🏍️🔥\n\n\\| \\#CCMC \\#BikeNight \\#CycleGear \\#RanchoCordova \\#MotorcycleCommunity \\#RideWithCCMC \\#TwoWheelsOneFamily \\|",
+  "startDate": "2027-01-13T01:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "10910 Olson Drive",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Rancho Cordova",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "10910 Olson Dr, Rancho Cordova, CA 95670, USA, Rancho Cordova, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Capital City Motorcycle Club Rides and Events",
+   "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/"
+  },
+  "performer": "Capital City Motorcycle Club Rides and Events"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Monthly Business Meeting",
+  "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317806886/",
+  "description": "We usually meet on the first Fridays of the month at 8 p.m. (7:50 p.m. meet and greet), and we schedule an Activity Ride on the second Tuesday of the month, on the third Wednesday we host a Business Meeting (7:50 p.m. meet and greet), and on the fourth Wednesday of the month we host an Activity Ride, and additional rides all throughout the month. Come join us.",
+  "startDate": "2027-01-02T04:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Capital City Motorcycle Club",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2414 13th Street, Sacramento, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Capital City Motorcycle Club Rides and Events",
+   "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/"
+  },
+  "performer": "Capital City Motorcycle Club Rides and Events"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "2027 CCMC Annual New Year Meetup",
+  "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/",
+  "description": "**New Year. New Roads. First Ride of 2027!**\n\nJoin the **Capital City Motorcycle Club** for our first ride of the year as we gather at a local historic restaurant for a delicious breakfast and great fellowship.\n\nWhether you're a longtime member or joining us for the first time, we'd love to have you along for the ride to enjoy a local breakfast.\n\n**KU: 10 am**\n\nBring your appetite, your smile, and your motorcycle. See you there! 🏍️☕🥞",
+  "startDate": "2027-01-01T18:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "2414 13th Street",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2414 13th St, Sacramento, CA 95818, USA, Sacramento, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Capital City Motorcycle Club Rides and Events",
+   "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/"
+  },
+  "performer": "Capital City Motorcycle Club Rides and Events"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Morning Muscle MTB Ride - Tuesday Edition",
+  "url": "https://www.meetup.com/hammerinwheelsmtbclub/events/317763320/",
+  "description": "Join us for a muscle-powered loop around Lake Natoma. Please note that no electric mountain bikes are allowed (unless they leave their batteries at home). The pace will likely average around 10mph but can vary depending on the group.\n\nWe will ride mostly dirt trails around the lake with some short sections of pavement. We will regroup where the trail leaves the dirt in order to keep everyone together. We don't leave riders behind.\n\nThe actual route will be determined at the ride start. We can ride clockwise or counterclockwise around the lake, and there are options like Mississippi Bar if we want to do a few more miles.\n\nWe recommend that you have an intermediate skill level or above. We also recommend you carry at least a water bottle of water and a basic multitool for on-the-trail adjustments and minor repairs. A helmet is required for this ride.\n\nThe ride will start at the Hazel Ave Park And Ride located just South of the Sac State Aquatic Center.",
+  "startDate": "2026-12-29T16:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Hazel Avenue Park & Ride",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Rancho Cordova",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "Nimbus Flt, Rancho Cordova, CA 95670, USA, Rancho Cordova, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "The Hammerin' Wheels Mountain Bike Club",
+   "url": "https://www.meetup.com/hammerinwheelsmtbclub/"
+  },
+  "performer": "The Hammerin' Wheels Mountain Bike Club"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "SAVE THE DATE (weather permitting) WE WILL RIDE",
+  "url": "https://www.meetup.com/adventuredirtriders/events/317811663/",
+  "description": "Location to be determined\nAs long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday.",
+  "startDate": "2027-01-02T16:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Motorcycle Adventure Group",
+   "url": "https://www.meetup.com/adventuredirtriders/"
+  },
+  "performer": "Motorcycle Adventure Group"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Morning Muscle MTB Ride - Thursday Edition",
+  "url": "https://www.meetup.com/hammerinwheelsmtbclub/events/317790841/",
+  "description": "Join us for a muscle-powered loop around Lake Natoma. Please note that no electric mountain bikes are allowed (unless they leave their batteries at home). The pace will likely average around 10mph but can vary depending on the group.\n\nWe will ride mostly dirt trails around the lake with some short sections of pavement. We will regroup where the trail leaves the dirt in order to keep everyone together. We don't leave riders behind.\n\nThe actual route will be determined at the ride start. We can ride clockwise or counterclockwise around the lake, and there are options like Mississippi Bar if we want to do a few more miles.\n\nWe recommend that you have an intermediate skill level or above. We also recommend you carry at least a water bottle of water and a basic multitool for on-the-trail adjustments and minor repairs. A helmet is required for this ride.\n\nThe ride will start at the Hazel Ave Park And Ride located just South of the Sac State Aquatic Center.",
+  "startDate": "2026-12-31T16:30:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-1-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Hazel Avenue Park & Ride",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Rancho Cordova",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "Nimbus Flt, Rancho Cordova, CA 95670, USA, Rancho Cordova, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "The Hammerin' Wheels Mountain Bike Club",
+   "url": "https://www.meetup.com/hammerinwheelsmtbclub/"
+  },
+  "performer": "The Hammerin' Wheels Mountain Bike Club"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "BCBRT Sunday Weekly Team Ride: Cameron Park Loop",
+  "url": "https://www.meetup.com/body-concepts-bicycle-racing-team/events/317737686/",
+  "description": "",
+  "startDate": "2026-12-27T17:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Body Concepts Bicycle Racing Team (members only)",
+   "url": "https://www.meetup.com/body-concepts-bicycle-racing-team/"
+  },
+  "performer": "Body Concepts Bicycle Racing Team (members only)"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "BCBRT Saturday Ride:  Gold River, Folsom, Loomis, Newcastle Loop",
+  "url": "https://www.meetup.com/body-concepts-bicycle-racing-team/events/317725506/",
+  "description": "",
+  "startDate": "2026-12-26T17:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Body Concepts Bicycle Racing Team (members only)",
+   "url": "https://www.meetup.com/body-concepts-bicycle-racing-team/"
+  },
+  "performer": "Body Concepts Bicycle Racing Team (members only)"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "TCC MEMBERSHIP DUES",
+  "url": "https://www.meetup.com/tri-county-cyclists/events/317910281/",
+  "description": "",
+  "startDate": "2027-01-06T15:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-5-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Tri-County Cyclists",
+   "url": "https://www.meetup.com/tri-county-cyclists/"
+  },
+  "performer": "Tri-County Cyclists"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Day Hike (2A) Point Reyes –Limantour Spit (Sacramento Group)   ",
+  "url": "https://www.meetup.com/sacramento-sierra-club/events/317743057/",
+  "description": "Join us for this easy hike out along Limantour Beach to Limantour Spit where we’ll have lunch between the Pacific Ocean and Drake’s Estero. In the past we’ve seen whales, dolphins, Harbor Seals and sea lions. Six to eight miles & 200’ elev. gain (We can add two miles up Muddy Hollow or continue south along the beach for an extra mile.) Bring lunch, water, and money for your driver and optional dinner afterward. Includes a quick stop at the Bovine Bakery on the way to Point Reyes. Meet 0800 at 11th & P. Leader—Tracy Miller, [tecumseh2@att.net](mailto:tecumseh2@att.net) or 916.953.8186.",
+  "startDate": "2027-01-02T16:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-5-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Sacramento Sierra Club",
+   "url": "https://www.meetup.com/sacramento-sierra-club/"
+  },
+  "performer": "Sacramento Sierra Club"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Saturday Run--Tupelo Coffee",
+  "url": "https://www.meetup.com/sacramento-running-meetup/events/317212880/",
+  "description": "Where Are We Headed?\n\nMeeting in the parking lot of the Tupelo Coffee House, we will run east on H Street, through the Union Pacific Railroad tunnel, get up on to the levee, go underneath the H Street/Police Officer Tara O’Sullivan Memorial bridge, then pick up the paved trail that leads to the Sacramento State University campus. At that point, we will cross the Guy West Bridge, and then pick up the American River Recreational Trail, near the 8.0-mile marker. Heading upstream, we will reach the Watt Avenue bridge, cross it, and then go downstream on the other side of the American River. Upon reaching the Guy West Bridge again, participants have the option of choosing to cross the bridge again, therefore repeating the same “loop”, or continuing back on the paved trail to our starting point.\n\nThe distance to the Guy West Bridge, from the starting point, is about 1.5-miles. Each loop, going from the Guy West Bridge to the Watt Avenue bridge, and then back again, is nearly five miles long. Participants can do as many loops as fit their individual training plans.\n\nTypically, someone is there at this location fifteen minutes before the listed starting time should you want to engage in some personal pre-workout stretching.",
+  "startDate": "2027-01-02T16:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-5-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Tupelo Coffee House",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "5700 Elvas Ave, Sacramento, CA 95819, USA, Sacramento, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Buffalo Chips Running Club",
+   "url": "https://www.meetup.com/sacramento-running-meetup/"
+  },
+  "performer": "Buffalo Chips Running Club"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Midtown Farmers Market to SacAnime Photowalk (Candids & Portraits)",
+  "url": "https://www.meetup.com/meetup-group-yqojaaqr/events/317942563/",
+  "description": "Theme: For this walk, we'll focus on taking candid photos and portraits (ask!). This is the day of Sac Anime, so it is a great opportunity to practice your portrait skills on interesting cosplayers.\n\n**If you're a beginner, this walk is a perfect place to practice being less shy about taking portraits of strangers. A lot of the cosplayers are expecting people to ask for their photo.**\n\nFirst walk of the year. Be brave, ask for photos, and interact!\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\nThis is a photo walk starting at the Midtown Farmers' Market (Mike's Camera) to the SAFE Credit Union Convention Center. Keeping it to three hours so it's a moderately paced walk. Might be slightly less or more, depending on the turnout. ----About 4 Miles Total. 3 Hour Walk---\n\nIf you're into photographing random things, street photography, or need practice, this is a great place to do that, as well as meet fellow photographers.\n\nThe path is walking from the Midtown Farmers Market (Mike’s Camera) to the Capitol, then down K Street to the Convention Center. Then return.\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\nThis month, we’re covering the basics. The purpose for this month is to set us up with good photography habits to carry throughout the year. We’ll do this four weeks in a row.\n\n**Jan 9th** \\- Candids & Portraits \\(Practicing taking photos of strangers and interacting with them as well\\)\n**Jan 16th** \\- Exposure Triangle \\(Practicing playing around with different apertures\\, shutter speeds\\, and ISO\\)\n**Jan 23rd - Composition** (Practicing being more intentional in the way we frame our photos)\n**Jan 30th - Clichés** (Test the skills we practiced throughout the month by taking cliché Sacramento photos)\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\nLet me know if you want to borrow a film camera; just bring your own film. Or lmk and I’ll sell you some. I also have a digital point-and-shoot camera for anyone to use.\n\nUnsure of the weather.\n\nIf you have any good ideas for places to do photo walks, let me know",
+  "startDate": "2027-01-09T18:00:00.000Z",
+  "endDate": "",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Mike's Camera",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2200 J St, Sacramento, CA 95816, USA, Sacramento, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Sacramento Shutterbugs",
+   "url": "https://www.meetup.com/meetup-group-yqojaaqr/"
+  },
+  "performer": "Sacramento Shutterbugs"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Saturday Run--Bella Bru Cafe",
+  "url": "https://www.meetup.com/sacramento-running-meetup/events/317074691/",
+  "description": "Bella Bru Café\n5038 Fair Oaks Boulevard\nCarmichael, CA. 95608\n\nWhere Are We Headed?\n\nCollecting as a group in the Bella Bru Cafe parking lot, near the corner of Fair Oaks Boulevard and Arden Way, we will run a half-mile to the entrance of William Pond Park, and th
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+English
+
+Log in Sign up
+
+Events Groups
+
+Motorcycle riding events near Sacramento, CA
+
+Any day
+
+Any size
+
+Any type
+
+Within 18 miles
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64]
+
+All events
+
+[image: people1 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-1-2.webp?w=64]
+
+New Groups
+
+[image: pizza icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pizza.webp?w=64]
+
+Social Activities
+
+[image: toy icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/toy.webp?w=64]
+
+Hobbies & Passions
+
+[image: ball icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/ball.webp?w=64]
+
+Sports & Fitness
+
+[image: tree icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/tree.webp?w=64]
+
+Travel & Outdoor
+
+[image: suitcase icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/suitcase.webp?w=64]
+
+Career & Business
+
+[image: computer icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/computer.webp?w=64]
+
+Technology
+
+[image: building icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/building.webp?w=64]
+
+Community & Environment
+
+[image: world icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/world.webp?w=64]
+
+Identity & Language
+
+[image: videogame icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/videogame.webp?w=64]
+
+Games
+
+[image: dancing icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/dancing.webp?w=64]
+
+Dancing
+
+[image: heart icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/heart.webp?w=64]
+
+Support & Coaching
+
+[image: music icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/music.webp?w=64]
+
+Music
+
+[image: mentalHealth icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/mental-health.webp?w=64]
+
+Health & Wellbeing
+
+[image: painting icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/painting.webp?w=64]
+
+Art & Culture
+
+[image: potion icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/potion.webp?w=64]
+
+Science & Education
+
+[image: cat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/cat.webp?w=64]
+
+Pets & Animals
+
+[image: pray icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pray.webp?w=64]
+
+Religion & Spirituality
+
+[image: writing icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/writing.webp?w=64]
+
+Writing
+
+[image: child icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/child.webp?w=64]
+
+Parents & Family
+
+[image: fist icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/fist.webp?w=64]
+
+Movements & Politics
+
+[image: Bike Night Meetup @ Cycle Gear in Rancho Cordova | https://secure.meetupstatic.com/photos/event/5/2/5/9/highres_537501081.jpeg] Bike Night Meetup @ Cycle Gear in Rancho Cordova Tue, Jan 12, 2027 · 5:00 PM PST by Capital City Motorcycle Club Rides and Events 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=48] 1 attendee [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763365/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: Monthly Business Meeting | https://secure.meetupstatic.com/photos/event/8/9/a/1/highres_493775233.jpeg] Monthly Business Meeting Monthly · Fri, Jan 1, 2027 · 8:00 PM PST by Capital City Motorcycle Club Rides and Events 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/e/5/1/thumb_309228721.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/8/7/b/d/thumb_302614749.jpeg?w=48] 2 attendees [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317806886/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: 2027 CCMC Annual New Year Meetup | https://secure.meetupstatic.com/photos/event/2/d/1/c/highres_537491548.jpeg] 2027 CCMC Annual New Year Meetup Fri, Jan 1, 2027 · 10:00 AM PST by Capital City Motorcycle Club Rides and Events 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/4/1/a/thumb_319966106.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/6/3/b/thumb_326722075.jpeg?w=48] 3 attendees [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+9 seats left [image: Morning Muscle MTB Ride - Tuesday Edition | https://secure.meetupstatic.com/photos/event/2/1/8/1/highres_479708577.jpeg] Morning Muscle MTB Ride - Tuesday Edition Every Tue · Dec 29 · 8:30 AM PST by The Hammerin' Wheels Mountain Bike Club 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/c/8/c/6/thumb_277491398.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/0/2/7/thumb_301384135.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/a/0/3/thumb_254147619.jpeg?w=48] 3 attendees [link: https://www.meetup.com/hammerinwheelsmtbclub/events/317763320/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: SAVE THE DATE (weather permitting) WE WILL RIDE | https://secure.meetupstatic.com/photos/event/a/5/4/a/highres_537162314.jpeg] SAVE THE DATE (weather permitting) WE WILL RIDE Every two weeks on Sat · Jan 2, 2027 · 8:30 AM PST by Motorcycle Adventure Group 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/b/7/thumb_321572439.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/0/2/9/thumb_321341001.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/c/9/c/thumb_318091900.jpeg?w=48] 4 attendees [link: https://www.meetup.com/adventuredirtriders/events/317811663/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: Morning Muscle MTB Ride - Thursday Edition | https://secure.meetupstatic.com/photos/event/2/1/8/1/highres_479708577.jpeg] Morning Muscle MTB Ride - Thursday Edition Every Thu · Dec 31 · 8:30 AM PST by The Hammerin' Wheels Mountain Bike Club 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/c/8/c/6/thumb_277491398.jpeg?w=48] 1 attendee [link: https://www.meetup.com/hammerinwheelsmtbclub/events/317790841/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: BCBRT Sunday Weekly Team Ride: Cameron Park Loop | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-5.webp?w=828] BCBRT Sunday Weekly Team Ride: Cameron Park Loop Every Sun · Dec 27 · 9:00 AM PST by Body Concepts Bicycle Racing Team (members only) 4.9 1 attendee [link: https://www.meetup.com/body-concepts-bicycle-racing-team/events/317737686/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: BCBRT Saturday Ride: Gold River, Folsom, Loomis, Newcastle Loop | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-3.webp?w=828] BCBRT Saturday Ride: Gold River, Folsom, Loomis, Newcastle Loop Every Sat · Dec 26 · 9:00 AM PST by Body Concepts Bicycle Racing Team (members only) 4.9 1 attendee [link: https://www.meetup.com/body-concepts-bicycle-racing-team/events/317725506/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: TCC MEMBERSHIP DUES | https://secure.meetupstatic.com/next/images/fallbacks/redesign/event-cover-1.webp?w=828] TCC MEMBERSHIP DUES Wed, Jan 6, 2027 · 7:00 AM PST by Tri-County Cyclists 4.9 6 attendees [link: https://www.meetup.com/tri-county-cyclists/events/317910281/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+Waitlist [image: Day Hike (2A) Point Reyes –Limantour Spit (Sacramento Group) | https://secure.meetupstatic.com/photos/event/e/7/5/f/highres_537479231.jpeg] Day Hike (2A) Point Reyes –Limantour Spit (Sacramento Group) Sat, Jan 2, 2027 · 8:00 AM PST by Sacramento Sierra Club 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/c/e/4/thumb_321468356.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/a/b/2/thumb_116959122.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/6/5/b/b/thumb_268946043.jpeg?w=48] 30 attendees [link: https://www.meetup.com/sacramento-sierra-club/events/317743057/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: Saturday Run--Tupelo Coffee | https://secure.meetupstatic.com/photos/event/e/1/d/3/highres_536877811.jpeg] Saturday Run--Tupelo Coffee Sat, Jan 2, 2027 · 8:00 AM PST by Buffalo Chips Running Club 4.9 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/6/0/7/c/thumb_259044700.jpeg?w=48] 2 attendees [link: https://www.meetup.com/sacramento-running-meetup/events/317212880/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]
+
+[image: Midtown Farmers Market to SacAnime Photowalk (Candids & Portraits) | https://secure.meetupstatic.com/photos/event/a/a/b/8/highres_537703704.jpeg] Midtown Farmers Market to SacAnime Photowalk (Candids & Portraits) Sat, Jan 9, 2027 · 10:00 AM PST by Sacramento Shutterbugs 5.0 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/c/2/b/8/thumb_322549848.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/0/6/5/thumb_326832389.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/7/7/3/thumb_325762387.jpeg?w=48] 7 attendees [link: https://www.meetup.com/meetup-group-yqojaaqr/events/317942563/?recId=44f10ccf-2969-4774-bbbe-adc123a67db2&recSource=event-search&searchId=d0f71823-eed2-4c82-b4c2-803116659da7&eventOrigin=find_page%24all]

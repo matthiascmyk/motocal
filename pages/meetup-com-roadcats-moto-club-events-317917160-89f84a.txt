@@ -1,0 +1,196 @@
+URL: https://www.meetup.com/roadcats-moto-club/events/317917160/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days roadcats-am-shift-2027-01-16
+Title: AM Shift: morning meetup, Sat, Jan 16, 2027, 9:30 AM | Meetup
+
+== Page metadata ==
+description: Calling all LGBTQIA+ riders and allies! Come join our morning coffee social, meet some friendly Roadcats, and support local business in Long Beach.
+🏳️‍🌈🐈‍⬛🏳️‍⚧️
+
+*Parki
+og:title: AM Shift: morning meetup, Sat, Jan 16, 2027, 9:30 AM   | Meetup
+og:description: Calling all LGBTQIA+ riders and allies! Come join our morning coffee social, meet some friendly Roadcats, and support local business in Long Beach.
+🏳️‍🌈🐈‍⬛🏳️‍⚧️
+
+*Parki
+og:url: https://www.meetup.com/roadcats-moto-club/events/317917160/
+og:image: https://secure.meetupstatic.com/photos/event/5/4/b/6/600_537681686.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/5/4/b/6/600_537681686.jpeg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "VisualArtsEvent",
+ "name": "AM Shift: morning meetup",
+ "url": "https://www.meetup.com/roadcats-moto-club/events/317917160/",
+ "description": "Calling all LGBTQIA+ riders and allies! Come join our morning coffee social, meet some friendly Roadcats, and support local business in Long Beach.\n🏳️‍🌈\ud83d",
+ "startDate": "2027-01-16T09:30:00-08:00",
+ "endDate": "2027-01-16T11:30:00-08:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "image": [
+  "https://secure-content.meetupstatic.com/images/classic-events/537681686/676x676.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537681686/676x507.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537681686/676x380.jpg"
+ ],
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "Dedo Coffee",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Long Beach",
+   "addressRegion": "CA",
+   "addressCountry": "us",
+   "streetAddress": "2156 Pacific Ave, Long Beach, CA 90806, USA, Long Beach, CA"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Roadcats Moto Club",
+  "url": "https://www.meetup.com/roadcats-moto-club/"
+ }
+}
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+AM Shift: morning meetup
+
+[image: Photo of the user Wendy Natividad | https://secure.meetupstatic.com/photos/member/1/f/9/f/thumb_313988095.jpeg?w=64] Hosted by Wendy N. [link: https://www.meetup.com/roadcats-moto-club/events/317917160/attendees/]
+
+[image: Photo of Roadcats Moto Club group | https://secure.meetupstatic.com/photos/event/d/5/3/f/event_530334591.jpeg?w=3840] Roadcats Moto Club [link: https://www.meetup.com/roadcats-moto-club/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64]
+
+Sat, Jan 16, 2027 · 9:30 AM to 11:30 AM PST
+
+[image: pin icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pin.webp?w=64]
+
+Dedo Coffee
+
+2156 Pacific Ave, Long Beach, CA 90806, USA · Long Beach, CA
+
+Event chat
+
+-
+
+[image: Photo of the user Nick M | https://secure.meetupstatic.com/photos/member/d/9/3/a/thumb_312775610.jpeg?w=48]
+
+-
+
+[image: Photo of the user Loni | https://secure.meetupstatic.com/photos/member/a/7/2/9/thumb_324222793.jpeg?w=48]
+
+-
+
+[image: Photo of the user Kira Palmer | https://secure.meetupstatic.com/photos/member/a/3/b/thumb_315662619.jpeg?w=48]
+
+-
+
+[image: +25 | https://secure.meetupstatic.com/next/images/avatar/numberedVariantBg.png?w=48] + 25
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Event chat
+
+-
+
+[image: Photo of the user Nick M | https://secure.meetupstatic.com/photos/member/d/9/3/a/thumb_312775610.jpeg?w=48]
+
+-
+
+[image: Photo of the user Loni | https://secure.meetupstatic.com/photos/member/a/7/2/9/thumb_324222793.jpeg?w=48]
+
+-
+
+[image: Photo of the user Kira Palmer | https://secure.meetupstatic.com/photos/member/a/3/b/thumb_315662619.jpeg?w=48]
+
+-
+
+[image: +25 | https://secure.meetupstatic.com/next/images/avatar/numberedVariantBg.png?w=48] + 25
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+AM Shift: morning meetup
+
+[image: Photo of the user Wendy Natividad | https://secure.meetupstatic.com/photos/member/1/f/9/f/thumb_313988095.jpeg?w=64] Hosted by Wendy N. [link: https://www.meetup.com/roadcats-moto-club/events/317917160/attendees/]
+
+[image: Photo of Roadcats Moto Club group | https://secure.meetupstatic.com/photos/event/d/5/3/f/event_530334591.jpeg?w=3840] Roadcats Moto Club [link: https://www.meetup.com/roadcats-moto-club/]
+
+Details
+
+Calling all LGBTQIA+ riders and allies! Come join our morning coffee social, meet some friendly Roadcats, and support local business in Long Beach.
+
+🏳️‍🌈🐈‍⬛🏳️‍⚧️
+
+Parking Info : There is open street parking in the neighborhood. Adjacent lot is for Northgate Market. Pls make sure sidewalks and driveways remain unobstructed.
+
+🏍️🐈🛵
+
+Related topics
+
+Events in Long Beach, CA [link: https://www.meetup.com/find/us--ca--long-beach/]
+Scooter
+
+Coffee
+
+Friends & Supporters of LGBT/GLBT
+
+LGBTQIA
+
+Motorcycles
+
+Report event
+
+You may also like
+See all
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Froadcats-moto-club%2Fevents%2F317917160%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Froadcats-moto-club%2Fevents%2F317917160%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

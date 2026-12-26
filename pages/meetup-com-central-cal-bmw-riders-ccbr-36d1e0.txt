@@ -1,0 +1,333 @@
+URL: https://www.meetup.com/central-cal-bmw-riders-ccbr/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source ccbr-meetup (organizer)
+Title: Central Cal BMW Riders CCBR | Meetup
+
+== Page metadata ==
+description: Founded in March 1985, Central Cal BMW Riders (CCBR) is celebrating its 40th year of providing social, recreational, and educational opportunities for individuals who own and have an interest in BMW Motorcycles.Participation among approximately 170 households (singles, couples, and families) enables
+og:title: Central Cal BMW Riders CCBR | Meetup
+og:description: Founded in March 1985, Central Cal BMW Riders (CCBR) is celebrating its 40th year of providing social, recreational, and educational opportunities for individuals who own and have an interest in BMW Motorcycles.Participation among approximately 170 households (singles, couples, and families) enables
+og:url: https://www.meetup.com/central-cal-bmw-riders-ccbr/
+og:image: https://secure.meetupstatic.com/photos/event/7/b/6/d/600_467491597.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/7/b/6/d/600_467491597.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Skaggs Spring Road ride",
+  "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/",
+  "description": "Skaggs Spring Road ride\n\nMeet at Starbucks at 7:30 am with a full tank:\n2922 N Main St, Walnut Creek, CA 94597\n\nRide to Chevron in Cloverdale:\n1165 S Cloverdale Blvd, Cloverdale, CA 95425\n(You can meet us here between 9:10 - 9:20ish)\n\nTake Skaggs to Stewart’s Port and then follow the coast to lunch at Dinucci's Restaurant\n(14485 Valley Ford Rd, Valley Ford, CA 94972).\n\nhttps://maps.app.goo.gl/TQFBc2VDZ4szuHE36\n\nCCBR group ride guidelines:\nhttps://www.ccbr.org/docs.ashx?id=1484948",
+  "startDate": "2026-12-27T15:30:00.000Z",
+  "endDate": "2026-12-28T01:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Starbucks",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Walnut Creek",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2922 N Main St (Main & Treat - Walnut Creek), Walnut Creek, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Central Cal BMW Riders CCBR",
+   "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/"
+  },
+  "performer": "Central Cal BMW Riders CCBR"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Meeting at the Green River Brewing & Taproom in Winters",
+  "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315618872/",
+  "description": "Join the CCBR gang at at the Green River Brewing & Taproom in Winters.",
+  "startDate": "2027-01-10T19:30:00.000Z",
+  "endDate": "2027-01-10T21:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Green River Brewing & Taproom",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Winters",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "4513 Putah Creek Rd, Winters, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Central Cal BMW Riders CCBR",
+   "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/"
+  },
+  "performer": "Central Cal BMW Riders CCBR"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Monthly meeting at Danville Brewing Company in Danville",
+  "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315618924/",
+  "description": "Join the CCBR gang at Danville Brewing Company in Danville",
+  "startDate": "2027-02-14T19:30:00.000Z",
+  "endDate": "2027-02-14T21:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Danville Brewing Co.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Danville",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "200 Railroad Ave Suite A, Danville, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Central Cal BMW Riders CCBR",
+   "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/"
+  },
+  "performer": "Central Cal BMW Riders CCBR"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Ride to the Oysters",
+  "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315619353/",
+  "description": "Shake out the cobwebs and scrub off the garage dust. Ride through West Marin to Rocker Oysterfellers (https://www.rockeroysterfellers.com/).\n\nNearest gas to Red Whale is on Freitas Pkwy, one exit south of Lucas Valley exit; nearest gas to Oysterfellers is in Bodega Bay.\n\nKSU 10:30\n\nhttps://maps.app.goo.gl/e9HMRb3gAJWfbvSdA",
+  "startDate": "2027-02-28T18:00:00.000Z",
+  "endDate": "2027-02-28T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Red Whale Coffee",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Rafael",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "169 Paul Dr., San Rafael, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Central Cal BMW Riders CCBR",
+   "url": "https://www.meetup.com/central-cal-bmw-riders-ccbr/"
+  },
+  "performer": "Central Cal BMW Riders CCBR"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Central Cal BMW Riders CCBR cover photo | https://secure.meetupstatic.com/photos/event/7/b/6/d/clean_467491597.webp]
+
+Central Cal BMW Riders CCBR [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/]
+
+4.8 • 124 ratings [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/feedback-overview/]
+
+San Francisco, CA, US [link: https://www.meetup.com/find/us--ca--san-francisco/]
+
+253 members [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/discussions/]
+
+About us
+
+Founded in March 1985, Central Cal BMW Riders (CCBR) is celebrating its 40th year of providing social, recreational, and educational opportunities for individuals who own and have an interest in BMW Motorcycles.
+
+Participation among approximately 170 households (singles, couples, and families) enables riders to share, with other BMW enthusiasts, various aspects of riding, including product history, technical and accessory development, riding experiences, and the routes, scenery, and destinations offered in California and beyond. Special interests of members cover the entire range of BMW motorcycles, including touring and sport models, dual sport GS models, restored and vintage bikes, and sidecar rigs. At CCBR meetings and events, all brands of motorcycles and their riders are welcome as guests.
+
+More info and events here: https://www.ccbr.org/ [link: https://www.ccbr.org/]
+
+Upcoming events
+
+8
+
+See all [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/]
+
+-
+[image: Skaggs Spring Road ride | https://secure.meetupstatic.com/photos/event/1/9/2/2/highres_528486434.jpeg] Skaggs Spring Road ride Sun, Dec 27 · 7:30 AM PST Starbucks, 2922 N Main St (Main & Treat - Walnut Creek), Walnut Creek, CA, US Skaggs Spring Road ride
+Meet at Starbucks at 7:30 am with a full tank:
+2922 N Main St, Walnut Creek, CA 94597
+Ride to Chevron in Cloverdale:
+1165 S Cloverdale Blvd, Cloverdale, CA 95425
+(You can meet us here between 9:10 - 9:20ish)
+Take Skaggs to Stewart’s Port and then follow the coast to lunch at Dinucci's Restaurant
+(14485 Valley Ford Rd, Valley Ford, CA 94972).
+https://maps.app.goo.gl/TQFBc2VDZ4szuHE36
+CCBR group ride guidelines:
+https://www.ccbr.org/docs.ashx?id=1484948 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=48] 1 attendee [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/317829331/?eventOrigin=group_upcoming_events]
+
+-
+[image: Meeting at the Green River Brewing & Taproom in Winters | https://secure.meetupstatic.com/photos/event/7/8/d/6/highres_523050934.jpeg] Meeting at the Green River Brewing & Taproom in Winters Sun, Jan 10, 2027 · 11:30 AM PST Green River Brewing & Taproom, 4513 Putah Creek Rd, Winters, CA, US Join the CCBR gang at at the Green River Brewing & Taproom in Winters. [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=48] 1 attendee [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315618872/?eventOrigin=group_upcoming_events]
+
+-
+[image: Monthly meeting at Danville Brewing Company in Danville | https://secure.meetupstatic.com/photos/event/5/4/6/4/highres_508281604.jpeg] Monthly meeting at Danville Brewing Company in Danville Sun, Feb 14, 2027 · 11:30 AM PST Danville Brewing Co., 200 Railroad Ave Suite A, Danville, CA, US Join the CCBR gang at Danville Brewing Company in Danville [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=48] 1 attendee [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315618924/?eventOrigin=group_upcoming_events]
+
+-
+[image: Ride to the Oysters | https://secure.meetupstatic.com/photos/event/7/b/6/d/highres_467491597.jpeg] Ride to the Oysters Sun, Feb 28, 2027 · 10:00 AM PST Red Whale Coffee, 169 Paul Dr., San Rafael, CA, US Shake out the cobwebs and scrub off the garage dust. Ride through West Marin to Rocker Oysterfellers (https://www.rockeroysterfellers.com/).
+Nearest gas to Red Whale is on Freitas Pkwy, one exit south of Lucas Valley exit; nearest gas to Oysterfellers is in Bodega Bay.
+KSU 10:30
+https://maps.app.goo.gl/e9HMRb3gAJWfbvSdA [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=48] 1 attendee [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315619353/?eventOrigin=group_upcoming_events]
+
+Past events
+
+181
+
+See all [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/past/]
+
+-
+[image: **Cancelled due to rain** Mt. Hamilton ride | https://secure.meetupstatic.com/photos/event/7/b/6/d/highres_467491597.jpeg] **Cancelled due to rain** Mt. Hamilton ride Sun, Nov 29 · 10:00 AM PST LIVERMORE GAS AND SHOP, 816 N Vasco Rd, Livermore, CA 94551, USA, Livermore, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=48] 1 attendee [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315618452/?eventOrigin=group_past_events]
+
+-
+[image: Monthly Meeting at Mare Island Brewing Co - Coal Shed Brewery | https://secure.meetupstatic.com/photos/event/1/1/0/a/highres_529024362.jpeg] Monthly Meeting at Mare Island Brewing Co - Coal Shed Brewery Sun, Nov 8 · 11:30 AM PST Mare Island Coal Shed Brewery, 850 Nimitz Ave, Vallejo, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/3/c/b/5/thumb_268875541.jpeg?w=48] 1 attendee [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/events/315618419/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user Scott Wynter | https://secure.meetupstatic.com/photos/member/3/c/b/5/highres_268875541.jpeg?w=96] [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/?op=leaders]
+Scott Wynter and 4 others [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/?op=leaders] Message
+
+Members
+253
+See all [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+[image: Photo of the user Peter Sandberg Fd Ivarsson | https://secure.meetupstatic.com/photos/member/1/e/7/b/highres_320467803.jpeg?w=96] [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+T [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+N [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+M [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+J [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+E [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+T [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+M [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+B [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+D [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+M [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+E [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+Find us also at
+
+Facebook [link: https://www.facebook.com/groups/38502658196/?ref=bookmarks] www.ccbr.org [link: http://www.ccbr.org/]
+
+Related topics
+
+Sport Bikes [link: https://www.meetup.com/find/?keywords=Sport+Bikes] Female Bikers [link: https://www.meetup.com/find/?keywords=Female+Bikers] Yamaha Motorcycles [link: https://www.meetup.com/find/?keywords=Yamaha+Motorcycles] Motorcycle Touring [link: https://www.meetup.com/find/?keywords=Motorcycle+Touring] BMW Motorcycles [link: https://www.meetup.com/find/?keywords=BMW+Motorcycles] Bikers [link: https://www.meetup.com/find/?keywords=Bikers] Motorcycle Riding [link: https://www.meetup.com/find/?keywords=Motorcycle+Riding] Beginner Motorcycle Riders [link: https://www.meetup.com/find/?keywords=Beginner+Motorcycle+Riders] Yamaha Motorcycles, Honda Motorcycles, Kawasaki [link: https://www.meetup.com/find/?keywords=Yamaha+Motorcycles%2C+Honda+Motorcycles%2C+Kawasaki]
+
+Organizers
+
+[image: Photo of the user Scott Wynter | https://secure.meetupstatic.com/photos/member/3/c/b/5/highres_268875541.jpeg?w=96] [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/?op=leaders]
+Scott Wynter and 4 others [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/?op=leaders] Message
+
+Members
+253
+See all [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+[image: Photo of the user Peter Sandberg Fd Ivarsson | https://secure.meetupstatic.com/photos/member/1/e/7/b/highres_320467803.jpeg?w=96] [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+T [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+N [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+M [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+J [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+E [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+T [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+M [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+B [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+D [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+M [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+E [link: https://www.meetup.com/central-cal-bmw-riders-ccbr/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcentral-cal-bmw-riders-ccbr%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcentral-cal-bmw-riders-ccbr%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

@@ -1,0 +1,143 @@
+URL: https://californiamotorcyclerider.com/events/rallies
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source cmr-rallies (aggregator)
+Title: Rallies: California motorcycle rallies calendar | California Motorcycle Rider
+
+== Page metadata ==
+description: Upcoming rallies across California, NorCal to SoCal. Dates, venues and registration links, updated daily.
+og:title: Rallies: California motorcycle rallies calendar
+og:description: Upcoming rallies across California, NorCal to SoCal. Dates, venues and registration links, updated daily.
+og:url: https://californiamotorcyclerider.com/events/rallies
+og:image: https://californiamotorcyclerider.com/events/rallies/opengraph-image?361ae8414cf0d646
+twitter:image: https://californiamotorcyclerider.com/events/rallies/opengraph-image?361ae8414cf0d646
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "Rallies: California motorcycle rallies calendar",
+ "url": "https://californiamotorcyclerider.com/events/rallies",
+ "numberOfItems": 3,
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Event",
+    "name": "Misfits Adventure Rally Vol 5",
+    "url": "https://californiamotorcyclerider.com/events/misfits-adventure-rally-vol-5-2027-04-15-98c4",
+    "startDate": "2027-04-15T16:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Hollister Hills SVRA",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hollister, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/misfits-adventure-rally-vol-5-2027-04-15-98c4/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Event",
+    "name": "NorCal BMW 49er Rally",
+    "url": "https://californiamotorcyclerider.com/events/norcal-bmw-49er-rally-2027-05-28-7dc5",
+    "startDate": "2027-05-28T07:00:00+00:00",
+    "endDate": "2027-06-01T06:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Mariposa Fairgrounds, 5007 Fairgrounds Rd, Mariposa, CA 95338, USA",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mariposa, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/norcal-bmw-49er-rally-2027-05-28-7dc5/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Event",
+    "name": "Wild Card Rally @ ZAKAR",
+    "url": "https://californiamotorcyclerider.com/events/wild-card-rally-zakar-2027-10-22-9697",
+    "startDate": "2027-10-22T22:00:00+00:00",
+    "endDate": "2027-10-24T19:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "ZAKAR",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mojave, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/wild-card-rally-zakar-2027-10-22-9697/opengraph-image"
+   }
+  }
+ ]
+}
+
+== Page text ==
+California Motorcycle Rider Events · Statewide [link: https://californiamotorcyclerider.com/] Calendar [link: https://californiamotorcyclerider.com/events]This weekend [link: https://californiamotorcyclerider.com/events/this-weekend]Near me [link: https://californiamotorcyclerider.com/events/near]Map [link: https://californiamotorcyclerider.com/events?view=map]Directory [link: https://californiamotorcyclerider.com/directory]Get the app [link: https://californiamotorcyclerider.com/get-the-app]Submit an event [link: https://californiamotorcyclerider.com/events/submit]
+
+Home [link: https://californiamotorcyclerider.com/] / Events [link: https://californiamotorcyclerider.com/events] / Rallies
+
+Event type · Rallies
+
+Motorcycle rallies in California
+
+Weekend rallies and camp-outs, from club rallies in the mountains to the big ones on the coast.
+
+3 upcoming events Open in the calendar [link: https://californiamotorcyclerider.com/events?type=rally] · RSS [link: https://californiamotorcyclerider.com/events/rss.xml?type=rally] · Calendar feed [link: https://californiamotorcyclerider.com/events/feed.ics?type=rally]
+
+April 2027
+
+Thu 15 Apr Misfits Adventure Rally Vol 5 9:00 AM · Hollister Hills SVRA Updated Rally Central Breaking Away Adventures [link: https://californiamotorcyclerider.com/events/misfits-adventure-rally-vol-5-2027-04-15-98c4]
+
+May 2027
+
+Fri 28 May NorCal BMW 49er Rally Mariposa Fairgrounds, 5007 Fairgrounds Rd, Mariposa, CA 95338, USA Updated Rally Central BMW Club of Northern California [link: https://californiamotorcyclerider.com/events/norcal-bmw-49er-rally-2027-05-28-7dc5]
+
+October 2027
+
+Fri 22 Oct Wild Card Rally @ ZAKAR 3:00 PM · ZAKAR · Mojave, CA Rally SoCal $395 Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/wild-card-rally-zakar-2027-10-22-9697]
+
+Rallies by region
+
+Central 2 [link: https://californiamotorcyclerider.com/events/rallies/central]SoCal 1 [link: https://californiamotorcyclerider.com/events/rallies/socal]
+
+Other event types
+
+Track days [link: https://californiamotorcyclerider.com/events/track-days]Motocross [link: https://californiamotorcyclerider.com/events/motocross]Off-road races [link: https://californiamotorcyclerider.com/events/off-road-races]Club racing [link: https://californiamotorcyclerider.com/events/club-racing]Flat track [link: https://californiamotorcyclerider.com/events/flat-track]Dual sport & ADV [link: https://californiamotorcyclerider.com/events/dual-sport]Group rides [link: https://californiamotorcyclerider.com/events/group-rides]Poker runs [link: https://californiamotorcyclerider.com/events/poker-runs]Charity & toy runs [link: https://californiamotorcyclerider.com/events/charity-rides]Bike nights [link: https://californiamotorcyclerider.com/events/bike-nights]Shows & meets [link: https://californiamotorcyclerider.com/events/shows]Swap meets [link: https://californiamotorcyclerider.com/events/swap-meets]Demo days [link: https://californiamotorcyclerider.com/events/demo-days]Schools & clinics [link: https://californiamotorcyclerider.com/events/schools-and-clinics]Pro racing [link: https://californiamotorcyclerider.com/events/pro-racing]
+
+When
+
+This weekend [link: https://californiamotorcyclerider.com/events/this-weekend]Next 7 days [link: https://californiamotorcyclerider.com/events/this-week]Next 30 days [link: https://californiamotorcyclerider.com/events/next-30-days]
+
+Dates come from organizers and public calendars and are checked daily. Always confirm with the organizer before you ride out. Organizer? Add your event [link: https://californiamotorcyclerider.com/events/submit] or send a correction.
+
+Regions NorCal [link: https://californiamotorcyclerider.com/events/norcal]Central [link: https://californiamotorcyclerider.com/events/central]SoCal [link: https://californiamotorcyclerider.com/events/socal]Desert & Inland [link: https://californiamotorcyclerider.com/events/desert]Sierra [link: https://californiamotorcyclerider.com/events/sierra]Tracks and venues [link: https://californiamotorcyclerider.com/venues]
+
+Near a city Los Angeles [link: https://californiamotorcyclerider.com/events/near/los-angeles]Orange County [link: https://californiamotorcyclerider.com/events/near/orange-county]San Diego [link: https://californiamotorcyclerider.com/events/near/san-diego]Inland Empire [link: https://californiamotorcyclerider.com/events/near/inland-empire]Bakersfield [link: https://californiamotorcyclerider.com/events/near/bakersfield]Fresno [link: https://californiamotorcyclerider.com/events/near/fresno]Bay Area [link: https://californiamotorcyclerider.com/events/near/bay-area]Sacramento [link: https://californiamotorcyclerider.com/events/near/sacramento]All cities [link: https://californiamotorcyclerider.com/events/near]
+
+Event types Track days [link: https://californiamotorcyclerider.com/events/track-days]Motocross [link: https://californiamotorcyclerider.com/events/motocross]Off-road races [link: https://californiamotorcyclerider.com/events/off-road-races]Group rides [link: https://californiamotorcyclerider.com/events/group-rides]Poker runs [link: https://californiamotorcyclerider.com/events/poker-runs]Bike nights [link: https://californiamotorcyclerider.com/events/bike-nights]Rallies [link: https://californiamotorcyclerider.com/events/rallies]Swap meets [link: https://californiamotorcyclerider.com/events/swap-meets]Full calendar [link: https://californiamotorcyclerider.com/events]
+
+Site This weekend [link: https://californiamotorcyclerider.com/events/this-weekend]Business directory [link: https://californiamotorcyclerider.com/directory]Submit an event [link: https://californiamotorcyclerider.com/events/submit]Get the app [link: https://californiamotorcyclerider.com/get-the-app]How we verify listings [link: https://californiamotorcyclerider.com/how-we-verify]About [link: https://californiamotorcyclerider.com/about]Contact [link: https://californiamotorcyclerider.com/contact]Advertise [link: https://californiamotorcyclerider.com/advertise]Privacy [link: https://californiamotorcyclerider.com/privacy]Terms [link: https://californiamotorcyclerider.com/terms]
+
+California Motorcycle Rider · Dates come from organizers and public calendars. Always confirm with the organizer before you load the trailer. RSS [link: https://californiamotorcyclerider.com/events/rss.xml] · Calendar feed [link: https://californiamotorcyclerider.com/events/feed.ics]

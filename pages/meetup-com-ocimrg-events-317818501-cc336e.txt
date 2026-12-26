@@ -1,0 +1,179 @@
+URL: https://www.meetup.com/ocimrg/events/317818501/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days ocimrg-joshua-tree-ride-2027-01-10
+Title: 2nd Sunday Ride - Joshua Tree Ride, Sun, Jan 10, 2027, 7:00 AM | Meetup
+
+== Page metadata ==
+description: Kick off the new year with us on our annual ride to **Joshua Tree National Park**! Big desert views, giant boulders, and Joshua trees as far as you can see.
+
+This is an **a
+og:title: 2nd Sunday Ride - Joshua Tree Ride, Sun, Jan 10, 2027, 7:00 AM   | Meetup
+og:description: Kick off the new year with us on our annual ride to **Joshua Tree National Park**! Big desert views, giant boulders, and Joshua trees as far as you can see.
+
+This is an **a
+og:url: https://www.meetup.com/ocimrg/events/317818501/
+og:image: https://secure.meetupstatic.com/photos/event/c/1/d/0/600_537589616.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/c/1/d/0/600_537589616.jpeg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "VisualArtsEvent",
+ "name": "2nd Sunday Ride - Joshua Tree Ride",
+ "url": "https://www.meetup.com/ocimrg/events/317818501/",
+ "description": "Kick off the new year with us on our annual ride to **Joshua Tree National Park**! Big desert views, giant boulders, and Joshua trees as far as you can see",
+ "startDate": "2027-01-10T07:00:00-08:00",
+ "endDate": "2027-01-10T17:30:00-08:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "image": [
+  "https://secure-content.meetupstatic.com/images/classic-events/537589616/676x676.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537589616/676x507.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537589616/676x380.jpg"
+ ],
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "Indian Motorcycle of Orange County",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Westminster",
+   "addressRegion": "CA",
+   "addressCountry": "us",
+   "streetAddress": "13031 Goldenwest St, Westminster, CA"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Orange County Indian Motorcycle Riders Group",
+  "url": "https://www.meetup.com/ocimrg/"
+ }
+}
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+2nd Sunday Ride - Joshua Tree Ride
+
+[image: Photo of the user Rick "Porkchop" Freeman | https://secure.meetupstatic.com/photos/member/7/0/6/thumb_326821798.jpeg?w=64] Hosted by Rick "Porkchop" F. [link: https://www.meetup.com/ocimrg/events/317818501/attendees/]
+
+[image: Photo of Orange County Indian Motorcycle Riders Group group | https://secure.meetupstatic.com/photos/event/1/0/2/c/event_530044140.jpeg?w=3840] Orange County Indian Motorcycle Riders Group [link: https://www.meetup.com/ocimrg/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64]
+
+Sun, Jan 10, 2027, 7:00 AM to Sun, Jan 10, 2027, 5:30 PM PST
+
+[image: pin icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pin.webp?w=64]
+
+Indian Motorcycle of Orange County
+
+13031 Goldenwest St · Westminster, CA
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+Event chat
+
+Attend to join the conversation and connect with other attendees before the event starts
+Attend event
+
+2nd Sunday Ride - Joshua Tree Ride
+
+[image: Photo of the user Rick "Porkchop" Freeman | https://secure.meetupstatic.com/photos/member/7/0/6/thumb_326821798.jpeg?w=64] Hosted by Rick "Porkchop" F. [link: https://www.meetup.com/ocimrg/events/317818501/attendees/]
+
+[image: Photo of Orange County Indian Motorcycle Riders Group group | https://secure.meetupstatic.com/photos/event/1/0/2/c/event_530044140.jpeg?w=3840] Orange County Indian Motorcycle Riders Group [link: https://www.meetup.com/ocimrg/]
+
+Details
+
+Kick off the new year with us on our annual ride to Joshua Tree National Park ! Big desert views, giant boulders, and Joshua trees as far as you can see.
+
+This is an all-day ride of about 310 miles round-trip from the dealership.
+
+We'll stop for a picnic lunch inside the park, so bring a packed lunch and water. We will do our best to find picnic tables, but maybe bring a blanket, just in case.
+
+This is a reminder that the park charges an entrance fee of $25 per motorcycle , and the entrance stations take credit/debit cards only . We strongly recommend getting a park annual pass ($55) or an America the Beautiful pass ($80/year, good at all National Parks; Senior passes for 62+ are $20/year or $80 lifetime). We encourage you to purchase your pass before we arrive to streamline park entry. You can buy one online, at the park, or at an REI Outdoor Store. This is the link to the park's information regarding fees:
+
+https://www.nps.gov/jotr/planyourvisit/fees.htm [link: https://www.nps.gov/jotr/planyourvisit/fees.htm]
+
+Skill Level: Intermediate, due to the long distance. Always ride within your skill level.
+
+Meetup: 7:00am at Indian Motorcycle of OC
+
+Safety Briefing: 7:15am ( All riders must attend the Safety Briefing )
+
+KSU: 7:30am
+
+There's no gas inside the park, so please arrive with a full tank. Our first gas stop will be at Indian Canyon Chevron (6600 N Indian Canyon Dr, North Palm Springs, off the 10 Freeway at N. Indian Canyon Dr — ETA 9:15–9:35am).
+
+You do not have to be a member to join this ride . If you would like to become a member, you can join at: https://www.ocimrg.com/memberships/ [link: https://www.ocimrg.com/memberships/]
+
+A waiver is required for every rider. Please visit our website and fill out our waiver form: https://www.ocimrg.com/waiver/ [link: https://www.ocimrg.com/waiver/]
+
+First time riding with a group? Check out our Group Riding Tips page: https://www.ocimrg.com/group-riding-tips/ [link: https://www.ocimrg.com/group-riding-tips/]
+
+Don’t forget to do a safety check on your bike & gear before the ride. Read more here: https://www.ocimrg.com/t-clock/ [link: https://www.ocimrg.com/t-clock/]
+
+We typically take the Express Lanes or Toll Roads for longer, out-of-town rides like this. Make sure you have a FasTrak or Express Lanes account ahead of time. If you're on the Toll Roads without one, you can pay the toll within 5 days following the ride.
+
+https://91expresslanes.com/ [link: https://91expresslanes.com/]
+
+https://www.thetollroads.com/ [link: https://www.thetollroads.com/]
+
+Related topics
+
+Events in Westminster, CA [link: https://www.meetup.com/find/us--ca--westminster/]
+
+Report event
+
+You may also like
+See all
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Focimrg%2Fevents%2F317818501%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Focimrg%2Fevents%2F317818501%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

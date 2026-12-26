@@ -1,0 +1,249 @@
+URL: https://www.eventbrite.com/e/3rd-annual-jacumba-breakdown-tickets-1992454388712
+Fetched: 2026-12-26T15:56:58.033Z
+Why: expected entry jacumba-breakdown-2027-09-25
+Title: 3rd Annual Jacumba Breakdown Tickets, Saturday, September 26 • 8 AM - 10 PM | Eventbrite
+
+== Page metadata ==
+description: Eventbrite - Jacumba Breakdown presents 3rd Annual Jacumba Breakdown - Saturday, September 26, 2026 at Jacumba Hot Springs Hotel, Jacumba Hot Springs, CA. Find event and ticket information.
+og:image: https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1187522593%252F2755449259351%252F1%252Foriginal.20260623-230445%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D6b4bd4bd3aaf9cd35538b2b53b1b2a0e&w=940&q=75
+og:title: 3rd Annual Jacumba Breakdown
+og:description: Take a trip down the roads less traveled. All paths lead to choppers, hot springs, and live music. Invitation to CAMP FOR FREE included!
+og:url: https://www.eventbrite.com/e/3rd-annual-jacumba-breakdown-tickets-1992454388712
+twitter:image: https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1187522593%252F2755449259351%252F1%252Foriginal.20260623-230445%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D6b4bd4bd3aaf9cd35538b2b53b1b2a0e&w=940&q=75
+event:start_time: 2026-09-26T08:00:00-07:00
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "Festival",
+ "name": "3rd Annual Jacumba Breakdown",
+ "description": "Take a trip down the roads less traveled. All paths lead to choppers, hot springs, and live music. Invitation to CAMP FOR FREE included!",
+ "url": "https://www.eventbrite.com/e/3rd-annual-jacumba-breakdown-tickets-1992454388712",
+ "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187522593%2F2755449259351%2F1%2Foriginal.20260623-230445?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6b4bd4bd3aaf9cd35538b2b53b1b2a0e",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+  "@type": "Place",
+  "name": "Jacumba Hot Springs Hotel",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Jacumba Hot Springs",
+   "addressRegion": "CA",
+   "addressCountry": "US",
+   "streetAddress": "44500 Old Highway 80, Jacumba Hot Springs, CA 91934"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Jacumba Breakdown",
+  "url": "https://www.eventbrite.com/o/jacumba-breakdown-110948121181",
+  "description": "Annual “ride in” motorcycle event. Choppers, camping, hot springs, live music… ENTER THE VORTEX. What makes this event special isn’t just the bikes or the destination — it’s the journey everyone takes to get here. When each rider pushes through breakdowns, bad weather, or long miles to arrive, it creates a shared story, and a real sense of respect among one another. It’s not just about showing up; it’s about earning your place by putting in the effort. That’s what gives the event its soul. If it were easy, it wouldn’t mean as much — it’s the adversity and the commitment that make the experience unforgettable for everyone involved."
+ },
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "inLanguage": "en-US",
+ "startDate": "2026-09-26T08:00:00-07:00",
+ "endDate": "2026-09-26T22:00:00-07:00",
+ "performer": [
+  {
+   "@type": "Person",
+   "name": "Weedeater",
+   "url": "https://open.spotify.com/artist/40uWyieMnDCdIlba6Pr7xL"
+  },
+  {
+   "@type": "Person",
+   "name": "Jordan Day",
+   "url": "https://open.spotify.com/artist/0sXOWdKiV2pC7VV2IgNvf1"
+  },
+  {
+   "@type": "Person",
+   "name": "Pete Posie",
+   "url": "https://open.spotify.com/artist/3OxbRr1S61pGtuLAZn2pPu"
+  },
+  {
+   "@type": "Person",
+   "name": "Surprise Special Guest"
+  }
+ ]
+}
+
+== Page text ==
+Eventbrite [link: https://www.eventbrite.com/] Eventbrite [link: https://www.eventbrite.com/]
+
+Search events
+
+Search events
+
+autocomplete
+- Find my tickets [link: https://www.eventbrite.com/signin/signup?referrer=%2Fmytickets]
+- Sign in [link: https://www.eventbrite.com/signin/]
+
+-
+- Find Events [link: https://www.eventbrite.com/d/local/events/]
+- Create Events
+- Solutions
+- Solutions
+- Event Ticketing [link: https://www.eventbrite.com/l/sell-tickets/]
+- Event Marketing Platform [link: https://www.eventbrite.com/l/event-marketing-platform/]
+- Eventbrite Ads [link: https://www.eventbrite.com/l/eventbrite-ads/]
+- Payments [link: https://www.eventbrite.com/l/event-payment/]
+- Industry
+- Industry
+- Music [link: https://www.eventbrite.com/l/music/]
+- Food & Beverage [link: https://www.eventbrite.com/l/food-drink-event-ticketing/]
+- Performing Arts [link: https://www.eventbrite.com/l/performing-arts/]
+- Charity & Causes [link: https://www.eventbrite.com/l/npo/]
+- Retail [link: https://www.eventbrite.com/l/host-retail-events/]
+- Event Types
+- Event Types
+- Concerts [link: https://www.eventbrite.com/l/music-venues/]
+- Classes & Workshops [link: https://www.eventbrite.com/l/create-a-workshop/]
+- Festivals & Fairs [link: https://www.eventbrite.com/l/festival-solutions/]
+- Conferences [link: https://www.eventbrite.com/l/conferences/]
+- Corporate Events [link: https://www.eventbrite.com/l/eventbrite-for-business/]
+- Online Events [link: https://www.eventbrite.com/l/virtual-events-platform/]
+- Blog
+- Blog
+- Tips & Guides [link: https://www.eventbrite.com/blog/category/tips-and-guides/]
+- News & Trends [link: https://www.eventbrite.com/blog/category/news-and-trends/]
+- Community [link: https://www.eventbrite.com/blog/category/community/]
+- Tools & Features [link: https://www.eventbrite.com/blog/category/tools-and-features/]
+- Organizer Resource Hub [link: https://www.eventbrite.com/resources/]
+- Create Events [link: https://www.eventbrite.com/organizer/overview/]
+- Contact Sales [link: https://www.eventbrite.com/organizer/contact-sales/]
+- Get Started [link: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/]
+- Help Center
+- Help Center [link: https://www.eventbrite.com/help/en-us/]
+- Find your tickets [link: https://www.eventbrite.com/help/en-us/articles/319355/where-are-my-tickets/]
+- Contact your event organizer [link: https://www.eventbrite.com/help/en-us/articles/647151/how-to-contact-the-event-organizer/]
+- Updates [link: https://www.eventbrite.com/product-updates]
+- Updates [link: https://www.eventbrite.com/product-updates]
+- Find Events [link: https://www.eventbrite.com/d/local/events/]
+- Create Events [link: https://www.eventbrite.com/organizer/overview/]
+
+-
+
+Help Center
+- Help Center [link: https://www.eventbrite.com/help/en-us/]
+- Find your tickets [link: https://www.eventbrite.com/help/en-us/articles/319355/where-are-my-tickets/]
+- Contact your event organizer [link: https://www.eventbrite.com/help/en-us/articles/647151/how-to-contact-the-event-organizer/]
+- Find my tickets [link: https://www.eventbrite.com/signin/signup?referrer=%2Fmytickets]
+- Sign in [link: https://www.eventbrite.com/signin/]
+
+-
+- Find Events [link: https://www.eventbrite.com/d/local/events/]
+- Create Events
+- Solutions
+- Solutions
+- Event Ticketing [link: https://www.eventbrite.com/l/sell-tickets/]
+- Event Marketing Platform [link: https://www.eventbrite.com/l/event-marketing-platform/]
+- Eventbrite Ads [link: https://www.eventbrite.com/l/eventbrite-ads/]
+- Payments [link: https://www.eventbrite.com/l/event-payment/]
+- Industry
+- Industry
+- Music [link: https://www.eventbrite.com/l/music/]
+- Food & Beverage [link: https://www.eventbrite.com/l/food-drink-event-ticketing/]
+- Performing Arts [link: https://www.eventbrite.com/l/performing-arts/]
+- Charity & Causes [link: https://www.eventbrite.com/l/npo/]
+- Retail [link: https://www.eventbrite.com/l/host-retail-events/]
+- Event Types
+- Event Types
+- Concerts [link: https://www.eventbrite.com/l/music-venues/]
+- Classes & Workshops [link: https://www.eventbrite.com/l/create-a-workshop/]
+- Festivals & Fairs [link: https://www.eventbrite.com/l/festival-solutions/]
+- Conferences [link: https://www.eventbrite.com/l/conferences/]
+- Corporate Events [link: https://www.eventbrite.com/l/eventbrite-for-business/]
+- Online Events [link: https://www.eventbrite.com/l/virtual-events-platform/]
+- Blog
+- Blog
+- Tips & Guides [link: https://www.eventbrite.com/blog/category/tips-and-guides/]
+- News & Trends [link: https://www.eventbrite.com/blog/category/news-and-trends/]
+- Community [link: https://www.eventbrite.com/blog/category/community/]
+- Tools & Features [link: https://www.eventbrite.com/blog/category/tools-and-features/]
+- Organizer Resource Hub [link: https://www.eventbrite.com/resources/]
+- Create Events [link: https://www.eventbrite.com/organizer/overview/]
+- Contact Sales [link: https://www.eventbrite.com/organizer/contact-sales/]
+- Get Started [link: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/]
+- Help Center
+- Help Center [link: https://www.eventbrite.com/help/en-us/]
+- Find your tickets [link: https://www.eventbrite.com/help/en-us/articles/319355/where-are-my-tickets/]
+- Contact your event organizer [link: https://www.eventbrite.com/help/en-us/articles/647151/how-to-contact-the-event-organizer/]
+- Updates [link: https://www.eventbrite.com/product-updates]
+- Previous slide
+- Next slide
+- Go to slide 1
+- Go to slide 2
+
+[image: 3rd Annual Jacumba Breakdown | https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1187522593%252F2755449259351%252F1%252Foriginal.20260623-230445%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D8140e1c0949005eec4d6bd3cbbc33a2b&w=1880&q=75]
+
+[image: Hero image | https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1187522630%252F2755449259351%252F1%252Foriginal.20260623-230512%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D490e33966e7c7b8ba068774e2713d9a9&w=1880&q=75]
+
+Event ended
+
+Share this event
+
+3rd Annual Jacumba Breakdown
+
+By Jacumba Breakdown
+
+Follow
+
+Jacumba Hot Springs Hotel Jacumba Hot Springs, CA
+
+Saturday, September 26 • 8 AM - 10 PM
+
+View all event details
+
+Sales ended
+
+Sat, Sep 26 • 8 AM
+
+Explore similar events
+
+More events from Jacumba Breakdown
+
+Discover more events from Jacumba Breakdown, from Music to other experiences you might love.
+
+You might also like...
+
+Browse more events with different dates, prices, and formats to find your next great experience.
+
+Still looking for the right event?
+
+Explore all events in Jacumba Hot Springs and filter by date, category, and more to find the perfect fit.
+- United States Events [link: https://www.eventbrite.com/d/united-states/events]
+- California Events [link: https://www.eventbrite.com/d/united-states--california/events]
+- Things to do in Jacumba, California [link: https://www.eventbrite.com/ttd/ca--jacumba]
+- Jacumba festivals [link: https://www.eventbrite.com/d/ca--jacumba/festival]
+- Jacumba Music festivals [link: https://www.eventbrite.com/d/ca--jacumba/music--festival]
+
+Use Eventbrite
+- How it Works [link: https://www.eventbrite.com/organizer/overview/]
+- Pricing [link: https://www.eventbrite.com/organizer/pricing/]
+- Event Blog [link: https://www.eventbrite.com/blog/]
+
+Plan Events
+- Conference Management Software [link: https://www.eventbrite.com/l/conferences/]
+- Eventbrite + Yoga [link: https://www.eventbrite.com/l/host-yoga-event/]
+- Nonprofits & Fundraisers [link: https://www.eventbrite.com/l/npo/]
+- Sell Tickets [link: https://www.eventbrite.com/l/sell-tickets/]
+- Event Management & Planning [link: https://www.eventbrite.com/l/event-management-software/]
+- Online Event Registration [link: https://www.eventbrite.com/l/registration-online/]
+- Online RSVP [link: https://www.eventbrite.com/l/online-rsvp/]
+- Music Venues & Promoters [link: https://www.eventbrite.com/l/music-venues/]
+- Event Equipment & Staffing [link: https://www.eventbrite.com/l/onsite/]
+- Eventbrite Sales Number [link: https://www.eventbrite.com/l/eventbrite-sales-contact/]
+
+Find Events
+- Browse Online Events [link: https://www.eventbrite.com/d/online/events/]
+- Get the Eventbrite App [link: https://www.eventbrite.com/l/eventbrite-app/]
+
+Connect with Us
+- Report this event
+- Help Center [link: https://www.eventbrite.com/help/en-us/]
+- Terms [link: https://www.eventbrite.com/help/en-us/articles/251210/eventbrite-terms-of-service/]
+- Privacy [link: https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/]
+- CA Privacy Notice [link: https://www.eventbrite.com/help/en-us/articles/212596/supplemental-privacy-notice-for-california-residents/]
+- Accessibility [link: https://www.eventbrite.com/corporate/accessibility/]
+- Community Guidelines [link: https://www.eventbrite.com/l/community-guidelines/]
+
+Privacy Preferences Do Not Sell or Share My Personal Information Privacy [link: https://www.eventbrite.com/help/en-us/articles/251210/eventbrite-terms-of-service/] Eventbrite + Ticketfly [link: https://www.eventbrite.com/r/ereg]
+© 2026 Eventbrite

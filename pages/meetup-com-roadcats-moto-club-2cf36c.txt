@@ -1,0 +1,251 @@
+URL: https://www.meetup.com/roadcats-moto-club/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source roadcats-mc (organizer)
+Title: Roadcats Moto Club | Meetup
+
+== Page metadata ==
+description: **Roadcats MC is an inclusive motorcycle and scooter community 🏍️🐈🛵****We welcome all LGBTQIA+ riders and allies 🏳️‍🌈🐈‍⬛🏳️‍⚧️*****ABOUT:***Established in November 2024, the Roadcats’ name pays subtle homage to the LGBTQ civil rights history of The Black Cat Tavern in Silver Lake. Hundreds of 
+og:title: Roadcats Moto Club | Meetup
+og:description: **Roadcats MC is an inclusive motorcycle and scooter community 🏍️🐈🛵****We welcome all LGBTQIA+ riders and allies 🏳️‍🌈🐈‍⬛🏳️‍⚧️*****ABOUT:***Established in November 2024, the Roadcats’ name pays subtle homage to the LGBTQ civil rights history of The Black Cat Tavern in Silver Lake. Hundreds of 
+og:url: https://www.meetup.com/roadcats-moto-club/
+og:image: https://secure.meetupstatic.com/photos/event/d/5/3/f/600_530334591.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/d/5/3/f/600_530334591.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "AM Shift: morning meetup",
+  "url": "https://www.meetup.com/roadcats-moto-club/events/317917160/",
+  "description": "Calling all LGBTQIA+ riders and allies! Come join our morning coffee social, meet some friendly Roadcats, and support local business in Long Beach.\n🏳️‍🌈🐈‍⬛🏳️‍⚧️\n\n*Parking Info*: There is open street parking in the neighborhood. Adjacent lot is for Northgate Market. Pls make sure sidewalks and driveways remain unobstructed.\n🏍️🐈🛵",
+  "startDate": "2027-01-16T17:30:00.000Z",
+  "endDate": "2027-01-16T19:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Dedo Coffee",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Long Beach",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2156 Pacific Ave, Long Beach, CA 90806, USA, Long Beach, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Roadcats Moto Club",
+   "url": "https://www.meetup.com/roadcats-moto-club/"
+  },
+  "performer": "Roadcats Moto Club"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Roadcats Moto Club cover photo | https://secure.meetupstatic.com/photos/event/d/5/3/f/clean_530334591.webp]
+
+Roadcats Moto Club [link: https://www.meetup.com/roadcats-moto-club/]
+
+Long Beach, CA, US [link: https://www.meetup.com/find/us--ca--long-beach/]
+
+52 members [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/roadcats-moto-club/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/roadcats-moto-club/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/roadcats-moto-club/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/roadcats-moto-club/discussions/]
+
+About us
+
+Roadcats MC is an inclusive motorcycle and scooter community 🏍️🐈🛵
+
+We welcome all LGBTQIA+ riders and allies 🏳️‍🌈🐈‍⬛🏳️‍⚧️
+
+ABOUT:
+
+Established in November 2024, the Roadcats’ name pays subtle homage to the LGBTQ civil rights history of The Black Cat Tavern in Silver Lake. Hundreds of demonstrators convened at Black Cat on February 11, 1967 to protest LAPD brutality against queer and marginalized communities. This peaceful assembly (which predates the Stonewall uprising of 1969) foreshadowed the waves of gay resistance that would follow for generations to come.
+
+Founded by Long Beach-based rider Wendy Natividad (she/her), Roadcats MC cultivates an inclusive motorcycle and scooter community for LGBTQIA+ riders and allies.
+
+SUPPORT:
+
+If it's within your means, please consider pitching in to help cover the costs of organizing our events. Donations can be made via PayPal [link: https://www.paypal.com/paypalme/roadcatsmotoclub] or Venmo [link: https://www.venmo.com/u/roadcatsmotoclub] . Your monetary support in any amount is much appreciated!
+
+CONNECT:
+
+Check out these other platforms to connect with fellow Roadcats and stay updated about our events:
+- Discord [link: https://discord.com/invite/F7893E7qxg] (hosted by Drive Deviant)
+- Instagram [link: https://www.instagram.com/roadcatsmotoclub/]
+- Partiful [link: https://partiful.com/u/soP4bDrvS8fq3cKI8eU1]
+- Plura [link: https://heyplura.com/events/org/roadcats-moto-club]
+
+Hope to see you at a future meetup! In the meantime, glitter side up ✌️😽✨
+
+Upcoming events
+
+1
+
+See all [link: https://www.meetup.com/roadcats-moto-club/events/]
+
+-
+[image: AM Shift: morning meetup | https://secure.meetupstatic.com/photos/event/5/4/b/6/highres_537681686.jpeg] AM Shift: morning meetup Sat, Jan 16, 2027 · 9:30 AM PST Dedo Coffee, 2156 Pacific Ave, Long Beach, CA 90806, USA, Long Beach, CA, US Calling all LGBTQIA+ riders and allies! Come join our morning coffee social, meet some friendly Roadcats, and support local business in Long Beach.
+🏳️‍🌈🐈‍⬛🏳️‍⚧️
+Parking Info : There is open street parking in the neighborhood. Adjacent lot is for Northgate Market. Pls make sure sidewalks and driveways remain unobstructed.
+🏍️🐈🛵 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/f/9/f/thumb_313988095.jpeg?w=48] 1 attendee [link: https://www.meetup.com/roadcats-moto-club/events/317917160/?eventOrigin=group_upcoming_events]
+
+Past events
+
+17
+
+See all [link: https://www.meetup.com/roadcats-moto-club/events/past/]
+
+-
+[image: LET'S RIDE! Ortega Highway | https://secure.meetupstatic.com/photos/event/d/4/highres_537360212.jpeg] LET'S RIDE! Ortega Highway Sun, Dec 20 · 8:00 AM PST Lake Elsinore, Lake Elsinore, CA, USA, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/f/9/f/thumb_313988095.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/c/7/c/4/thumb_285651140.jpeg?w=48] 11 attendees [link: https://www.meetup.com/roadcats-moto-club/events/317635837/?eventOrigin=group_past_events]
+
+-
+[image: 2nd Rev ‘Round the Sun | https://secure.meetupstatic.com/photos/event/5/8/8/f/highres_537202671.jpeg] 2nd Rev ‘Round the Sun Sun, Nov 29 · 9:30 AM PST Dedo Coffee, 2156 Pacific Ave, Long Beach, CA 90806, USA, Long Beach, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/f/9/f/thumb_313988095.jpeg?w=48] 2 attendees [link: https://www.meetup.com/roadcats-moto-club/events/317489540/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user stephen gillikin | https://secure.meetupstatic.com/photos/member/a/3/1/f/highres_290621759.jpeg?w=96] [image: Badge for stephen gillikin | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48] [link: https://www.meetup.com/roadcats-moto-club/members/?op=leaders]
+stephen gillikin and 1 other [link: https://www.meetup.com/roadcats-moto-club/members/?op=leaders] Message
+
+[image | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48]
+
+stephen g. is a Super Organizer
+
+Members
+52
+See all [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+[image: Photo of the user Wendy Natividad | https://secure.meetupstatic.com/photos/member/1/f/9/f/highres_313988095.jpeg?w=96] [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+N [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+L [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+K [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+J [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+R [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+V [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+C [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+J [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+N [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+A [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+D [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+Find us also at
+
+Instagram [link: https://www.instagram.com/roadcatsmotoclub/] bio.site/roadcatsmotoclub [link: https://bio.site/roadcatsmotoclub]
+
+Related topics
+
+LGBTQIA [link: https://www.meetup.com/find/?keywords=LGBTQIA] Friends & Supporters of LGBT/GLBT [link: https://www.meetup.com/find/?keywords=Friends+%26+Supporters+of+LGBT%2FGLBT] Community [link: https://www.meetup.com/find/?keywords=Community] Motorcycles [link: https://www.meetup.com/find/?keywords=Motorcycles] Social [link: https://www.meetup.com/find/?keywords=Social]
+
+Organizers
+
+[image: Photo of the user stephen gillikin | https://secure.meetupstatic.com/photos/member/a/3/1/f/highres_290621759.jpeg?w=96] [image: Badge for stephen gillikin | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48] [link: https://www.meetup.com/roadcats-moto-club/members/?op=leaders]
+stephen gillikin and 1 other [link: https://www.meetup.com/roadcats-moto-club/members/?op=leaders] Message
+
+[image | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48]
+
+stephen g. is a Super Organizer
+
+Members
+52
+See all [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+[image: Photo of the user Wendy Natividad | https://secure.meetupstatic.com/photos/member/1/f/9/f/highres_313988095.jpeg?w=96] [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+N [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+L [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+K [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+J [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+R [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+V [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+C [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+J [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+N [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+A [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+D [link: https://www.meetup.com/roadcats-moto-club/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Froadcats-moto-club%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Froadcats-moto-club%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

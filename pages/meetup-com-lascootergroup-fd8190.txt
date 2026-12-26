@@ -1,0 +1,324 @@
+URL: https://www.meetup.com/lascootergroup/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source la-scooter-group (organizer); listing in the next 30 days la-scooter-group-mulholland-2027-01-03
+Title: Los Angeles Scooter Group | Meetup
+
+== Page metadata ==
+description: **Meet and ride with other avid scooterists/motorcyclist in & around the Los Angeles area.** **Make new friends to ride with, share scooter/riding stories, experiences and resources.** **Discover new routes and destinations. All scooters & motorcycles and riders welcome; we don't discriminate based 
+og:title: Los Angeles Scooter Group | Meetup
+og:description: **Meet and ride with other avid scooterists/motorcyclist in & around the Los Angeles area.** **Make new friends to ride with, share scooter/riding stories, experiences and resources.** **Discover new routes and destinations. All scooters & motorcycles and riders welcome; we don't discriminate based 
+og:url: https://www.meetup.com/lascootergroup/
+og:image: https://secure.meetupstatic.com/photos/event/8/7/d/3/600_504994771.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/8/7/d/3/600_504994771.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's",
+  "url": "https://www.meetup.com/lascootergroup/events/317675900/",
+  "description": "Let's Start 2027 off right, with a beautiful and enjoyable cruise from Griffith Park & Hollywood, all the way to the Ocean, taking Mulholland Dr./Mulholland Hwy. (ALMOST) the entire way!\n\n**This will be a longer, half-day's ride, route is more than 60 miles.**\n*It's suited for experienced riders (lots of twisties!) and we recommend scooters over 110cc.*\n\n**Basic Ride Description:**\nStarting at Trails Café, we'll ride Mulholland all the way to Hayvenhurst Ave; then we will cut over to Reseda Blvd on Ventura Blvd for the gas stop. Following the GAS STOP, the route continues on the back streets off Ventura through the neighborhood until we get over to Topanga Cyn. Blvd., then again onto Mulholland to the Rock Store for a brief snack/potty break. Then back onto Mulholland Hwy and finally, a quick bit of Encinal Canyon Rd., down to PCH.\n\nWe'll then head down to PCH to have lunch at Spruzzo's Malibu Restaurant.\n\n***The ride will end at the restaurant and you will be on your own to get home from there.***\n\nPlease meet everyone at Trails in Griffith Park at 8:30 - 9 am.\n***AND***\nPlease come early if you want coffee or breakfast as there may be a line.\n\n***Scheduled departure / KSU @ \\~9:30 AM.***\n\n*[Tentative/Planned]* Route: [https://maps.app.goo.gl/ALhoynhsbhSSFEEt5](https://maps.app.goo.gl/ALhoynhsbhSSFEEt5)\nFYI, We are going to be taking backstreets parallel to and just south of Ventura Blvd. to avoid getting the group split up by stoplights.\n\nLUNCH STOP:\nWe will stop for a **\"QUICK\"** snack break at the Rock Store but will also be ending the ride at Spruzzo's Restaurant & Bar with their great tasting food and coastal views. For more info, check out their website below.\n\nRestaurant Website: [https://spruzzomalibu.com/](https://spruzzomalibu.com/)\n\nPlease remember to arrive at the start point with as close to a full tank of gas as you can. We will not punish folks who come from a greater distance to arrive at the ride, and we will be making a stop for gas along Ventura Blvd in Encino. (Likely @ Reseda Blvd.)\n\n**Again, this ride is suited for riders experienced with canyons and twisties. We'll have shorter and less technical rides scheduled soon.**\n\n***Foul weather will result in a cancellation/postponement.***\n\nWe'll post any changes here to let everyone know.\n\nAny Questions or comments? Email or post on the ride page, below!\n\nThanks,\nLASG Leadership Team!",
+  "startDate": "2027-01-03T16:30:00.000Z",
+  "endDate": "2027-01-03T21:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Trails Cafe",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Los Angeles",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2333 Fern Dell Drive, Griffith Park, Los Angeles, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Los Angeles Scooter Group",
+   "url": "https://www.meetup.com/lascootergroup/"
+  },
+  "performer": "Los Angeles Scooter Group"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Los Angeles Scooter Group cover photo | https://secure.meetupstatic.com/photos/event/8/7/d/3/clean_504994771.webp]
+
+Los Angeles Scooter Group [link: https://www.meetup.com/lascootergroup/]
+
+4.8 • 2055 ratings [link: https://www.meetup.com/lascootergroup/feedback-overview/]
+
+Los Angeles, CA, US [link: https://www.meetup.com/find/us--ca--los-angeles/]
+
+1,342 members [link: https://www.meetup.com/lascootergroup/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/lascootergroup/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/lascootergroup/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/lascootergroup/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/lascootergroup/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/lascootergroup/discussions/]
+
+About us
+
+Meet and ride with other avid scooterists/motorcyclist in & around the Los Angeles area.
+
+Make new friends to ride with, share scooter/riding stories, experiences and resources.
+
+Discover new routes and destinations. All scooters & motorcycles and riders welcome; we don't discriminate based on either. New scooter & motorcycle owners to advanced/experienced scooter/motorcycle fanatics are ALL welcome.
+
+WE HOPE YOU CAN JOIN US VERY SOON!!!
+
+Featured event
+
+[image: 2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's | https://secure.meetupstatic.com/photos/event/2/e/d/d/highres_500831997.jpeg] 2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's Sun, Jan 3, 2027 · 8:30 AM PST Trails Cafe, 2333 Fern Dell Drive, Griffith Park, Los Angeles, CA, US Let's Start 2027 off right, with a beautiful and enjoyable cruise from Griffith Park & Hollywood, all the way to the Ocean, taking Mulholland Dr./Mulholland Hwy. (ALMOST) the entire way!
+This will be a longer, half-day's ride, route is more than 60 miles.
+It's suited for experienced riders (lots of twisties!) and we recommend scooters over 110cc.
+Basic Ride Description:
+Starting at Trails Café, we'll ride Mulholland all the way to Hayvenhurst Ave; then we will cut over to Reseda Blvd on Ventura Blvd for the gas stop. Following the GAS STOP, the route continues on the back streets off Ventura through the neighborhood until we get over to Topanga Cyn. Blvd., then again onto Mulholland to the Rock Store for a brief snack/potty break. Then back onto Mulholland Hwy and finally, a quick bit of Encinal Canyon Rd., down to PCH.
+We'll then head down to PCH to have lunch at Spruzzo's Malibu Restaurant.
+The ride will end at the restaurant and you will be on your own to get home from there.
+Please meet everyone at Trails in Griffith Park at 8:30 - 9 am.
+AND
+Please come early if you want coffee or breakfast as there may be a line.
+Scheduled departure / KSU @ ~9:30 AM.
+[Tentative/Planned] Route: https://maps.app.goo.gl/ALhoynhsbhSSFEEt5 [link: https://www.meetup.com/lascootergroup/events/317675900/?eventOrigin=group_featured_event]
+
+FYI, We are going to be taking backstreets parallel to and just south of Ventura Blvd. to avoid getting the group split up by stoplights.
+
+LUNCH STOP:
+
+We will stop for a "QUICK" snack break at the Rock Store but will also be ending the ride at Spruzzo's Restaurant & Bar with their great tasting food and coastal views. For more info, check out their website below.
+
+Restaurant Website: https://spruzzomalibu.com/ [link: https://spruzzomalibu.com/]
+
+Please remember to arrive at the start point with as close to a full tank of gas as you can. We will not punish folks who come from a greater distance to arrive at the ride, and we will be making a stop for gas along Ventura Blvd in Encino. (Likely @ Reseda Blvd.)
+
+Again, this ride is suited for riders experienced with canyons and twisties. We'll have shorter and less technical rides scheduled soon.
+
+Foul weather will result in a cancellation/postponement.
+
+We'll post any changes here to let everyone know.
+
+Any Questions or comments? Email or post on the ride page, below!
+
+Thanks,
+
+LASG Leadership Team!
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/7/b/0/thumb_310926064.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/7/4/2/thumb_86118242.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/3/b/thumb_315662619.jpeg?w=48]
+
+12 attendees
+
+Upcoming events
+
+1
+
+See all [link: https://www.meetup.com/lascootergroup/events/]
+
+-
+[image: 2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's | https://secure.meetupstatic.com/photos/event/2/e/d/d/highres_500831997.jpeg] 2027 New Year's Adventure: Mulholland (Almost) All the Way + Spruzzo's Sun, Jan 3, 2027 · 8:30 AM PST Trails Cafe, 2333 Fern Dell Drive, Griffith Park, Los Angeles, CA, US Let's Start 2027 off right, with a beautiful and enjoyable cruise from Griffith Park & Hollywood, all the way to the Ocean, taking Mulholland Dr./Mulholland Hwy. (ALMOST) the entire way!
+This will be a longer, half-day's ride, route is more than 60 miles.
+It's suited for experienced riders (lots of twisties!) and we recommend scooters over 110cc.
+Basic Ride Description:
+Starting at Trails Café, we'll ride Mulholland all the way to Hayvenhurst Ave; then we will cut over to Reseda Blvd on Ventura Blvd for the gas stop. Following the GAS STOP, the route continues on the back streets off Ventura through the neighborhood until we get over to Topanga Cyn. Blvd., then again onto Mulholland to the Rock Store for a brief snack/potty break. Then back onto Mulholland Hwy and finally, a quick bit of Encinal Canyon Rd., down to PCH.
+We'll then head down to PCH to have lunch at Spruzzo's Malibu Restaurant.
+The ride will end at the restaurant and you will be on your own to get home from there.
+Please meet everyone at Trails in Griffith Park at 8:30 - 9 am.
+AND
+Please come early if you want coffee or breakfast as there may be a line.
+Scheduled departure / KSU @ ~9:30 AM.
+[Tentative/Planned] Route: https://maps.app.goo.gl/ALhoynhsbhSSFEEt5 [link: https://www.meetup.com/lascootergroup/events/317675900/?eventOrigin=group_upcoming_events]
+
+FYI, We are going to be taking backstreets parallel to and just south of Ventura Blvd. to avoid getting the group split up by stoplights.
+
+LUNCH STOP:
+
+We will stop for a "QUICK" snack break at the Rock Store but will also be ending the ride at Spruzzo's Restaurant & Bar with their great tasting food and coastal views. For more info, check out their website below.
+
+Restaurant Website: https://spruzzomalibu.com/ [link: https://spruzzomalibu.com/]
+
+Please remember to arrive at the start point with as close to a full tank of gas as you can. We will not punish folks who come from a greater distance to arrive at the ride, and we will be making a stop for gas along Ventura Blvd in Encino. (Likely @ Reseda Blvd.)
+
+Again, this ride is suited for riders experienced with canyons and twisties. We'll have shorter and less technical rides scheduled soon.
+
+Foul weather will result in a cancellation/postponement.
+
+We'll post any changes here to let everyone know.
+
+Any Questions or comments? Email or post on the ride page, below!
+
+Thanks,
+
+LASG Leadership Team!
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/7/b/0/thumb_310926064.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/7/4/2/thumb_86118242.jpeg?w=48]
+
+-
+
+[image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/3/b/thumb_315662619.jpeg?w=48]
+
+12 attendees
+
+Past events
+
+335
+
+See all [link: https://www.meetup.com/lascootergroup/events/past/]
+
+-
+[image: 25th SBSC/VCSBLA "NAUGHTY BUT NICE" X-Mas Lights Scooter Ride & Party!! | https://secure.meetupstatic.com/photos/event/5/f/d/f/highres_537384543.jpeg] 25th SBSC/VCSBLA "NAUGHTY BUT NICE" X-Mas Lights Scooter Ride & Party!! Sat, Dec 5 · 6:00 PM PST Gen Korean BBQ, 24301 Crenshaw Blvd, Torrance, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/7/4/2/thumb_86118242.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/7/b/0/thumb_310926064.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/d/6/a/4/thumb_322674948.jpeg?w=48] 3 attendees [link: https://www.meetup.com/lascootergroup/events/317659707/?eventOrigin=group_past_events]
+
+-
+[image: LET'S GO! Zipping # 23 - The Best of France & Italy 2026 - ALL SCOOTERS!! | https://secure.meetupstatic.com/photos/event/9/6/8/b/highres_508058539.jpeg] LET'S GO! Zipping # 23 - The Best of France & Italy 2026 - ALL SCOOTERS!! Sun, Nov 1 · 8:30 AM PST Gelson's Market, 4738 Laurel Canyon Boulevard, Los Angeles, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/7/4/2/thumb_86118242.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/7/b/0/thumb_310926064.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/d/6/a/4/thumb_322674948.jpeg?w=48] 6 attendees [link: https://www.meetup.com/lascootergroup/events/317024102/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user Stephen Benson | https://secure.meetupstatic.com/photos/member/1/7/b/0/highres_310926064.jpeg?w=96] [link: https://www.meetup.com/lascootergroup/members/?op=leaders]
+Stephen Benson and 3 others [link: https://www.meetup.com/lascootergroup/members/?op=leaders] Message
+
+Members
+1,342
+See all [link: https://www.meetup.com/lascootergroup/members/]
+
+P [link: https://www.meetup.com/lascootergroup/members/]
+
+G [link: https://www.meetup.com/lascootergroup/members/]
+
+E [link: https://www.meetup.com/lascootergroup/members/]
+
+N [link: https://www.meetup.com/lascootergroup/members/]
+
+T [link: https://www.meetup.com/lascootergroup/members/]
+
+A [link: https://www.meetup.com/lascootergroup/members/]
+
+J [link: https://www.meetup.com/lascootergroup/members/]
+
+T [link: https://www.meetup.com/lascootergroup/members/]
+
+D [link: https://www.meetup.com/lascootergroup/members/]
+
+J [link: https://www.meetup.com/lascootergroup/members/]
+
+K [link: https://www.meetup.com/lascootergroup/members/]
+
+M [link: https://www.meetup.com/lascootergroup/members/]
+
+Find us also at
+
+Facebook [link: http://www.facebook.com/lascootergroup] Instagram [link: http://instagram.com/lascootergroup/]
+
+Related topics
+
+Scooter [link: https://www.meetup.com/find/?keywords=Scooter] Vespa [link: https://www.meetup.com/find/?keywords=Vespa] Riding Motorcycles [link: https://www.meetup.com/find/?keywords=Riding+Motorcycles] Travel [link: https://www.meetup.com/find/?keywords=Travel] Adventure [link: https://www.meetup.com/find/?keywords=Adventure] Honda Scooter [link: https://www.meetup.com/find/?keywords=Honda+Scooter] Vintage & Classic Scooters [link: https://www.meetup.com/find/?keywords=Vintage+%26+Classic+Scooters] Maxi Scooter [link: https://www.meetup.com/find/?keywords=Maxi+Scooter]
+
+Organizers
+
+[image: Photo of the user Stephen Benson | https://secure.meetupstatic.com/photos/member/1/7/b/0/highres_310926064.jpeg?w=96] [link: https://www.meetup.com/lascootergroup/members/?op=leaders]
+Stephen Benson and 3 others [link: https://www.meetup.com/lascootergroup/members/?op=leaders] Message
+
+Members
+1,342
+See all [link: https://www.meetup.com/lascootergroup/members/]
+
+P [link: https://www.meetup.com/lascootergroup/members/]
+
+G [link: https://www.meetup.com/lascootergroup/members/]
+
+E [link: https://www.meetup.com/lascootergroup/members/]
+
+N [link: https://www.meetup.com/lascootergroup/members/]
+
+T [link: https://www.meetup.com/lascootergroup/members/]
+
+A [link: https://www.meetup.com/lascootergroup/members/]
+
+J [link: https://www.meetup.com/lascootergroup/members/]
+
+T [link: https://www.meetup.com/lascootergroup/members/]
+
+D [link: https://www.meetup.com/lascootergroup/members/]
+
+J [link: https://www.meetup.com/lascootergroup/members/]
+
+K [link: https://www.meetup.com/lascootergroup/members/]
+
+M [link: https://www.meetup.com/lascootergroup/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Flascootergroup%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Flascootergroup%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

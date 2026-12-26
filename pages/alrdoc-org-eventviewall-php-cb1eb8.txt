@@ -1,0 +1,109 @@
+URL: https://www.alrdoc.org/eventViewAll.php
+Fetched: 2026-12-25T16:53:41.744Z
+Why: source alr-california (organizer)
+Title: American Legion Riders Department of California - Events View All
+
+== Page metadata ==
+description: American Legion Riders Department of California
+
+== Page text ==
+[image: Banner | https://www.alrdoc.org/sites/alrdoc/config/banner.jpg]
+
+Email and Password Required
+
+Email:
+
+Password:
+
+Forgot Password? [link: https://www.alrdoc.org/lostpw.php]
+
+DEC & POC Sign In
+- Home [link: https://www.alrdoc.org/home.php]
+- News [link: https://www.alrdoc.org/news.php]
+- Events [link: https://www.alrdoc.org/events.php]
+- Photos [link: https://www.alrdoc.org/photos.php]
+- Resources [link: https://www.alrdoc.org/documents.php]
+- Quartermaster
+- Store [link: https://www.alrdoc.org/store.php]
+- Chapters
+- ALR Chapters [link: https://www.alrdoc.org/alr_chapters.php]
+- ALR Activities [link: https://www.alrdoc.org/alr_activities.php]
+- Area Cal & More
+- ALR Area 4 Calendar [link: https://www.alrdoc.org/page_alr_area4.php]
+- ALR Area 5 Calendar [link: https://www.alrdoc.org/page_alr_area5.php]
+- ALR Area 6 Calendar [link: https://www.alrdoc.org/contact.php]
+- About Us
+- About Us [link: https://www.alrdoc.org/aboutUs.php]
+- Officers & Committees [link: https://www.alrdoc.org/lists.php]
+- Who to contact [link: https://www.alrdoc.org/contactUsInfo.php]
+- Hall of Honor [link: https://www.alrdoc.org/honored.php]
+- Riders Everlasting [link: https://www.alrdoc.org/everlasting.php]
+
+Event Options
+Calendar View [link: https://www.alrdoc.org/events.php]
+
+Upcoming Events
+
+Filter: ALL
+CONVENTION
+ESCORT
+Rally
+Ride
+Sort: Date
+Type
+Title
+
+*** ESCORT ***
+
+UNCLAIMED VETERANS
+ESCORT
+
+Date: Friday January 22, 2027
+
+Time: 9:00 am to 2:00 pm
+
+Read More [link: https://www.alrdoc.org/eventView.php?event_id=5758&event_date=Friday%20January%2022,%202027&event_private=0]
+
+*** Rally ***
+
+Area 5 East Valley Rally
+
+Date: Saturday February 27, 2027
+
+Time: 9:00 am to 4:00 pm
+
+Read More [link: https://www.alrdoc.org/eventView.php?event_id=5728&event_date=Saturday%20February%2027,%202027&event_private=0]
+
+*** CONVENTION ***
+
+2027 ALR Convention
+
+From: Friday April 09, 2027 8:00 am
+
+Thru: Sunday April 11, 2027 3:00 pm
+
+Read More [link: https://www.alrdoc.org/eventView.php?event_id=5757&event_date=Friday%20April%2009,%202027&event_private=0]
+
+*** Ride ***
+
+2027 California Legacy Run
+
+From: Thursday April 29, 2027 8:00 am
+
+Thru: Sunday May 02, 2027 4:00 pm
+
+Read More [link: https://www.alrdoc.org/eventView.php?event_id=5729&event_date=Thursday%20April%2029,%202027&event_private=0]
+
+Event Options
+Calendar View [link: https://www.alrdoc.org/events.php]
+
+Need a website for [link: http://jamesoxleywebdesign.com/]
+
+your Chapter or Post? [link: http://jamesoxleywebdesign.com/]
+
+[image | https://alrdoc.org/sites/alrdoc/uploads/Ads/JOWD_business_card.jpg] [link: http://jamesoxleywebdesign.com/]
+
+[advertisement]
+
+Website designed and donated by
+Jim Oxley

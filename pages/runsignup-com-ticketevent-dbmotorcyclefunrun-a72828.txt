@@ -1,0 +1,274 @@
+URL: https://runsignup.com/TicketEvent/DBMotorcycleFunRun
+Fetched: 2026-12-26T15:56:58.033Z
+Why: expected entry db-motorcycle-fun-run-2027-05-29
+Title: DB Motorcycle Fun Run- May 30th
+
+== Page metadata ==
+description: Sign up for The DB Motorcycle Fun Run- May 30th, held in Discovery Bay, CA on Sat May 30, 2026
+og:url: https://runsignup.com/TicketEvent/DBMotorcycleFunRun
+og:title: DB Motorcycle Fun Run- May 30th
+og:description: Join me at the DB Motorcycle Fun Run- May 30th
+og:image: https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-264809-1759337381.768-0.bO3vUL.png
+twitter:image: https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-264809-1759337381.768-0.bO3vUL.png
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "http://schema.org",
+ "@type": "Event",
+ "additionalType": "Product",
+ "name": "DB Motorcycle Fun Run- May 30th",
+ "startDate": "2026-05-30T09:30:00-04:00",
+ "endDate": "2026-05-30T18:00:59-04:00",
+ "description": "ON- LINE REGISTRATION IS CLOSED- Show up tomorrow at DB Steakhouse at 8:30 to register.\n\nCome join us for a Spring motorcycle fun run in the foothills.\n\nWe will meet at the Steakhouse in Discovery Bay for registration and check-in from 8:30–9:30 AM. Space is limited so sign up online today.\n\nDB Steakhouse Registration / Check-in 8:30–9:30\n2477 DB Blvd, Discovery Bay\n  * 1st Stop – Old Corner Saloon –1 hr ride (9:30–10:30)\nIra’s Old Corner Saloon, Copperopolis (10:30–11:15)\n  * 2nd Stop – Chicken Ranch – 36 min ride (12:00–12:45)\nChicken Ranch Casino Resort, Jamestown\n  * 3rd Stop – Nationwide Fleet – 1 hr ride (12:45–1:45)\nNationwide Fleet – 17605 S Manthey Rd, Lathrop, CA\n  * Leave Nationwide at 3:00 and arrive at Roadhouse–3:45\n  * Finish – Nationwide Fleet to Byron Roadhouse – 40 min ride\n3045 Taylor Ln, Byron\nRoadhouse – Burgers, beers, and raffles (3:45–6:00)\n\nWe will have a couple road captains to make sure the run is smooth and everyone is safe. Registration is $45. Additional rider is $35. Same day registration is $50 and $40 for the additonal rider. It is important to know how many we have ahead of time so please sign up on line. Entry includes coffee and burrito at the Steakhouse along with a burger, fries, poker hand and raffles at the Roadhouse. Feeling left out because you don't have a bike? Fine, register your car so everyone can have fun! All three stops along the way will have finger-food snacks for purchase. BRING CASH for drinks and food, no credit cards.\n\nIf there is a weather issue we will reschedule the run to Sunday June 7th. Save the date.\nWe wish to thank our sponsors, Byron Roadhouse, Nationwide Fleet and Orwood Resort.\n\nTickets, map, and checklist are below.",
+ "location": {
+  "@type": "Place",
+  "name": "DB Steakhouse",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "2477 Discovery Bay Blvd",
+   "addressLocality": "Discovery Bay",
+   "postalCode": "94505",
+   "addressRegion": "CA",
+   "addressCountry": "US"
+  }
+ },
+ "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericWebsites-264/264809/websiteBanner-uK8q5Di8-bO3vUH.png"
+}
+
+== Page text ==
+Skip to main content
+
+In order to use RunSignup, your browser must accept cookies. Otherwise, you will not be able to register for races or use other functionality of the website.
+However, your browser doesn't appear to allow cookies by default.
+
+Click the “Accept Cookie Policy” button below to accept the use of cookies on your browser.
+
+If you still see this message after clicking the link, then your browser settings are likely set to not allow cookies.
+Please try enabling cookies. You can find instructions at https://www.whatismybrowser.com/guides/how-to-enable-cookies/auto [link: https://www.whatismybrowser.com/guides/how-to-enable-cookies/auto].
+
+Accept Cookie Policy
+
+[image: DB Motorcycle Fun Run- May 30th homepage | https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-264809-1759337381.768-0.bO3vUL.png]
+
+[link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun]
+
+DB Motorcycle Fun Run- May 30th [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun]
+
+Sat May 30, 2026
+
+Sign Up
+[link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Register]
+Donate
+[link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Donate]
+
+[image | https://d368g9lw5ileu7.cloudfront.net/img/logos/logo-rsu.bIAeuH.svg]
+
+Sign In
+
+[link: https://runsignup.com/Login]
+
+Create Account
+
+[link: https://runsignup.com/CreateAccount?redirect=%2FTicketEvent%2FDBMotorcycleFunRun]
+
+Help
+
+[link: https://help.runsignup.com/]
+
+-
+Info [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun]
+
+-
+Buy Tickets [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Register]
+
+-
+Ticket Lookup [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/TicketLookup]
+
+-
+Contact Us [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/ContactUs]
+
+-
+Donate [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Donate]
+
+-
+New Dropdown
+
+-
+New Page [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/NewPage]
+
+-
+Sponsors
+
+-
+New Page [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/NewPage_1]
+
+[image: DB Motorcycle Fun Run- May 30th home | https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-264809-1759337381.768-0.bO3vUL.png]
+[link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun]
+
+Sign Up
+[link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Register]
+Donate
+[link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Donate]
+
+[image | https://d368g9lw5ileu7.cloudfront.net/img/logos/logo-rsu.bIAeuH.svg]
+
+Sign In
+
+[link: https://runsignup.com/Login]
+
+Create Account
+
+[link: https://runsignup.com/CreateAccount?redirect=%2FTicketEvent%2FDBMotorcycleFunRun]
+
+Help
+
+[link: https://help.runsignup.com/]
+
+-
+Info [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun]
+
+-
+Buy Tickets [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Register]
+
+-
+Ticket Lookup [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/TicketLookup]
+
+-
+Contact Us [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/ContactUs]
+
+-
+Donate [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Donate]
+
+-
+New Dropdown
+
+-
+New Page [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/NewPage]
+
+-
+More
+
+-
+Sponsors
+
+-
+New Page [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/NewPage_1]
+
+[image | https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericWebsites-264/264809/websiteBanner-uK8q5Di8-bO3vUH.png]
+
+DB Motorcycle Fun Run- May 30th [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun]
+
+Sat May 30, 2026
+
+DB Steakhouse
+
+Discovery Bay, CA 94505 US
+
+Enter your Tweet
+
+Register for the DB Motorcycle Fun Run- May 30th today!
+
+Tweet
+
+Enter your message
+
+Register for the DB Motorcycle Fun Run- May 30th today!
+
+Please be advised that utilizing this text feature may result in additional SMS and data charges from your mobile service provider.
+
+Send Text
+
+Event Description
+
+ON- LINE REGISTRATION IS CLOSED- Show up tomorrow at DB Steakhouse at 8:30 to register.
+
+Come join us for a Spring motorcycle fun run in the foothills.
+
+We will meet at the Steakhouse in Discovery Bay for registration and check-in from 8:30–9:30 AM. Space is limited so sign up online today.
+
+DB Steakhouse Registration / Check-in 8:30–9:30
+2477 DB Blvd, Discovery Bay
+- 1st Stop – Old Corner Saloon –1 hr ride (9:30–10:30)
+Ira’s Old Corner Saloon, Copperopolis (10:30–11:15)
+- 2nd Stop – Chicken Ranch – 36 min ride (12:00–12:45)
+Chicken Ranch Casino Resort, Jamestown
+- 3rd Stop – Nationwide Fleet – 1 hr ride (12:45–1:45)
+Nationwide Fleet – 17605 S Manthey Rd, Lathrop, CA
+- Leave Nationwide at 3:00 and arrive at Roadhouse–3:45
+- Finish – Nationwide Fleet to Byron Roadhouse – 40 min ride
+3045 Taylor Ln, Byron
+Roadhouse – Burgers, beers, and raffles (3:45–6:00)
+
+We will have a couple road captains to make sure the run is smooth and everyone is safe. Registration is $45. Additional rider is $35. Same day registration is $50 and $40 for the additonal rider. It is important to know how many we have ahead of time so please sign up on line. Entry includes coffee and burrito at the Steakhouse along with a burger, fries, poker hand and raffles at the Roadhouse. Feeling left out because you don't have a bike? Fine, register your car so everyone can have fun! All three stops along the way will have finger-food snacks for purchase. BRING CASH for drinks and food, no credit cards.
+
+If there is a weather issue we will reschedule the run to Sunday June 7th. Save the date.
+We wish to thank our sponsors, Byron Roadhouse, Nationwide Fleet and Orwood Resort.
+
+Tickets, map, and checklist are below.
+
+Tickets
+
+Bike Registration $45. [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Register]
+
+Ticket sales end on Friday May 29, 2026 at 3:00pm EDT.
+
+Closed
+
+Additonal rider $35 [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Register]
+
+Ticket sales end on Friday May 29, 2026 at 3:00pm EDT.
+
+Closed
+
+0" class="rsuPopup__darkThemeHack">
+Due to a change in combos, the count of the following tickets have been decreased:
+- {{decreasedTicketInfo.ticketName}} was decreased by: {{decreasedTicketInfo.ticketQuantityDecrease}}
+
+[image: Image | https://d2mkojm4rk40ta.cloudfront.net/us-east-1-src/prod/clientUploads/2026-03/12/7/14158/bccec9e7-70db-4ab1-b392-c8e15e42b74e-bPSU4m.png]
+
+[image: Image | https://d2mkojm4rk40ta.cloudfront.net/us-east-1-src/prod/clientUploads/2026-03/12/7/14158/1c245da6-2a17-44de-84e8-2963a0d7b641-bPSY4D.png]
+
+[image | https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-264809-1759337381.768-0.bO3vUL.png]
+
+-
+Info [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun]
+
+-
+Buy Tickets [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Register]
+
+-
+Ticket Lookup [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/TicketLookup]
+
+-
+Contact Us [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/ContactUs]
+
+-
+Donate [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Donate]
+
+-
+
+New Dropdown
+
+-
+New Page [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/NewPage]
+
+-
+
+Sponsors
+
+-
+New Page [link: https://runsignup.com/TicketEvent/DBMotorcycleFunRun/Page/NewPage_1]
+
+Powered by TicketSignup, © 2026
+
+Privacy Policy [link: https://www.ticketsignup.io/About-Us/Privacy-Policy]
+
+[image | https://d368g9lw5ileu7.cloudfront.net/img/frontend2018/cookie-img.bFehfM.png]
+
+If you continue to use this site, you consent to use all cookies. We use cookies to offer you a better browsing experience. Read how we use cookies and how you can control them by visiting our Privacy Policy [link: https://runsignup.com/About-Us/Privacy-Policy].
+
+If you continue to use this site, you consent to use all cookies. Learn More
+
+We use cookies to offer you a better browsing experience. Read how we use cookies and how you can control them by visiting our Privacy Policy [link: https://runsignup.com/About-Us/Privacy-Policy].
+
+I Accept

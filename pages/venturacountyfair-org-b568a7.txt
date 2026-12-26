@@ -1,0 +1,467 @@
+URL: https://venturacountyfair.org/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source ventura-fair-events (organizer)
+Title: Home - Ventura County Fairgrounds
+
+== Page metadata ==
+description: Thrilling rides, tasty food, live music, livestock shows, and family fun. Experience the magic of the Ventura County Fair.
+og:title: Home
+og:description: Thrilling rides, tasty food, live music, livestock shows, and family fun. Experience the magic of the Ventura County Fair.
+og:url: https://venturacountyfair.org/
+og:image: https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05944-scaled-450x450.jpg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "Zoppé",
+  "description": "&lt;p&gt;An old-world family circus - pure, awe-inspiring circus for more than 180 years. December 26 to January 3 Tickets starting at $28 Family Pack Available! Parking: $10 Get tickets here!&lt;/p&gt;\\n",
+  "image": "https://venturacountyfair.org/wp-content/uploads/2026/12/Zoppe-WebSquare-1080x1080-Horatio-Ramirez.jpg",
+  "url": "https://venturacountyfair.org/event/zoppe/2026-12-26/1/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2026-12-26T13:00:00-08:00",
+  "endDate": "2026-12-26T14:30:00-08:00",
+  "location": {
+   "@type": "Place",
+   "name": "Ventura County Fairgrounds",
+   "description": "",
+   "url": "https://venturacountyfair.org/venue/ventura-county-fairgrounds/",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10 W Harbor Blvd",
+    "addressLocality": "Ventura",
+    "addressRegion": "CA",
+    "postalCode": "93001",
+    "addressCountry": "United States"
+   },
+   "telephone": "8056483376",
+   "sameAs": ""
+  },
+  "performer": "Organization"
+ },
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "Wednesday Swap Meet",
+  "description": "&lt;p&gt;&quot;Everything from the sublime to the ridiculous.&quot; Shop the Swap Meet every Wednesday, from 7am - 2pm at the Ventura County Fairgrounds. For updates pertaining to weather, location, etc., please...&lt;/p&gt;\\n",
+  "image": "https://venturacountyfair.org/wp-content/uploads/2026/08/VCF-Events-WEBSITE.png",
+  "url": "https://venturacountyfair.org/event/wednesday-swap-meet-3-2/2026-12-30/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2026-12-30T07:00:00-08:00",
+  "endDate": "2026-12-30T14:00:00-08:00",
+  "location": {
+   "@type": "Place",
+   "name": "Ventura County Fairgrounds",
+   "description": "",
+   "url": "https://venturacountyfair.org/venue/ventura-county-fairgrounds/",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10 W Harbor Blvd",
+    "addressLocality": "Ventura",
+    "addressRegion": "CA",
+    "postalCode": "93001",
+    "addressCountry": "United States"
+   },
+   "telephone": "8056483376",
+   "sameAs": ""
+  },
+  "performer": "Organization"
+ },
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "Gem Faire",
+  "description": "&lt;p&gt;Gem Faire is one of the nation’s largest gem and jewelry shows, showcasing quality gems, jewelry, beads, and supplies from direct-from-source vendors - all in one trusted marketplace, serving the...&lt;/p&gt;\\n",
+  "image": "https://venturacountyfair.org/wp-content/uploads/2026/12/2.22-Ventura-arts_website-1080-x-1080-Gem-Faire.png",
+  "url": "https://venturacountyfair.org/event/gem-faire/2027-01-15/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2027-01-15T12:00:00-08:00",
+  "endDate": "2027-01-15T18:00:00-08:00",
+  "location": {
+   "@type": "Place",
+   "name": "Ventura County Fairgrounds",
+   "description": "",
+   "url": "https://venturacountyfair.org/venue/ventura-county-fairgrounds/",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10 W Harbor Blvd",
+    "addressLocality": "Ventura",
+    "addressRegion": "CA",
+    "postalCode": "93001",
+    "addressCountry": "United States"
+   },
+   "telephone": "8056483376",
+   "sameAs": ""
+  },
+  "performer": "Organization"
+ }
+]
+
+== Page text ==
+[image | https://venturacountyfair.org/wp-content/uploads/2025/09/VCF-3-color-logo-scaled.png] [link: https://venturacountyfair.org/]
+- Event Center
+- Year-Round Events [link: https://venturacountyfair.org/events]
+- Getting Here [link: https://venturacountyfair.org/getting-here/]
+- Facilities & Rentals [link: https://venturacountyfair.org/facilities-and-rentals/]
+- Policies [link: https://venturacountyfair.org/policies/]
+- Filming [link: https://venturacountyfair.org/filming/]
+- Gallery [link: https://venturacountyfair.org/gallery/]
+- Fairgrounds History [link: https://venturacountyfair.org/history/]
+- Operations
+- Staff Directory [link: https://venturacountyfair.org/staff-directory/]
+- Employment [link: https://venturacountyfair.org/employment/]
+- Board of Directors [link: https://venturacountyfair.org/meet-the-board/]
+- Public Notices [link: https://venturacountyfair.org/meeting-notices/]
+- Foundation [link: https://foundation.venturacountyfair.org/]
+- Emergency Services [link: https://venturacountyfair.org/emergency-services/]
+- Media [link: https://venturacountyfair.org/media/]
+- Contact Us [link: https://venturacountyfair.org/contact-us/]
+- The Fair
+- Hours & Days [link: https://venturacountyfair.org/fair/hours-and-days/]
+- Parking & Shuttles [link: https://venturacountyfair.org/fair/parking-shuttles/]
+- Entertainment [link: https://venturacountyfair.org/fair/entertainment/]
+- Before You Go [link: https://venturacountyfair.org/fair/before-you-go/]
+- New Fair Foods [link: https://venturacountyfair.org/fair/new-foods/]
+- Fair Map [link: https://venturacountyfair.org/fair/fair-map/]
+- Participate
+- Contests [link: https://venturacountyfair.org/fair/contests/]
+- Entries [link: https://venturacountyfair.org/fair/entries/]
+- Vendors [link: https://venturacountyfair.org/fair/vendors/]
+- Auction [link: https://venturacountyfair.org/fair/junior-livestock-auction-sponsor/]
+- Sponsors [link: https://venturacountyfair.org/fair/sponsors/]
+- Jr. Fair Board [link: https://venturacountyfair.org/junior-fair-board/]
+- [image: en_US | https://venturacountyfair.org/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png] EN [link: https://venturacountyfair.org/]
+- [image: es_MX | https://venturacountyfair.org/wp-content/plugins/translatepress-multilingual/assets/images/flags/es_MX.png] ES [link: https://venturacountyfair.org/es/]
+- Event Center
+- Year-Round Events [link: https://venturacountyfair.org/events]
+- Getting Here [link: https://venturacountyfair.org/getting-here/]
+- Facilities & Rentals [link: https://venturacountyfair.org/facilities-and-rentals/]
+- Policies [link: https://venturacountyfair.org/policies/]
+- Filming [link: https://venturacountyfair.org/filming/]
+- Gallery [link: https://venturacountyfair.org/gallery/]
+- Fairgrounds History [link: https://venturacountyfair.org/history/]
+- Operations
+- Staff Directory [link: https://venturacountyfair.org/staff-directory/]
+- Employment [link: https://venturacountyfair.org/employment/]
+- Board of Directors [link: https://venturacountyfair.org/meet-the-board/]
+- Public Notices [link: https://venturacountyfair.org/meeting-notices/]
+- Foundation [link: https://foundation.venturacountyfair.org/]
+- Emergency Services [link: https://venturacountyfair.org/emergency-services/]
+- Media [link: https://venturacountyfair.org/media/]
+- Contact Us [link: https://venturacountyfair.org/contact-us/]
+- The Fair
+- Hours & Days [link: https://venturacountyfair.org/fair/hours-and-days/]
+- Parking & Shuttles [link: https://venturacountyfair.org/fair/parking-shuttles/]
+- Entertainment [link: https://venturacountyfair.org/fair/entertainment/]
+- Before You Go [link: https://venturacountyfair.org/fair/before-you-go/]
+- New Fair Foods [link: https://venturacountyfair.org/fair/new-foods/]
+- Fair Map [link: https://venturacountyfair.org/fair/fair-map/]
+- Participate
+- Contests [link: https://venturacountyfair.org/fair/contests/]
+- Entries [link: https://venturacountyfair.org/fair/entries/]
+- Vendors [link: https://venturacountyfair.org/fair/vendors/]
+- Auction [link: https://venturacountyfair.org/fair/junior-livestock-auction-sponsor/]
+- Sponsors [link: https://venturacountyfair.org/fair/sponsors/]
+- Jr. Fair Board [link: https://venturacountyfair.org/junior-fair-board/]
+- [image: en_US | https://venturacountyfair.org/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png] EN [link: https://venturacountyfair.org/]
+- [image: es_MX | https://venturacountyfair.org/wp-content/plugins/translatepress-multilingual/assets/images/flags/es_MX.png] ES [link: https://venturacountyfair.org/es/]
+
+[image | https://venturacountyfair.org/wp-content/uploads/2024/02/vcf-tickets_blue-white-new.png] [link: https://tickets.venturacountyfair.org/]
+
+July 28 to August 8
+- 00
+Days
+- 00
+Hours
+- 00
+Minutes
+- 00
+Seconds
+
+FAIR INFO [link: https://venturacountyfair.org/fair/hours-and-days/]
+
+GET YOUR TICKETS [link: https://venturacountyfair.org/tickets]
+
+HOW TO GET HERE [link: https://venturacountyfair.org/fair/parking-shuttles/]
+
+BEFORE YOU GO [link: https://venturacountyfair.org/fair/before-you-go]
+
+Ventura County Fairgrounds
+
+From exciting festivals to family-friendly fun, there’s always something happening.
+
+3 events found.
+
+Events
+
+-
+
+[link: https://venturacountyfair.org/events/photo/?shortcode=66636605&eventDisplay=past]
+
+-
+
+[link: https://venturacountyfair.org/events/photo/page/2/?hide_subsequent_recurrences=1&shortcode=66636605]
+
+Today [link: https://venturacountyfair.org/events/photo/?hide_subsequent_recurrences=1&shortcode=66636605]
+
+Now
+
+Now
+
+-
+
+1/15/2027
+
+January 15, 2027
+
+Select date.
+
+List of events in Photo View
+
+-
+
+Zoppé
+[image: Zoppe | https://venturacountyfair.org/wp-content/uploads/2026/12/Zoppe-WebSquare-1080x1080-Horatio-Ramirez.jpg]
+[link: https://venturacountyfair.org/event/zoppe/2026-12-26/1/]
+
+Dec
+
+26
+
+–
+
+Jan
+
+3
+
+Zoppé [link: https://venturacountyfair.org/event/zoppe/2026-12-26/1/]
+
+1:00 pm
+-
+
+2:30 pm
+
+[link: https://venturacountyfair.org/series/zoppe/]
+
+-
+
+Wednesday Swap Meet
+[image | https://venturacountyfair.org/wp-content/uploads/2026/08/VCF-Events-WEBSITE.png]
+[link: https://venturacountyfair.org/event/wednesday-swap-meet-3-2/2026-12-30/]
+
+Dec
+
+30
+
+Wednesday Swap Meet [link: https://venturacountyfair.org/event/wednesday-swap-meet-3-2/2026-12-30/]
+
+7:00 am
+-
+
+2:00 pm
+
+-
+
+Gem Faire
+[image: Gem Faire | https://venturacountyfair.org/wp-content/uploads/2026/12/2.22-Ventura-arts_website-1080-x-1080-Gem-Faire.png]
+[link: https://venturacountyfair.org/event/gem-faire/2027-01-15/]
+
+Jan
+
+15
+
+–
+
+Jan
+
+17
+
+Gem Faire [link: https://venturacountyfair.org/event/gem-faire/2027-01-15/]
+
+12:00 pm
+-
+
+6:00 pm
+
+[link: https://venturacountyfair.org/series/gem-faire/]
+
+-
+
+Previous Events
+[link: https://venturacountyfair.org/events/photo/?shortcode=66636605&eventDisplay=past]
+
+-
+
+Today [link: https://venturacountyfair.org/events/photo/?hide_subsequent_recurrences=1&shortcode=66636605]
+
+-
+
+Next Events
+
+[link: https://venturacountyfair.org/events/photo/page/2/?hide_subsequent_recurrences=1&shortcode=66636605]
+
+Subscribe to calendar
+
+-
+
+Google Calendar [link: https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fventuracountyfair.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist]
+
+-
+
+iCalendar [link: webcal://venturacountyfair.org/?post_type=tribe_events&ical=1&eventDisplay=list]
+
+-
+
+Outlook 365 [link: https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fventuracountyfair.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Ventura+County+Fairgrounds+Home+-+Ventura+County+Fairgrounds]
+
+-
+
+Outlook Live [link: https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fventuracountyfair.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Ventura+County+Fairgrounds+Home+-+Ventura+County+Fairgrounds]
+
+-
+
+Export .ics file [link: https://venturacountyfair.org/events/photo/?shortcode=66636605&hide_subsequent_recurrences=1&ical=1]
+
+-
+
+Export Outlook .ics file [link: https://venturacountyfair.org/events/photo/?shortcode=66636605&outlook-ical=1#038;hide_subsequent_recurrences=1&ical=1]
+
+[image: DSC05944 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05944-scaled-450x450.jpg]
+
+[image: DSC05971 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05971-scaled-450x450.jpg]
+
+[image: DSC05803 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05803-scaled-450x450.jpg]
+
+[image: DJI_0341 | https://venturacountyfair.org/wp-content/uploads/2024/02/DJI_0341-scaled-450x450.jpg]
+
+[image: DSC_3670-1200x798 | https://venturacountyfair.org/wp-content/uploads/2024/01/DSC_3670-1200x798-1-450x450.jpg]
+
+[image: DSC06274 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06274-scaled-450x450.jpg]
+
+[image: DSC06684 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06684-scaled-450x450.jpg]
+
+[image: DSC06197 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06197-scaled-450x450.jpg]
+
+[image: DSC06170 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06170-scaled-450x450.jpg]
+
+Ventura County Fairgrounds Office Hours:
+Monday through Friday
+
+9:00 AM – 5:00 PM
+
+10 West Harbor Boulevard
+
+Ventura, CA 93001 [link: https://maps.app.goo.gl/kDcoM1iDNUMhYFpM8]
+
+(805) 648-3376
+
+info@venturacountyfair.org [link: mailto:info@venturacountyfair.org]
+
+[image: DSC05974 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05974-scaled-450x450.jpg]
+
+[image: DSC05937 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05937-scaled-450x450.jpg]
+
+[image: DSC05945 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05945-scaled-450x450.jpg]
+
+[image: DSC06203 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06203-scaled-450x450.jpg]
+
+[image: DSC05985 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC05985-scaled-450x450.jpg]
+
+[image: DSC06220 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06220-scaled-450x450.jpg]
+
+[image: DSC06214 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06214-scaled-450x450.jpg]
+
+[image: DSC06205 | https://venturacountyfair.org/wp-content/uploads/2024/02/DSC06205-scaled-450x450.jpg]
+
+[image: DJI_0341 | https://venturacountyfair.org/wp-content/uploads/2024/02/DJI_0341-scaled-450x450.jpg]
+
+[image: vcf-2025-sponsor-400x400-official-chumash-casino-resort | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-official-chumash-casino-resort-r3jlx8nflrsrcv46zirl08xc7nxro3zvab5h7qk494.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Coors - Web (1) | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Coors-Web-1-rorit9b0xwzu5gdect341m76t44winhd1u4nu27szs.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2025-sponsor-400x400-official-daiwa-by-us-jaclean | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-official-daiwa-by-us-jaclean-r3jlx9l9slu1oh2tu167kqost1t4vt3lmfsyp0iq2w.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Jack Daniels - Web (1) | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Jack-Daniels-Web-1-rorit9b0xwzu5gdect341m76t44winhd1u4nu27szs.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Mattress Hub - Scroll | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Mattress-Hub-Scroll-r8f0tkbhzq36ckf6iwby8pv2hw4s5lg0gn5mjoq3k8.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: McMarro - Web | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/McMarro-Web-rmnfam2jkw11d59mc4kfs748aglop9ezd2a86ozv60.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Modelo - Web (2) | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Modelo-Web-2-roritb6pbl2esoao1twd6lq3zvvmy1otq3fmsm50nc.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Pacifico - Web (2) | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Pacifico-Web-2-rorita8v4r14h2c17bhqm3ynei09qcl3dys5bc6etk.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Titos - Web (2) | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Titos-Web-2-rorita8v4r14h2c17bhqm3ynei09qcl3dys5bc6etk.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Toyota logo - web | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Toyota-logo-web-rncq5rhheyn3n4ai1s5jiyqsmv71rb0de6szzj8ayw.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2025-sponsor-400x400-supporting-vccu | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-supporting-vccu-r3jlxcesd3xwnayqdke3a7z6l7f8iwesmtrf4uejk8.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: White Claw - Web | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/White-Claw-Web-rot6luja49q85fm5qrylnx1wykan14440603x8jtl4.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2025-sponsor-400x400-supporting-california-deluxe-windows | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-supporting-california-deluxe-windows-r3jlxaj3zfvc031gojku58g9efoi3i7bykgg6ahbwo.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: CMH - Web | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/CMH-Web-rot6lvh4b3rih1kslad88etdjy608t7ucanleiifew.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: 2020-supporting-coca-cola | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/2020-supporting-coca-cola-r9ixzzg6ra32d1h9hm4xx7hxb61m0kdxi1pnh5nix4.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Culligan | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Culligan-r98ixdzfa61r8mr561k8xjho32mfj60keefsoq35hk.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Final Socail 2023 ERENTALS Logo | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Final-Socail-2023-ERENTALS-Logo-scaled-r5113dad7a3nyaojaur93r8omnq9izosffix8ufc08.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2025-sponsor-400x400-supporting-kaiser-permanente | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-supporting-kaiser-permanente-r6hl1kcmudtq56tkld0crvw65f8pivg2dlp950rbt4.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Monster - web (2) | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Monster-web-2-roripjtxzfx4ctra07e37jvqgees5mrh7hhporppjc.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Next Move - Web | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Next-Move-Web-rot6luja49q85fm5qrylnx1wykan14440603x8jtl4.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Pacific Surfliner | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Pacific-Surfliner-r8r7vdnfuf21zdldo1qux6c8vba7nbfm85v30laah4.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: Porta-Stor - web (2) | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/Porta-Stor-web-2-roripkrs69yeofpwupsps1n71sa5dbv7jm5761obd4.png] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2025-sponsor-400x400-supporting-surf-rodeo | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-supporting-surf-rodeo-r7qx1veklbaz47tfdvao0g1vsuljyj16eiuewi4lmw.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2024-sponsor-400x400-supporting-t-mobile | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2024-sponsor-400x400-supporting-t-mobile-r5110f2lr029icytj2ues01li49sd6z4ctt20kstjc.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2025-sponsor-400x400-participating-aqua-flo | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-participating-aqua-flo-r766z7jb1btir1iv42bkq4w731j2x4030hfmkhqgso.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+[image: vcf-2025-sponsor-400x400-participating-carbar-designs | https://venturacountyfair.org/wp-content/uploads/elementor/thumbs/vcf-2025-sponsor-400x400-participating-carbar-designs-r766z7jb1btir1iv42bkq4w731j2x4030hfmkhqgso.jpg] [link: https://venturacountyfair.org/fair/sponsors/]
+
+Newsletter
+
+Sign up for our Fairgrounds Newsletter to get the scoop on upcoming events, special deals, and fun-filled updates!
+
+First Name
+
+Last Name
+
+Email
+
+Subscribe
+
+Contact Us
+
+Ventura County Fairgrounds [link: https://maps.google.com/maps?ll=34.275572,-119.299151&z=14&t=m&hl=en-US&gl=US&mapclient=embed&cid=13627127901684574065]
+10 West Harbor Boulevard [link: https://maps.google.com/maps?ll=34.275572,-119.299151&z=14&t=m&hl=en-US&gl=US&mapclient=embed&cid=13627127901684574065]
+Ventura, CA 93001 [link: https://maps.google.com/maps?ll=34.275572,-119.299151&z=14&t=m&hl=en-US&gl=US&mapclient=embed&cid=13627127901684574065]
+
+(805) 648-3376
+- [link: https://www.facebook.com/vcfairgrounds]
+- [link: https://twitter.com/vcfairgrounds]
+- [link: https://www.instagram.com/vcfairgrounds/]
+
+© 2025 All rights reserved
+
+|
+
+Privacy Policy [link: https://venturacountyfair.org/privacy/]
+
+|
+
+Accessibility [link: https://venturacountyfair.org/accessibility/]
+
+Ventura County Fairgrounds

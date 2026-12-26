@@ -1,0 +1,767 @@
+URL: https://californiamotorcyclerider.com/events
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source california-motorcycle-rider (aggregator)
+Title: Motorcycle events in California | California Motorcycle Rider
+
+== Page metadata ==
+description: The full California motorcycle events calendar: list, map and month views with filters by region, bike and event type.
+og:title: California Motorcycle Rider
+og:description: Every motorcycle event in California in one place: group rides, poker runs, rallies, track days, motocross, enduros, dual sport and bike nights. NorCal to SoCal.
+og:url: https://californiamotorcyclerider.com
+og:image: https://californiamotorcyclerider.com/opengraph-image?ec831db22e0d24e7
+twitter:image: https://californiamotorcyclerider.com/opengraph-image?ec831db22e0d24e7
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "Motorcycle events in California",
+ "url": "https://californiamotorcyclerider.com/events",
+ "numberOfItems": 299,
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Event",
+    "name": "MX Practice National , and Stadiumcross",
+    "url": "https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-2026-12-26-7c79",
+    "startDate": "2026-12-26T08:00:00+00:00",
+    "endDate": "2026-12-27T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Glen Helen Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Bernardino, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-2026-12-26-7c79/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Event",
+    "name": "Open Practice",
+    "url": "https://californiamotorcyclerider.com/events/open-practice-2026-12-26-056e",
+    "startDate": "2026-12-26T17:00:00+00:00",
+    "endDate": "2026-12-26T22:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Argyll MX Park, CA-113, Dixon, CA 95620, USA",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dixon, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/open-practice-2026-12-26-056e/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Event",
+    "name": "Mini X Fall Series",
+    "url": "https://californiamotorcyclerider.com/events/mini-x-fall-series-2026-12-26-b075",
+    "startDate": "2026-12-27T08:00:00+00:00",
+    "endDate": "2026-12-28T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Glen Helen Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Bernardino, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/mini-x-fall-series-2026-12-26-b075/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "item": {
+    "@type": "Event",
+    "name": "First Ride of the year ride and coin challenge",
+    "url": "https://californiamotorcyclerider.com/events/first-ride-of-the-year-ride-and-coin-challenge-2026-12-27-c4b5",
+    "startDate": "2026-12-27T16:03:00+00:00",
+    "endDate": "2026-12-27T16:03:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "3717 San Fernando rd Glendale CA 91204See map: Google Maps",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Glendale, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/first-ride-of-the-year-ride-and-coin-challenge-2026-12-27-c4b5/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 5,
+   "item": {
+    "@type": "Event",
+    "name": "MX Practice - Arroyo Vet Track",
+    "url": "https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-track-2026-12-29-36d8",
+    "startDate": "2026-12-29T08:00:00+00:00",
+    "endDate": "2026-12-30T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Glen Helen Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Bernardino, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-track-2026-12-29-36d8/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 6,
+   "item": {
+    "@type": "Event",
+    "name": "Camp Panic Rev",
+    "url": "https://californiamotorcyclerider.com/events/camp-panic-rev-2026-12-29-9901",
+    "startDate": "2026-12-29T17:30:00+00:00",
+    "endDate": "2026-12-30T00:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Glen Helen Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Bernardino, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/camp-panic-rev-2026-12-29-9901/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
+   "item": {
+    "@type": "Event",
+    "name": "New Year’s Eve Run for the Roses ",
+    "url": "https://californiamotorcyclerider.com/events/new-year-s-eve-run-for-the-roses-2026-12-31-5c92",
+    "startDate": "2026-12-31T18:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Lucky Baldwin's Trappiste Pub",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pasadena, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/new-year-s-eve-run-for-the-roses-2026-12-31-5c92/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 8,
+   "item": {
+    "@type": "Event",
+    "name": "Open Practice",
+    "url": "https://californiamotorcyclerider.com/events/open-practice-2026-12-31-4a09",
+    "startDate": "2026-12-31T22:00:00+00:00",
+    "endDate": "2027-01-01T03:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Argyll MX Park, CA-113, Dixon, CA 95620, USA",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dixon, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/open-practice-2026-12-31-4a09/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 9,
+   "item": {
+    "@type": "Event",
+    "name": "Bungee's Ridge Runner Dual Sport",
+    "url": "https://californiamotorcyclerider.com/events/bungee-s-ridge-runner-dual-sport-2027-01-01-7790",
+    "startDate": "2027-01-01T08:00:00+00:00",
+    "endDate": "2027-01-02T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "California",
+     "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/bungee-s-ridge-runner-dual-sport-2027-01-01-7790/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 10,
+   "item": {
+    "@type": "Event",
+    "name": "AME NEW YEAR STADIUMCROSS GP",
+    "url": "https://californiamotorcyclerider.com/events/ame-new-year-stadiumcross-gp-2027-01-02-fb16",
+    "startDate": "2027-01-02T08:00:00+00:00",
+    "endDate": "2027-01-03T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Glen Helen Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Bernardino, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/ame-new-year-stadiumcross-gp-2027-01-02-fb16/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 11,
+   "item": {
+    "@type": "Event",
+    "name": "New Year GP and Kyle Yarnell Memorial Team Race",
+    "url": "https://californiamotorcyclerider.com/events/new-year-gp-and-kyle-yarnell-memorial-team-race-2027-01-02-63d3",
+    "startDate": "2027-01-02T08:00:00+00:00",
+    "endDate": "2027-01-03T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Glen Helen Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Bernardino, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/new-year-gp-and-kyle-yarnell-memorial-team-race-2027-01-02-63d3/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 12,
+   "item": {
+    "@type": "Event",
+    "name": "SD Crew January Chapter Ride. All Bikes Welcome ",
+    "url": "https://californiamotorcyclerider.com/events/sd-crew-january-chapter-ride-all-bikes-welcome-2027-01-02-95fc",
+    "startDate": "2027-01-02T17:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Indian Motorcycle of El Cajon",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "El Cajon, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/sd-crew-january-chapter-ride-all-bikes-welcome-2027-01-02-95fc/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 13,
+   "item": {
+    "@type": "Event",
+    "name": "Open Practice",
+    "url": "https://californiamotorcyclerider.com/events/open-practice-2027-01-02-1253",
+    "startDate": "2027-01-02T17:00:00+00:00",
+    "endDate": "2027-01-02T22:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Argyll MX Park, CA-113, Dixon, CA 95620, USA",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dixon, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/open-practice-2027-01-02-1253/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 14,
+   "item": {
+    "@type": "Event",
+    "name": "Race, Frigid 8",
+    "url": "https://californiamotorcyclerider.com/events/race-frigid-8-2027-01-03-5640",
+    "startDate": "2027-01-03T08:00:00+00:00",
+    "endDate": "2027-01-04T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Argyll MX, 4813 Cook Ln, Dixon, CA 95620, USA",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dixon, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/race-frigid-8-2027-01-03-5640/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 15,
+   "item": {
+    "@type": "Event",
+    "name": "MX Practice National, Arroyo & Stadiumcross Tracks",
+    "url": "https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-stadiumcross-tracks-2027-01-03-bf95",
+    "startDate": "2027-01-03T08:00:00+00:00",
+    "endDate": "2027-01-04T07:59:59+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Glen Helen Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Bernardino, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-stadiumcross-tracks-2027-01-03-bf95/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 16,
+   "item": {
+    "@type": "Event",
+    "name": "Monthly Ride! Starbucks to Campo",
+    "url": "https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-01-03-7f72",
+    "startDate": "2027-01-03T16:30:00+00:00",
+    "endDate": "2027-01-03T20:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Starbucks",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "El Cajon, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-01-03-7f72/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 17,
+   "item": {
+    "@type": "Event",
+    "name": "Open Practice",
+    "url": "https://californiamotorcyclerider.com/events/open-practice-2027-01-07-c0a6",
+    "startDate": "2027-01-07T22:00:00+00:00",
+    "endDate": "2027-01-08T03:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Argyll MX Park, CA-113, Dixon, CA 95620, USA",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dixon, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/open-practice-2027-01-07-c0a6/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 18,
+   "item": {
+    "@type": "Event",
+    "name": "CVMA Race Weekend",
+    "url": "https://californiamotorcyclerider.com/events/cvma-race-weekend-2027-01-08-98d8",
+    "startDate": "2027-01-08T14:00:00+00:00",
+    "endDate": "2027-01-10T15:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Chuckwalla Valley Raceway",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Desert Center, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/cvma-race-weekend-2027-01-08-98d8/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 19,
+   "item": {
+    "@type": "Event",
+    "name": "ADV Essentials",
+    "url": "https://californiamotorcyclerider.com/events/adv-essentials-2027-01-08-da16",
+    "startDate": "2027-01-08T16:00:00+00:00",
+    "endDate": "2027-01-08T20:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Rawhyde California",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Castaic, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/adv-essentials-2027-01-08-da16/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 20,
+   "item": {
+    "@type": "Event",
+    "name": "Pretraining",
+    "url": "https://californiamotorcyclerider.com/events/pretraining-2027-01-08-13eb",
+    "startDate": "2027-01-08T21:00:00+00:00",
+    "endDate": "2027-01-09T01:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Rawhyde California",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Castaic, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/pretraining-2027-01-08-13eb/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 21,
+   "item": {
+    "@type": "Event",
+    "name": "Intro Plus",
+    "url": "https://californiamotorcyclerider.com/events/intro-plus-2027-01-08-1ea5",
+    "startDate": "2027-01-09T01:00:00+00:00",
+    "endDate": "2027-01-11T01:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Rawhyde California",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Castaic, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/intro-plus-2027-01-08-1ea5/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 22,
+   "item": {
+    "@type": "Event",
+    "name": "Intro Plus and Base Camp Alpha Combo",
+    "url": "https://californiamotorcyclerider.com/events/intro-plus-and-base-camp-alpha-combo-2027-01-08-5252",
+    "startDate": "2027-01-09T01:00:00+00:00",
+    "endDate": "2027-01-13T01:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Rawhyde California",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Castaic, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/intro-plus-and-base-camp-alpha-combo-2027-01-08-5252/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 23,
+   "item": {
+    "@type": "Event",
+    "name": "Intro to Adventure",
+    "url": "https://californiamotorcyclerider.com/events/intro-to-adventure-2027-01-08-35af",
+    "startDate": "2027-01-09T01:00:00+00:00",
+    "endDate": "2027-01-11T01:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Rawhyde California",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Castaic, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/intro-to-adventure-2027-01-08-35af/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 24,
+   "item": {
+    "@type": "Event",
+    "name": "Intro and Base Camp Alpha Combo",
+    "url": "https://californiamotorcyclerider.com/events/intro-and-base-camp-alpha-combo-2027-01-08-9ef2",
+    "startDate": "2027-01-09T01:00:00+00:00",
+    "endDate": "2027-01-13T01:00:00+00:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Rawhyde California",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Castaic, CA",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+     }
+    },
+    "image": "https://californiamotorcyclerider.com/events/intro-and-base-camp-alpha-combo-2027-01-08-9ef2/opengraph-image"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 25,
+   "item": {
+    "@type": "Event",
+    "name": "BDR Prep",
+    "url": "https://californiamotorcyclerider.com/events/bdr-prep-2027-
+
+== Page text ==
+California Motorcycle Rider Events · Statewide [link: https://californiamotorcyclerider.com/] Calendar [link: https://californiamotorcyclerider.com/events]This weekend [link: https://californiamotorcyclerider.com/events/this-weekend]Near me [link: https://californiamotorcyclerider.com/events/near]Map [link: https://californiamotorcyclerider.com/events?view=map]Directory [link: https://californiamotorcyclerider.com/directory]Get the app [link: https://californiamotorcyclerider.com/get-the-app]Submit an event [link: https://californiamotorcyclerider.com/events/submit]
+
+The statewide calendar · NorCal to SoCal
+
+Every ride in California , in one place.
+
+Group rides, poker runs, rallies, track days, motocross, enduros, dual sport, bike nights and shows. Updated daily from clubs, tracks and organizers.
+
+December 2026
+
+Sat 26 Dec MX Practice National , and Stadiumcross Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-2026-12-26-7c79] Sat 26 Dec Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2026-12-26-056e] Sun 27 Dec Mini X Fall Series Glen Helen Raceway · San Bernardino, CA Updated Club racing SoCal [link: https://californiamotorcyclerider.com/events/mini-x-fall-series-2026-12-26-b075] Sun 27 Dec First Ride of the year ride and coin challenge 8:03 AM · 3717 San Fernando rd Glendale CA 91204See map: Google Maps Group ride SoCal H.O.G. Golden State Chapter #0235 [link: https://californiamotorcyclerider.com/events/first-ride-of-the-year-ride-and-coin-challenge-2026-12-27-c4b5] Tue 29 Dec MX Practice - Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-track-2026-12-29-36d8] Tue 29 Dec Camp Panic Rev 9:30 AM · Glen Helen Raceway · San Bernardino, CA Updated School / clinic SoCal [link: https://californiamotorcyclerider.com/events/camp-panic-rev-2026-12-29-9901] Advertisement
+
+Thu 31 Dec New Year’s Eve Run for the Roses 10:00 AM · Lucky Baldwin's Trappiste Pub · Pasadena, CA Updated Group ride SoCal Socal Norton Club [link: https://californiamotorcyclerider.com/events/new-year-s-eve-run-for-the-roses-2026-12-31-5c92] Thu 31 Dec Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2026-12-31-4a09]
+
+January 2027
+
+Fri 1 Jan Bungee's Ridge Runner Dual Sport Location TBA Dual sport / ADV NorCal [link: https://californiamotorcyclerider.com/events/bungee-s-ridge-runner-dual-sport-2027-01-01-7790] Sat 2 Jan AME NEW YEAR STADIUMCROSS GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal AME Racing [link: https://californiamotorcyclerider.com/events/ame-new-year-stadiumcross-gp-2027-01-02-fb16] Sat 2 Jan New Year GP and Kyle Yarnell Memorial Team Race Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/new-year-gp-and-kyle-yarnell-memorial-team-race-2027-01-02-63d3] Sat 2 Jan SD Crew January Chapter Ride. All Bikes Welcome 9:00 AM · Indian Motorcycle of El Cajon Updated Group ride SoCal San Diego IMRG Chapter - The SD Crew [link: https://californiamotorcyclerider.com/events/sd-crew-january-chapter-ride-all-bikes-welcome-2027-01-02-95fc] Advertisement
+
+Sat 2 Jan Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-02-1253] Sun 3 Jan Race, Frigid 8 Argyll MX, 4813 Cook Ln, Dixon, CA 95620, USA Club racing NorCal [link: https://californiamotorcyclerider.com/events/race-frigid-8-2027-01-03-5640] Sun 3 Jan MX Practice National, Arroyo & Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-stadiumcross-tracks-2027-01-03-bf95] Sun 3 Jan Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Updated Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-01-03-7f72] Thu 7 Jan Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-07-c0a6] Fri 8 Jan CVMA Race Weekend 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Club racing Desert & Inland CVMA [link: https://californiamotorcyclerider.com/events/cvma-race-weekend-2027-01-08-98d8] Advertisement
+
+Fri 8 Jan ADV Essentials 8:00 AM · Rawhyde California · Castaic, CA School / clinic SoCal $595 + 12 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/adv-essentials-2027-01-08-da16] Fri 8 Jan Pretraining 1:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $795 + 12 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/pretraining-2027-01-08-13eb] Fri 8 Jan Intro Plus 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $1995 + 6 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/intro-plus-2027-01-08-1ea5] Fri 8 Jan Intro Plus and Base Camp Alpha Combo 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $2790 + 5 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/intro-plus-and-base-camp-alpha-combo-2027-01-08-5252] Fri 8 Jan Intro to Adventure 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $1995 + 12 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/intro-to-adventure-2027-01-08-35af] Fri 8 Jan Intro and Base Camp Alpha Combo 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $2790 + 12 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/intro-and-base-camp-alpha-combo-2027-01-08-9ef2] Advertisement
+
+Fri 8 Jan BDR Prep 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $1995 + 5 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/bdr-prep-2027-01-08-835f] Sat 9 Jan MX Practice National , Arroyo, Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-stadiumcross-track-2027-01-09-5a8e] Sat 9 Jan Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-09-00ca] Mon 11 Jan Base Camp Alpha 9:00 AM · Rawhyde California · Castaic, CA School / clinic SoCal $795 + 11 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/base-camp-alpha-2027-01-11-4f35] Thu 14 Jan Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-14-75a8] Sat 16 Jan MX Practice National, Arroyo and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-and-stadiumcross-track-2027-01-16-7fc0] Advertisement
+
+Sat 16 Jan Race Pace Track Day 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Track day Desert & Inland Race Pace [link: https://californiamotorcyclerider.com/events/race-pace-track-day-2027-01-16-52bd] Sat 16 Jan Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-16-462f] Sun 17 Jan Moto 4 Kids - National Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/moto-4-kids-national-track-2027-01-17-b2d1] Sun 17 Jan ARX - Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal American Retrocross (ARX) [link: https://californiamotorcyclerider.com/events/arx-arroyo-vet-track-2027-01-17-65ad] Thu 21 Jan King of the Motos 2027 Hammertown / King of the Hammers Race Grounds · Johnson Valley Off-road race Desert & Inland Hammerking Productions, Inc. [link: https://californiamotorcyclerider.com/events/king-of-the-motos-2027-2027-01-21-k7m2] Thu 21 Jan Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-21-e710] Advertisement
+
+Fri 22 Jan Next Step 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $1995 + 5 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/next-step-2027-01-22-45aa] Fri 22 Jan Next Step and Tres Montañas Combo 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $2990 + 5 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/next-step-and-tres-montan-as-combo-2027-01-22-411d] Fri 22 Jan Next Step and Base Camp Alpha Combo 5:00 PM · Rawhyde California · Castaic, CA School / clinic SoCal $2790 + 5 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/next-step-and-base-camp-alpha-combo-2027-01-22-6f11] Sat 23 Jan MX Practice - Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-and-stadiumcross-track-2027-01-23-fc51] Sat 23 Jan Saturday MX @ The Glen Winter #1 National Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-winter-1-national-track-2027-01-23-ff6a] Sat 23 Jan Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-23-02ee] Advertisement
+
+Sun 24 Jan SRA GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/sra-gp-2027-01-24-7dcd] Sun 24 Jan Mojave Magic Adventure 5:00 PM · Rawhyde California · Castaic, CA Updated School / clinic SoCal $4695 Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/mojave-magic-adventure-2027-01-24-fc62] Mon 25 Jan Tres Montañas 9:00 AM · Rawhyde California · Castaic, CA School / clinic SoCal $995 + 4 more dates Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/tres-montan-as-2027-01-25-c5dc] Thu 28 Jan Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-28-b1b5] Sat 30 Jan 2X Monster Truck -Truck track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/2x-monster-truck-truck-track-2027-01-30-6706] Sat 30 Jan Saturday MX @ Glen Winter Series National Track #2 Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-glen-winter-series-national-track-2-2027-01-30-32af] Advertisement
+
+Sat 30 Jan Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/arroyo-vet-and-stadiumcross-track-2027-01-30-22cf] Sat 30 Jan OTHG Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Updated Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-01-30-42b4] Sun 31 Jan So Cal Vet MX -National Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal So Cal Vet MX [link: https://californiamotorcyclerider.com/events/so-cal-vet-mx-national-track-2027-01-31-e2d8]
+
+February 2027
+
+Thu 4 Feb Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-04-988e] Fri 5 Feb AER Ebike Racing/Pits AME Racing Glen Helen Raceway · San Bernardino, CA Club racing SoCal AME Racing [link: https://californiamotorcyclerider.com/events/aer-ebike-racing-pits-ame-racing-2027-02-05-78ed] Sat 6 Feb Road to Mammoth MX Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/road-to-mammoth-mx-2027-02-06-9e13] Advertisement
+
+Sat 6 Feb SD Crew February Chapter Ride. All Bikes Welcome 9:00 AM · Indian Motorcycle of El Cajon Updated Group ride SoCal San Diego IMRG Chapter - The SD Crew [link: https://californiamotorcyclerider.com/events/sd-crew-february-chapter-ride-all-bikes-welcome-2027-02-06-748d] Sat 6 Feb Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-06-8175] Sun 7 Feb MX National, Arroyo Vet, Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-national-arroyo-vet-stadiumcross-tracks-2027-02-07-989b] Sun 7 Feb Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-02-07-fdfa] Thu 11 Feb Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-11-c771] Fri 12 Feb Corr- Off-Road Racing Glen Helen Raceway · San Bernardino, CA Updated Club racing SoCal [link: https://californiamotorcyclerider.com/events/corr-off-road-racing-2027-02-27-576b] Advertisement
+
+Sat 13 Feb District 37 Banquet Ride Day National Arroyo Vet Stadiumcross Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-stadiumcross-tracks-2027-02-13-9ec0] Sat 13 Feb MX Practice National Track And Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-track-and-stadiumcross-track-2027-02-13-b66f] Sat 13 Feb Saturday MX @ The Glen National Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-national-2027-02-06-9be0] Sat 13 Feb Race Pace Track Day 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Track day Desert & Inland Race Pace [link: https://californiamotorcyclerider.com/events/race-pace-track-day-2027-02-13-ae02] Sat 13 Feb Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-13-6a20] Sun 14 Feb MX Practice National, Arroyo and Stadiumcross tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-and-stadiumcross-tracks-2027-02-14-0376] Advertisement
+
+Thu 18 Feb Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-18-f4f0] Fri 19 Feb Death Valley Adventure Ride 12:00 AM · Ridgecrest, California Updated Dual sport / ADV SoCal SierraNevadaAdventures.com [link: https://californiamotorcyclerider.com/events/death-valley-adventure-ride-2027-02-19-256b] Fri 19 Feb CVMA Race Weekend 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Club racing Desert & Inland CVMA [link: https://californiamotorcyclerider.com/events/cvma-race-weekend-2027-02-19-9c82] Sat 20 Feb DT-1 MX Park – Season Opener (SAT RACE) DT1 MX Park · Tulare, CA Updated Motocross Central Valley OTHG [link: https://californiamotorcyclerider.com/events/dt-1-mx-park-season-opener-2027-02-21-559b] Sat 20 Feb Saturday MX @ The Glen Arroyo Vet Track Winter Series #3 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-arroyo-vet-track-2027-02-20-fad2] Sat 20 Feb MX Practice National and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-tracks-2027-02-20-1c9e] Advertisement
+
+Sat 20 Feb Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-20-5470] Sun 21 Feb SRA GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/sra-gp-2027-02-21-465c] Thu 25 Feb Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-25-50f0] Sat 27 Feb MX Practice Arroyo and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-and-stadiumcross-tracks-2027-02-27-0b47] Sat 27 Feb Saturday MX @ Glen National - Winter Series #4 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-glen-national-2027-02-27-5857] Sat 27 Feb Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-02-27-d708] Advertisement
+
+Sun 28 Feb MX Practice National and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-tracks-2027-02-28-36d1] Sun 28 Feb ARX -American Retrcross - Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal American Retrocross (ARX) [link: https://californiamotorcyclerider.com/events/arx-american-retrcross-arroyo-vet-track-2027-02-28-d4db]
+
+March 2027
+
+Thu 4 Mar Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-04-f2bb] Fri 5 Mar NGPC-Prairie Dog Glen Helen Raceway · San Bernardino, CA Motocross SoCal NGPC [link: https://californiamotorcyclerider.com/events/ngpc-prairie-dog-2027-03-05-d005] Sat 6 Mar Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-06-e0ad] Sun 7 Mar South vs Valley – Round 1 – Honolulu Hills MX Honolulu Hills Raceway · Taft, CA Motocross SoCal South OTHG [link: https://californiamotorcyclerider.com/events/south-vs-valley-round-1-honolulu-hills-mx-2027-03-07-ed5a] Advertisement
+
+Sun 7 Mar Opening Day Poker Run 8:00 AM · Oakland Motorcycle Club Inc, 742 45th Ave, Oakland, CA 94601, USA Poker run NorCal Oakland Motorcycle Club [link: https://californiamotorcyclerider.com/events/opening-day-poker-run-2027-03-07-a251] Sun 7 Mar Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-03-07-0169] Thu 11 Mar Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-11-49f7] Sat 13 Mar MX PRactice National and Stadiumcross Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-2027-03-13-b96d] Sat 13 Mar ARX American Retrocross -Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal American Retrocross (ARX) [link: https://californiamotorcyclerider.com/events/arx-american-retrocross-arroyo-vet-track-2027-03-13-74b3] Sat 13 Mar Race Pace Track Day 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Track day Desert & Inland Race Pace [link: https://californiamotorcyclerider.com/events/race-pace-track-day-2027-03-13-64d1] Advertisement
+
+Sat 13 Mar Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-13-7759] Sun 14 Mar 3 Bros 6 hour Endurnace Race Glen Helen Raceway · San Bernardino, CA Club racing SoCal [link: https://californiamotorcyclerider.com/events/3-bros-6-hour-endurnace-race-2027-03-14-95b1] Thu 18 Mar Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-18-58e2] Fri 19 Mar AMA Arenacross -Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Watch (pro racing) SoCal AMA Arenacross [link: https://californiamotorcyclerider.com/events/ama-arenacross-stadiumcross-track-2027-03-19-c2fe] Fri 19 Mar CVMA Race Weekend 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Club racing Desert & Inland CVMA [link: https://californiamotorcyclerider.com/events/cvma-race-weekend-2027-03-19-c1fb] Sat 20 Mar South National – Honolulu Hills MX Honolulu Hills Raceway · Taft, CA Motocross SoCal South OTHG [link: https://californiamotorcyclerider.com/events/south-national-honolulu-hills-mx-2027-03-20-3c1f] Advertisement
+
+Sat 20 Mar Saturday MX @ The National Track Winter Series Rd #5 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-national-track-2027-03-20-7bca] Sat 20 Mar MX Practice Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-track-2027-03-20-13ba] Sat 20 Mar Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-20-bbe9] Sun 21 Mar SRA GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/sra-gp-2027-03-21-87eb] Thu 25 Mar Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-25-a8ac] Fri 26 Mar Wiseco 2-Stroke MX Championship Hosted by Fasthouse Glen Helen Raceway · San Bernardino, CA Motocross SoCal Fasthouse [link: https://californiamotorcyclerider.com/events/wiseco-2-stroke-mx-championship-hosted-by-fasthouse-2027-03-26-5b8a] Advertisement
+
+Sat 27 Mar Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-03-27-e487]
+
+April 2027
+
+Thu 1 Apr Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-04-01-5482] Sat 3 Apr MX Practice Arroyo Vet and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-and-stadiumcross-tracks-2027-04-03-428c] Sat 3 Apr Saturday MX @ The Glen Arroyo Vet Spring Series Rd #1 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-mx-national-track-and-stadiumcross-2027-04-10-e13e] Sat 3 Apr Loretta Lynn Dual Qualifier Glen Helen Raceway · San Bernardino, CA Updated Swap meet SoCal Swap Moto [link: https://californiamotorcyclerider.com/events/swap-moto-mx-national-and-arroyo-vet-track-2027-04-04-a95b] Sat 3 Apr Race Pace Track Day 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Track day Desert & Inland Race Pace [link: https://californiamotorcyclerider.com/events/race-pace-track-day-2027-04-03-e498] Advertisement
+
+Sat 3 Apr Open Practice 9:00 AM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-04-03-5d11] Sun 4 Apr Sierra Warm-Up – Oatfield MX – DOUBLE POINTS Oatfield Mx · Snelling, CA Updated Motocross Central Sierra OTHG [link: https://californiamotorcyclerider.com/events/sierra-warm-up-oatfield-mx-double-points-2027-04-11-da7c] Sun 4 Apr Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-04-04-3917] Thu 8 Apr Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-04-08-f36e] Fri 9 Apr CVMA Race Weekend 6:00 AM · Chuckwalla Valley Raceway · Desert Center, CA Club racing Desert & Inland CVMA [link: https://californiamotorcyclerider.com/events/cvma-race-weekend-2027-04-09-7976] Sat 10 Apr Saturday MX @ The Glen National Track Spring Series #2 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-national-track-2027-04-03-f28a] Advertisement
+
+Sat 10 Apr So Cal Vet MX International-Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal So Cal Vet MX [link: https://californiamotorcyclerider.com/events/so-cal-vet-mx-international-arroyo-vet-track-2027-04-10-1daa] Sun 11 Apr ARX -American Retrcross -Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal American Retrocross (ARX) [link: https://californiamotorcyclerider.com/events/arx-american-retrcross-arroyo-vet-track-2027-04-11-f1c0] Thu 15 Apr Misfits Adventure Rally Vol 5 9:00 AM · Hollister Hills SVRA Updated Rally Central Breaking Away Adventures [link: https://californiamotorcyclerider.com/events/misfits-adventure-rally-vol-5-2027-04-15-98c4] Thu 15 Apr Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-04-15-2f5f] Sat 17 Apr Saturday MX @ The Glen -National Track Spring Series #3 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-national-track-2027-04-17-6f37] Sat 17 Apr Sierra National – Oatfield MX Oatfield Mx · Snelling, CA Motocross Central Sierra OTHG [link: https://californiamotorcyclerider.com/events/sierra-national-oatfield-mx-2027-04-17-0da4] Advertisement
+
+Sat 17 Apr MX Practice Arroyo Vet and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-and-stadiumcross-tracks-2027-04-17-0cc4] Sun 18 Apr SRA GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/sra-gp-2027-04-18-4c39] Thu 22 Apr Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-04-22-a61b] Sat 24 Apr MX Practice National, and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcross-tracks-2027-04-24-950c] Sun 25 Apr MX Practice National, and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-tracks-2027-04-25-b173] Sun 25 Apr So Cal Vet MX-Arroyo Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal So Cal Vet MX [link: https://californiamotorcyclerider.com/events/so-cal-vet-mx-arroyo-track-2027-04-25-33fb] Advertisement
+
+Sun 25 Apr Mojave Magic Adventure 5:00 PM · Rawhyde California · Castaic, CA Updated School / clinic SoCal $4695 Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/mojave-magic-adventure-2027-04-25-7c7f] Mon 26 Apr Fun Track Dayz at Sonoma Sonoma Raceway Track day $379.00 Fun Track Dayz [link: https://californiamotorcyclerider.com/events/fun-track-dayz-at-sonoma-2027-04-26-7db5] Thu 29 Apr Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-04-29-4be9]
+
+May 2027
+
+Sat 1 May MX Practice National, Arroyo Vet and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcross-tracks-2027-05-01-a536] Sun 2 May Swap Moto MX National and Arroyo Vet Tracks Glen Helen Raceway · San Bernardino, CA Swap meet SoCal Swap Moto [link: https://californiamotorcyclerider.com/events/swap-moto-mx-national-and-arroyo-vet-tracks-2027-05-02-ceb5] Sun 2 May Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-05-02-f099] Advertisement
+
+Thu 6 May Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-05-06-4c6a] Sat 8 May Saturday MX @ The National Track Spring Series #5 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-national-track-2027-05-08-d397] Sat 8 May ARX -American Retorcross Glen Helen Raceway · San Bernardino, CA Motocross SoCal American Retrocross (ARX) [link: https://californiamotorcyclerider.com/events/arx-american-retorcross-2027-05-08-8d8b] Sun 9 May MX Practice National Arroyo and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-and-stadiumcross-tracks-2027-05-09-20ba] Thu 13 May MX Practice National, Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcross-track-2027-05-13-47f8] Thu 13 May Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-05-13-dd55] Advertisement
+
+Sat 15 May Saturday MX @ The National Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-the-national-track-2027-05-15-ab55] Sat 15 May MX Practice Arroyo and Stadiumcross Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-and-stadiumcross-2027-05-15-2ea2] Sun 16 May SRA GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/sra-gp-2027-05-16-6d08] Thu 20 May MX Practice National, Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcross-track-2027-05-20-84de] Thu 20 May Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-05-20-2650] Fri 21 May 2027 MOTOFEST Presented by Troy Lee Designs Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/2027-motofest-presented-by-troy-lee-designs-2027-05-21-14bc] Advertisement
+
+Sat 22 May OMC Sheetiron 300 Dualsport Stonyford Rodeo Grounds, East Park Street, Stonyford, CA 95979, USA Updated Dual sport / ADV NorCal Oakland Motorcycle Club [link: https://californiamotorcyclerider.com/events/omc-sheetiron-300-dualsport-2027-05-15-af5a] Thu 27 May MX Practice National, Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcross-track-2027-05-27-be76] Thu 27 May Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-05-27-6d71] Fri 28 May NorCal BMW 49er Rally Mariposa Fairgrounds, 5007 Fairgrounds Rd, Mariposa, CA 95338, USA Updated Rally Central BMW Club of Northern California [link: https://californiamotorcyclerider.com/events/norcal-bmw-49er-rally-2027-05-28-7dc5] Sat 29 May MX Practice National, Arroyo Vet and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcross-tracks-2027-05-29-271e] Mon 31 May Best of the West – CA to CO 9:00 AM · Rawhyde California · Castaic, CA Updated School / clinic SoCal $4,695 Rawhyde Moto Adventures [link: https://californiamotorcyclerider.com/events/best-of-the-west-ca-to-co-2027-05-31-cedb] Advertisement
+
+June 2027
+
+Thu 3 Jun Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-06-03-bb3b] Sat 5 Jun 3 Bros 10 Hour Endurance Race Glen Helen Raceway · San Bernardino, CA Club racing SoCal [link: https://californiamotorcyclerider.com/events/3-bros-10-hour-endurance-race-2027-06-05-aaeb] Sun 6 Jun So Cal Vet MX-- Arroyo Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal So Cal Vet MX [link: https://californiamotorcyclerider.com/events/so-cal-vet-mx-arroyo-track-2027-06-06-c475] Sun 6 Jun Mx Practice National, ,Stadiumcross Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-stadiumcross-2027-06-06-d132] Sun 6 Jun Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-06-06-171b] Thu 10 Jun Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-06-10-091d] Advertisement
+
+Fri 11 Jun Worcs Off-Road Series Glen Helen Raceway · San Bernardino, CA Off-road race SoCal WORCS [link: https://californiamotorcyclerider.com/events/worcs-off-road-series-2027-06-11-f937] Sat 12 Jun OMC 120th Anniversary Celebration Oakland Motorcycle Club Inc, 742 45th Ave, Oakland, CA 94601, USA Off-road race NorCal [link: https://californiamotorcyclerider.com/events/omc-120th-anniversary-celebration-2027-06-12-f245] Sun 13 Jun Valley vs South – Round 2 – DT-1 MX Park DT1 MX Park · Tulare, CA Motocross Central Valley OTHG [link: https://californiamotorcyclerider.com/events/valley-vs-south-round-2-dt-1-mx-park-2027-06-13-9f8e] Thu 17 Jun Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-06-17-4d9f] Sat 19 Jun MX Practice National, Arroyo Vet and Stadiumcros Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcros-tracks-2027-06-19-8b6c] Sun 20 Jun ARX-American Retrcross Glen Helen Raceway · San Bernardino, CA Motocross SoCal American Retrocross (ARX) [link: https://californiamotorcyclerider.com/events/arx-american-retrcross-2027-06-20-bb39] Advertisement
+
+Sun 20 Jun MX Practice National and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-tracks-2027-06-20-745d] Wed 23 Jun Tracy's Summer Solstice Run 7:00 PM · Oakland Motorcycle Club Inc, 742 45th Ave, Oakland, CA 94601, USA Updated Group ride NorCal Oakland Motorcycle Club [link: https://californiamotorcyclerider.com/events/tracy-s-summer-solstice-run-2027-06-16-704d] Thu 24 Jun Open Practice 2:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-06-24-44b5] Sat 26 Jun Saturday MX @ Glen National Track Summer Series Rd #3 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/saturday-mx-glen-national-track-2027-06-26-0d4f] Sat 26 Jun MX Practice Arroyo Vet and Stadiucmross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal Glen Helen Raceway [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-and-stadiucmross-tracks-2027-06-26-af74] Sun 27 Jun SRA GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/sra-gp-2027-06-27-2524] Advertisement
+
+July 2027
+
+Fri 2 Jul Fun Track Dayz at Laguna Seca WeatherTech Raceway Laguna Seca · Salinas, CA Track day $659.00 Fun Track Dayz [link: https://californiamotorcyclerider.com/events/fun-track-dayz-at-laguna-seca-2027-07-02-0328] Sat 3 Jul MX Practice -Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-vet-track-2027-07-03-0fdd] Sat 3 Jul MX Practice National Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-national-track-2027-07-03-6c49] Sat 3 Jul Stadiumcross Track /Mini Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/stadiumcross-track-mini-track-2027-07-03-1170] Sun 4 Jul Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-07-04-f1fd] Sat 10 Jul Practice MX Arroyo and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/practice-mx-arroyo-and-stadiumcross-tracks-2027-07-10-fd73] Advertisement
+
+Sat 10 Jul Saturday MX @ The Glen National Track Summer Series #4 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-national-track-2027-07-10-53e4] Sun 11 Jul Practice MX National,and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/practice-mx-national-and-stadiumcross-tracks-2027-07-11-c026] Sun 11 Jul ARX-American Retrocross Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/arx-american-retrocross-2027-07-11-7d44] Sat 17 Jul Saturday MX @ The Glen National Track Summer Series #5 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-national-track-2027-07-17-d884] Sat 17 Jul MX Practice Arroyo and Stadiumcross Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-and-stadiumcross-2027-07-17-dbcf] Sat 17 Jul Fun Track Dayz at Buttonwillow Buttonwillow Raceway Park Track day $245.00 Fun Track Dayz [link: https://californiamotorcyclerider.com/events/fun-track-dayz-at-buttonwillow-2027-07-17-edfa] Advertisement
+
+Sat 17 Jul Three Bridge Run 9:00 AM · Oakland Motorcycle Club Inc, 742 45th Ave, Oakland, CA 94601, USA Group ride NorCal Oakland Motorcycle Club [link: https://californiamotorcyclerider.com/events/three-bridge-run-2027-07-17-b7e4] Sun 18 Jul SRA GP Glen Helen Raceway · San Bernardino, CA Off-road race SoCal [link: https://californiamotorcyclerider.com/events/sra-gp-2027-07-18-34f3] Fri 23 Jul More Racing Freedom Cup Glen Helen Raceway · San Bernardino, CA Club racing SoCal [link: https://californiamotorcyclerider.com/events/more-racing-freedom-cup-2027-07-23-7d1e] Sat 31 Jul MX Practice National, Arroyo Vet, Stadiumcross Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-stadiumcross-2027-07-31-4f72]
+
+August 2027
+
+Sun 1 Aug Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-08-01-c2d6] Thu 5 Aug Open Practice 12:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-08-05-93ae] Advertisement
+
+Sat 7 Aug MX Practice National and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-track-2027-08-07-f1b4] Sat 7 Aug Saturday MX @ Glen Arroyo Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/saturday-mx-glen-arroyo-track-2027-08-07-d103] Sun 8 Aug Swap Moto - National and Arroyo Vet Track Glen Helen Raceway · San Bernardino, CA Swap meet SoCal [link: https://californiamotorcyclerider.com/events/swap-moto-national-and-arroyo-vet-track-2027-08-08-6c2e] Thu 12 Aug Open Practice 12:00 PM · Argyll MX Park, CA-113, Dixon, CA 95620, USA Motocross NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/open-practice-2027-08-12-3c79] Sat 14 Aug MX Practice National , Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-track-2027-08-14-8e76] Sun 15 Aug Bay Warm Up – Argyll MX – DOUBLE POINTS Argyll MX · Dixon, CA Motocross NorCal Bay OTHG [link: https://californiamotorcyclerider.com/events/bay-warm-up-argyll-mx-double-points-2027-08-15-b1e9] Advertisement
+
+Sun 15 Aug Moto 4 Kids National Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/moto-4-kids-national-track-2027-08-15-bce0] Sun 15 Aug MX Practice Arroyo and Stadiumcross Tracks Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-arroyo-and-stadiumcross-tracks-2027-08-15-9386] Sat 21 Aug Saturday MX @ The Glen National Track Fall Series #1 Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal [link: https://californiamotorcyclerider.com/events/saturday-mx-the-glen-national-track-2027-08-21-c1a1] Sun 22 Aug Race, Summer Sundayz Argyll MX, 4813 Cook Ln, Dixon, CA 95620, USA Club racing NorCal Argyll MX [link: https://californiamotorcyclerider.com/events/race-frigid-8-2027-01-03-cf57] Fri 27 Aug NorCal BMW Range of Light Gypsy Tour Location TBA Off-road race NorCal BMW Club of Northern California [link: https://californiamotorcyclerider.com/events/norcal-bmw-range-of-light-gypsy-tour-2027-08-27-45cd] Sat 28 Aug MX Practice National Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-national-arroyo-vet-and-stadiumcross-track-2027-08-14-68eb] Advertisement
+
+Sat 28 Aug MX Practice Arroyo Vet and Stadiumcross Track Glen Helen Raceway · San Bernardino, CA Updated Motocross SoCal [link: https://californiamotorcyclerider.com/events/mx-practice-national-and-stadiumcross-track-2027-08-28-e777]
+
+September 2027
+
+Sat 4 Sep Bay National – Argyll MX Argyll MX · Dixon, CA Motocross NorCal Bay OTHG [link: https://californiamotorcyclerider.com/events/bay-national-argyll-mx-2027-09-04-f92a] Sat 4 Sep OMC Captain's Run Location TBA Group ride NorCal Oakland Motorcycle Club [link: https://californiamotorcyclerider.com/events/omc-captain-s-run-2027-09-04-697f] Sun 5 Sep Monthly Ride! Starbucks to Campo 8:30 AM · Starbucks · El Cajon, CA Group ride SoCal San Diego Sportriders [link: https://californiamotorcyclerider.com/events/monthly-ride-starbucks-to-campo-2027-09-05-ca93] Fri 10 Sep AMA District 36 Western Heyday Picnic Clearlake, CA Off-road race NorCal AMA District 36 [link: https://californiamotorcyclerider.com/events/ama-district-36-western-heyday-picnic-2027-09-10-db2f] Sun 19 Sep Valley Warm-Up – DT-1 MX Park DT1 MX Park · Tulare, CA Motocross Central Valley OTHG [link: https://californiamotorcyclerider.com/events/valley-warm-up-dt-1-mx-park-2027-09-19-9357] Advertisement
+
+Mon 20 Sep Fun Track Dayz at Sonoma Sonoma Raceway Track day $379.00 Fun Track Dayz [link: https://californiamotorcyclerider.com/events/fun-track-dayz-at-sonoma-2027-09-20-064c]
+
+By region
+
+NorCal [link: https://californiamotorcyclerider.com/events/norcal]Central [link: https://californiamotorcyclerider.com/events/central]SoCal [link: https://californiamotorcyclerider.com/events/socal]Desert & Inland [link: https://californiamotorcyclerider.com/events/desert]Sierra [link: https://californiamotorcyclerider.com/events/sierra]
+
+By type
+
+Track days [link: https://californiamotorcyclerider.com/events/track-days]Motocross [link: https://californiamotorcyclerider.com/events/motocross]Off-road races [link: https://californiamotorcyclerider.com/events/off-road-races]Club racing [link: https://californiamotorcyclerider.com/events/club-racing]Flat track [link: https://californiamotorcyclerider.com/events/flat-track]Dual sport & ADV [link: https://californiamotorcyclerider.com/events/dual-sport]Group rides [link: https://californiamotorcyclerider.com/events/group-rides]Poker runs [link: https://californiamotorcyclerider.com/events/poker-runs]Charity & toy runs [link: https://californiamotorcyclerider.com/events/charity-rides]Bike nights [link: https://californiamotorcyclerider.com/events/bike-nights]Rallies [link: https://californiamotorcyclerider.com/events/rallies]Shows & meets [link: https://californiamotorcyclerider.com/events/shows]Swap meets [link: https://californiamotorcyclerider.com/events/swap-meets]Demo days [link: https://californiamotorcyclerider.com/events/demo-days]Schools & clinics [link: https://californiamotorcyclerider.com/events/schools-and-clinics]Pro racing [link: https://californiamotorcyclerider.com/events/pro-racing]
+
+When
+
+This weekend [link: https://californiamotorcyclerider.com/events/this-weekend]Next 7 days [link: https://californiamotorcyclerider.com/events/this-week]Next 30 days [link: https://californiamotorcyclerider.com/events/next-30-days]Near a city [link: https://californiamotorcyclerider.com/events/near]Tracks and venues [link: https://californiamotorcyclerider.com/venues]
+
+Regions NorCal [link: https://californiamotorcyclerider.com/events/norcal]Central [link: https://californiamotorcyclerider.com/events/central]SoCal [link: https://californiamotorcyclerider.com/events/socal]Desert & Inland [link: https://californiamotorcyclerider.com/events/desert]Sierra [link: https://californiamotorcyclerider.com/events/sierra]Tracks and venues [link: https://californiamotorcyclerider.com/venues]
+
+Near a city Los Angeles [link: https://californiamotorcyclerider.com/events/near/los-angeles]Orange County [link: https://californiamotorcyclerider.com/events/near/orange-county]San Diego [link: https://californiamotorcyclerider.com/events/near/san-diego]Inland Empire [link: https://californiamotorcyclerider.com/events/near/inland-empire]Bakersfield [link: https://californiamotorcyclerider.com/events/near/bakersfield]Fresno [link: https://californiamotorcyclerider.com/events/near/fresno]Bay Area [link: https://californiamotorcyclerider.com/events/near/bay-area]Sacramento [link: https://californiamotorcyclerider.com/events/near/sacramento]All cities [link: https://californiamotorcyclerider.com/events/near]
+
+Event types Track days [link: https://californiamotorcyclerider.com/events/track-days]Motocross [link: https://californiamotorcyclerider.com/events/motocross]Off-road races [link: https://californiamotorcyclerider.com/events/off-road-races]Group rides [link: https://californiamotorcyclerider.com/events/group-rides]Poker runs [link: https://californiamotorcyclerider.com/events/poker-runs]Bike nights [link: https://californiamotorcyclerider.com/events/bike-nights]Rallies [link: https://californiamotorcyclerider.com/events/rallies]Swap meets [link: https://californiamotorcyclerider.com/events/swap-meets]Full calendar [link: https://californiamotorcyclerider.com/events]
+
+Site This weekend [link: https://californiamotorcyclerider.com/events/this-weekend]Business directory [link: https://californiamotorcyclerider.com/directory]Submit an event [link: https://californiamotorcyclerider.com/events/submit]Get the app [link: https://californiamotorcyclerider.com/get-the-app]How we verify listings [link: https://californiamotorcyclerider.com/how-we-verify]About [link: https://californiamotorcyclerider.com/about]Contact [link: https://californiamotorcyclerider.com/contact]Advertise [link: https://californiamotorcyclerider.com/advertise]Privacy [link: https://californiamotorcyclerider.com/privacy]Terms [link: https://californiamotorcyclerider.com/terms]
+
+California Motorcycle Rider · Dates come from organizers and public calendars. Always confirm with the organizer before you load the trailer. RSS [link: https://californiamotorcyclerider.com/events/rss.xml] · Calendar feed [link: https://californiamotorcyclerider.com/events/feed.ics]
+
+All upcoming
+This weekend
+Next 7 days
+Next 30 days
+Next 3 months
+List [link: https://californiamotorcyclerider.com/events?view=list]Map [link: https://californiamotorcyclerider.com/events?view=map]Calendar [link: https://californiamotorcyclerider.com/events?view=calendar]
+
+Where Any
+
+Bike Any
+
+Event Any
+
+299 events
+
+67°
+
+67°
+
+58° · 59%
+
+58° · 59%
+
+76°
+
+57° · 100%
+
+56° · 94%
+
+62° · 89%

@@ -1,0 +1,146 @@
+URL: https://www.meetup.com/coast-to-desert-riders/events/317841454/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days coast-to-desert-stumpy-meadows-2027-01-10
+Title: Stumpy Meadows - The Long Way, Sun, Jan 10, 2027, 9:30 AM | Meetup
+
+== Page metadata ==
+description: Start off the New Year with a fun short ride to Stumpy Meadows from Shingle Springs. But wait, not the direct way, We will go via Plymouth, Camino, Mosquito, Rock Creek roa
+og:title: Stumpy Meadows - The Long Way, Sun, Jan 10, 2027, 9:30 AM   | Meetup
+og:description: Start off the New Year with a fun short ride to Stumpy Meadows from Shingle Springs. But wait, not the direct way, We will go via Plymouth, Camino, Mosquito, Rock Creek roa
+og:url: https://www.meetup.com/coast-to-desert-riders/events/317841454/
+og:image: https://secure.meetupstatic.com/photos/event/7/d/4/7/600_537632071.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/7/d/4/7/600_537632071.jpeg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "VisualArtsEvent",
+ "name": "Stumpy Meadows - The Long Way",
+ "url": "https://www.meetup.com/coast-to-desert-riders/events/317841454/",
+ "description": "Start off the New Year with a fun short ride to Stumpy Meadows from Shingle Springs. But wait, not the direct way, We will go via Plymouth, Camino, Mosquit",
+ "startDate": "2027-01-10T09:30:00-08:00",
+ "endDate": "2027-01-10T13:30:00-08:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "image": [
+  "https://secure-content.meetupstatic.com/images/classic-events/537632071/676x676.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537632071/676x507.jpg",
+  "https://secure-content.meetupstatic.com/images/classic-events/537632071/676x380.jpg"
+ ],
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "location": {
+  "@type": "Place",
+  "name": "Crepe Town Cafe and Grill",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "shingle springs",
+   "addressRegion": "CA",
+   "addressCountry": "us",
+   "streetAddress": "4068 Mother Lode Dr, shingle springs, CA"
+  }
+ },
+ "organizer": {
+  "@type": "Organization",
+  "name": "Coast to Desert Riders",
+  "url": "https://www.meetup.com/Coast-to-Desert-Riders/"
+ }
+}
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+Stumpy Meadows - The Long Way
+
+[image: Photo of the user Jeff B | https://secure.meetupstatic.com/photos/member/b/9/6/3/thumb_324767459.jpeg?w=64] Hosted by Jeff B. [link: https://www.meetup.com/coast-to-desert-riders/events/317841454/attendees/]
+
+[image: Photo of Coast to Desert Riders group | https://secure.meetupstatic.com/photos/event/8/d/f/0/event_449076336.jpeg?w=3840] Coast to Desert Riders [link: https://www.meetup.com/coast-to-desert-riders/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64]
+
+Sun, Jan 10, 2027 · 9:30 AM to 1:30 PM PST
+
+[image: pin icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/pin.webp?w=64]
+
+Crepe Town Cafe and Grill
+
+4068 Mother Lode Dr · shingle springs, CA
+
+Stumpy Meadows - The Long Way
+
+[image: Photo of the user Jeff B | https://secure.meetupstatic.com/photos/member/b/9/6/3/thumb_324767459.jpeg?w=64] Hosted by Jeff B. [link: https://www.meetup.com/coast-to-desert-riders/events/317841454/attendees/]
+
+[image: Photo of Coast to Desert Riders group | https://secure.meetupstatic.com/photos/event/8/d/f/0/event_449076336.jpeg?w=3840] Coast to Desert Riders [link: https://www.meetup.com/coast-to-desert-riders/]
+
+Details
+
+Start off the New Year with a fun short ride to Stumpy Meadows from Shingle Springs. But wait, not the direct way, We will go via Plymouth, Camino, Mosquito, Rock Creek road (recently resurfaced) Hwy 193 and Shoo Fly road, Grey Eagle road and finally Wentworth Springs Road to stumpy meadows (assuming no snow) .
+
+This ride is lots of twisties with uphill switchbacks , so is for experienced riders.
+
+This is the first part of a 2 part ride, the 2nd part will be later in the year after the snow has gone.
+
+Starting at the Crepe Town Cafe and Grill for Breakfast, there are plenty of gas stations here to fill up, I prefer the red Hawk Travel Center off Hwy 50.
+
+The ride is about 100 miles and will take about 4 hours. I have no plans for Lunch so might want to pick up a sandwich or eat a hearty breakfast , meet me at the Cafe and Grill at 8:30 am
+
+Related topics
+
+Events in shingle springs, CA [link: https://www.meetup.com/find/us--ca--shingle-springs/]
+Motorcycle Riding
+
+Motorcycle Touring
+
+Sport Touring Motorcycles
+
+Report event
+
+You may also like
+See all
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcoast-to-desert-riders%2Fevents%2F317841454%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcoast-to-desert-riders%2Fevents%2F317841454%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

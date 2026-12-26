@@ -1,0 +1,777 @@
+URL: https://azbikeweek.com/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source az-bike-week (organizer)
+Title: Arizona Bike Week®, Motorcycle Rally and Events
+
+== Page metadata ==
+description: Join the excitement at Arizona Bike Week! Enjoy motorcycle rallies, biker shows, concerts, and more. Check out the dates.
+og:title: Arizona Bike Week®, Motorcycle Rally and Events
+og:description: Join the excitement at Arizona Bike Week! Enjoy motorcycle rallies, biker shows, concerts, and more. Check out the dates.
+og:url: https://azbikeweek.com/
+og:image: https://azbikeweek.com/wp-content/uploads/2025/09/Arizona-Bike-Week-homepage.jpg
+twitter:image: https://azbikeweek.com/wp-content/uploads/2025/09/Arizona-Bike-Week-homepage.jpg
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@type": "Event",
+ "name": "Arizona Bike Week",
+ "description": "Arizona Bike Week is an annual event held at WestWorld in Scottsdale. It consists of a Motorcycle Rally and Music Festival with vendors, stunt shows, exhibitions, bike shows, local bands, and activities. Single show tickets and multi-day passes are available, with every ticket purchase including a five-day wristband to the PowerYard. On-site camping is available for an ultimate rally experience.",
+ "startDate": "2027-03-31T10:00",
+ "endDate": "2027-04-04T16:00",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+ "eventSchedule": [
+  {
+   "@type": "Schedule",
+   "startDate": "2027-03-31T10:00",
+   "endDate": "2027-03-31T23:59"
+  },
+  {
+   "@type": "Schedule",
+   "startDate": "2027-04-01T10:00",
+   "endDate": "2027-04-01T23:59"
+  },
+  {
+   "@type": "Schedule",
+   "startDate": "2027-04-02T10:00",
+   "endDate": "2027-04-02T23:59"
+  },
+  {
+   "@type": "Schedule",
+   "startDate": "2027-04-03T10:00",
+   "endDate": "2027-04-03T23:59"
+  },
+  {
+   "@type": "Schedule",
+   "startDate": "2027-04-04T08:00",
+   "endDate": "2027-04-04T14:00",
+   "name": "Swap Meet"
+  }
+ ],
+ "location": {
+  "@type": "Place",
+  "name": "WestWorld",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "16601 N Pima Rd",
+   "addressLocality": "Scottsdale",
+   "addressRegion": "AZ",
+   "postalCode": "85260",
+   "addressCountry": "US"
+  }
+ },
+ "image": "https://azbikeweek.com/wp-content/uploads/2026/12/azbw-logo-westworld-noyear.png",
+ "organizer": {
+  "@type": "Organization",
+  "name": "AZ Bike Week",
+  "url": "https://azbikeweek.com/"
+ },
+ "offers": [
+  {
+   "@type": "Offer",
+   "name": "Rally Pass General Admission",
+   "description": "All five days of Arizona Bike Week, March 31 to April 4, 2027, with all four nights of concerts in the RockYard. Price includes fees and taxes.",
+   "price": "126.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Rally Pass General Admission Preferred",
+   "description": "Five-day Rally Pass with Preferred general admission for the RockYard concerts. Price includes fees and taxes.",
+   "price": "157.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Rally Pass Front Row Experience",
+   "description": "Five-day Rally Pass with the Front Row Experience at the RockYard concerts. Price includes fees and taxes.",
+   "price": "408.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Rally Pass Deck Seating",
+   "description": "Five-day Rally Pass with Deck Seating at the RockYard concerts. Price includes fees and taxes.",
+   "price": "520.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Wednesday Admission",
+   "description": "Single-day pass for Wednesday, March 31, 2027, with that night's RockYard concert. Starting price, fees and taxes included.",
+   "price": "34.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Thursday Admission",
+   "description": "Single-day pass for Thursday, April 1, 2027, with that night's RockYard concert. Starting price, fees and taxes included.",
+   "price": "61.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Friday Admission",
+   "description": "Single-day pass for Friday, April 2, 2027, with that night's RockYard concert. Starting price, fees and taxes included.",
+   "price": "64.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Saturday Admission",
+   "description": "Single-day pass for Saturday, April 3, 2027, with that night's RockYard concert. Starting price, fees and taxes included.",
+   "price": "71.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Camping",
+   "description": "Five nights of on-site camping at WestWorld, March 31 to April 5, 2027. Every campsite includes two GA Rally Passes. Starting price.",
+   "price": "583.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  },
+  {
+   "@type": "Offer",
+   "name": "Flat Track Racing",
+   "description": "Flat track racing registration for Thursday, April 1 and Friday, April 2, 2027, with that day's concert admission. Starting price.",
+   "price": "79.00",
+   "priceCurrency": "USD",
+   "url": "https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368"
+  }
+ ],
+ "performer": [
+  {
+   "@type": "PerformingGroup",
+   "name": "Yelawolf"
+  },
+  {
+   "@type": "PerformingGroup",
+   "name": "Everclear"
+  },
+  {
+   "@type": "PerformingGroup",
+   "name": "Candlebox"
+  },
+  {
+   "@type": "PerformingGroup",
+   "name": "Midland"
+  },
+  {
+   "@type": "PerformingGroup",
+   "name": "Paul Cauthen"
+  },
+  {
+   "@type": "PerformingGroup",
+   "name": "Lynyrd Skynyrd"
+  },
+  {
+   "@type": "PerformingGroup",
+   "name": "P.O.D."
+  }
+ ],
+ "language": "English"
+}
+
+== Page text ==
+[image: AZ Bike Week logo | https://azbikeweek.com/wp-content/uploads/2026/12/ABW-Original-Logo-With-Progressive.png] [link: https://azbikeweek.com/]
+- Tickets [link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368]
+- Camping Reservation [link: https://azbikeweek.com/camping-reservation/]
+- Vendor Registration [link: https://azbikeweek.com/vendor-registration/]
+- Event Schedule [link: https://azbikeweek.com/events/]
+- Contact Us [link: https://azbikeweek.com/contact-us/]
+
+[image: AZ Bike Week logo | https://azbikeweek.com/wp-content/uploads/2026/12/ABW-Original-Logo-With-Progressive.png]
+- Home [link: https://azbikeweek.com/]
+- Get Tickets [link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368]
+- Guide to Ride [link: https://azbikeweek.com/guide-to-ride/]
+- Camping Reservation [link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368?sort=RECOMMENDED&COL=10884&A=L]
+- About ABW [link: https://azbikeweek.com/about-abw/]
+- Contact Us [link: https://azbikeweek.com/contact-us/]
+- FAQs [link: https://azbikeweek.com/faq/]
+- Hotel Options [link: https://crewfare.com/events/arizona-bike-week-27/]
+- Sponsorship [link: https://azbikeweek.com/sponsorship/]
+- Progressive Insurance [link: https://azbikeweek.com/progressive/]
+- Donate Blood & Win a Bike [link: https://www.vitalant.org/win-a-harley-davidson]
+- Event Schedule [link: https://azbikeweek.com/events/]
+- Vendor Registration [link: https://azbikeweek.com/vendor-registration/]
+- ABW Podcast [link: https://www.youtube.com/@arizonabikeweek/podcasts]
+- Rally Info
+- Arena Wars Fighting Series [link: https://azbikeweek.com/arenawars/]
+- Bike Shows [link: https://azbikeweek.com/bike-shows/]
+- Charity Rides [link: https://azbikeweek.com/charity-rides/]
+- Event Schedule [link: https://azbikeweek.com/events/]
+- Factory Demo Rides [link: https://azbikeweek.com/factory-demo-rides/]
+- Johnny Lewis Slide School [link: https://azbikeweek.com/slideschool/]
+- Racing | HellRacer Dome [link: https://azbikeweek.com/ftracing/]
+- RockYard Concerts [link: https://azbikeweek.com/rockyard/]
+- Metro Mayhem [link: https://azbikeweek.com/metro-mayhem/]
+- HellRacer Dome | Flat Track [link: https://azbikeweek.com/hellracer-dome/]
+- Russ Brown’s Builder Showcase [link: https://azbikeweek.com/russ-browns-builder-showcase/]
+- Russ Brown’s Bike Giveaway [link: https://azbikeweek.com/russ-browns-bike-giveaway/]
+- Site Map [link: https://azbikeweek.com/site-map/]
+- Stunt Arena [link: https://azbikeweek.com/stunt-arena/]
+- Sunday Swap Meet [link: https://azbikeweek.com/swapmeetevent/]
+- Used Bike Corral [link: https://azbikeweek.com/usedbikecorral/]
+- Women’s Vicla Showcase [link: https://azbikeweek.com/womens-vicla-showcase/]
+- Built to Inspire [link: https://azbikeweek.com/built-to-inspire/]
+- Travel
+- Book a Campsite [link: https://azbikeweek.com/camping-reservation/]
+- Hotel Options [link: https://crewfare.com/events/arizona-bike-week-27/]
+- Book a Hotel [link: https://crewfare.com/events/arizona-bike-week-27/]
+- AZ Day Rides
+- Rent a Golf Cart [link: https://www.a1golfcarts.com/rent-a-make--onsite-rental-request]
+- Rent a Motorcycle [link: https://www.riders-share.com/welcome/azbikeweek]
+- Area Map [link: https://azbikeweek.com/area-map/]
+- Vendors
+- Vendor Application [link: https://azbikeweek.com/vendor-registration/]
+- Swap Meet Application [link: https://azbikeweek.com/swapmeet/]
+- Site Map [link: https://azbikeweek.com/site-map/]
+- Vendor Guidelines [link: https://azbikeweek.com/wp-content/uploads/2026/12/AZ-Bike-Week-2027-Vendor-Guidelines-and-Agreement.pdf]
+- Vendor Directory [link: https://azbikeweek.com/vendors/]
+
+30 th Anniversary Arizona Bike Week
+
+[image: Arizona Bike Week 30th Anniversary 2027, presented by Progressive | https://azbikeweek.com/wp-content/uploads/2026/12/hb-30th-logo-progressive.png]
+
+NIGHTLY HEADLINER CONCERTS
+
+WORLD’S LARGEST STUNT COMP GATHERING
+
+METRO MAYHEM
+
+FLAT TRACK RACING
+
+PREMIER INDOOR BIKE SHOWS
+
+FREE INSTALL ALLEY
+
+FREE DEMO RIDES
+
+DAILY LIVE MUSIC
+
+INDUSTRY VENDORS
+
+CHARITY RIDES
+
+ON-SITE CAMPING
+
+GET TIX [link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368]
+
+CAMPING [link: https://azbikeweek.com/camping-reservation/]
+
+VENDING [link: https://azbikeweek.com/vendor-registration/]
+
+Newsletter Sign Up [link: https://azbikeweek.com/sign-up-for-our-newsletter/]
+
+Arizona Bike Week
+
+[image: Steel Garage presented by Russ Brown Motorcycle Attorneys | https://azbikeweek.com/wp-content/uploads/2026/12/steel-garage-russ-brown-logo.png]
+
+[image: HellRacer Dome and Full Throttle Flat Track Racing | https://azbikeweek.com/wp-content/uploads/2026/12/hellracer-dome-ft-logo.png]
+
+[image: Law Tigers Metro Mayhem AZ27 | https://azbikeweek.com/wp-content/uploads/2026/12/racing-logo-metro-mayhem.png]
+
+[image: Rockyard Arizona Bike Week | https://azbikeweek.com/wp-content/uploads/2026/12/rockyard-logo-01_opt.png]
+
+Your browser does not support the video tag.
+
+Nightly Concerts in the RockYard
+
+Lineup
+
+30th Anniversary • March 31 – April 4, 2027
+
+When the sun goes down, the RockYard turns it up. Four nights of live music and the unmistakable energy of Arizona Bike Week. Pick your night, or catch them all.
+
+Get Tickets [link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368]
+
+Concerts included with admission
+
+-
+[image: Yelawolf]
+
+Wed • March 31
+
+Yelawolf
+
+-
+[image: Everclear and Candlebox]
+
+Thu • April 1
+
+Everclear
+Candlebox
+
+-
+[image: Midland]
+
+Fri • April 2
+
+Midland
+Paul Cauthen
+
+-
+
+Sat • April 3
+
+Lynyrd Skynyrd
+P.O.D
+
+Four nights. Choose yours. Single-day and multi-day rally passes available.
+
+WestWorld of Scottsdale
+
+Get Tickets [link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368]
+
+THE BIGGEST MOTORCYCLE EVENT IN THE SOUTHWEST
+
+BIKE SHOWS
+
+[image: Stunt rider wheelie under the Stunt Warz arch at Metro Mayhem]
+
+METRO MAYHEM / STUNT COMPETITION
+
+[link: https://azbikeweek.com/metro-mayhem/]
+
+[image: Arena Wars]
+
+CAMPER REGISTRATION
+
+[link: https://azbikeweek.com/camping-reservation/]
+
+VENDOR APPLICATION
+
+[link: https://azbikeweek.com/vendor-registration/]
+
+[image: Two flat track racers leaning into a dirt corner at Arizona Bike Week]
+
+FLAT TRACK RACING / SLIDE SCHOOL
+
+[link: https://azbikeweek.com/hellracer-dome/]
+
+RESERVE YOUR RV OR TENT CAMPSITE
+TODAY! [link: https://azbikeweek.com/camping-reservation/]
+
+Reserve Now [link: https://azbikeweek.com/camping-reservation/]
+
+BOOK A HOTEL ROOM AT DISCOUNTED ABW PRICING
+
+Book Now [link: https://crewfare.com/events/arizona-bike-week-27/]
+
+[image: RV Campsite Available at AZ Bike Week]
+
+[link: https://www.progressive.com/lp/motorcycle/?code=8274900005]
+
+News and Updates
+
+Metro Mayhem is coming to AZ Bike Week!
+
+BOOK YOUR CAMPSITE & EXPERIENCE FIVE DAYS OF NON-STOP ENTERTAINMENT, LIVE MUSIC, MOTORCYCLES & MORE, RIGHT AT WESTWORLD! RESERVE NOW HERE! [link: https://azbikeweek.com/camping-reservation/]
+
+Thank You To Our Sponsors
+
+[image: Progressive logo]
+[link: https://www.progressive.com/lp/motorcycle/?code=5966200002]
+
+[image: Russ Brown Motorcycle Attorneys logo]
+[link: https://russbrown.com/]
+
+[image: Firestone Walker Brewing Company logo]
+[link: https://www.805beer.com/]
+
+[image: City of Scottsdale logo]
+[link: https://www.experiencescottsdale.com/]
+
+[image: Law Tigers logo]
+[link: https://lawtigers.com/]
+
+[image: Mi-Pod logo]
+[link: https://mipod.com/]
+
+[image: Harley Davidson Motorcycles logo]
+[link: https://www.harley-davidson.com/us/]
+
+[image: Jars Cannabis logo]
+[link: https://jarscannabis.com/]
+
+[image: Jack Daniel's N7 logo]
+[link: https://www.jackdaniels.com/en-us/ageGate]
+
+[image: Deep Eddy's Vodka logo]
+[link: https://deepeddyvodka.com/]
+
+[image: Arizona Bike Week Rally Gear Merchandise]
+
+GET YOUR OFFICIAL
+ARIZONA BIKE WEEK RALLY GEAR
+
+GET YOUR RALLY GEAR [link: https://hotleathers.com/search?q=arizona+bike+week+2026&options%5Bprefix%5D=last]
+
+[image: gear section bottom stripe]
+
+FIND YOUR 2026 RIDE IN PHOTO HERE [link: https://southernexposurephoto.com/Collections/890317]
+[image: 2025 Photo Gallery of AZ Bike Week]
+
+[image: Check Out Images From Previous Years] [link: https://azbikeweek.com/arizona-bike-week-photo-gallery/]
+
+[image: Megadeath Concert at AZ Bike Week gallery]
+
+[image: Biker Doing Tricks at AZ Bike Week]
+
+[image: Man on Motorbike at AZ Bike Week]
+
+[image: Rock Concert at AZ Bike Week]
+
+[image: Group Photo at AZ Bike Week]
+
+[image: Staff Standing In Front of Harley Davidson Tent at AZ Bike Week]
+
+[image: Bike Tricks at AZ Bike Week]
+
+[image: Two Ladies Having Fun at AZ Bike Week Event]
+
+[image: Pole DAncer at AZ Bike Week]
+
+[image: Rock Singer at AZ Bike Week]
+
+READ REVIEWs FROM PAST ATTENDEES
+
+-
+
+Definitely awesome so many people with things in common motorcycles live music having fun with friends
+
+[image: Michael Mazzeo Avatar] Michael Mazzeo
+June 19, 2024
+
+-
+
+Awesome time 2nd year in a row definitely coming back for more
+
+[image: Shane St. John Avatar] Shane St. John
+December 19, 2024
+
+-
+
+Had an excellent time a Arizona bike week, very well put together venue. Can't wait for next year.
+
+[image: James Botzon Avatar] James Botzon
+May 19, 2025
+
+-
+
+Greek Godsmack show
+
+[image: Gary Groh Avatar] Gary Groh
+June 19, 2024
+
+-
+
+I was not expecting any of that just out of nowhere I saw them coming lol I wish I knew it ahead of time so I could've been ready and had better pic and video
+
+[image: Zeyad Eesa Photography Avatar] Zeyad Eesa Photography
+June 19, 2024
+
+[image: Public Enjoying a Night Concert at AZ Bike Week]
+
+DON’T MISS THE BIGGEST MOTORCYCLE EVENT IN THE SOUTHWEST
+
+16601 N PIMA RD, SCOTTSDALE, AZ 85260
+
+Industry Partners
+
+[image: Indian Since 1901 Motorcycle logo]
+
+[link: https://www.indianmotorcycle.com/en-us/]
+
+[image: Hot Leathers The Leader in Motorcycle Apparel logo]
+
+[link: https://www.hotleathers.com/]
+
+[image: AZ Rider logo]
+
+[link: https://azridersouthwest.com/]
+
+[image: Jay Allen's Road Show logo]
+
+[link: http://www.officialjayallen.com/]
+
+[image: M. Culinary Concepts logo]
+
+[link: https://mculinary.com/]
+
+[image: Christie's Cabaret logo]
+
+[link: https://www.facebook.com/christiesoftempe/]
+
+[image: CycleSmiths logo]
+[link: https://www.cyclesmiths.com/]
+
+[image: Dude Whipes logo]
+[link: https://www.amazon.com/dude-wipes/s?k=dude+wipes]
+
+[image: Fifty Bar, AZ Bike Week Industry Partner]
+[link: https://thefiftybar.com/]
+
+[image: Kimmyz Rock & Roll Bar & Grill logo]
+
+[link: https://kimmyzongreenway.com/]
+
+[image: Le Girls Gentlemen's Club logo]
+
+[link: https://legirls.net/]
+
+[image: Cycle Fish Biker & Motorcycle Network logo]
+
+[link: https://www.cyclefish.com/]
+
+[image: Team Arizona Your Road & Ride for Life logo]
+[link: https://motorcycletraining.com/]
+
+[image: Christie's Cabaret logo]
+[link: https://www.instagram.com/christiescabaretphoenix/?hl=en]
+
+[image: Pro Production Services logo]
+[link: https://www.facebook.com/ProProductionServices/]
+
+[image: Brigaue FMX logo]
+
+[link: https://www.instagram.com/brigadefmx/]
+
+[image: Westworld of Scottsdale logo]
+
+[link: https://westworldaz.com/]
+
+[image: Suzuki logo]
+[link: https://suzuki.com/]
+
+[image: BMW logo]
+
+[link: https://www.bmwmotorcycles.com/en/home.html#/filter-all]
+
+[image: Powered By TIWR logo]
+[link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368]
+
+[image: Site Solar logo]
+[link: https://sitesolar.com/]
+
+[image: Cold Beers & Cheeseburgers Neighborhood Burger Joint logo]
+
+[link: https://www.coldbeers.com/cheeseburgers/]
+
+[image: Cowboy Lifestyle Network logo]
+[link: https://cowboylifestylenetwork.com/]
+
+[image: My Favorite Web Designs, AZ Bike Week Industry Partner]
+[link: https://myfavoritewebdesigns.com/?utm_source=azbikeweek&utm_medium=referral&utm_campaign=industry-partner]
+
+[image: MotoClay, AZ Bike Week Industry Partner]
+[link: https://motoclay.com/]
+
+[image: Twin Stunts, AZ Bike Week Industry Partner]
+[link: https://twinstunts.com/]
+
+[image: JH Choppers, AZ Bike Week Industry Partner]
+[link: https://jhchoppers.com/]
+
+[image: Ballin Customz, AZ Bike Week Industry Partner]
+
+[link: https://www.facebook.com/BallinCustomz/]
+
+[image: Full Circle Industries, AZ Bike Week Industry Partner]
+
+[link: https://www.fullcircleindustries.com/]
+
+[image: Full Throttle Flat Track, AZ Bike Week Industry Partner]
+[link: https://www.fullthrottleflattrack.com/]
+
+[image: KSLX, AZ Bike Week Industry Partner]
+[link: https://kslx.com/]
+
+[image: 98 KUPD, AZ Bike Week Industry Partner]
+[link: https://98kupd.com/]
+
+[image: Cruise America, AZ Bike Week Industry Partner]
+[link: https://www.cruiseamerica.com/]
+
+[image: Zimo, AZ Bike Week Industry Partner]
+[link: https://zimopouches.com/]
+
+[image: Network Graphics & Signs, AZ Bike Week Industry Partner]
+[link: https://netgaz.com/]
+
+[image: Sonny's Gentlemen's Club, AZ Bike Week Industry Partner]
+[link: https://sonnysgentlemensclub.com/]
+
+[image: Metro Mayhem, AZ Bike Week Industry Partner]
+
+[image: Modded Kulture, AZ Bike Week Industry Partner]
+[link: https://moddedkulture.com/]
+
+[image: Kruesi Originals, AZ Bike Week Industry Partner]
+[link: https://www.kruesioriginals.com/]
+
+Community Partners
+
+[image: Alice Cooper's Solid Rock Teen Centers logo]
+
+[link: https://www.alicecoopersolidrock.com/]
+
+[image: Arizona Bike Week Charities logo]
+
+[link: http://abwcg.org/]
+
+[image: Hogz UC logo]
+
+[link: https://hogzuc.com/]
+
+[image: B4B logo]
+
+[link: https://www.bikers4boobiesaz.org/]
+
+[image: CMA Christian Motorcyclists Association logo]
+
+[link: https://cmausa.org/]
+
+[image: Childhelp logo]
+[link: https://childhelp.org/]
+
+[image: Guardian Garage Restoring People and Cars logo]
+[link: https://www.guardiangarage.org/]
+
+[image: Support Life and Music logo]
+
+[link: https://www.supportlifeandmusic.org/]
+
+[image: Thunderbird Throttle logo]
+[link: https://www.eventbrite.com/e/thunderbird-throttle-tickets-1983885580175?aff=oddtdtcreator]
+
+[image: East Valley Firefighters logo]
+[link: https://firefightercharities.com/]
+
+[image: Vitalant logo]
+[link: https://www.vitalant.org/]
+
+FAQs About Arizona Bike Week
+
+What is Arizona Bike Week?
+
+Arizona Bike Week is a five-day celebration of motorcycles and music, all located at WestWorld in
+Scottsdale, AZ. In the ABW PowerYard, you’ll find hundreds of vendors, builders, dealers and
+manufacturers, offering all the best elements of the powersports industry. Plus, daily stunt
+shows, contests, live entertainment and bike shows. The RockYard features nightly blockbuster
+concerts at the most affordable ticket pricing you’ll find.
+
+Are golf carts allowed at the event?
+
+Golf carts are allowed in the campgrounds. Golf carts need a golf cart pass to enter the gates. You can purchase the pass at the registration/check-in booth. Inside the gates, they are allowed in the outside areas only: the Metro Mayhem area and the outside vendors. No golf carts are allowed in the RockYard.
+
+What time do the concerts start and is there an opening band?
+
+The RockYard stage kicks up at 6:30 each night with an opening band. The headlining band starts
+at 8:30 pm.
+
+Where is the RockYard?
+
+The RockYard is the concert arena set up for Arizona Bike Week at
+WestWorld of Scottsdale
+16601 North Pima Road
+Scottsdale, AZ 85260
+
+Where is the PowerYard?
+
+The PowerYard is an outdoor expo area at Arizona Bike Week located at:
+WestWorld of Scottsdale
+16601 North Pima Road
+Scottsdale, AZ 85260
+
+VIEW MORE [link: https://azbikeweek.com/faq]
+
+[image: Harley Davidson]
+- Get Tickets [link: https://www.tixr.com/groups/azbikeweek/events/arizona-bike-week-2027-201368]
+- Event Schedule [link: https://azbikeweek.com/events/]
+- Camping Reservations [link: https://azbikeweek.com/camping-reservation/]
+- Vendor Application [link: https://azbikeweek.com/vendor-registration/]
+- Contact Us [link: https://azbikeweek.com/contact-us/]
+- Home [link: https://azbikeweek.com/]
+- About ABW [link: https://azbikeweek.com/about-abw/]
+- Area Map
+- Site Map [link: https://azbikeweek.com/site-map/]
+- FAQ
+- Progressive Insurance [link: https://azbikeweek.com/progressive/]
+- Rally Info
+- Women’s Vicla Showcase [link: https://azbikeweek.com/womens-vicla-showcase/]
+- Russ Brown’s Builder Showcase [link: https://azbikeweek.com/russ-browns-builder-showcase/]
+- Russ Brown’s Bike Giveaway [link: https://azbikeweek.com/russ-browns-bike-giveaway/]
+- Bike Shows [link: https://azbikeweek.com/bike-shows/]
+- RockYard Concerts [link: https://azbikeweek.com/rockyard/]
+- Swap Meet [link: https://azbikeweek.com/swapmeetevent/]
+- Johnny Lewis Slide School [link: https://azbikeweek.com/slideschool/]
+- Used Bike Corral [link: https://azbikeweek.com/usedbikecorral/]
+- Bike Shows [link: https://azbikeweek.com/bike-shows/]
+- Factory Demo Rides [link: https://azbikeweek.com/factory-demo-rides/]
+- Event Schedule [link: https://azbikeweek.com/events/]
+- Charity Rides [link: https://azbikeweek.com/charity-rides/]
+- Factory Demo Rides [link: https://azbikeweek.com/factory-demo-rides/]
+- Flat Track Racing [link: https://azbikeweek.com/ftracing/]
+- Sponsorship [link: https://azbikeweek.com/sponsorship/]
+- Travel
+- Camping Reservation [link: https://azbikeweek.com/camping-reservation/]
+- Book a Hotel [link: https://crewfare.com/events/arizona-bike-week-27/]
+- AZ Day Rides
+- Rent a Golf Cart [link: https://www.a1golfcarts.com/rent-a-make--onsite-rental-request]
+- Rent a Motorcycle [link: https://www.riders-share.com/welcome/azbikeweek]
+- Vendors
+- Vendor Application [link: https://azbikeweek.com/vendor-registration/]
+- Swap Meet Application [link: https://azbikeweek.com/swapmeet/]
+- Site Map [link: https://azbikeweek.com/site-map/]
+- Vendor Guidelines [link: https://azbikeweek.com/wp-content/uploads/2026/12/AZ-Bike-Week-2027-Vendor-Guidelines-and-Agreement.pdf]
+
+© AZ Bike Week | Design By MFWD Arizona [link: https://myfavoritewebdesigns.com/]
+
+[image: footer mail icon]
+
+[link: https://azbikeweek.com/cdn-cgi/l/email-protection#e1888f878ea1809b83888a849684848acf828e8c]
+
+[image: footer facebook icon]
+
+[link: https://www.facebook.com/azbikeweek]
+
+[image: X icon]
+
+[link: https://x.com/azbikeweek]
+
+[image: footer instagram icon]
+
+[link: https://www.instagram.com/ArizonaBikeWeek/]
+
+[image: footer youtube icon]
+
+[link: https://www.youtube.com/channel/UCN3JxZNLNmcawa_POWzo4jQ]
+[image: tiktok] [link: https://www.tiktok.com/@arizonabikeweek]
+
+[image: AZ Bike Week logo] [link: https://azbikeweek.com/]
+
+Venue Address: 16601 North Pima Road, Scottsdale, AZ 85260
+Westworld of Scottsdale
+
+Arizona Bike Week® and the Arizona Bike Week logo are Registered Trademarks.
+
+Any Unauthorized Duplication, Display, or Use of Name or Alteration of the name or Logos is Strictly Prohibited by Law.
+
+Corporate Address: 137 E Elliot Rd #3640 Gilbert, AZ 85299
+
+Phone: 480-644-8191 | Fax: 480-733-4006
+
+[email protected] [link: https://azbikeweek.com/cdn-cgi/l/email-protection#f69f989099b6978c949f9d938193939dd895999b]
+
+Scroll to Top

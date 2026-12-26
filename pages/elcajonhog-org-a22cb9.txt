@@ -1,0 +1,521 @@
+URL: https://elcajonhog.org/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source el-cajon-hog (organizer); listing in the next 30 days el-cajon-hog-new-years-day-ride-2027-01-01
+Title: El Cajon HOG #5728 – El Cajon HOG #5728
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "Manny&#8217;s Pick Up Ride",
+  "description": "&lt;p&gt;Join Manny on a pick up ride leaving Saturday 12/26. KSU 10:30am, riders brief 10:15am from Mobil Gas Station 1761 Greenfield. Heading to Lyons Peak BBQ and Pizza.  13881 Campo&hellip; &lt;/p&gt;\\n&lt;p class=&quot;link-more&quot;&gt;&lt;a href=&quot;https://elcajonhog.org/event/mannys-pick-up-ride-2/&quot; class=&quot;more-link&quot;&gt;Read More &lt;span class=&quot;screen-reader-text&quot;&gt; &quot;Manny&#8217;s Pick Up Ride&quot;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;\\n",
+  "url": "https://elcajonhog.org/event/mannys-pick-up-ride-2/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2026-12-26T10:30:00-08:00",
+  "endDate": "2026-12-26T14:00:00-08:00",
+  "performer": "Organization"
+ },
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "THROW UP AND SHOW UP RIDE",
+  "description": "&lt;p&gt;Come join us for a Membership drive and a fun 2.5 hour ride to start the new year off right. Twistys and beautiful canyon roads with a bio break at at&hellip; &lt;/p&gt;\\n&lt;p class=&quot;link-more&quot;&gt;&lt;a href=&quot;https://elcajonhog.org/event/throw-up-and-show-up-ride/&quot; class=&quot;more-link&quot;&gt;Read More &lt;span class=&quot;screen-reader-text&quot;&gt; &quot;THROW UP AND SHOW UP RIDE&quot;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;\\n",
+  "image": "https://elcajonhog.org/wp-content/uploads/2025/12/ThrowupShowup.jpg",
+  "url": "https://elcajonhog.org/event/throw-up-and-show-up-ride/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2027-01-01T10:00:00-08:00",
+  "endDate": "2027-01-01T13:00:00-08:00",
+  "performer": "Organization"
+ },
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "CHAPTER MEETING",
+  "description": "",
+  "image": "https://elcajonhog.org/wp-content/uploads/2025/12/elcajoncarocker-copy-2.jpg",
+  "url": "https://elcajonhog.org/event/chapter-meeting/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2027-01-08T18:30:00-08:00",
+  "endDate": "2027-01-08T19:30:00-08:00",
+  "performer": "Organization"
+ }
+]
+
+== Page text ==
+El Cajon HOG #5728 [link: https://elcajonhog.org/]
+
+El Cajon HOG #5728
+
+Menu
+- Events Calendars
+- Desktop Calendar [link: https://elcajonhog.org/events/month/]
+- Mobile Calendar [link: https://elcajonhog.org/events/list/]
+- Membership [link: https://elcajonhog.org/membership/]
+- Road Captains [link: https://elcajonhog.org/road-captains/]
+- Officers [link: https://elcajonhog.org/officers/]
+- Ladies Of Harley (LOH) [link: https://elcajonhog.org/loh-3/]
+- Overnighters [link: https://elcajonhog.org/overnighters/]
+- HOG Photos [link: https://elcajonhog.smugmug.com/]
+- Newsletters
+- 2026
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/03/2026March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/06/2026_June.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/09/September.pdf]
+- 2025
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2025_April.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2025_July.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/01/2025_December.pdf]
+- 2024
+- March-May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2024_March-May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2024_June.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2024_November.pdf]
+- 2023
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_June.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_September.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_December.pdf]
+- 2022
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_August.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_November.pdf]
+- 2021
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_November.pdf]
+- 2020
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/02/2020_January.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/02/2020_November.pdf]
+- 2019
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2019_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2019_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_August.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2019_November.pdf]
+- 2018
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_Feburary.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2018_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_December.pdf]
+- 2017
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Jan.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Feb.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_August.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Oct.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Nov.pdf]
+- 2013
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_September.pdf]
+- 2012
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2012_September.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2012_December.pdf]
+- 2008
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2008_September.pdf]
+- 2007
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_April.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_December.pdf]
+- 2006
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_January.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_October.pdf]
+- 2005
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_May.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_December.pdf]
+- 2004
+- Janurary [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_December.pdf]
+- 2003
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_December.pdf]
+- 2002
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2002_March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2002_June.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2002_August.pdf]
+- 2001
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2001_March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2001_June.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2001_August.pdf]
+- 1998
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_April.pdf]
+- July/August [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_July_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_October.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_December.pdf]
+- 1997
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/1997_August.pdf]
+- 1996
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/1996_April.pdf]
+
+Search for:
+
+Search
+
+El Cajon HOG
+
+El Cajon HOG #5728
+
+[image: CCT_5312 Enhanced | https://elcajonhog.org/wp-content/uploads/2026/02/CCT_5312-Enhanced.jpeg] [link: https://elcajonhog.org/wp-content/uploads/2026/02/CCT_5312-Enhanced.jpeg]
+
+[image: EC HOG GROUP PHOTO 3-30-2022 (7 of 14) | https://elcajonhog.org/wp-content/uploads/2026/02/EC-HOG-GROUP-PHOTO-3-30-2022-7-of-14-768x512.jpeg] [link: https://elcajonhog.org/wp-content/uploads/2026/02/EC-HOG-GROUP-PHOTO-3-30-2022-7-of-14.jpeg]
+
+[image: 2025RonaldMcDonaldRide copy | https://elcajonhog.org/wp-content/uploads/2026/01/2025RonaldMcDonaldRide-copy-768x464.jpeg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/2025RonaldMcDonaldRide-copy.jpeg]
+
+[image: Yosemite2024 | https://elcajonhog.org/wp-content/uploads/2026/01/Yosemite2024-768x576.jpeg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/Yosemite2024.jpeg]
+
+[image: groupshot | https://elcajonhog.org/wp-content/uploads/2025/03/groupshot-768x401.jpg] [link: https://elcajonhog.org/wp-content/uploads/2025/03/groupshot.jpg]
+
+[image: john | https://elcajonhog.org/wp-content/uploads/2025/03/john-768x295.jpg] [link: https://elcajonhog.org/wp-content/uploads/2025/03/john.jpg]
+
+[image: paul2 | https://elcajonhog.org/wp-content/uploads/2025/03/paul2.jpg] [link: https://elcajonhog.org/wp-content/uploads/2025/03/paul2.jpg]
+
+[image: 2026 copy | https://elcajonhog.org/wp-content/uploads/2026/01/2026-copy.jpg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/2026-copy.jpg]
+
+[image: IMG_1343_edit | https://elcajonhog.org/wp-content/uploads/2026/01/IMG_1343_edit-768x418.jpg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/IMG_1343_edit.jpg]
+
+[image: MRT_5534-Enhanced-NR | https://elcajonhog.org/wp-content/uploads/2026/01/MRT_5534-Enhanced-NR-768x424.jpg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/MRT_5534-Enhanced-NR-scaled.jpg]
+
+[image: bbq2025jpg | https://elcajonhog.org/wp-content/uploads/2026/01/bbq2025jpg-768x755.jpg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/bbq2025jpg.jpg]
+
+[image: 2026groupshot | https://elcajonhog.org/wp-content/uploads/2026/01/2026groupshot-768x456.jpg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/2026groupshot-scaled.jpg]
+
+[image: core4 | https://elcajonhog.org/wp-content/uploads/2025/04/core4-768x782.jpg] [link: https://elcajonhog.org/wp-content/uploads/2025/04/core4-scaled.jpg]
+
+[image: amy | https://elcajonhog.org/wp-content/uploads/2025/03/amy-768x295.jpg] [link: https://elcajonhog.org/wp-content/uploads/2025/03/amy.jpg]
+
+[image: cty097249 | https://elcajonhog.org/wp-content/uploads/2025/03/cty097249-768x512.jpg] [link: https://elcajonhog.org/wp-content/uploads/2025/03/cty097249.jpg]
+
+[image: IMG_1516 | https://elcajonhog.org/wp-content/uploads/2025/03/IMG_1516-768x528.jpg] [link: https://elcajonhog.org/wp-content/uploads/2025/03/IMG_1516.jpg]
+
+[image: MRT_5886 | https://elcajonhog.org/wp-content/uploads/2026/01/MRT_5886-768x512.jpg] [link: https://elcajonhog.org/wp-content/uploads/2026/01/MRT_5886-scaled.jpg]
+
+[image: IMG_2076 | https://elcajonhog.org/wp-content/uploads/2026/03/IMG_2076.jpeg] [link: https://elcajonhog.org/wp-content/uploads/2026/03/IMG_2076.jpeg]
+
+[image: Paul's new bike | https://elcajonhog.org/wp-content/uploads/2026/11/PG_NewBike-768x497.jpg] [link: https://elcajonhog.org/wp-content/uploads/2026/11/PG_NewBike.jpg]
+
+Upcoming Events
+
+Saturday
+26
+December
+
+Manny's Pick Up Ride [link: https://elcajonhog.org/event/mannys-pick-up-ride-2/]
+
+10:30 am - 2:00 pm
+
+Find out more [link: https://elcajonhog.org/event/mannys-pick-up-ride-2/]
+
+Friday
+01
+January
+
+THROW UP AND SHOW UP RIDE [link: https://elcajonhog.org/event/throw-up-and-show-up-ride/]
+
+10:00 am - 1:00 pm
+
+Find out more [link: https://elcajonhog.org/event/throw-up-and-show-up-ride/]
+
+Friday
+08
+January
+
+CHAPTER MEETING [link: https://elcajonhog.org/event/chapter-meeting/]
+
+6:30 pm - 7:30 pm
+
+Find out more [link: https://elcajonhog.org/event/chapter-meeting/]
+
+About El Cajon H.O.G.®
+
+The El Cajon Chapter of the Harley® Owners Group (H.O.G.®) is a non-profit group of Harley-Davidson® Motorcycle enthusiasts sponsored by El Cajon Harley-Davidson. Our main purpose is to ride and have fun with an emphasis on riding safely.
+
+We all share our love of Harley-Davidson® motorcycles, riding and the camaraderie that the Chapter provides. We plan and enjoy a number of events including but not limited to Easy Rides, Long Distance Rides, Overnighters, Poker Runs, Skills Classes, Rider Zone, Movie Nights, Picnics, etc.
+
+H.O.G. Chapter Meetings
+
+1st Friday of each month (except no meeting in December)
+
+VFW El Cajon – 136 Chambers St. 6:30 – 7:30pm
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/03/HOG_Rallies-300x300.webp] [link: https://www.harley-davidson.com/us/en/content/hog/rallies.html]
+
+Our Chapter Sponsors
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/01/ECHD-972x1024.png] [link: https://elcajonhd.com/]
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/01/Wally_Logo.jpg] [link: https://www.facebook.com/p/Estate-Leak-Detection-Plumbing-Services-100027247132460/]
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/01/MVP_Logo.jpg] [link: https://www.mvprooter.com/]
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/01/Manny_Logo.jpg] [link: https://printingon5th.com/]
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/01/Kenny_Logo.webp] [link: https://www.wealthadvisorsinc.com/]
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/01/Coleman_Logo.jpg]
+
+[image | https://elcajonhog.org/wp-content/uploads/2026/01/SeanR.jpg] [link: https://www.pfdsd.com/]
+
+Facebook
+
+[link: https://www.facebook.com/groups/895650517158971]
+
+Proudly powered by Wpopal.com
+- Events Calendars
+- Desktop Calendar [link: https://elcajonhog.org/events/month/]
+- Mobile Calendar [link: https://elcajonhog.org/events/list/]
+- Membership [link: https://elcajonhog.org/membership/]
+- Road Captains [link: https://elcajonhog.org/road-captains/]
+- Officers [link: https://elcajonhog.org/officers/]
+- Ladies Of Harley (LOH) [link: https://elcajonhog.org/loh-3/]
+- Overnighters [link: https://elcajonhog.org/overnighters/]
+- HOG Photos [link: https://elcajonhog.smugmug.com/]
+- Newsletters
+- 2026
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/03/2026March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/06/2026_June.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/09/September.pdf]
+- 2025
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2025_April.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2025_July.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/01/2025_December.pdf]
+- 2024
+- March-May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2024_March-May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2024_June.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2024_November.pdf]
+- 2023
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_June.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_September.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2023_December.pdf]
+- 2022
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_August.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2022_November.pdf]
+- 2021
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2021_November.pdf]
+- 2020
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/02/2020_January.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/02/2020_November.pdf]
+- 2019
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2019_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2019_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_August.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2019_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2019_November.pdf]
+- 2018
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_Feburary.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2018_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/01/2018_December.pdf]
+- 2017
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Jan.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Feb.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_August.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Oct.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/03/2017_Nov.pdf]
+- 2013
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2013_September.pdf]
+- 2012
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2012_September.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2012_December.pdf]
+- 2008
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2008_September.pdf]
+- 2007
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_April.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2007_December.pdf]
+- 2006
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_January.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2006_October.pdf]
+- 2005
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_May.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2005_December.pdf]
+- 2004
+- Janurary [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2004_December.pdf]
+- 2003
+- January [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_January.pdf]
+- February [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_February.pdf]
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_April.pdf]
+- May [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_May.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_June.pdf]
+- July [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_July.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_October.pdf]
+- November [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_November.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/2003_December.pdf]
+- 2002
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2002_March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2002_June.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2002_August.pdf]
+- 2001
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/2001_March.pdf]
+- June [link: https://elcajonhog.org/wp-content/uploads/2026/04/2001_June.pdf]
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/2001_August.pdf]
+- 1998
+- March [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_March.pdf]
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_April.pdf]
+- July/August [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_July_August.pdf]
+- September [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_September.pdf]
+- October [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_October.pdf]
+- December [link: https://elcajonhog.org/wp-content/uploads/2026/04/1998_December.pdf]
+- 1997
+- August [link: https://elcajonhog.org/wp-content/uploads/2026/04/1997_August.pdf]
+- 1996
+- April [link: https://elcajonhog.org/wp-content/uploads/2026/04/1996_April.pdf]

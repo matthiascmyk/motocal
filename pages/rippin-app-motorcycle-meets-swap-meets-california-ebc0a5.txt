@@ -1,0 +1,622 @@
+URL: https://rippin.app/motorcycle-meets/swap-meets/california/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: extra listing page
+Title: Motorcycle Swap Meets & Bike Shows in California 2027 | Rippin'
+
+== Page metadata ==
+description: 15 upcoming motorcycle swap meets and shows in California (Sacramento, Long Beach, Del Mar and more), updated live from the free Rippin' app. See dates and RSVP.
+og:title: Motorcycle Swap Meets & Bike Shows in California 2027 | Rippin'
+og:description: 15 upcoming motorcycle swap meets and shows in California (Sacramento, Long Beach, Del Mar and more), updated live from the free Rippin' app. See dates and RSVP.
+og:url: https://rippin.app/motorcycle-meets/swap-meets/california/
+og:image: https://rippin.app/assets/og-site.png?v=20260917b
+twitter:image: https://rippin.app/assets/og-site.png?v=20260917b
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://rippin.app/motorcycle-meets/swap-meets/california/#webpage",
+   "url": "https://rippin.app/motorcycle-meets/swap-meets/california/",
+   "name": "Motorcycle Swap Meets & Bike Shows in California 2027 | Rippin'",
+   "description": "15 upcoming motorcycle swap meets and shows in California (Sacramento, Long Beach, Del Mar and more), updated live from the free Rippin' app. See dates and RSVP.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Rippin' App",
+    "url": "https://rippin.app/"
+   },
+   "breadcrumb": {
+    "@id": "https://rippin.app/motorcycle-meets/swap-meets/california/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://rippin.app/motorcycle-meets/swap-meets/california/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://rippin.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Motorcycle meets",
+     "item": "https://rippin.app/motorcycle-meets/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Swap meets and shows",
+     "item": "https://rippin.app/motorcycle-meets/swap-meets/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "California",
+     "item": "https://rippin.app/motorcycle-meets/swap-meets/california/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://rippin.app/motorcycle-meets/swap-meets/california/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Where are the motorcycle swap meets and shows in California?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The next ones on the Rippin' map: So-Cal / Long Beach Motorcycle Swap Meet (Sun, Dec 27, Long Beach); Ride to Parts & Labor Expo - Westside Motorcycle Collective (Sat, Jan 9, Inglewood); Parts & Labor Motorcycle Expo 2027 (Sat, Jan 9, Del Mar). This page lists all 15, in 7 towns."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When are swap meets and shows in California?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By month: December 2026: 1 · January 2027: 5 · February 2027: 2 · April 2027: 1 · June 2027: 2 · August 2027: 1 · October 2027: 2 · December 2027: 1."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a motorcycle swap meet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A market for parts, gear and sometimes whole bikes, with vendors and riders selling out of booths and truck beds. Vintage parts are the big draw at most of them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I bring to a swap meet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cash, a list of part numbers, and a bag or a friend with a truck. Go early for the best finds and late for the best deals."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What's a show and shine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A bike show where owners park their builds for people to look at and vote on, usually with trophies by class."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://rippin.app/motorcycle-meets/swap-meets/california/#meets",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Event",
+      "name": "So-Cal / Long Beach Motorcycle Swap Meet",
+      "startDate": "2026-12-27T15:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/so-cal-long-beach-motorcycle-swap-meet-veterans-memorial-stadium-3700-faculty-ave-long-beach-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Veterans Memorial Stadium",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Long Beach",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Event",
+      "name": "Ride to Parts & Labor Expo - Westside Motorcycle Collective",
+      "startDate": "2027-01-09T16:15:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/ride-to-parts-labor-expo-westside-motorcycle-collective-randy-s-donuts-805-w-manchester-blvd-inglewood-ca-90301/",
+      "location": {
+       "@type": "Place",
+       "name": "Randy's Donuts",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Inglewood",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Event",
+      "name": "Parts & Labor Motorcycle Expo 2027",
+      "startDate": "2027-01-09",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/parts-labor-motorcycle-expo-2027-del-mar-fairgrounds-del-mar-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Del Mar Fairgrounds",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Del Mar",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Event",
+      "name": "Halal Harleys Motorcycle Show",
+      "startDate": "2027-01-10",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/halal-harleys-motorcycle-show-masjid-as-sabur-sacramento-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Masjid As Sabur",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Event",
+      "name": "Motorcycle Parts Swap Meet - American Legion Palmdale",
+      "startDate": "2027-01-17T16:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/motorcycle-parts-swap-meet-american-legion-palmdale-american-legion-post-348-38260-10th-st-palmdale-ca-93550/",
+      "location": {
+       "@type": "Place",
+       "name": "American Legion Post 348",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Palmdale",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Event",
+      "name": "So-Cal Cycle Swap Meet - January 2027",
+      "startDate": "2027-01-31",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/so-cal-cycle-swap-meet-january-2027-long-beach-veterans-stadium-long-beach-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Long Beach Veterans Stadium",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Long Beach",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Event",
+      "name": "NorCal Cycle Swap Meet - February 2027",
+      "startDate": "2027-02-07",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-february-2027-west-wind-sacramento-6-drive-in-sacramento-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "West Wind Sacramento 6 Drive-in",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Event",
+      "name": "Swap Meet & Pancake Breakfast (Mitchell's Modesto Harley-Davidson)",
+      "startDate": "2027-02-13",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/swap-meet-pancake-breakfast-mitchell-s-modesto-harley-davidson-mitchell-s-modesto-harley-davidson-modesto-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Mitchell's Modesto Harley-Davidson",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Modesto",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Event",
+      "name": "NorCal Cycle Swap Meet - April 2027",
+      "startDate": "2027-04-04",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-april-2027-west-wind-sacramento-6-drive-in-sacramento-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "West Wind Sacramento 6 Drive-in",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Event",
+      "name": "NorCal Cycle Swap Meet - June 2027",
+      "startDate": "2027-06-13",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-june-2027-west-wind-sacramento-6-drive-in-sacramento-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "West Wind Sacramento 6 Drive-in",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Event",
+      "name": "Born Free Motorcycle Show",
+      "startDate": "2027-06-26",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/born-free-motorcycle-show-oak-canyon-park-silverado-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Oak Canyon Park",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Silverado",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Event",
+      "name": "NorCal Cycle Swap Meet - August 2027",
+      "startDate": "2027-08-01",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-august-2027-west-wind-sacramento-6-drive-in-sacramento-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "West Wind Sacramento 6 Drive-in",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "Event",
+      "name": "NorCal Cycle Swap Meet - October 2027",
+      "startDate": "2027-10-03",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-october-2027-west-wind-sacramento-6-drive-in-sacramento-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "West Wind Sacramento 6 Drive-in",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "Event",
+      "name": "So-Cal Cycle Swap Meet - October 2027",
+      "startDate": "2027-10-31",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/so-cal-cycle-swap-meet-october-2027-long-beach-veterans-stadium-long-beach-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Long Beach Veterans Stadium",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Long Beach",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "Event",
+      "name": "NorCal Cycle Swap Meet - December 2027",
+      "startDate": "2027-12-05",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-december-2027-west-wind-sacramento-6-drive-in-sacramento-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "West Wind Sacramento 6 Drive-in",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
+
+== Page text ==
+Skip to main content
+
+[image | https://rippin.app/assets/app-icon.png]
+[link: https://rippin.app/]
+Why Rippin' [link: https://rippin.app/#why]How it works [link: https://rippin.app/how-it-works/]
+Explore ▾
+Features [link: https://rippin.app/features/]Best free app [link: https://rippin.app/best-free-motorcycle-app/]Blog [link: https://rippin.app/blog/]Rides [link: https://rippin.app/motorcycle-rides/]Meets near you [link: https://rippin.app/motorcycle-meets/]Motorcycle stops [link: https://rippin.app/motorcycle-stops/]States [link: https://rippin.app/states/]Arizona [link: https://rippin.app/arizona/]Built by riders [link: https://rippin.app/community/]
+
+Merch [link: https://rippin.shop/]
+Work with us ▾
+Partners [link: https://rippin.app/partners/]Ambassadors [link: https://rippin.app/ambassadors/]Advertise [link: https://rippin.app/advertise/]Poker Stops [link: https://rippin.app/poker-stops/]
+
+Goal [link: https://rippin.app/van/#founder] [link: https://www.instagram.com/rippin.app/] [link: https://www.youtube.com/@rippinapp] [link: https://www.tiktok.com/@rippin.app]
+
+Poker Stops [link: https://rippin.app/poker-stops/]
+App [link: https://live.rippin.app/]
+Download [link: https://rippin.app/download/]
+
+Home [link: https://rippin.app/] / Motorcycle meets [link: https://rippin.app/motorcycle-meets/] / Swap meets and shows [link: https://rippin.app/motorcycle-meets/swap-meets/] / California
+
+California swap meets and shows
+
+Motorcycle swap meets and shows in California, 2027.
+
+15 upcoming swap meets and shows in California on the Rippin' map, 5 in the next 30 days. Swap meets, motorcycle shows and show and shines on the Rippin' map, by state. Hunt parts, sell the stuff in your garage, and see the best builds in town.
+
+Upcoming
+
+15
+
+Next 30 days
+
+5
+
+Towns
+
+7
+
+To find them
+
+Free
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+In short
+- Every swap meets and shows listing in California on the Rippin' map
+- Updated live from the app
+- Sort by distance from you
+- RSVP and see who's going in the app
+- Post your own for free
+
+Free on iPhone and Android [link: https://rippin.app/download/]. No credit card.
+
+Swap meets and shows in every state [link: https://rippin.app/motorcycle-meets/swap-meets/]Every California meet [link: https://rippin.app/motorcycle-meets/california/]California rallies and events [link: https://rippin.app/states/california/motorcycle-events/]California biker bars and stops [link: https://rippin.app/motorcycle-stops/california/]
+
+This weekend
+
+Swap meets and shows this weekend in California.
+
+1 on the Rippin' map from Friday to Sunday. Tap one for the details, or RSVP in the app so the host knows you're coming.
+- Tomorrow · Sun, Dec 27 · 7:00 AM · Monthly So-Cal / Long Beach Motorcycle Swap Meet Long Beach [link: https://rippin.app/motorcycle-meets/event/so-cal-long-beach-motorcycle-swap-meet-veterans-memorial-stadium-3700-faculty-ave-long-beach-ca/] RSVP in the app [link: https://rippin.app/meet/f1028944-f580-4061-a928-9c3bfe8ac549?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f1028944-f580-4061-a928-9c3bfe8ac549]
+
+Coming up
+
+Upcoming swap meets and bike shows in California.
+
+Sort by distance from me
+- Tomorrow · Sun, Dec 27 · 7:00 AM · Monthly So-Cal / Long Beach Motorcycle Swap Meet Long Beach [link: https://rippin.app/motorcycle-meets/event/so-cal-long-beach-motorcycle-swap-meet-veterans-memorial-stadium-3700-faculty-ave-long-beach-ca/] RSVP in the app [link: https://rippin.app/meet/f1028944-f580-4061-a928-9c3bfe8ac549?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f1028944-f580-4061-a928-9c3bfe8ac549]
+- Sat, Jan 9 · 8:15 AM Ride to Parts & Labor Expo - Westside Motorcycle Collective Inglewood [link: https://rippin.app/motorcycle-meets/event/ride-to-parts-labor-expo-westside-motorcycle-collective-randy-s-donuts-805-w-manchester-blvd-inglewood-ca-90301/] RSVP in the app [link: https://rippin.app/meet/db109454-4205-43eb-a7d4-f88b62f8be25?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=db109454-4205-43eb-a7d4-f88b62f8be25]
+- Sat, Jan 9 · Time TBA Parts & Labor Motorcycle Expo 2027 Del Mar [link: https://rippin.app/motorcycle-meets/event/parts-labor-motorcycle-expo-2027-del-mar-fairgrounds-del-mar-ca/] RSVP in the app [link: https://rippin.app/meet/a9d90c07-6415-45c0-9945-d16c7e64ddf1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a9d90c07-6415-45c0-9945-d16c7e64ddf1]
+- Sun, Jan 10 · Time TBA Halal Harleys Motorcycle Show Sacramento [link: https://rippin.app/motorcycle-meets/event/halal-harleys-motorcycle-show-masjid-as-sabur-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/52e64ea9-1366-4f91-9c2d-0bd2e89f33af?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=52e64ea9-1366-4f91-9c2d-0bd2e89f33af]
+- Sun, Jan 17 · 8:00 AM Motorcycle Parts Swap Meet - American Legion Palmdale Palmdale [link: https://rippin.app/motorcycle-meets/event/motorcycle-parts-swap-meet-american-legion-palmdale-american-legion-post-348-38260-10th-st-palmdale-ca-93550/] RSVP in the app [link: https://rippin.app/meet/4b637771-f721-4fce-8e12-d9d3442ae3a4?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4b637771-f721-4fce-8e12-d9d3442ae3a4]
+- Sun, Jan 31 · Time TBA So-Cal Cycle Swap Meet - January 2027 Long Beach [link: https://rippin.app/motorcycle-meets/event/so-cal-cycle-swap-meet-january-2027-long-beach-veterans-stadium-long-beach-ca/] RSVP in the app [link: https://rippin.app/meet/a0938502-e4ac-472b-9801-a58adc0f8d46?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a0938502-e4ac-472b-9801-a58adc0f8d46]
+- Sun, Feb 7 · Time TBA NorCal Cycle Swap Meet - February 2027 Sacramento [link: https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-february-2027-west-wind-sacramento-6-drive-in-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/a89d0eb3-a07f-4668-b0e6-1272d70b6379?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a89d0eb3-a07f-4668-b0e6-1272d70b6379]
+- Sat, Feb 13 · Time TBA Swap Meet & Pancake Breakfast (Mitchell's Modesto Harley-Davidson) Modesto [link: https://rippin.app/motorcycle-meets/event/swap-meet-pancake-breakfast-mitchell-s-modesto-harley-davidson-mitchell-s-modesto-harley-davidson-modesto-ca/] RSVP in the app [link: https://rippin.app/meet/58e2ca9e-0ae2-4945-87f0-d22afaf8f719?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=58e2ca9e-0ae2-4945-87f0-d22afaf8f719]
+- Sun, Apr 4 · Time TBA NorCal Cycle Swap Meet - April 2027 Sacramento [link: https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-april-2027-west-wind-sacramento-6-drive-in-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/badeabfb-46cb-40a6-9a3c-43511dccd144?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=badeabfb-46cb-40a6-9a3c-43511dccd144]
+- Sun, Jun 13 · Time TBA NorCal Cycle Swap Meet - June 2027 Sacramento [link: https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-june-2027-west-wind-sacramento-6-drive-in-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/4732efaa-ed95-4d53-9a39-026b0b61bb35?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4732efaa-ed95-4d53-9a39-026b0b61bb35]
+- Sat, Jun 26 · Time TBA Born Free Motorcycle Show Silverado [link: https://rippin.app/motorcycle-meets/event/born-free-motorcycle-show-oak-canyon-park-silverado-ca/] RSVP in the app [link: https://rippin.app/meet/028679a1-aed3-4ae2-9b49-835a060a6267?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=028679a1-aed3-4ae2-9b49-835a060a6267]
+- Sun, Aug 1 · Time TBA NorCal Cycle Swap Meet - August 2027 Sacramento [link: https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-august-2027-west-wind-sacramento-6-drive-in-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/6c5e7092-be87-4e33-a87e-aade84c93bb7?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6c5e7092-be87-4e33-a87e-aade84c93bb7]
+- Sun, Oct 3 · Time TBA NorCal Cycle Swap Meet - October 2027 Sacramento [link: https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-october-2027-west-wind-sacramento-6-drive-in-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/a60e9062-362b-4571-98d8-d5e770ad9ba1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a60e9062-362b-4571-98d8-d5e770ad9ba1]
+- Sun, Oct 31 · Time TBA So-Cal Cycle Swap Meet - October 2027 Long Beach [link: https://rippin.app/motorcycle-meets/event/so-cal-cycle-swap-meet-october-2027-long-beach-veterans-stadium-long-beach-ca/] RSVP in the app [link: https://rippin.app/meet/23efcd35-bea1-458b-8b24-3084201fa723?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=23efcd35-bea1-458b-8b24-3084201fa723]
+- Sun, Dec 5 · Time TBA NorCal Cycle Swap Meet - December 2027 Sacramento [link: https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-december-2027-west-wind-sacramento-6-drive-in-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/b8346816-708e-4486-a0fa-4b7a589bd1bc?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b8346816-708e-4486-a0fa-4b7a589bd1bc]
+
+December 2026: 1 · January 2027: 5 · February 2027: 2 · April 2027: 1 · June 2027: 2 · August 2027: 1 · October 2027: 2 · December 2027: 1. Every listing opens on the live map [link: https://live.rippin.app/meets].
+
+Where
+
+Towns with swap meets and shows in California.
+- Sacramento 7
+- Long Beach 3
+- Del Mar 1
+- Inglewood 1
+- Modesto 1
+- Palmdale 1
+- Silverado 1
+
+Next door
+
+Swap meets and shows in nearby states.
+- Tomorrow · Sun, Dec 27 · Time TBA Superstition Harley-Davidson December Parts Swap Meet Apache Junction, AZ [link: https://rippin.app/motorcycle-meets/event/superstition-harley-davidson-december-parts-swap-meet-superstition-harley-davidson-2910-w-apache-trail-apache-junction-az/] RSVP in the app [link: https://rippin.app/meet/f41410a8-b6ab-4b73-b755-057136659a95?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f41410a8-b6ab-4b73-b755-057136659a95]
+- Sat, Jan 16 · Time TBA 26th Annual Street Fair and Car & Bike Show Casa Grande, AZ [link: https://rippin.app/motorcycle-meets/event/26th-annual-street-fair-and-car-bike-show-downtown-casa-grande-casa-grande-az/] RSVP in the app [link: https://rippin.app/meet/bc1bbe28-10aa-4ddf-a7f3-fe7467fa39eb?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=bc1bbe28-10aa-4ddf-a7f3-fe7467fa39eb]
+- Thu, Feb 18 · Time TBA Oregon International Auto & Motorcycle Show 2027 Portland, OR [link: https://rippin.app/motorcycle-meets/event/oregon-international-auto-motorcycle-show-2027-oregon-convention-center-portland-or/] RSVP in the app [link: https://rippin.app/meet/9def02f8-2877-45fc-8a23-1a4fbe82e6ea?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9def02f8-2877-45fc-8a23-1a4fbe82e6ea]
+- Sat, Feb 20 · Time TBA Dirt Expo: Havasu Lake Havasu City, AZ [link: https://rippin.app/motorcycle-meets/event/dirt-expo-havasu-lake-havasu-state-park-windsor-4-lake-havasu-city-az/] RSVP in the app [link: https://rippin.app/meet/14db05b0-6209-4351-86ae-10b64155e8aa?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=14db05b0-6209-4351-86ae-10b64155e8aa]
+- Fri, Mar 5 · Time TBA Salt Lake Off-Road & Outdoor Expo (SLOREX) Sandy, UT [link: https://rippin.app/motorcycle-meets/event/salt-lake-off-road-outdoor-expo-slorex-mountain-america-expo-center-sandy-ut/] RSVP in the app [link: https://rippin.app/meet/166dcd0a-8fd9-497c-a6f4-0e2cc8928410?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=166dcd0a-8fd9-497c-a6f4-0e2cc8928410]
+- Sat, Mar 13 · Time TBA Annual Antique Motorcycle Show - Phoenix Road Runners Phoenix, AZ [link: https://rippin.app/motorcycle-meets/event/annual-antique-motorcycle-show-phoenix-road-runners-martin-auto-museum-phoenix-az/] RSVP in the app [link: https://rippin.app/meet/bf3d0ab8-1e34-4327-9d71-b155c52e4e29?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=bf3d0ab8-1e34-4327-9d71-b155c52e4e29]
+- Fri, Apr 30 · Time TBA The One Motorcycle Show 2027 Portland, OR [link: https://rippin.app/motorcycle-meets/event/the-one-motorcycle-show-2027-1642-ne-sandy-blvd-portland-or/] RSVP in the app [link: https://rippin.app/meet/8e7bc170-240c-428d-a66f-b9f29a694c4a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=8e7bc170-240c-428d-a66f-b9f29a694c4a]
+- Sun, May 2 · Time TBA All American Motorcycle Expo Eugene, OR [link: https://rippin.app/motorcycle-meets/event/all-american-motorcycle-expo-lane-event-center-eugene-or/] RSVP in the app [link: https://rippin.app/meet/a3f5154f-0714-40da-91a7-06c7861dd075?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a3f5154f-0714-40da-91a7-06c7861dd075]
+- Sat, Jul 17 · Time TBA US Moto Expo 2027 Sandy, UT [link: https://rippin.app/motorcycle-meets/event/us-moto-expo-2027-mountain-america-expo-center-sandy-ut/] RSVP in the app [link: https://rippin.app/meet/0bc3650e-d4e1-46f8-badf-7bc6c2e167ee?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0bc3650e-d4e1-46f8-badf-7bc6c2e167ee]
+- Utah [link: https://rippin.app/motorcycle-meets/utah/] 2
+- Arizona [link: https://rippin.app/motorcycle-meets/swap-meets/arizona/] 4
+- Oregon [link: https://rippin.app/motorcycle-meets/swap-meets/oregon/] 3
+
+Good to know
+
+Before you go.
+
+Selling a bike or hunting parts between swap meets? The riders in your squad and on the feed are a good place to ask. Riding in California the rest of the year? See the California riding guide [link: https://rippin.app/states/california/].
+
+FAQ
+
+Questions riders ask.
+
+Where are the motorcycle swap meets and shows in California?
+The next ones on the Rippin' map: So-Cal / Long Beach Motorcycle Swap Meet (Sun, Dec 27, Long Beach); Ride to Parts & Labor Expo - Westside Motorcycle Collective (Sat, Jan 9, Inglewood); Parts & Labor Motorcycle Expo 2027 (Sat, Jan 9, Del Mar). This page lists all 15, in 7 towns.
+When are swap meets and shows in California?
+By month: December 2026: 1 · January 2027: 5 · February 2027: 2 · April 2027: 1 · June 2027: 2 · August 2027: 1 · October 2027: 2 · December 2027: 1.
+What is a motorcycle swap meet?
+A market for parts, gear and sometimes whole bikes, with vendors and riders selling out of booths and truck beds. Vintage parts are the big draw at most of them.
+What should I bring to a swap meet?
+Cash, a list of part numbers, and a bag or a friend with a truck. Go early for the best finds and late for the best deals.
+What's a show and shine?
+A bike show where owners park their builds for people to look at and vote on, usually with trophies by class.
+
+Find swap meets and shows near you in California.
+
+Download Rippin' free, open Meets, and see what's near you with who's going.
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+Free on iPhone and Android. How Rippin' works [link: https://rippin.app/how-it-works/]
+
+[image: QR code that opens the Rippin' download page | https://rippin.app/assets/home/download-qr.svg]
+On a computer? Scan with your phone.
+
+Rippin' [link: https://rippin.app/]
+Get rewarded for rippin'.
+
+About [link: https://rippin.app/about/]
+Goal [link: https://rippin.app/van/#founder]
+How it works [link: https://rippin.app/how-it-works/]
+Features [link: https://rippin.app/features/]
+Best free motorcycle app [link: https://rippin.app/best-free-motorcycle-app/]
+Rides by state [link: https://rippin.app/states/]
+Motorcycle meets [link: https://rippin.app/motorcycle-meets/]
+Bike nights [link: https://rippin.app/motorcycle-meets/bike-nights/]
+Motorcycle rallies [link: https://rippin.app/motorcycle-meets/rallies/]
+Motorcycle track days [link: https://rippin.app/motorcycle-meets/track-days/]
+Motorcycle stops [link: https://rippin.app/motorcycle-stops/]
+Arizona riders [link: https://rippin.app/arizona/]
+Blog [link: https://rippin.app/blog/]
+Rides [link: https://rippin.app/motorcycle-rides/]
+Built by riders [link: https://rippin.app/community/]
+Merch [link: https://rippin.shop/]
+Partners [link: https://rippin.app/partners/]
+Ambassadors [link: https://rippin.app/ambassadors/]
+Advertise [link: https://rippin.app/advertise/]
+Gear drop rules [link: https://rippin.app/gear-drops/rules/]
+Instagram [link: https://www.instagram.com/rippin.app/]
+Support [link: https://rippin.app/support/]
+Privacy [link: https://rippin.app/privacy/]
+Terms [link: https://rippin.app/terms/]

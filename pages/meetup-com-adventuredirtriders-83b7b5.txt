@@ -1,0 +1,442 @@
+URL: https://www.meetup.com/adventuredirtriders/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source adventure-dirt-riders (organizer)
+Title: Motorcycle Adventure Group | Meetup
+
+== Page metadata ==
+description: **ANNOUNCEMENT:**  *As of 2026, Motorcycle Adventure Group will be incorporating a small fee for all multi-day trips to help cover our out of pocket expenses with fuel and lodging.***RULES**1. ***We are an Adventure bike riding group. We ride dirt, gravel, water crossings and much more. If you do no
+og:title: Motorcycle Adventure Group | Meetup
+og:description: **ANNOUNCEMENT:**  *As of 2026, Motorcycle Adventure Group will be incorporating a small fee for all multi-day trips to help cover our out of pocket expenses with fuel and lodging.***RULES**1. ***We are an Adventure bike riding group. We ride dirt, gravel, water crossings and much more. If you do no
+og:url: https://www.meetup.com/adventuredirtriders/
+og:image: https://secure.meetupstatic.com/photos/event/c/2/d/2/600_517429874.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/c/2/d/2/600_517429874.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "SAVE THE DATE (weather permitting) WE WILL RIDE",
+  "url": "https://www.meetup.com/adventuredirtriders/events/317811663/",
+  "description": "Location to be determined\nAs long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday.",
+  "startDate": "2027-01-02T16:30:00.000Z",
+  "endDate": "2027-01-02T23:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Motorcycle Adventure Group",
+   "url": "https://www.meetup.com/adventuredirtriders/"
+  },
+  "performer": "Motorcycle Adventure Group"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "SAVE THE DATE (weather permitting) WE WILL RIDE",
+  "url": "https://www.meetup.com/adventuredirtriders/events/317878999/",
+  "description": "Location to be determined\nAs long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday.",
+  "startDate": "2027-01-16T16:30:00.000Z",
+  "endDate": "2027-01-16T23:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Motorcycle Adventure Group",
+   "url": "https://www.meetup.com/adventuredirtriders/"
+  },
+  "performer": "Motorcycle Adventure Group"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "SAVE THE DATE (weather permitting) WE WILL RIDE",
+  "url": "https://www.meetup.com/adventuredirtriders/events/317878987/",
+  "description": "Location to be determined\nAs long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday.",
+  "startDate": "2027-01-30T16:30:00.000Z",
+  "endDate": "2027-01-30T23:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Motorcycle Adventure Group",
+   "url": "https://www.meetup.com/adventuredirtriders/"
+  },
+  "performer": "Motorcycle Adventure Group"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "SAVE THE DATE (weather permitting) WE WILL RIDE",
+  "url": "https://www.meetup.com/adventuredirtriders/events/zwpbcvykcdbrb/",
+  "description": "Location to be determined\nAs long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday.",
+  "startDate": "2027-02-13T16:30:00.000Z",
+  "endDate": "2027-02-13T23:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "",
+    "addressRegion": "",
+    "addressCountry": ""
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Motorcycle Adventure Group",
+   "url": "https://www.meetup.com/adventuredirtriders/"
+  },
+  "performer": "Motorcycle Adventure Group"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Motorcycle Adventure Group cover photo | https://secure.meetupstatic.com/photos/member/b/1/2/8/preview_312945352.webp?w=256]
+
+[image: Motorcycle Adventure Group cover photo | https://secure.meetupstatic.com/photos/event/c/2/d/2/clean_517429874.webp]
+
+Part of Motorcycle Adventure Group - 1 group [link: https://www.meetup.com/pro/dirt-biking-and-dual-sport-adventure-group]
+
+Motorcycle Adventure Group [link: https://www.meetup.com/adventuredirtriders/]
+
+4.9 • 949 ratings [link: https://www.meetup.com/adventuredirtriders/feedback-overview/]
+
+Folsom, CA, US [link: https://www.meetup.com/find/us--ca--folsom/]
+
+136 members [link: https://www.meetup.com/adventuredirtriders/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/adventuredirtriders/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/adventuredirtriders/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/adventuredirtriders/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/adventuredirtriders/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/adventuredirtriders/discussions/]
+
+About us
+
+ANNOUNCEMENT: As of 2026, Motorcycle Adventure Group will be incorporating a small fee for all multi-day trips to help cover our out of pocket expenses with fuel and lodging.
+
+RULES
+- We are an Adventure bike riding group. We ride dirt, gravel, water crossings and much more. If you do not have and adventure bike, this group is not for you!
+- If you are not a patient person who can roll with unexpected delays and can't stand to ride at group pace...DO NOT join this group *.*
+- Our paved rides are for adventure bikes, with rough roads
+- Alcohol and drugs. We will not police our group. Keep it to 1 drink at restaurant lunch stops and keep your drugs at home.
+- **Leave your ego at home**
+- Be prepared and self-sufficient
+- Carry a GPS (know how to use it)or some sort of navigation app on your phone/map in case you get separated from group. We recommend (Ride with GPS [link: https://ridewithgps.com/app])
+- Know your limitations and abilities
+- Wear appropriate gear
+- Contribute
+
+What we are about?
+- We are an easy going, fun loving, non judgmental and lighthearted group of caring riders who want to have fun and share the passion of exploration while on an adventure bike.
+- We do multi day camping trips, day rides anywhere from 150 to 250 miles and occasional single track dirt biking. We are all very caring and responsible riders who look out for one another and help out to the best of our abilities. NO rider is ever left behind!
+- We look forward to connecting with other adventure riders from all over, who share the same passion for adventure riding for a day or several days and enjoy life with new and old friends doing what we love to do.
+- We try to post what size bike and experience level is require for each ride. If its not posted please be sure to ask.
+
+TRYING TO GET YOU THERE THE DIRTIEST WAY
+
+Where is your annual membership fee going?
+- Y our annual membership costs remain at whatever they were when you joined the group.
+- F ees are to discourage non participating members from joining our group and assist with covering our expenses for the following:
+
+Sponsors
+
+[image: Edd Todd co-organizer | https://secure.meetupstatic.com/photos/sponsor/a/6/b/8/iab120x90_2742680.jpeg]
+
+Edd Todd co-organizer
+
+$25.00 tire change, balance. Wheel (off of bike)
+You take old with you.
+
+[image: Ride with GPS Navigation | https://secure.meetupstatic.com/photos/sponsor/a/7/d/2/iab120x90_2742962.jpeg]
+
+Ride with GPS Navigation
+
+Discount code
+Already use the app? Contact me for steps to use this
+
+[link: https://ridewithgps.com/dc/mag23]
+
+[image: Ride with GPS Navigation | https://secure.meetupstatic.com/photos/sponsor/a/7/d/3/iab120x90_2742963.jpeg]
+
+Ride with GPS Navigation
+
+Discount code Already use the app? Contact me for steps to use this
+
+[link: https://ridewithgps.com/dc/mag23]
+
+[image: Edd Todd co-organizer | https://secure.meetupstatic.com/photos/sponsor/a/7/d/4/iab120x90_2742964.jpeg]
+
+Edd Todd co-organizer
+
+$25.00 tire change, balance. Wheel (off of bike) You take old with you.
+
+[link: https://www.meetup.com/adventuredirtriders/members/66422252/profile/?returnPage=1https://]
+
+Upcoming events
+
+10
+
+See all [link: https://www.meetup.com/adventuredirtriders/events/]
+
+-
+[image: SAVE THE DATE (weather permitting) WE WILL RIDE | https://secure.meetupstatic.com/photos/event/a/5/4/a/highres_537162314.jpeg] SAVE THE DATE (weather permitting) WE WILL RIDE Sat, Jan 2, 2027 · 8:30 AM PST Location not specified yet Location to be determined
+As long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday. [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/b/7/thumb_321572439.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/0/2/9/thumb_321341001.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/c/9/c/thumb_318091900.jpeg?w=48] 4 attendees [link: https://www.meetup.com/adventuredirtriders/events/317811663/?eventOrigin=group_upcoming_events]
+
+-
+[image: SAVE THE DATE (weather permitting) WE WILL RIDE | https://secure.meetupstatic.com/photos/event/a/5/4/a/highres_537162314.jpeg] SAVE THE DATE (weather permitting) WE WILL RIDE Sat, Jan 16, 2027 · 8:30 AM PST Location not specified yet Location to be determined
+As long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday. [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/b/7/thumb_321572439.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/0/2/9/thumb_321341001.jpeg?w=48] 2 attendees [link: https://www.meetup.com/adventuredirtriders/events/317878999/?eventOrigin=group_upcoming_events]
+
+-
+[image: SAVE THE DATE (weather permitting) WE WILL RIDE | https://secure.meetupstatic.com/photos/event/a/5/4/a/highres_537162314.jpeg] SAVE THE DATE (weather permitting) WE WILL RIDE Sat, Jan 30, 2027 · 8:30 AM PST Location not specified yet Location to be determined
+As long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday. [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/b/7/thumb_321572439.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/0/2/9/thumb_321341001.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/c/9/c/thumb_318091900.jpeg?w=48] 3 attendees [link: https://www.meetup.com/adventuredirtriders/events/317878987/?eventOrigin=group_upcoming_events]
+
+-
+[image: SAVE THE DATE (weather permitting) WE WILL RIDE | https://secure.meetupstatic.com/photos/event/a/5/4/a/highres_537162314.jpeg] SAVE THE DATE (weather permitting) WE WILL RIDE Sat, Feb 13, 2027 · 8:30 AM PST Location not specified yet Location to be determined
+As long as the weather permits, I will put together a route based on conditions. If I have to cancel due to poor conditions, I will move it to the following weekend unless it is a Holliday. [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/0/2/9/thumb_321341001.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/b/7/thumb_321572439.jpeg?w=48] 2 attendees [link: https://www.meetup.com/adventuredirtriders/events/zwpbcvykcdbrb/?eventOrigin=group_upcoming_events]
+
+Past events
+
+542
+
+See all [link: https://www.meetup.com/adventuredirtriders/events/past/]
+
+-
+[image: Dirtiest Way to High Valley, Indian Valley and Bear Valley | https://secure.meetupstatic.com/photos/event/2/4/1/d/highres_537609245.jpeg] Dirtiest Way to High Valley, Indian Valley and Bear Valley Sat, Dec 19 · 8:30 AM PST Chevron, 4800 W Capitol Ave, West Sacramento, CA 95691, USA, West Sacramento, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/b/7/thumb_321572439.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/0/2/9/thumb_321341001.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/1/7/e/e/thumb_326826126.jpeg?w=48] 10 attendees [link: https://www.meetup.com/adventuredirtriders/events/317630378/?eventOrigin=group_past_events]
+
+-
+[image: Nevada County Food & Toy Run (any bike with a lic. plate) | https://secure.meetupstatic.com/photos/event/9/1/c/1/highres_537217313.jpeg] Nevada County Food & Toy Run (any bike with a lic. plate) Sat, Dec 12 · 9:30 AM PST Mobil, 7620 Folsom-Auburn Rd, Folsom, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/a/0/2/9/thumb_321341001.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/b/7/thumb_321572439.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/c/9/c/thumb_318091900.jpeg?w=48] 6 attendees [link: https://www.meetup.com/adventuredirtriders/events/317510597/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user Renee Ride Captain | https://secure.meetupstatic.com/photos/member/a/0/2/9/highres_321341001.jpeg?w=96] [link: https://www.meetup.com/adventuredirtriders/members/?op=leaders]
+Renee Ride Captain and 1 other [link: https://www.meetup.com/adventuredirtriders/members/?op=leaders] Message
+
+Members
+136
+See all [link: https://www.meetup.com/adventuredirtriders/members/]
+
+[image: Photo of the user Edd | https://secure.meetupstatic.com/photos/member/7/e/b/7/highres_321572439.jpeg?w=96] [link: https://www.meetup.com/adventuredirtriders/members/]
+
+M [link: https://www.meetup.com/adventuredirtriders/members/]
+
+S [link: https://www.meetup.com/adventuredirtriders/members/]
+
+M [link: https://www.meetup.com/adventuredirtriders/members/]
+
+M [link: https://www.meetup.com/adventuredirtriders/members/]
+
+S [link: https://www.meetup.com/adventuredirtriders/members/]
+
+B [link: https://www.meetup.com/adventuredirtriders/members/]
+
+K [link: https://www.meetup.com/adventuredirtriders/members/]
+
+J [link: https://www.meetup.com/adventuredirtriders/members/]
+
+J [link: https://www.meetup.com/adventuredirtriders/members/]
+
+F [link: https://www.meetup.com/adventuredirtriders/members/]
+
+S [link: https://www.meetup.com/adventuredirtriders/members/]
+
+Sponsors
+
+[image: Edd Todd co-organizer | https://secure.meetupstatic.com/photos/sponsor/a/6/b/8/iab120x90_2742680.jpeg]
+
+Edd Todd co-organizer
+
+$25.00 tire change, balance. Wheel (off of bike)
+You take old with you.
+
+[image: Ride with GPS Navigation | https://secure.meetupstatic.com/photos/sponsor/a/7/d/2/iab120x90_2742962.jpeg]
+
+Ride with GPS Navigation
+
+Discount code
+Already use the app? Contact me for steps to use this
+
+[link: https://ridewithgps.com/dc/mag23]
+
+[image: Ride with GPS Navigation | https://secure.meetupstatic.com/photos/sponsor/a/7/d/3/iab120x90_2742963.jpeg]
+
+Ride with GPS Navigation
+
+Discount code Already use the app? Contact me for steps to use this
+
+[link: https://ridewithgps.com/dc/mag23]
+
+[image: Edd Todd co-organizer | https://secure.meetupstatic.com/photos/sponsor/a/7/d/4/iab120x90_2742964.jpeg]
+
+Edd Todd co-organizer
+
+$25.00 tire change, balance. Wheel (off of bike) You take old with you.
+
+[link: https://www.meetup.com/adventuredirtriders/members/66422252/profile/?returnPage=1https://]
+
+Find us also at
+
+Facebook [link: https://www.facebook.com/Motorcycle-Adventure-Group-109437397080966/] www.youtube.com/channel/UCXObh3nbFxHDpjQTpVAM3Ig [link: https://www.youtube.com/channel/UCXObh3nbFxHDpjQTpVAM3Ig]
+
+Related topics
+
+Kawasaki Motorcycles [link: https://www.meetup.com/find/?keywords=Kawasaki+Motorcycles] Honda Motorcycles [link: https://www.meetup.com/find/?keywords=Honda+Motorcycles] Yamaha Motorcycles [link: https://www.meetup.com/find/?keywords=Yamaha+Motorcycles] Female Bikers [link: https://www.meetup.com/find/?keywords=Female+Bikers] Trail Riding [link: https://www.meetup.com/find/?keywords=Trail+Riding] Dirt Biking [link: https://www.meetup.com/find/?keywords=Dirt+Biking] Motorcycle Riding [link: https://www.meetup.com/find/?keywords=Motorcycle+Riding] Off-Road Motorcycling [link: https://www.meetup.com/find/?keywords=Off-Road+Motorcycling] Enduro Bikes [link: https://www.meetup.com/find/?keywords=Enduro+Bikes] Motorcycle Touring [link: https://www.meetup.com/find/?keywords=Motorcycle+Touring] Outdoor Adventures [link: https://www.meetup.com/find/?keywords=Outdoor+Adventures] Adventure [link: https://www.meetup.com/find/?keywords=Adventure]
+
+Organizers
+
+[image: Photo of the user Renee Ride Captain | https://secure.meetupstatic.com/photos/member/a/0/2/9/highres_321341001.jpeg?w=96] [link: https://www.meetup.com/adventuredirtriders/members/?op=leaders]
+Renee Ride Captain and 1 other [link: https://www.meetup.com/adventuredirtriders/members/?op=leaders] Message
+
+Members
+136
+See all [link: https://www.meetup.com/adventuredirtriders/members/]
+
+[image: Photo of the user Edd | https://secure.meetupstatic.com/photos/member/7/e/b/7/highres_321572439.jpeg?w=96] [link: https://www.meetup.com/adventuredirtriders/members/]
+
+M [link: https://www.meetup.com/adventuredirtriders/members/]
+
+S [link: https://www.meetup.com/adventuredirtriders/members/]
+
+M [link: https://www.meetup.com/adventuredirtriders/members/]
+
+M [link: https://www.meetup.com/adventuredirtriders/members/]
+
+S [link: https://www.meetup.com/adventuredirtriders/members/]
+
+B [link: https://www.meetup.com/adventuredirtriders/members/]
+
+K [link: https://www.meetup.com/adventuredirtriders/members/]
+
+J [link: https://www.meetup.com/adventuredirtriders/members/]
+
+J [link: https://www.meetup.com/adventuredirtriders/members/]
+
+F [link: https://www.meetup.com/adventuredirtriders/members/]
+
+S [link: https://www.meetup.com/adventuredirtriders/members/]
+
+Sponsors
+
+[image: Edd Todd co-organizer | https://secure.meetupstatic.com/photos/sponsor/a/6/b/8/iab120x90_2742680.jpeg]
+
+Edd Todd co-organizer
+
+$25.00 tire change, balance. Wheel (off of bike)
+You take old with you.
+
+[image: Ride with GPS Navigation | https://secure.meetupstatic.com/photos/sponsor/a/7/d/2/iab120x90_2742962.jpeg]
+
+Ride with GPS Navigation
+
+Discount code
+Already use the app? Contact me for steps to use this
+
+[link: https://ridewithgps.com/dc/mag23]
+
+[image: Ride with GPS Navigation | https://secure.meetupstatic.com/photos/sponsor/a/7/d/3/iab120x90_2742963.jpeg]
+
+Ride with GPS Navigation
+
+Discount code Already use the app? Contact me for steps to use this
+
+[link: https://ridewithgps.com/dc/mag23]
+
+[image: Edd Todd co-organizer | https://secure.meetupstatic.com/photos/sponsor/a/7/d/4/iab120x90_2742964.jpeg]
+
+Edd Todd co-organizer
+
+$25.00 tire change, balance. Wheel (off of bike) You take old with you.
+
+[link: https://www.meetup.com/adventuredirtriders/members/66422252/profile/?returnPage=1https://]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fadventuredirtriders%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fadventuredirtriders%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

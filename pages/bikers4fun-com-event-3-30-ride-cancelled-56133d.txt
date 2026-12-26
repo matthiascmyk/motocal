@@ -1,0 +1,148 @@
+URL: https://www.bikers4fun.com/event/3-30-ride-cancelled/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days bikers4fun-jalama-beach-run-2026-12-26
+Title: Events for December 2026
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "SAT. DEC. 26TH JALAMA BEACH BURGER RUN OPEN",
+  "description": "&lt;p&gt;HOLIDAYS DO NOT DETER B4F FROM RIDING OUR MOTORCYCLES 9 - 9:15 AM  MEET HARLEY-DAVIDSON OF SANTA CLARITA, BE GASSED UP 10 - 10:15  AM  MEET AT CHEVRON STATION, 507 [&hellip;]&lt;/p&gt;\\n",
+  "image": "https://www.bikers4fun.com/wp-content/uploads/2024/03/Jalama-Beach-Run-December.png",
+  "url": "https://www.bikers4fun.com/event/3-30-ride-cancelled/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2026-12-26T09:00:00+00:00",
+  "endDate": "2026-12-26T17:00:00+00:00",
+  "performer": "Organization"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.bikers4fun.com/]
+- HOME [link: https://www.bikers4fun.com/]
+- CALENDAR OF EVENTS [link: https://www.bikers4fun.com/events/]
+- Menu Item [link: https://www.bikers4fun.com/events/]
+- SHOP APPAREL PRINTING [link: https://www.bikers4fun.com/directions-to-boatyard-pub-ventura/]
+- BIKER BLOG & DEALERSHIP REVIEW PAGE [link: https://www.bikers4fun.com/blog-2/]
+- PICTURES OF OUR RIDES [link: https://www.bikers4fun.com/pictures-on-our-rides/]
+- NEWS [link: https://www.bikers4fun.com/posts-page/]
+- MEET UP LOCATIONS INFO. [link: https://www.bikers4fun.com/meet-up-locations-info/]
+- ABOUT B4F [link: https://www.bikers4fun.com/about-2/]
+- RIDE ALONG [link: https://www.bikers4fun.com/contact-4/]
+- SPONSORS [link: https://www.bikers4fun.com/sponsors/]
+- CONTACT A FRIEND & LET’S RIDE SATURDAY – https://www.tickcounter.com/countdown/10367144/next-ride-countdown [link: https://www.bikers4fun.com/contact-2/]
+- VENDORS & RESTAURANTS SPONSORSHIP [link: https://www.bikers4fun.com/vendor-info/]
+- THINK SAFE – RIDE SAFE – RETURN HOME SAFE [link: https://www.bikers4fun.com/about-2/]
+- BLOG POST A RIDER [link: https://www.bikers4fun.com/blog/]
+- ABOUT JOHNNY B GOOD – FUN IS BIKERS4FUN [link: https://www.bikers4fun.com/about/]
+- VENDORS & RESTAURANTS SPONSORSHIP [link: https://www.bikers4fun.com/vendor-info/]
+- SUNDAY PRE-PARTY BEFORE BRUNCH [link: https://www.bikers4fun.com/]
+- IF THE PIC BELOW ISN’T AN INVITE . . WHAT IS [link: https://www.bikers4fun.com/front_page/]
+- BIKER SAFETY ALWAYS * RESPECT OTHERS [link: https://www.bikers4fun.com/all-attitudes-appreciated/]
+- OUR GOAL IS TO RIDE SAFE, HAVE FUN & NO FREAKIN RULEZ [link: https://www.bikers4fun.com/my-place-sports-bar-grill-1st-3rd-wed-nites/]
+- DESTINATIONS & IDEAS ARE ALWAYS WELCOME FROM ALL RIDERS – WE DO NOT DISCRIMINATE [link: https://www.bikers4fun.com/suggest-a-destination-for-our-next-ride/]
+- B4F YOUTUBE – CHRISTMAS COUNTDOWN [link: https://www.bikers4fun.com/bartels-harley-davidson-dealership/]
+- COUNTDOWN DIGITAL CLOCK [link: https://www.bikers4fun.com/thanksgiving-day-nov-28th-countdown/]
+- THANKSGIVING DAY PALOS VERDES PENINSUAL RUN – BARNACLES BAR & GRILL FOR LUNCH [link: https://www.bikers4fun.com/thanksgiving-day-barnacles-bar-and-grill-in-hermosa-beach/]
+
+[link: https://www.bikers4fun.com/]
+- B4F POST 12-25-2026 JOHNNY B GOOD ANNUAL XMAS COAST OPEN RUN B4F POST 12-26-2026 RIDE W/NATALIE TO JALAMA BEACH FOR LUNCH [link: https://www.bikers4fun.com/posts-page/]
+- BIKER BLOG & DEALERSHIP REVIEW PAGE [link: https://www.bikers4fun.com/blog-2/]
+- BIKER SAFETY ALWAYS * RESPECT OTHERS [link: https://www.bikers4fun.com/all-attitudes-appreciated/]
+- BLOG A RIDE, EVENT & RALLY [link: https://www.bikers4fun.com/blog/]
+- CONTACT A FRIEND & LET’S RIDE SATURDAY [link: https://www.bikers4fun.com/contact-2/]
+- CONTACT A RIDER [link: https://www.bikers4fun.com/contact-4/]
+- COUNTDOWN DIGITAL CLOCK [link: https://www.bikers4fun.com/thanksgiving-day-nov-28th-countdown/]
+- DESTINATIONS & IDEAS WELCOME [link: https://www.bikers4fun.com/suggest-a-destination-for-our-next-ride/]
+- HD HISTORY & FEMALES AT THE TRACK VIDEOS [link: https://www.bikers4fun.com/wpcdt-countdown-id1210/]
+- IF THE PIC BELOW ISN’T AN INVITE . . THEN WHAT IS [link: https://www.bikers4fun.com/front_page/]
+- MEET UP LOCATIONS INFO. [link: https://www.bikers4fun.com/meet-up-locations-info/]
+- NO RULEZ – NO LIMITZ – NO DRAMA – NO BULLSHEIT [link: https://www.bikers4fun.com/]
+- OUR BIKERS4FUN RIDERS ARE INDEPENDENT COED ENTHUSIAST FROM ALL OVER SOUTHERN CALIFORNIA [link: https://www.bikers4fun.com/about/]
+- OUR RIDES & EVENTS ARE ALWAYS FREE [link: https://www.bikers4fun.com/my-place-sports-bar-grill-1st-3rd-wed-nites/]
+- OVER NIGHT EVENTS [link: https://www.bikers4fun.com/sponsors/]
+- OVERNIGHT MOTORCYCLE RIDES WELCOME COUNTDOWN [link: https://www.bikers4fun.com/the-big-sur-hippie-run-9-13-16-2024/]
+- PICK A RIDE W/THOMAS OR RIDE W/JBG 12 – 19 – 2026 [link: https://www.bikers4fun.com/thanksgiving-day-barnacles-bar-and-grill-in-hermosa-beach/]
+- PICTURES OF OUR RIDES [link: https://www.bikers4fun.com/pictures-on-our-rides/]
+- SHOP APPAREL PRINTING [link: https://www.bikers4fun.com/directions-to-boatyard-pub-ventura/]
+- THINK SAFE – RIDE SAFE – BE SAFE – BE A LEADER [link: https://www.bikers4fun.com/about-2/]
+- VENDORS & RESTAURANTS SPONSORSHIP [link: https://www.bikers4fun.com/vendor-info/]
+- YOUTUBE [link: https://www.bikers4fun.com/bartels-harley-davidson-dealership/]
+
+[sales_countdown_timer id=”salescountdowntimer”]
+
+Ride Events Calendar
+
+Welcome All Riders & All Types Of Bikes, Your Attitude Is Appreciated!
+
+[image: Loading Events | https://www.bikers4fun.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif]
+
+&laquo; All Events [link: https://www.bikers4fun.com/events/]
+
+SAT. DEC. 26TH JALAMA BEACH BURGER RUN OPEN
+
+December 26 @ 9:00 am - 5:00 pm
+- &laquo; CHRISTMAS DAY DEC. 25, 2026 OPEN PV COAST LOCAL RUN [link: https://www.bikers4fun.com/event/merry-christmas-day-with-a-possible-local-bike-run/]
+- NEW YEARS DAY ANNUAL RIDE ‘2027 DRESS WARMLY &raquo; [link: https://www.bikers4fun.com/event/new-years-day-annual-ride-2025/]
+
+[image | https://www.bikers4fun.com/wp-content/uploads/2024/03/Jalama-Beach-Run-December.png]
+
+HOLIDAYS DO NOT DETER B4F FROM RIDING OUR MOTORCYCLES
+
+9 – 9:15 AM MEET HARLEY-DAVIDSON OF SANTA CLARITA, BE GASSED UP
+
+10 – 10:15 AM MEET AT CHEVRON STATION, 507 E THOMPSON BLVD, VENTURA, CA
+
+ROUTE WILL BE SPECTACULAR AND YOU KNOW IT ALREADY!
+
+LUNCH AT JALAMA BEACH BURGER, 805-736-5027, 9991 JALAMA ROAD, LOMPOC, CA 93436
+
+RIDE LIKE YOU HAVE NO WORRIES AT ALL . .. ..
+
+JOHNNY B GOOD C. 310-409-8606
+
+Tags: marina cafe, wilmington restaurant, wilmas, sunday, rides, events, open invitation, November 30, 2025, bikers4fun, b4f, johnny b good, jbg, april 5, free rides, free events, independent riders, no rulez, no rules, no limits, no limitz, south bay, socal riders, socal facebook, bikers4fun socal, saturday, lunch, southern california,
+
+Add to calendar
+
+-
+
+Google Calendar [link: https://www.google.com/calendar/event?action=TEMPLATE&dates=20261226T090000/20261226T170000&text=SAT.%20DEC.%2026TH%20JALAMA%20BEACH%20BURGER%20RUN%20OPEN&details=%3Cstrong%3EHOLIDAYS+DO+NOT+DETER+B4F+FROM+RIDING+OUR+MOTORCYCLES%3C%2Fstrong%3E%3Cstrong%3E9+-+9%3A15+AM%C2%A0+MEET+HARLEY-DAVIDSON+OF+SANTA+CLARITA%2C+BE+GASSED+UP%3C%2Fstrong%3E%3Cstrong%3E10+-+10%3A15%C2%A0+AM%C2%A0+MEET+AT+CHEVRON+STATION%2C+507+E+THOMPSON+BLVD%2C+VENTURA%2C+CA%3C%2Fstrong%3E%3Cstrong%3EROUTE+WILL+BE+SPECTACULAR+AND+YOU+KNOW+IT+ALREADY%21%3C%2Fstrong%3E%3Cstrong%3ELUNCH+AT+JALAMA+BEACH+BURGER%2C+805-736-5027%2C+9991+JALAMA+ROAD%2C+LOMPOC%2C+CA+93436%3C%2Fstrong%3E%3Cstrong%3ERIDE+LIKE+YOU+HAVE+NO+WORRIES+AT+ALL+.+..+..%3C%2Fstrong%3E%3Cstrong%3EJOHNNY+B+GOOD%C2%A0+C.+310-409-8606%3C%2Fstrong%3ETags%3A+marina+cafe%2C+wilmington+restaurant%2C+wilmas%2C+sunday%2C+rides%2C+events%2C+open+invitation%2C+November+30%2C+2025%2C+bikers4fun%2C+b4f%2C+johnny+b+good%2C+jbg%2C+april+5%2C+free+rides%2C+free+events%2C+independent+riders%2C+no+rulez%2C+no+rules%2C+no+limits%2C+no+limitz%2C+south+bay%2C+socal+riders%2C+socal+facebook%2C+bikers4fun+socal%2C+saturday%2C+lunch%2C+southern+california%2C%26nbsp%3B&trp=false&ctz=UTC+0&sprop=website:https://www.bikers4fun.com]
+
+-
+
+iCalendar [link: webcal://www.bikers4fun.com/event/3-30-ride-cancelled/?ical=1]
+
+-
+
+Outlook 365 [link: https://outlook.office.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-12-26T09%3A00%3A00%2B00%3A00&enddt=2026-12-26T17%3A00%3A00%2B00%3A00&location&subject=SAT.%20DEC.%2026TH%20JALAMA%20BEACH%20BURGER%20RUN%20OPEN&body=HOLIDAYS%20DO%20NOT%20DETER%20B4F%20FROM%20RIDING%20OUR%20MOTORCYCLES9%20-%209%3A15%20AM%C2%A0%20MEET%20HARLEY-DAVIDSON%20OF%20SANTA%20CLARITA%2C%20BE%20GASSED%20UP10%20-%2010%3A15%C2%A0%20AM%C2%A0%20MEET%20AT%20CHEVRON%20STATION%2C%20507%20E%20THOMPSON%20BLVD%2C%20VENTURA%2C%20CAROUTE%20WILL%20BE%20SPECTACULAR%20AND%20YOU%20KNOW%20IT%20ALREADY%21LUNCH%20AT%20JALAMA%20BEACH%20BURGER%2C%20805-736-5027%2C%209991%20JALAMA%20ROAD%2C%20LOMPOC%2C%20CA%2093436RIDE%20LIKE%20YOU%20HAVE%20NO%20WORRIES%20AT%20ALL%20.%20..%20..JOHNNY%20B%20GOOD%C2%A0%20C.%20310-409-8606Tags%3A%20marina%20cafe%2C%20wilmington%20restaurant%2C%20wilmas%2C%20sunday%2C%20rides%2C%20events%2C%20open%20invitation%2C%20November%2030%2C%202025%2C%20bikers4fun%2C%20b4f%2C%20johnny%20b%20good%2C%20jbg%2C%20april%205%2C%20free%20rides%2C%20free%20events%2C%20independent%20riders%2C%20no%20rulez%2C%20no%20rules%2C%20no%20limits%2C%20no%20limitz%2C%20south%20bay%2C%20socal%20riders%2C%20socal%20facebook%2C%20bikers4fun%20socal%2C%20saturday%2C%20lunch%2C%20southern%20california%2C%26nbsp%3B]
+
+-
+
+Outlook Live [link: https://outlook.live.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2026-12-26T09%3A00%3A00%2B00%3A00&enddt=2026-12-26T17%3A00%3A00%2B00%3A00&location&subject=SAT.%20DEC.%2026TH%20JALAMA%20BEACH%20BURGER%20RUN%20OPEN&body=HOLIDAYS%20DO%20NOT%20DETER%20B4F%20FROM%20RIDING%20OUR%20MOTORCYCLES9%20-%209%3A15%20AM%C2%A0%20MEET%20HARLEY-DAVIDSON%20OF%20SANTA%20CLARITA%2C%20BE%20GASSED%20UP10%20-%2010%3A15%C2%A0%20AM%C2%A0%20MEET%20AT%20CHEVRON%20STATION%2C%20507%20E%20THOMPSON%20BLVD%2C%20VENTURA%2C%20CAROUTE%20WILL%20BE%20SPECTACULAR%20AND%20YOU%20KNOW%20IT%20ALREADY%21LUNCH%20AT%20JALAMA%20BEACH%20BURGER%2C%20805-736-5027%2C%209991%20JALAMA%20ROAD%2C%20LOMPOC%2C%20CA%2093436RIDE%20LIKE%20YOU%20HAVE%20NO%20WORRIES%20AT%20ALL%20.%20..%20..JOHNNY%20B%20GOOD%C2%A0%20C.%20310-409-8606Tags%3A%20marina%20cafe%2C%20wilmington%20restaurant%2C%20wilmas%2C%20sunday%2C%20rides%2C%20events%2C%20open%20invitation%2C%20November%2030%2C%202025%2C%20bikers4fun%2C%20b4f%2C%20johnny%20b%20good%2C%20jbg%2C%20april%205%2C%20free%20rides%2C%20free%20events%2C%20independent%20riders%2C%20no%20rulez%2C%20no%20rules%2C%20no%20limits%2C%20no%20limitz%2C%20south%20bay%2C%20socal%20riders%2C%20socal%20facebook%2C%20bikers4fun%20socal%2C%20saturday%2C%20lunch%2C%20southern%20california%2C%26nbsp%3B]
+
+Details
+
+-
+Date:
+
+December 26
+
+-
+Time:
+
+9:00 am - 5:00 pm
+- Event Tags: 1510 N STATE COLLEGE BL [link: https://www.bikers4fun.com/events/tag/1510-n-state-college-bl/], 17308 BELLFLOWER BL [link: https://www.bikers4fun.com/events/tag/17308-bellflower-bl/], 2025 [link: https://www.bikers4fun.com/events/tag/2025/], ANAHEIM [link: https://www.bikers4fun.com/events/tag/anaheim/], april 5 [link: https://www.bikers4fun.com/events/tag/april-5/], b4f [link: https://www.bikers4fun.com/events/tag/b4f/], BELLFLOWER [link: https://www.bikers4fun.com/events/tag/bellflower/], bikers4fun socal [link: https://www.bikers4fun.com/events/tag/bikers4fun-socal/], CA 90706 MEET IN PARKING LOT DIRECTIONS 10:00 - 1030 AM MEET LIFESTYLE CYCLES [link: https://www.bikers4fun.com/events/tag/ca-90706-meet-in-parking-lot-directions-1000-1030-am-meet-lifestyle-cycles/], events [link: https://www.bikers4fun.com/events/tag/events/], FREE EVENTS [link: https://www.bikers4fun.com/events/tag/free-events/], FREE RIDES [link: https://www.bikers4fun.com/events/tag/free-rides/], INDEPENDENT RIDERS [link: https://www.bikers4fun.com/events/tag/independent-riders/], IT'S ANNIVERSARY TIME IN BREA [link: https://www.bikers4fun.com/events/tag/its-anniversary-time-in-brea/], IT'S FOR ALL MOTORCYCLIST 2 MEET UP LOCATIONS: BELLFLOWER & ANAHEIM 9:30 - 9:45 AM MEET GOLDEN CORRAL BUFFET [link: https://www.bikers4fun.com/events/tag/its-for-all-motorcyclist-2-meet-up-locations-bellflower-anaheim-930-945-am-meet-golden-corral-buffet/], jbg [link: https://www.bikers4fun.com/events/tag/jbg/], johnny b good [link: https://www.bikers4fun.com/events/tag/johnny-b-good/], lunch [link: https://www.bikers4fun.com/events/tag/lunch/], marina cafe [link: https://www.bikers4fun.com/events/tag/marina-cafe/], No limits [link: https://www.bikers4fun.com/events/tag/no-limits/], NO LIMITZ [link: https://www.bikers4fun.com/events/tag/no-limitz/], no rules [link: https://www.bikers4fun.com/events/tag/no-rules/], no rulez [link: https://www.bikers4fun.com/events/tag/no-rulez/], November 30 [link: https://www.bikers4fun.com/events/tag/november-30/], OPEN INVITATION [link: https://www.bikers4fun.com/events/tag/open-invitation/], rides [link: https://www.bikers4fun.com/events/tag/rides/], saturday [link: https://www.bikers4fun.com/events/tag/saturday/], socal facebook [link: https://www.bikers4fun.com/events/tag/socal-facebook/], SOCAL RIDERS [link: https://www.bikers4fun.com/events/tag/socal-riders/], SOUTH BAY [link: https://www.bikers4fun.com/events/tag/south-bay/], southern california [link: https://www.bikers4fun.com/events/tag/southern-california/], sunday [link: https://www.bikers4fun.com/events/tag/sunday/], Tags: Bikers4Fun [link: https://www.bikers4fun.com/events/tag/tags-bikers4fun/], wilmas [link: https://www.bikers4fun.com/events/tag/wilmas/], wilmington restaurant [link: https://www.bikers4fun.com/events/tag/wilmington-restaurant/]
+- &laquo; CHRISTMAS DAY DEC. 25, 2026 OPEN PV COAST LOCAL RUN [link: https://www.bikers4fun.com/event/merry-christmas-day-with-a-possible-local-bike-run/]
+- NEW YEARS DAY ANNUAL RIDE ‘2027 DRESS WARMLY &raquo; [link: https://www.bikers4fun.com/event/new-years-day-annual-ride-2025/]
+
+[image | https://www.bikers4fun.com/wp-content/uploads/2024/05/cropped-Respect-Pic-300x180.png] [image | https://www.bikers4fun.com/wp-content/uploads/2024/05/Moto-Psycho-Brands-Welcome-300x137.png] [image | https://www.bikers4fun.com/wp-content/uploads/2024/04/No-Rulez-Skull-300x300.png]
+
+Copyright © 2026 | Powered by Astra WordPress Theme [link: https://wpastra.com/]
+
+Scroll to Top

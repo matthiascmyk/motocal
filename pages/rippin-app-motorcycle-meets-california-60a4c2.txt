@@ -1,0 +1,967 @@
+URL: https://rippin.app/motorcycle-meets/california/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source rippin-california (aggregator)
+Title: Motorcycle Events in California This Weekend: Meets, Bike Nights, Rallies | Rippin'
+
+== Page metadata ==
+description: 241 upcoming motorcycle events in California: meets, bike nights, rallies and charity rides, 15 this weekend. Updated live from the free Rippin' app.
+og:title: Motorcycle Events in California This Weekend: Meets, Bike Nights, Rallies | Rippin'
+og:description: 241 upcoming motorcycle events in California: meets, bike nights, rallies and charity rides, 15 this weekend. Updated live from the free Rippin' app.
+og:url: https://rippin.app/motorcycle-meets/california/
+og:image: https://rippin.app/assets/og-site.png?v=20260917b
+twitter:image: https://rippin.app/assets/og-site.png?v=20260917b
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://rippin.app/motorcycle-meets/california/#webpage",
+   "url": "https://rippin.app/motorcycle-meets/california/",
+   "name": "Motorcycle Events in California This Weekend: Meets, Bike Nights, Rallies | Rippin'",
+   "description": "241 upcoming motorcycle events in California: meets, bike nights, rallies and charity rides, 15 this weekend. Updated live from the free Rippin' app.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Rippin' App",
+    "url": "https://rippin.app/"
+   },
+   "breadcrumb": {
+    "@id": "https://rippin.app/motorcycle-meets/california/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://rippin.app/motorcycle-meets/california/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://rippin.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Motorcycle meets",
+     "item": "https://rippin.app/motorcycle-meets/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "California",
+     "item": "https://rippin.app/motorcycle-meets/california/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://rippin.app/motorcycle-meets/california/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Where can I find motorcycle meets in California?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "This page lists every upcoming meet in California on the Rippin' map, 241 right now, in towns like Desert Center, Buttonwillow, Willows. The free app shows them on a map with RSVPs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What motorcycle events are in California this weekend?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "15 on the Rippin' map in California this weekend: Chip's Birthday Breakfast Ride - HD Riders Mission Viejo to Lake Elsinore (Sat, Dec 26, Mission Viejo); British Bike Day - Bike Shed LA (Sat, Dec 26, Los Angeles); Jalama Beach Burger Run - Bikers4Fun Santa Clarita to Lompoc (Sat, Dec 26, Santa Clarita), and 12 more on this page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are there weekly bike nights in California?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Breakfast - Temecula Valley Blacksheep Temecula in Temecula (monthly); So-Cal / Long Beach Motorcycle Swap Meet in Long Beach (monthly); Cook's Corner Taco Tuesday in Trabuco Canyon (weekly); Taco Tuesday - Fastlife Racing Crew in Riverside (weekly), and 27 more. Check each listing for the night and time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the big motorcycle rallies in California?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The California motorcycle events guide covers the yearly rallies, charity rides and races worth planning around, with when they usually happen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I add my meet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Post it in the free Rippin' app under Meets. It shows up for riders nearby and on this page. Hosts with a weekly night can use Organizer Pro for repeating meets."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Rippin' free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Finding meets, RSVPs, recording rides, turf, poker runs, segments and squads are all free on iPhone and Android."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://rippin.app/motorcycle-meets/california/#meets",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Event",
+      "name": "Chip's Birthday Breakfast Ride - HD Riders Mission Viejo to Lake Elsinore",
+      "startDate": "2026-12-26T16:30:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/chip-s-birthday-breakfast-ride-hd-riders-mission-viejo-to-lake-elsinore-gas-station-30801-gateway-pl-mission-viejo-ca-92694/",
+      "location": {
+       "@type": "Place",
+       "name": "Gas Station",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mission Viejo",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Event",
+      "name": "British Bike Day - Bike Shed LA",
+      "startDate": "2026-12-26T16:30:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021-6c9290/",
+      "location": {
+       "@type": "Place",
+       "name": "Bike Shed Los Angeles",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Los Angeles",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Event",
+      "name": "Jalama Beach Burger Run - Bikers4Fun Santa Clarita to Lompoc",
+      "startDate": "2026-12-26T17:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/jalama-beach-burger-run-bikers4fun-santa-clarita-to-lompoc-28656-the-old-road-santa-clarita-ca-91355/",
+      "location": {
+       "@type": "Place",
+       "name": "Santa Clarita, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Santa Clarita",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Event",
+      "name": "Breakfast - Temecula Valley Blacksheep Temecula",
+      "startDate": "2026-12-26T17:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/breakfast-temecula-valley-blacksheep-temecula-29000-old-town-front-st-temecula-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Temecula, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Temecula",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Event",
+      "name": "Motorcycle Practice Day - Cerberus On Two",
+      "startDate": "2026-12-26T18:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/motorcycle-practice-day-cerberus-on-two-6253-valley-springs-pkwy-riverside-ca-92507/",
+      "location": {
+       "@type": "Place",
+       "name": "Riverside, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Riverside",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Event",
+      "name": "Nacho Saturday",
+      "startDate": "2026-12-26",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/nacho-saturday-san-diego-harley-davidson-san-diego-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "San Diego Harley-Davidson",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Diego",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Event",
+      "name": "So-Cal / Long Beach Motorcycle Swap Meet",
+      "startDate": "2026-12-27T15:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/so-cal-long-beach-motorcycle-swap-meet-veterans-memorial-stadium-3700-faculty-ave-long-beach-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Veterans Memorial Stadium",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Long Beach",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Event",
+      "name": "Tamale Smugglers Run - Riverside to Mexico",
+      "startDate": "2026-12-27T15:30:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/tamale-smugglers-run-riverside-to-mexico-r-burger-6253-valley-springs-pkwy-riverside-ca-92507/",
+      "location": {
+       "@type": "Place",
+       "name": "R Burger",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Riverside",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Event",
+      "name": "Coffee & Christ - Walnut",
+      "startDate": "2026-12-27T16:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/coffee-christ-walnut-outpost-coffee-1207-n-grand-ave-walnut-ca-91789-1280f8/",
+      "location": {
+       "@type": "Place",
+       "name": "Outpost Coffee",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Walnut",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Event",
+      "name": "Ride with Loside to Kickstands & Coffees - Oceanside to Brea",
+      "startDate": "2026-12-27T16:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/ride-with-loside-to-kickstands-coffees-oceanside-to-brea-chevron-1601-n-coast-hwy-oceanside-ca-92054/",
+      "location": {
+       "@type": "Place",
+       "name": "Chevron",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Oceanside",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Event",
+      "name": "Ride to The Varsity in Ventura - Familia Viclera",
+      "startDate": "2026-12-27T16:30:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/ride-to-the-varsity-in-ventura-familia-viclera-842-s-inland-center-dr-san-bernardino-ca-92408/",
+      "location": {
+       "@type": "Place",
+       "name": "San Bernardino, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Bernardino",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Event",
+      "name": "Bike Shed Breakfast Ride - Lifestyle Cycles Anaheim",
+      "startDate": "2026-12-27T16:45:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/bike-shed-breakfast-ride-lifestyle-cycles-anaheim-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Lifestyle Cycles",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "1510 N State College Blvd · Anaheim",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "Event",
+      "name": "Kickstands and Coffee - Speed Kings",
+      "startDate": "2026-12-27T17:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/kickstands-and-coffee-speed-kings-carbon-canyon-coffee-co-150-olinda-pl-brea-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Carbon Canyon Coffee Co",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brea",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "Event",
+      "name": "Christmas Ride to the Rock Inn - Bad Boyz Sun Valley to Lake Hughes",
+      "startDate": "2026-12-27T17:15:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/christmas-ride-to-the-rock-inn-bad-boyz-sun-valley-to-lake-hughes-8274-sunland-blvd-sun-valley-ca-91352/",
+      "location": {
+       "@type": "Place",
+       "name": "Sun Valley, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sun Valley",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "Event",
+      "name": "LA Bike Set End of the Year Winter Ride - Hawthorne",
+      "startDate": "2026-12-27T17:30:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/la-bike-set-end-of-the-year-winter-ride-hawthorne-starbucks-parking-lot-2909-w-120th-st-hawthorne-ca-90250/",
+      "location": {
+       "@type": "Place",
+       "name": "Starbucks Parking Lot",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hawthorne",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "Event",
+      "name": "Cook's Corner Taco Tuesday",
+      "startDate": "2026-12-29T23:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/cook-s-corner-taco-tuesday-cook-s-corner-19152-santiago-canyon-rd-trabuco-canyon-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Cook's Corner",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Trabuco Canyon",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "item": {
+      "@type": "Event",
+      "name": "Taco Tuesday - Fastlife Racing Crew",
+      "startDate": "2026-12-30T03:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/taco-tuesday-fastlife-racing-crew-3390-la-sierra-ave-riverside-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Riverside, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Riverside",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "item": {
+      "@type": "Event",
+      "name": "Bike Night Tuesday's - Podnas MC",
+      "startDate": "2026-12-30T04:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/bike-night-tuesday-s-podnas-mc-618-e-st-chula-vista-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Chula Vista, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chula Vista",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "item": {
+      "@type": "Event",
+      "name": "North Bay Bike Night",
+      "startDate": "2026-12-30",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/north-bay-bike-night-maya-palenque-restaurant-novato-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Maya Palenque Restaurant",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novato",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "item": {
+      "@type": "Event",
+      "name": "Cook's Corner Spaghetti Night",
+      "startDate": "2026-12-31T00:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/cook-s-corner-spaghetti-night-cook-s-corner-19152-santiago-canyon-rd-trabuco-canyon-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Cook's Corner",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Trabuco Canyon",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "item": {
+      "@type": "Event",
+      "name": "Wednesday Ride - @inkd_owl",
+      "startDate": "2026-12-31T03:00:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/wednesday-ride-inkd-owl-12950-beach-blvd-stanton-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Stanton, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Stanton",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "item": {
+      "@type": "Event",
+      "name": "Cheers to the Ride - Huntington Beach Harley-Davidson",
+      "startDate": "2026-12-31",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/cheers-to-the-ride-huntington-beach-harley-davidson-huntington-beach-harley-davidson-westminster-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Huntington Beach H
+
+== Page text ==
+Skip to main content
+
+[image | https://rippin.app/assets/app-icon.png]
+[link: https://rippin.app/]
+Why Rippin' [link: https://rippin.app/#why]How it works [link: https://rippin.app/how-it-works/]
+Explore ▾
+Features [link: https://rippin.app/features/]Best free app [link: https://rippin.app/best-free-motorcycle-app/]Blog [link: https://rippin.app/blog/]Rides [link: https://rippin.app/motorcycle-rides/]Meets near you [link: https://rippin.app/motorcycle-meets/]Motorcycle stops [link: https://rippin.app/motorcycle-stops/]States [link: https://rippin.app/states/]Arizona [link: https://rippin.app/arizona/]Built by riders [link: https://rippin.app/community/]
+
+Merch [link: https://rippin.shop/]
+Work with us ▾
+Partners [link: https://rippin.app/partners/]Ambassadors [link: https://rippin.app/ambassadors/]Advertise [link: https://rippin.app/advertise/]Poker Stops [link: https://rippin.app/poker-stops/]
+
+Goal [link: https://rippin.app/van/#founder] [link: https://www.instagram.com/rippin.app/] [link: https://www.youtube.com/@rippinapp] [link: https://www.tiktok.com/@rippin.app]
+
+Poker Stops [link: https://rippin.app/poker-stops/]
+App [link: https://live.rippin.app/]
+Download [link: https://rippin.app/download/]
+
+Home [link: https://rippin.app/] / Motorcycle meets [link: https://rippin.app/motorcycle-meets/] / California
+
+California meets
+
+Motorcycle events, meets and bike nights in California.
+
+241 upcoming motorcycle meets in California on the Rippin' map, across 100 towns, 111 in the next 30 days. Bike nights, rallies, charity rides and meetups, updated live from the free app.
+
+Upcoming meets
+
+241
+
+Next 30 days
+
+111
+
+Towns
+
+100
+
+Repeating
+
+31
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+In short
+- Every California meet on the Rippin' map
+- Updated live from the app
+- RSVP and see who's going in the app
+- The big California rallies [link: https://rippin.app/states/california/motorcycle-events/], month by month
+- Post your own meet for free
+
+Free on iPhone and Android [link: https://rippin.app/download/]. No credit card.
+
+Riding in California [link: https://rippin.app/states/california/]Los Angeles rides [link: https://rippin.app/motorcycle-rides/los-angeles/]San Diego rides [link: https://rippin.app/motorcycle-rides/san-diego/]Bay Area rides [link: https://rippin.app/motorcycle-rides/san-francisco-bay-area/]California rallies and events [link: https://rippin.app/states/california/motorcycle-events/]California biker bars and stops [link: https://rippin.app/motorcycle-stops/california/]Meets in every state [link: https://rippin.app/motorcycle-meets/]
+
+This weekend
+
+Motorcycle events this weekend in California.
+
+15 on the Rippin' map from Friday to Sunday. Tap one for the details, or RSVP in the app so the host knows you're coming.
+- Today · Sat, Dec 26 · 8:30 AM Chip's Birthday Breakfast Ride - HD Riders Mission Viejo to Lake Elsinore Mission Viejo [link: https://rippin.app/motorcycle-meets/event/chip-s-birthday-breakfast-ride-hd-riders-mission-viejo-to-lake-elsinore-gas-station-30801-gateway-pl-mission-viejo-ca-92694/] RSVP in the app [link: https://rippin.app/meet/0f6dbf5e-e8ba-47ad-96a1-3e38e5b8282c?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0f6dbf5e-e8ba-47ad-96a1-3e38e5b8282c]
+- Today · Sat, Dec 26 · 8:30 AM British Bike Day - Bike Shed LA Los Angeles [link: https://rippin.app/motorcycle-meets/event/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021-6c9290/] RSVP in the app [link: https://rippin.app/meet/6c9290cc-e733-4ab1-9e15-1c1655f264d2?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6c9290cc-e733-4ab1-9e15-1c1655f264d2]
+- Today · Sat, Dec 26 · 9:00 AM Jalama Beach Burger Run - Bikers4Fun Santa Clarita to Lompoc Santa Clarita [link: https://rippin.app/motorcycle-meets/event/jalama-beach-burger-run-bikers4fun-santa-clarita-to-lompoc-28656-the-old-road-santa-clarita-ca-91355/] RSVP in the app [link: https://rippin.app/meet/1238f36c-599a-46f8-ac02-ec7e69d250d7?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1238f36c-599a-46f8-ac02-ec7e69d250d7]
+- Today · Sat, Dec 26 · 9:00 AM · Monthly Breakfast - Temecula Valley Blacksheep Temecula Temecula [link: https://rippin.app/motorcycle-meets/event/breakfast-temecula-valley-blacksheep-temecula-29000-old-town-front-st-temecula-ca/] RSVP in the app [link: https://rippin.app/meet/2d43958a-ba23-4462-a5b3-2abdfe5bccf9?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2d43958a-ba23-4462-a5b3-2abdfe5bccf9]
+- Today · Sat, Dec 26 · 10:00 AM Motorcycle Practice Day - Cerberus On Two Riverside [link: https://rippin.app/motorcycle-meets/event/motorcycle-practice-day-cerberus-on-two-6253-valley-springs-pkwy-riverside-ca-92507/] RSVP in the app [link: https://rippin.app/meet/cc0a4eca-2e03-4609-9112-0903a8c7f777?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=cc0a4eca-2e03-4609-9112-0903a8c7f777]
+- Today · Sat, Dec 26 · Time TBA Nacho Saturday San Diego [link: https://rippin.app/motorcycle-meets/event/nacho-saturday-san-diego-harley-davidson-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/5de06353-7204-419e-8d6a-f3d3bf813003?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5de06353-7204-419e-8d6a-f3d3bf813003]
+- Tomorrow · Sun, Dec 27 · 7:00 AM · Monthly So-Cal / Long Beach Motorcycle Swap Meet Long Beach [link: https://rippin.app/motorcycle-meets/event/so-cal-long-beach-motorcycle-swap-meet-veterans-memorial-stadium-3700-faculty-ave-long-beach-ca/] RSVP in the app [link: https://rippin.app/meet/f1028944-f580-4061-a928-9c3bfe8ac549?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f1028944-f580-4061-a928-9c3bfe8ac549]
+- Tomorrow · Sun, Dec 27 · 7:30 AM Tamale Smugglers Run - Riverside to Mexico Riverside [link: https://rippin.app/motorcycle-meets/event/tamale-smugglers-run-riverside-to-mexico-r-burger-6253-valley-springs-pkwy-riverside-ca-92507/] RSVP in the app [link: https://rippin.app/meet/88edba73-0853-4296-a7b5-50424dce5fd3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=88edba73-0853-4296-a7b5-50424dce5fd3]
+- Tomorrow · Sun, Dec 27 · 8:00 AM Coffee & Christ - Walnut Walnut [link: https://rippin.app/motorcycle-meets/event/coffee-christ-walnut-outpost-coffee-1207-n-grand-ave-walnut-ca-91789-1280f8/] RSVP in the app [link: https://rippin.app/meet/1280f8b7-a13e-4a4e-b605-b16469e59627?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1280f8b7-a13e-4a4e-b605-b16469e59627]
+- Tomorrow · Sun, Dec 27 · 8:00 AM Ride with Loside to Kickstands & Coffees - Oceanside to Brea Oceanside [link: https://rippin.app/motorcycle-meets/event/ride-with-loside-to-kickstands-coffees-oceanside-to-brea-chevron-1601-n-coast-hwy-oceanside-ca-92054/] RSVP in the app [link: https://rippin.app/meet/9eb4905d-0162-40c9-a6cf-868323a3ee96?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9eb4905d-0162-40c9-a6cf-868323a3ee96]
+- Tomorrow · Sun, Dec 27 · 8:30 AM Ride to The Varsity in Ventura - Familia Viclera San Bernardino [link: https://rippin.app/motorcycle-meets/event/ride-to-the-varsity-in-ventura-familia-viclera-842-s-inland-center-dr-san-bernardino-ca-92408/] RSVP in the app [link: https://rippin.app/meet/78884c35-00f0-4557-8571-4d504d643cee?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=78884c35-00f0-4557-8571-4d504d643cee]
+- Tomorrow · Sun, Dec 27 · 8:45 AM Bike Shed Breakfast Ride - Lifestyle Cycles Anaheim 1510 N State College Blvd · Anaheim [link: https://rippin.app/motorcycle-meets/event/bike-shed-breakfast-ride-lifestyle-cycles-anaheim-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca/] RSVP in the app [link: https://rippin.app/meet/50af3a2b-3a1c-4368-bf36-7fbaa8dee5f0?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=50af3a2b-3a1c-4368-bf36-7fbaa8dee5f0]
+- Tomorrow · Sun, Dec 27 · 9:00 AM Kickstands and Coffee - Speed Kings Brea [link: https://rippin.app/motorcycle-meets/event/kickstands-and-coffee-speed-kings-carbon-canyon-coffee-co-150-olinda-pl-brea-ca/] RSVP in the app [link: https://rippin.app/meet/6a911fe8-b45c-4c54-a2af-6ee00ba2ffd4?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6a911fe8-b45c-4c54-a2af-6ee00ba2ffd4]
+- Tomorrow · Sun, Dec 27 · 9:15 AM Christmas Ride to the Rock Inn - Bad Boyz Sun Valley to Lake Hughes Sun Valley [link: https://rippin.app/motorcycle-meets/event/christmas-ride-to-the-rock-inn-bad-boyz-sun-valley-to-lake-hughes-8274-sunland-blvd-sun-valley-ca-91352/] RSVP in the app [link: https://rippin.app/meet/1d0b1813-6d9d-4f01-bfbe-6ea446705228?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1d0b1813-6d9d-4f01-bfbe-6ea446705228]
+- Tomorrow · Sun, Dec 27 · 9:30 AM LA Bike Set End of the Year Winter Ride - Hawthorne Hawthorne [link: https://rippin.app/motorcycle-meets/event/la-bike-set-end-of-the-year-winter-ride-hawthorne-starbucks-parking-lot-2909-w-120th-st-hawthorne-ca-90250/] RSVP in the app [link: https://rippin.app/meet/f0fe3959-06d4-4d17-a274-e4832178f866?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f0fe3959-06d4-4d17-a274-e4832178f866]
+
+Coming up
+
+Upcoming motorcycle events in California.
+
+Sort by distance from me
+- Today · Sat, Dec 26 · 8:30 AM Chip's Birthday Breakfast Ride - HD Riders Mission Viejo to Lake Elsinore Mission Viejo [link: https://rippin.app/motorcycle-meets/event/chip-s-birthday-breakfast-ride-hd-riders-mission-viejo-to-lake-elsinore-gas-station-30801-gateway-pl-mission-viejo-ca-92694/] RSVP in the app [link: https://rippin.app/meet/0f6dbf5e-e8ba-47ad-96a1-3e38e5b8282c?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0f6dbf5e-e8ba-47ad-96a1-3e38e5b8282c]
+- Today · Sat, Dec 26 · 8:30 AM British Bike Day - Bike Shed LA Los Angeles [link: https://rippin.app/motorcycle-meets/event/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021-6c9290/] RSVP in the app [link: https://rippin.app/meet/6c9290cc-e733-4ab1-9e15-1c1655f264d2?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6c9290cc-e733-4ab1-9e15-1c1655f264d2]
+- Today · Sat, Dec 26 · 9:00 AM Jalama Beach Burger Run - Bikers4Fun Santa Clarita to Lompoc Santa Clarita [link: https://rippin.app/motorcycle-meets/event/jalama-beach-burger-run-bikers4fun-santa-clarita-to-lompoc-28656-the-old-road-santa-clarita-ca-91355/] RSVP in the app [link: https://rippin.app/meet/1238f36c-599a-46f8-ac02-ec7e69d250d7?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1238f36c-599a-46f8-ac02-ec7e69d250d7]
+- Today · Sat, Dec 26 · 9:00 AM · Monthly Breakfast - Temecula Valley Blacksheep Temecula Temecula [link: https://rippin.app/motorcycle-meets/event/breakfast-temecula-valley-blacksheep-temecula-29000-old-town-front-st-temecula-ca/] RSVP in the app [link: https://rippin.app/meet/2d43958a-ba23-4462-a5b3-2abdfe5bccf9?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2d43958a-ba23-4462-a5b3-2abdfe5bccf9]
+- Today · Sat, Dec 26 · 10:00 AM Motorcycle Practice Day - Cerberus On Two Riverside [link: https://rippin.app/motorcycle-meets/event/motorcycle-practice-day-cerberus-on-two-6253-valley-springs-pkwy-riverside-ca-92507/] RSVP in the app [link: https://rippin.app/meet/cc0a4eca-2e03-4609-9112-0903a8c7f777?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=cc0a4eca-2e03-4609-9112-0903a8c7f777]
+- Today · Sat, Dec 26 · Time TBA Nacho Saturday San Diego [link: https://rippin.app/motorcycle-meets/event/nacho-saturday-san-diego-harley-davidson-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/5de06353-7204-419e-8d6a-f3d3bf813003?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5de06353-7204-419e-8d6a-f3d3bf813003]
+- Tomorrow · Sun, Dec 27 · 7:00 AM · Monthly So-Cal / Long Beach Motorcycle Swap Meet Long Beach [link: https://rippin.app/motorcycle-meets/event/so-cal-long-beach-motorcycle-swap-meet-veterans-memorial-stadium-3700-faculty-ave-long-beach-ca/] RSVP in the app [link: https://rippin.app/meet/f1028944-f580-4061-a928-9c3bfe8ac549?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f1028944-f580-4061-a928-9c3bfe8ac549]
+- Tomorrow · Sun, Dec 27 · 7:30 AM Tamale Smugglers Run - Riverside to Mexico Riverside [link: https://rippin.app/motorcycle-meets/event/tamale-smugglers-run-riverside-to-mexico-r-burger-6253-valley-springs-pkwy-riverside-ca-92507/] RSVP in the app [link: https://rippin.app/meet/88edba73-0853-4296-a7b5-50424dce5fd3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=88edba73-0853-4296-a7b5-50424dce5fd3]
+- Tomorrow · Sun, Dec 27 · 8:00 AM Coffee & Christ - Walnut Walnut [link: https://rippin.app/motorcycle-meets/event/coffee-christ-walnut-outpost-coffee-1207-n-grand-ave-walnut-ca-91789-1280f8/] RSVP in the app [link: https://rippin.app/meet/1280f8b7-a13e-4a4e-b605-b16469e59627?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1280f8b7-a13e-4a4e-b605-b16469e59627]
+- Tomorrow · Sun, Dec 27 · 8:00 AM Ride with Loside to Kickstands & Coffees - Oceanside to Brea Oceanside [link: https://rippin.app/motorcycle-meets/event/ride-with-loside-to-kickstands-coffees-oceanside-to-brea-chevron-1601-n-coast-hwy-oceanside-ca-92054/] RSVP in the app [link: https://rippin.app/meet/9eb4905d-0162-40c9-a6cf-868323a3ee96?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9eb4905d-0162-40c9-a6cf-868323a3ee96]
+- Tomorrow · Sun, Dec 27 · 8:30 AM Ride to The Varsity in Ventura - Familia Viclera San Bernardino [link: https://rippin.app/motorcycle-meets/event/ride-to-the-varsity-in-ventura-familia-viclera-842-s-inland-center-dr-san-bernardino-ca-92408/] RSVP in the app [link: https://rippin.app/meet/78884c35-00f0-4557-8571-4d504d643cee?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=78884c35-00f0-4557-8571-4d504d643cee]
+- Tomorrow · Sun, Dec 27 · 8:45 AM Bike Shed Breakfast Ride - Lifestyle Cycles Anaheim 1510 N State College Blvd · Anaheim [link: https://rippin.app/motorcycle-meets/event/bike-shed-breakfast-ride-lifestyle-cycles-anaheim-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca/] RSVP in the app [link: https://rippin.app/meet/50af3a2b-3a1c-4368-bf36-7fbaa8dee5f0?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=50af3a2b-3a1c-4368-bf36-7fbaa8dee5f0]
+- Tomorrow · Sun, Dec 27 · 9:00 AM Kickstands and Coffee - Speed Kings Brea [link: https://rippin.app/motorcycle-meets/event/kickstands-and-coffee-speed-kings-carbon-canyon-coffee-co-150-olinda-pl-brea-ca/] RSVP in the app [link: https://rippin.app/meet/6a911fe8-b45c-4c54-a2af-6ee00ba2ffd4?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6a911fe8-b45c-4c54-a2af-6ee00ba2ffd4]
+- Tomorrow · Sun, Dec 27 · 9:15 AM Christmas Ride to the Rock Inn - Bad Boyz Sun Valley to Lake Hughes Sun Valley [link: https://rippin.app/motorcycle-meets/event/christmas-ride-to-the-rock-inn-bad-boyz-sun-valley-to-lake-hughes-8274-sunland-blvd-sun-valley-ca-91352/] RSVP in the app [link: https://rippin.app/meet/1d0b1813-6d9d-4f01-bfbe-6ea446705228?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1d0b1813-6d9d-4f01-bfbe-6ea446705228]
+- Tomorrow · Sun, Dec 27 · 9:30 AM LA Bike Set End of the Year Winter Ride - Hawthorne Hawthorne [link: https://rippin.app/motorcycle-meets/event/la-bike-set-end-of-the-year-winter-ride-hawthorne-starbucks-parking-lot-2909-w-120th-st-hawthorne-ca-90250/] RSVP in the app [link: https://rippin.app/meet/f0fe3959-06d4-4d17-a274-e4832178f866?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f0fe3959-06d4-4d17-a274-e4832178f866]
+- Tue, Dec 29 · 3:00 PM · Weekly Cook's Corner Taco Tuesday Trabuco Canyon [link: https://rippin.app/motorcycle-meets/event/cook-s-corner-taco-tuesday-cook-s-corner-19152-santiago-canyon-rd-trabuco-canyon-ca/] RSVP in the app [link: https://rippin.app/meet/f8ff4ecd-2360-4683-90ba-d3e0d9da4744?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f8ff4ecd-2360-4683-90ba-d3e0d9da4744]
+- Tue, Dec 29 · 7:00 PM · Weekly Taco Tuesday - Fastlife Racing Crew Riverside [link: https://rippin.app/motorcycle-meets/event/taco-tuesday-fastlife-racing-crew-3390-la-sierra-ave-riverside-ca/] RSVP in the app [link: https://rippin.app/meet/69bc5a09-c806-4e0b-8c0f-2a94e019c149?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=69bc5a09-c806-4e0b-8c0f-2a94e019c149]
+- Tue, Dec 29 · 8:00 PM · Weekly Bike Night Tuesday's - Podnas MC Chula Vista [link: https://rippin.app/motorcycle-meets/event/bike-night-tuesday-s-podnas-mc-618-e-st-chula-vista-ca/] RSVP in the app [link: https://rippin.app/meet/16d2bc16-f6d5-44f5-a602-ff7f7a1b15a7?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=16d2bc16-f6d5-44f5-a602-ff7f7a1b15a7]
+- Wed, Dec 30 · Time TBA North Bay Bike Night Novato [link: https://rippin.app/motorcycle-meets/event/north-bay-bike-night-maya-palenque-restaurant-novato-ca/] RSVP in the app [link: https://rippin.app/meet/293e7580-ea8c-41ff-9360-fcd6dd6a7c96?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=293e7580-ea8c-41ff-9360-fcd6dd6a7c96]
+- Wed, Dec 30 · 4:00 PM · Weekly Cook's Corner Spaghetti Night Trabuco Canyon [link: https://rippin.app/motorcycle-meets/event/cook-s-corner-spaghetti-night-cook-s-corner-19152-santiago-canyon-rd-trabuco-canyon-ca/] RSVP in the app [link: https://rippin.app/meet/b366504b-d4be-4dcc-8d18-25ed411c405d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b366504b-d4be-4dcc-8d18-25ed411c405d]
+- Wed, Dec 30 · 7:00 PM · Weekly Wednesday Ride - @inkd_owl Stanton [link: https://rippin.app/motorcycle-meets/event/wednesday-ride-inkd-owl-12950-beach-blvd-stanton-ca/] RSVP in the app [link: https://rippin.app/meet/13c07d3e-5bb6-4c04-9300-20aa605e7209?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=13c07d3e-5bb6-4c04-9300-20aa605e7209]
+- Thu, Dec 31 · Time TBA Cheers to the Ride - Huntington Beach Harley-Davidson Westminster [link: https://rippin.app/motorcycle-meets/event/cheers-to-the-ride-huntington-beach-harley-davidson-huntington-beach-harley-davidson-westminster-ca/] RSVP in the app [link: https://rippin.app/meet/01e021ab-d0d4-4ca2-a0d6-abaf67378690?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=01e021ab-d0d4-4ca2-a0d6-abaf67378690]
+- Thu, Dec 31 · Time TBA Cheers to the Ride - Riverside Harley-Davidson Riverside [link: https://rippin.app/motorcycle-meets/event/cheers-to-the-ride-riverside-harley-davidson-riverside-harley-davidson-riverside-ca/] RSVP in the app [link: https://rippin.app/meet/091e2360-bd15-44c0-a6e5-ccf3d86fc070?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=091e2360-bd15-44c0-a6e5-ccf3d86fc070]
+- Thu, Dec 31 · Time TBA New Year's Eve Run for the Roses Pasadena [link: https://rippin.app/motorcycle-meets/event/new-year-s-eve-run-for-the-roses-lucky-baldwin-s-trappiste-pub-pasadena-ca/] RSVP in the app [link: https://rippin.app/meet/8f6653b0-88d2-4c12-b72d-6105d01fdcf8?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=8f6653b0-88d2-4c12-b72d-6105d01fdcf8]
+- Thu, Dec 31 · 3:30 PM · Weekly Cook's Corner Thirsty Thursday Trabuco Canyon [link: https://rippin.app/motorcycle-meets/event/cook-s-corner-thirsty-thursday-cook-s-corner-19152-santiago-canyon-rd-trabuco-canyon-ca/] RSVP in the app [link: https://rippin.app/meet/3fa780d1-6d4d-4310-b2db-7a7472e3c7f7?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=3fa780d1-6d4d-4310-b2db-7a7472e3c7f7]
+- Thu, Dec 31 · 6:30 PM · Monthly Abate of CA Monthly Meet El Centro [link: https://rippin.app/motorcycle-meets/event/abate-of-ca-monthly-meet-1445-ocotillo-dr-el-centro-ca/] RSVP in the app [link: https://rippin.app/meet/da1dfb51-df31-42ea-ac10-0577a2f62af3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=da1dfb51-df31-42ea-ac10-0577a2f62af3]
+- Thu, Dec 31 · 8:00 PM · Weekly Ghost Birds Bike Night Pomona [link: https://rippin.app/motorcycle-meets/event/ghost-birds-bike-night-1544-e-1st-st-pomona-ca-91766/] RSVP in the app [link: https://rippin.app/meet/b72adec1-6f3c-4e4e-b67d-be287929534e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b72adec1-6f3c-4e4e-b67d-be287929534e]
+- Fri, Jan 1 · 10:00 AM New Year's Day Ride - Lomita LOMITA [link: https://rippin.app/motorcycle-meets/event/new-year-s-day-ride-lomita-jack-in-the-box-1724-pac-co-hwy-lomita-ca-90717/] RSVP in the app [link: https://rippin.app/meet/9fffccb1-20f6-4aab-bbbf-4fe57268cce5?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9fffccb1-20f6-4aab-bbbf-4fe57268cce5]
+- Fri, Jan 1 · Time TBA Chapter A, 37th Rid'n Free Polar Bear Ride & Breakfast Buffett Stockton [link: https://rippin.app/motorcycle-meets/event/chapter-a-37th-rid-n-free-polar-bear-ride-breakfast-buffett-eagles-hall-stockton-ca/] RSVP in the app [link: https://rippin.app/meet/0d2c2f42-64a4-4435-90d3-0add2bdb5901?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0d2c2f42-64a4-4435-90d3-0add2bdb5901]
+- Fri, Jan 1 · Time TBA CCMA New Year's Day Ride aka "The Hangover" Pozo [link: https://rippin.app/motorcycle-meets/event/ccma-new-year-s-day-ride-aka-the-hangover-pozo-ohv-area-pozo-ca/] RSVP in the app [link: https://rippin.app/meet/1c04dd51-f12d-43bf-94d4-9dc8aaddcf82?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1c04dd51-f12d-43bf-94d4-9dc8aaddcf82]
+- Fri, Jan 1 · Time TBA New Years Day Dualsport Ride Soquel [link: https://rippin.app/motorcycle-meets/event/new-years-day-dualsport-ride-ridge-runners-m-c-soquel-ca/] RSVP in the app [link: https://rippin.app/meet/1e23bcc8-4bcf-4837-8807-a7fc98acd87d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1e23bcc8-4bcf-4837-8807-a7fc98acd87d]
+- Fri, Jan 1 · Time TBA New Years Day Poker Run (Redding Dirt Riders) Shasta Lake [link: https://rippin.app/motorcycle-meets/event/new-years-day-poker-run-redding-dirt-riders-shasta-lake-ca/] RSVP in the app [link: https://rippin.app/meet/9419384b-e595-446e-a8ed-976bb73c990a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9419384b-e595-446e-a8ed-976bb73c990a]
+- Fri, Jan 1 · Time TBA Throw Up and Show Up New Year's Day Ride (El Cajon H.O.G.) El Cajon [link: https://rippin.app/motorcycle-meets/event/throw-up-and-show-up-new-year-s-day-ride-el-cajon-h-o-g-el-cajon-vfw-el-cajon-ca/] RSVP in the app [link: https://rippin.app/meet/d7db2d99-8e6b-44fb-8287-4480640f8ab0?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=d7db2d99-8e6b-44fb-8287-4480640f8ab0]
+- Fri, Jan 1 · Time TBA New Year Good Vibes Ride Cameron Park [link: https://rippin.app/motorcycle-meets/event/new-year-good-vibes-ride-cameron-park-ca/] RSVP in the app [link: https://rippin.app/meet/f4049fee-5dc0-4976-8321-cc59b0c914b6?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f4049fee-5dc0-4976-8321-cc59b0c914b6]
+- Fri, Jan 1 · 6:00 PM · Weekly Slow Race Fridays - SRF Meet Riverside [link: https://rippin.app/motorcycle-meets/event/slow-race-fridays-srf-meet-6253-valley-springs-pkwy-riverside-ca-92507/] RSVP in the app [link: https://rippin.app/meet/2fae07d9-442d-4298-a350-4ac1ead050b1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2fae07d9-442d-4298-a350-4ac1ead050b1]
+- Fri, Jan 1 · 6:00 PM · Monthly Palmdale Elks Riders Bike Night Palmdale [link: https://rippin.app/motorcycle-meets/event/palmdale-elks-riders-bike-night-palmdale-elks-lodge-palmdale-ca/] RSVP in the app [link: https://rippin.app/meet/fd731c36-c8f8-4cb6-bbd1-77ad465ab688?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=fd731c36-c8f8-4cb6-bbd1-77ad465ab688]
+- Sat, Jan 2 · 9:00 AM Josie's Hideout Ride - Lifestyle Cycles Anaheim [link: https://rippin.app/motorcycle-meets/event/josie-s-hideout-ride-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806/] RSVP in the app [link: https://rippin.app/meet/1e24b308-6823-493b-b70a-8e699d68271a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1e24b308-6823-493b-b70a-8e699d68271a]
+- Sat, Jan 2 · 9:00 AM · Monthly Italian Bikes - Bike Shed Moto Co California [link: https://rippin.app/motorcycle-meets/event/italian-bikes-bike-shed-moto-co-bike-shed-moto-co-los-angeles/] RSVP in the app [link: https://rippin.app/meet/9fb1e2a6-5a09-4cb9-8ee9-3b21919e5593?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9fb1e2a6-5a09-4cb9-8ee9-3b21919e5593]
+- Sat, Jan 2 · 11:00 AM · Monthly Aloha Saturday - Biggs HD San Marcos [link: https://rippin.app/motorcycle-meets/event/aloha-saturday-biggs-hd-1040-los-vallecitos-blvd-suite-113-san-marcos-ca/] RSVP in the app [link: https://rippin.app/meet/1cc9fbb9-5530-423c-b430-b2a3581a050d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1cc9fbb9-5530-423c-b430-b2a3581a050d]
+- Sat, Jan 2 · Time TBA SD Crew January Chapter Ride San Diego [link: https://rippin.app/motorcycle-meets/event/sd-crew-january-chapter-ride-indian-motorcycle-of-el-cajon-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/0bf5d1ef-1815-4a0b-b7d8-ef90a569228f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0bf5d1ef-1815-4a0b-b7d8-ef90a569228f]
+- Sat, Jan 2 · Time TBA Italian Motorcycle Gathering Day Los Angeles [link: https://rippin.app/motorcycle-meets/event/italian-motorcycle-gathering-day-bike-shed-los-angeles-los-angeles-ca/] RSVP in the app [link: https://rippin.app/meet/63f424e4-55f0-4c03-a46c-0f7d1076995e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=63f424e4-55f0-4c03-a46c-0f7d1076995e]
+- Sat, Jan 2 · Time TBA Indian Motorcycle Riders Group Ride - All Bikes Are Welcome El Cajon [link: https://rippin.app/motorcycle-meets/event/indian-motorcycle-riders-group-ride-all-bikes-are-welcome-el-cajon-ca/] RSVP in the app [link: https://rippin.app/meet/b4d56c09-b6c4-43a9-93a4-1499a661c52e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b4d56c09-b6c4-43a9-93a4-1499a661c52e]
+- Sun, Jan 3 · 7:00 AM · Monthly Cars, Bikes & Coffee - Southbae Chula Vista Chula Vista [link: https://rippin.app/motorcycle-meets/event/cars-bikes-coffee-southbae-chula-vista-vanitea-cafe-525-telegraph-canyon-rd-chula-vista-ca-91910/] RSVP in the app [link: https://rippin.app/meet/5cd4552f-d3a3-446e-a402-7d2708803ffd?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5cd4552f-d3a3-446e-a402-7d2708803ffd]
+- Sun, Jan 3 · 8:30 AM San Diego Sportriders Monthly Ride to Campo El Cajon [link: https://rippin.app/motorcycle-meets/event/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca/] RSVP in the app [link: https://rippin.app/meet/f7d6070a-c16a-4c0c-b3be-937f48303e72?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f7d6070a-c16a-4c0c-b3be-937f48303e72]
+- Sun, Jan 3 · 10:00 AM Ride to Westside HQ Grand Opening - Oceanside to LA Oceanside [link: https://rippin.app/motorcycle-meets/event/ride-to-westside-hq-grand-opening-oceanside-to-la-g-m-gas-1660-oceanside-blvd-oceanside-ca-92054/] RSVP in the app [link: https://rippin.app/meet/60ec0bbe-1e7b-400c-98c5-da5d4b10ff42?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=60ec0bbe-1e7b-400c-98c5-da5d4b10ff42]
+- Sun, Jan 3 · 11:00 AM New Year Ride @calibikenights City of Industry [link: https://rippin.app/motorcycle-meets/event/new-year-ride-calibikenights-13131-crossroads-pkwy-s-city-of-industry-ca/] RSVP in the app [link: https://rippin.app/meet/b8553460-86ca-40ab-a065-790fded75f63?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b8553460-86ca-40ab-a065-790fded75f63]
+- Sun, Jan 3 · 12:00 PM · Monthly ADV Sundays - Bike Shed Moto Co California [link: https://rippin.app/motorcycle-meets/event/adv-sundays-bike-shed-moto-co-bike-shed-moto-co-los-angeles/] RSVP in the app [link: https://rippin.app/meet/3d30ca10-11d8-4db5-a1fc-9cf1ffc7f277?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=3d30ca10-11d8-4db5-a1fc-9cf1ffc7f277]
+- Sun, Jan 3 · 12:00 PM New HQ Party - Westside Motorcycle Collective Los Angeles [link: https://rippin.app/motorcycle-meets/event/new-hq-party-westside-motorcycle-collective-2710-s-broadway-los-angeles-ca-90007/] RSVP in the app [link: https://rippin.app/meet/8cfe9e4f-a831-48c7-adf8-98803699014f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=8cfe9e4f-a831-48c7-adf8-98803699014f]
+- Mon, Jan 4 · 8:00 PM · Monthly Bike Nights - Downaz Ridaz 618 E St Chula Vista [link: https://rippin.app/motorcycle-meets/event/bike-nights-downaz-ridaz-618-e-st-chula-vista-ca/] RSVP in the app [link: https://rippin.app/meet/eda0d1b1-aa7a-4187-a385-b6edf949f768?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=eda0d1b1-aa7a-4187-a385-b6edf949f768]
+- Tue, Jan 5 · 5:00 PM · Monthly Ducati North County Bike Night - Solana Beach Solana Beach [link: https://rippin.app/motorcycle-meets/event/ducati-north-county-bike-night-solana-beach-135-n-highway-101-solana-beach-ca-92075/] RSVP in the app [link: https://rippin.app/meet/69135187-47f7-4ba2-b8d1-ed3f8d02938b?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=69135187-47f7-4ba2-b8d1-ed3f8d02938b]
+- Wed, Jan 6 · 9:00 AM Private Track Day - Racers Edge Performance Chuckwalla Desert Center [link: https://rippin.app/motorcycle-meets/event/private-track-day-racers-edge-performance-chuckwalla-chuckwalla-valley-raceway-25300-rice-rd-desert-center-ca-92261/] RSVP in the app [link: https://rippin.app/meet/56201ae1-0a74-4a0f-a24e-4ce41646a6ca?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=56201ae1-0a74-4a0f-a24e-4ce41646a6ca]
+- Thu, Jan 7 · 6:30 PM · Monthly Abate of CA California [link: https://rippin.app/motorcycle-meets/event/abate-of-ca-azar-s-sports-bar-grill/] RSVP in the app [link: https://rippin.app/meet/71a456df-bf32-40b6-bb60-78b44cafab0a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=71a456df-bf32-40b6-bb60-78b44cafab0a]
+- Fri, Jan 8 · 9:00 AM CVMA Winter Series Round 4 - Chuckwalla Desert Center [link: https://rippin.app/motorcycle-meets/event/cvma-winter-series-round-4-chuckwalla-chuckwalla-valley-raceway-desert-center-ca/] RSVP in the app [link: https://rippin.app/meet/22c37306-0eda-4e47-9881-c02e01bd3577?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=22c37306-0eda-4e47-9881-c02e01bd3577]
+- Fri, Jan 8 · Time TBA · Monthly Black Sheep Bike Night (Temecula Valley Chapter) Temecula [link: https://rippin.app/motorcycle-meets/event/black-sheep-bike-night-temecula-valley-chapter-old-town-temecula-harley-davidson-28964-old-town-front-st-temecula-ca/] RSVP in the app [link: https://rippin.app/meet/400c04cc-0b37-4a69-bb5f-9cddf5ed5f5c?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=400c04cc-0b37-4a69-bb5f-9cddf5ed5f5c]
+- Fri, Jan 8 · Time TBA Round 1: WORCS Racing Taft, CA Taft [link: https://rippin.app/motorcycle-meets/event/round-1-worcs-racing-taft-ca-taft-ca/] RSVP in the app [link: https://rippin.app/meet/5339dad1-56de-44c3-a14a-56c22b4cabb1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5339dad1-56de-44c3-a14a-56c22b4cabb1]
+- Sat, Jan 9 · 8:00 AM · Monthly Bikes + Cars + Coffee - Good Trouble Redlands [link: https://rippin.app/motorcycle-meets/event/bikes-cars-coffee-good-trouble-good-trouble-supply-co-redlands-ca/] RSVP in the app [link: https://rippin.app/meet/a78aa13e-9448-4221-bedb-bcc7ef5aebb8?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a78aa13e-9448-4221-bedb-bcc7ef5aebb8]
+- Sat, Jan 9 · 8:15 AM Ride to Parts & Labor Expo - Westside Motorcycle Collective Inglewood [link: https://rippin.app/motorcycle-meets/event/ride-to-parts-labor-expo-westside-motorcycle-collective-randy-s-donuts-805-w-manchester-blvd-inglewood-ca-90301/] RSVP in the app [link: https://rippin.app/meet/db109454-4205-43eb-a7d4-f88b62f8be25?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=db109454-4205-43eb-a7d4-f88b62f8be25]
+- Sat, Jan 9 · 9:00 AM Beachside Moto Club January Ride - West Hollywood to Glendale West Hollywood [link: https://rippin.app/motorcycle-meets/event/beachside-moto-club-january-ride-west-hollywood-to-glendale-thunder-road-cafe-7253-santa-monica-blvd-west-hollywood-ca-90046/] RSVP in the app [link: https://rippin.app/meet/bce808df-dc1d-40df-96e4-7e34d1b3d685?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=bce808df-dc1d-40df-96e4-7e34d1b3d685]
+- Sat, Jan 9 · Time TBA SDHD Angels 2027 Calendar Launch Party San Diego [link: https://rippin.app/motorcycle-meets/event/sdhd-angels-2027-calendar-launch-party-san-diego-harley-davidson-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/01e9b836-1c1e-48a8-92ce-37d7fda3436b?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=01e9b836-1c1e-48a8-92ce-37d7fda3436b]
+- Sat, Jan 9 · Time TBA District 37 77th Annual Checkers MC Check Chase Hare and Hound Lucerne Valley [link: https://rippin.app/motorcycle-meets/event/district-37-77th-annual-checkers-mc-check-chase-hare-and-hound-lucerne-valley-ca/] RSVP in the app [link: https://rippin.app/meet/1edf474a-591f-4bad-9378-a2953b28331d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1edf474a-591f-4bad-9378-a2953b28331d]
+- Sat, Jan 9 · Time TBA Rise N Ride Breakfast at Riverside Harley-Davidson Riverside [link: https://rippin.app/motorcycle-meets/event/rise-n-ride-breakfast-at-riverside-harley-davidson-riverside-harley-davidson-riverside-ca/] RSVP in the app [link: https://rippin.app/meet/5297c190-985f-428a-b89b-1d79d57cc8d3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5297c190-985f-428a-b89b-1d79d57cc8d3]
+- Sat, Jan 9 · Time TBA Parts & Labor Motorcycle Expo 2027 Del Mar [link: https://rippin.app/motorcycle-meets/event/parts-labor-motorcycle-expo-2027-del-mar-fairgrounds-del-mar-ca/] RSVP in the app [link: https://rippin.app/meet/a9d90c07-6415-45c0-9945-d16c7e64ddf1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a9d90c07-6415-45c0-9945-d16c7e64ddf1]
+- Sat, Jan 9 · Time TBA AMA Supercross 2027 Round 1 - Anaheim 1 Anaheim [link: https://rippin.app/motorcycle-meets/event/ama-supercross-2027-round-1-anaheim-1-angel-stadium-anaheim-ca/] RSVP in the app [link: https://rippin.app/meet/b84057fd-6164-4562-b697-1af5088e60c6?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b84057fd-6164-4562-b697-1af5088e60c6]
+- Sat, Jan 9 · 12:00 PM · Monthly Sports Bike Day - Bike Shed Moto Co Los Angeles [link: https://rippin.app/motorcycle-meets/event/sports-bike-day-bike-shed-moto-co-bike-shed-moto-co-los-angeles-ca/] RSVP in the app [link: https://rippin.app/meet/c95cbd13-1b50-4cd1-99bd-c43a7678ba2d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=c95cbd13-1b50-4cd1-99bd-c43a7678ba2d]
+- Sat, Jan 9 · Time TBA Rise N Ride Breakfast at Huntington Beach Harley-Davidson Westminster [link: https://rippin.app/motorcycle-meets/event/rise-n-ride-breakfast-at-huntington-beach-harley-davidson-huntington-beach-harley-davidson-westminster-ca/] RSVP in the app [link: https://rippin.app/meet/ea860144-3633-426e-8ec1-bc271ce8d3f3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=ea860144-3633-426e-8ec1-bc271ce8d3f3]
+- Sun, Jan 10 · 7:00 AM Joshua Tree Ride - OC IMRG Westminster Westminster [link: https://rippin.app/motorcycle-meets/event/joshua-tree-ride-oc-imrg-westminster-indian-motorcycle-of-orange-county-13031-goldenwest-st-westminster-ca/] RSVP in the app [link: https://rippin.app/meet/5cf876f8-2217-4c75-8052-1dc68440988f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5cf876f8-2217-4c75-8052-1dc68440988f]
+- Sun, Jan 10 · 9:00 AM Breakfast Ride to Flo's Airport Cafe - Lifestyle Cycles Anaheim [link: https://rippin.app/motorcycle-meets/event/breakfast-ride-to-flo-s-airport-cafe-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806/] RSVP in the app [link: https://rippin.app/meet/0f9d91d7-3b39-4e1c-a4dd-64641f42d9a9?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0f9d91d7-3b39-4e1c-a4dd-64641f42d9a9]
+- Sun, Jan 10 · 11:00 AM Biker Babes Motorcycle Workshop for Women - Signal Hill Signal Hill [link: https://rippin.app/motorcycle-meets/event/biker-babes-motorcycle-workshop-for-women-signal-hill-pacific-coast-cycles-2430-lewis-avenue-signal-hill-ca-90755/] RSVP in the app [link: https://rippin.app/meet/3f97573b-738e-4f3c-b8c0-4dcbd426e35d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=3f97573b-738e-4f3c-b8c0-4dcbd426e35d]
+- Sun, Jan 10 · 11:00 AM Garage Girls - Women's Motorcycle Mechanics Workshop Signal Hill [link: https://rippin.app/motorcycle-meets/event/garage-girls-women-s-motorcycle-mechanics-workshop-pacific-coast-cycles-2430-lewis-ave-signal-hill-ca-90755/] RSVP in the app [link: https://rippin.app/meet/ae8071ba-4a17-4f30-aec2-138e9362c283?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=ae8071ba-4a17-4f30-aec2-138e9362c283]
+- Sun, Jan 10 · Time TBA Halal Harleys Motorcycle Show Sacramento [link: https://rippin.app/motorcycle-meets/event/halal-harleys-motorcycle-show-masjid-as-sabur-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/52e64ea9-1366-4f91-9c2d-0bd2e89f33af?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=52e64ea9-1366-4f91-9c2d-0bd2e89f33af]
+- Sun, Jan 10 · Time TBA Vintage Bike OC January Meet Huntington Beach [link: https://rippin.app/motorcycle-meets/event/vintage-bike-oc-january-meet-castaneda-s-mexican-food-19071-brookhurst-st-huntington-beach-ca/] RSVP in the app [link: https://rippin.app/meet/97e64e83-10b8-41f6-a14a-4a2751827596?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=97e64e83-10b8-41f6-a14a-4a2751827596]
+- Sun, Jan 10 · Time TBA Road Ride to Vandenberg Space Force Base Lompoc [link: https://rippin.app/motorcycle-meets/event/road-ride-to-vandenberg-space-force-base-lompoc-ca/] RSVP in the app [link: https://rippin.app/meet/9d45bd48-6eec-49f1-8adc-dfa7568b58f3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9d45bd48-6eec-49f1-8adc-dfa7568b58f3]
+- Tue, Jan 12 · Time TBA Cycle Gear Bike Night - Rancho Cordova Rancho Cordova [link: https://rippin.app/motorcycle-meets/event/cycle-gear-bike-night-rancho-cordova-cycle-gear-rancho-cordova-rancho-cordova-ca/] RSVP in the app [link: https://rippin.app/meet/2567889a-4c5e-4b1f-9c21-c6802932756e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2567889a-4c5e-4b1f-9c21-c6802932756e]
+- Tue, Jan 12 · 5:00 PM · Monthly FTW @ Huntington Beach Cycle Gear Huntington Beach [link: https://rippin.app/motorcycle-meets/event/ftw-huntington-beach-cycle-gear-15021-goldenwest-st-huntington-beach-ca/] RSVP in the app [link: https://rippin.app/meet/ea30a8bb-b92c-4402-9637-2199dc5cec14?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=ea30a8bb-b92c-4402-9637-2199dc5cec14]
+- Wed, Jan 13 · 5:00 PM · Monthly Bike Night - RevZilla Newport Beach Costa Mesa [link: https://rippin.app/motorcycle-meets/event/bike-night-revzilla-newport-beach-revzilla-1812-newport-blvd-costa-mesa-ca-92627/] RSVP in the app [link: https://rippin.app/meet/83c0aa40-39bf-44ba-8d27-eb7325547baf?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=83c0aa40-39bf-44ba-8d27-eb7325547baf]
+- Fri, Jan 15 · Time TBA NGPC Round 1 - SoCal MC American Grand Prix Delano [link: https://rippin.app/motorcycle-meets/event/ngpc-round-1-socal-mc-american-grand-prix-american-mx-delano-ca/] RSVP in the app [link: https://rippin.app/meet/28742541-84c1-4032-bbc9-1d6a9baf6015?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=28742541-84c1-4032-bbc9-1d6a9baf6015]
+- Fri, Jan 15 · Time TBA Support Moto Racing track day at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-support-moto-racing-chuckwalla-valley-raceway-desert-center-ca/] RSVP in the app [link: https://rippin.app/meet/5525f1e8-dd75-4556-bde0-451f3bd072ad?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5525f1e8-dd75-4556-bde0-451f3bd072ad]
+- Fri, Jan 15 · Time TBA SDHD The Ride Starts Here San Diego [link: https://rippin.app/motorcycle-meets/event/sdhd-the-ride-starts-here-san-diego-harley-davidson-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/eb2b67b8-445f-4b40-96ad-97602be13712?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=eb2b67b8-445f-4b40-96ad-97602be13712]
+- Sat, Jan 16 · 8:00 AM Rainbow Oaks Restaurant Ride - Lifestyle Cycles Anaheim [link: https://rippin.app/motorcycle-meets/event/rainbow-oaks-restaurant-ride-lifestyle-cycles-lifestyle-cycles-1510-n-state-college-blvd-anaheim-ca-92806/] RSVP in the app [link: https://rippin.app/meet/6b6311a1-50d5-45d6-9167-5ea9d436d4b1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6b6311a1-50d5-45d6-9167-5ea9d436d4b1]
+- Sat, Jan 16 · 9:00 AM Steel Horse Saturday - Vision Culture National City National City [link: https://rippin.app/motorcycle-meets/event/steel-horse-saturday-vision-culture-national-city-3201-hoover-ave-national-city-ca-91950/] RSVP in the app [link: https://rippin.app/meet/b49dfbe7-39f1-4f5f-b8f0-a773ebcb5113?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b49dfbe7-39f1-4f5f-b8f0-a773ebcb5113]
+- Sat, Jan 16 · 9:30 AM AM Shift Morning Meetup - Roadcats Moto Club Long Beach Long Beach [link: https://rippin.app/motorcycle-meets/event/am-shift-morning-meetup-roadcats-moto-club-long-beach-dedo-coffee-2156-pacific-ave-long-beach-ca-90806/] RSVP in the app [link: https://rippin.app/meet/5a60fd17-f418-4aad-bb46-1b009b33aabe?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5a60fd17-f418-4aad-bb46-1b009b33aabe]
+- Sat, Jan 16 · 9:30 AM South Moto Ride California [link: https://rippin.app/motorcycle-meets/event/south-moto-ride-hidden-house-coffee/] RSVP in the app [link: https://rippin.app/meet/d74267ec-b2c6-41d3-9c26-833ee0170f9d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=d74267ec-b2c6-41d3-9c26-833ee0170f9d]
+- Sat, Jan 16 · 10:00 AM Kickstands & Coffee - Cerberus On Two at Saboree Moreno Valley Moreno Valley [link: https://rippin.app/motorcycle-meets/event/kickstands-coffee-cerberus-on-two-at-saboree-moreno-valley-saboree-breakfast-and-brunch-12630-perris-blvd-moreno-valley-ca-92553/] RSVP in the app [link: https://rippin.app/meet/c2850086-67ec-409d-84fb-c7227fe6a8fc?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=c2850086-67ec-409d-84fb-c7227fe6a8fc]
+- Sat, Jan 16 · Time TBA AMA Supercross 2027 Round 2 - San Diego San Diego [link: https://rippin.app/motorcycle-meets/event/ama-supercross-2027-round-2-san-diego-snapdragon-stadium-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/45edf1d0-c5dc-40c6-b7aa-9270447ea976?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=45edf1d0-c5dc-40c6-b7aa-9270447ea976]
+- Sat, Jan 16 · Time TBA Prairie City Grand Prix Rancho Cordova [link: https://rippin.app/motorcycle-meets/event/prairie-city-grand-prix-prairie-city-svra-rancho-cordova-ca/] RSVP in the app [link: https://rippin.app/meet/ef098422-aa2f-449b-8c5b-10a7d63847c0?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=ef098422-aa2f-449b-8c5b-10a7d63847c0]
+- Sat, Jan 16 · Time TBA Race Pace Track Days at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-race-pace-track-days-chuckwalla-valley-raceway-desert-center-ca-fe6ec1/] RSVP in the app [link: https://rippin.app/meet/fe6ec119-09ca-4f4c-8aeb-c8c9e832ff5c?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=fe6ec119-09ca-4f4c-8aeb-c8c9e832ff5c]
+- Sat, Jan 16 · 6:00 PM · Monthly Open House - Grand Fathers MC Cabazon [link: https://rippin.app/motorcycle-meets/event/open-house-grand-fathers-mc-52292-date-ave-cabazon-ca-df79b5/] RSVP in the app [link: https://rippin.app/meet/df79b56f-d06e-4fec-8f87-ee80bbe0aa45?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=df79b56f-d06e-4fec-8f87-ee80bbe0aa45]
+- Sun, Jan 17 · 8:00 AM Motorcycle Parts Swap Meet - American Legion Palmdale Palmdale [link: https://rippin.app/motorcycle-meets/event/motorcycle-parts-swap-meet-american-legion-palmdale-american-legion-post-348-38260-10th-st-palmdale-ca-93550/] RSVP in the app [link: https://rippin.app/meet/4b637771-f721-4fce-8e12-d9d3442ae3a4?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4b637771-f721-4fce-8e12-d9d3442ae3a4]
+- Sun, Jan 17 · 8:30 AM · Monthly American V Twins - Bike Shed Moto Co California [link: https://rippin.app/motorcycle-meets/event/american-v-twins-bike-shed-moto-co-bike-shed-moto-co-los-angeles/] RSVP in the app [link: https://rippin.app/meet/2211745a-0664-4dc5-af0d-d48908f46f04?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2211745a-0664-4dc5-af0d-d48908f46f04]
+- Sun, Jan 17 · 9:00 AM · Monthly 3rd Sunday Ride - Venice Vintage Moto Club Venice [link: https://rippin.app/motorcycle-meets/event/3rd-sunday-ride-venice-vintage-moto-club-1625-abbot-kinney-blvd-venice-ca-90291/] RSVP in the app [link: https://rippin.app/meet/84c4539f-1cf3-4ed7-9da9-00679b5cf825?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=84c4539f-1cf3-4ed7-9da9-00679b5cf825]
+- Sun, Jan 17 · Time TBA The Kangaroo Rat Benefit Trials Nuevo [link: https://rippin.app/motorcycle-meets/event/the-kangaroo-rat-benefit-trials-nuevo-ca/] RSVP in the app [link: https://rippin.app/meet/880721e2-36d9-4105-bcf8-2f630af11b52?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=880721e2-36d9-4105-bcf8-2f630af11b52]
+- Sun, Jan 17 · Time TBA Throttle Into the New Year Ride San Diego [link: https://rippin.app/motorcycle-meets/event/throttle-into-the-new-year-ride-san-diego-harley-davidson-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/dae48ada-634a-4136-a6b7-ebf25dd4d1c9?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=dae48ada-634a-4136-a6b7-ebf25dd4d1c9]
+- Thu, Jan 21 · Time TBA 2027 Triumph Trailblaze Tour: Southern California Triumph Brea [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-southern-california-triumph-southern-california-motorcycles-brea-ca/] RSVP in the app [link: https://rippin.app/meet/0355a18e-40d8-43a7-a8f9-d59af14a3670?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0355a18e-40d8-43a7-a8f9-d59af14a3670]
+- Thu, Jan 21 · 5:00 PM · Monthly Ducati Little Italy Bike Night - San Diego San Diego [link: https://rippin.app/motorcycle-meets/event/ducati-little-italy-bike-night-san-diego-good-enough-cocktail-club-555-w-date-st-suite-b-san-diego-ca-92101/] RSVP in the app [link: https://rippin.app/meet/2705f01f-7ed4-42f9-ba2e-251864b3b7ba?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2705f01f-7ed4-42f9-ba2e-251864b3b7ba]
+- Thu, Jan 21 · 7:00 PM · Monthly Gettin' Right at Wongs Bike Night La Mesa [link: https://rippin.app/motorcycle-meets/event/gettin-right-at-wongs-bike-night-7126-university-ave-la-mesa-ca/] RSVP in the app [link: https://rippin.app/meet/11f554ca-8a46-44f4-8379-ade0aaeda7c5?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=11f554ca-8a46-44f4-8379-ade0aaeda7c5]
+- Fri, Jan 22 · Time TBA 2 Wheels Track Days at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-2-wheels-track-days-chuckwalla-valley-raceway-desert-center-ca/] RSVP in the app [link: https://rippin.app/meet/074392ea-425c-4d5f-81f2-7b831e1b6b4e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=074392ea-425c-4d5f-81f2-7b831e1b6b4e]
+- Fri, Jan 22 · Time TBA 2027 Triumph Trailblaze Tour: Triumph San Diego San Diego [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-triumph-san-diego-triumph-san-diego-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/6d77f3f7-dbac-4773-9728-61f7c0f85700?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6d77f3f7-dbac-4773-9728-61f7c0f85700]
+- Fri, Jan 22 · Time TBA King of the Motos Johnson Valley [link: https://rippin.app/motorcycle-meets/event/king-of-the-motos-johnson-valley-ca/] RSVP in the app [link: https://rippin.app/meet/f288a297-753c-4abf-82e0-98147787e9b1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f288a297-753c-4abf-82e0-98147787e9b1]
+- Fri, Jan 22 · Time TBA Round 2: WORCS Racing Blythe, CA Blythe [link: https://rippin.app/motorcycle-meets/event/round-2-worcs-racing-blythe-ca-blythe-ca/] RSVP in the app [link: https://rippin.app/meet/fd6fd2d6-2c69-4cb1-84da-327d54964b55?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=fd6fd2d6-2c69-4cb1-84da-327d54964b55]
+- Sat, Jan 23 · 8:00 AM 18th Annual Poker Run - F.I.R.E. Group 805 Brawley Brawley [link: https://rippin.app/motorcycle-meets/event/18th-annual-poker-run-f-i-r-e-group-805-brawley-spot-805-550-main-st-brawley-ca/] RSVP in the app [link: https://rippin.app/meet/d2365599-c347-4b6b-a98b-249e067e401f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=d2365599-c347-4b6b-a98b-249e067e401f]
+- Sat, Jan 23 · 8:30 AM · Monthly British Bike Day - Bike Shed LA Los Angeles [link: https://rippin.app/motorcycle-meets/event/british-bike-day-bike-shed-la-bike-shed-los-angeles-1580-industrial-st-los-angeles-ca-90021/] RSVP in the app [link: https://rippin.app/meet/775a660e-c7cc-43a5-b6b8-6a2c8c588db7?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=775a660e-c7cc-43a5-b6b8-6a2c8c588db7]
+- Sat, Jan 23 · 9:00 AM Cars, Bikes + Coffee - Honda Collection Hall Torrance Torrance [link: https://rippin.app/motorcycle-meets/event/cars-bikes-coffee-honda-collection-hall-torrance-american-honda-collection-hall-1919-torrance-blvd-torrance-ca-90501/] RSVP in the app [link: https://rippin.app/meet/02397a98-8b2a-4912-9f13-f2b5604cf6d9?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=02397a98-8b2a-4912-9f13-f2b5604cf6d9]
+- Sat, Jan 23 · 9:00 AM Slow Ride Motorcycle Training San Bernardino [link: https://rippin.app/motorcycle-meets/event/slow-ride-motorcycle-training-251-s-g-street-san-bernardino-ca-92410/] RSVP in the app [link: https://rippin.app/meet/3a767c49-2c44-4905-b6a0-e7ea42b55044?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=3a767c49-2c44-4905-b6a0-e7ea42b55044]
+- Sat, Jan 23 · 10:00 AM Victoria Ave Historic Cruise Riverside [link: https://rippin.app/motorcycle-meets/event/victoria-ave-historic-cruise-4088-mission-inn-ave-riverside-ca/] RSVP in the app [link: https://rippin.app/meet/c0604ee8-9975-488c-b33f-081121ea7d9a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=c0604ee8-9975-488c-b33f-081121ea7d9a]
+- Sat, Jan 23 · 10:00 AM Paradise Road Show 2027 - Palm Springs Palm Springs [link: https://rippin.app/motorcycle-meets/event/paradise-road-show-2027-palm-springs-1500-s-gene-autry-trail-palm-springs-ca/] RSVP in the app [link: https://rippin.app/meet/c9a302e9-991e-48fc-ab05-9cb646ee6f25?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=c9a302e9-991e-48fc-ab05-9cb646ee6f25]
+- Sat, Jan 23 · Time TBA Luau Open House - Riverside Harley-Davidson Riverside [link: https://rippin.app/motorcycle-meets/event/luau-open-house-riverside-harley-davidson-riverside-harley-davidson-riverside-ca/] RSVP in the app [link: https://rippin.app/meet/03874d6b-ad8b-421b-a795-c403491e1172?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=03874d6b-ad8b-421b-a795-c403491e1172]
+- Sat, Jan 23 · Time TBA 2027 Triumph Trailblaze Tour: Triumph Murrieta Murrieta [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-triumph-murrieta-aeo-powersports-murrieta-murrieta-ca/] RSVP in the app [link: https://rippin.app/meet/14834ce1-b7f9-43da-a1bd-f1df3db694fc?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=14834ce1-b7f9-43da-a1bd-f1df3db694fc]
+- Sat, Jan 23 · Time TBA OTB Zela M80 Imperial [link: https://rippin.app/motorcycle-meets/event/otb-zela-m80-imperial-ca/] RSVP in the app [link: https://rippin.app/meet/1f433cdc-3b54-410c-b088-3819792b3e99?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1f433cdc-3b54-410c-b088-3819792b3e99]
+- Sat, Jan 23 · Time TBA Record Breakers @ Imperial Fairgrounds Imperial [link: https://rippin.app/motorcycle-meets/event/record-breakers-imperial-fairgrounds-imperial-fairgrounds-imperial-ca/] RSVP in the app [link: https://rippin.app/meet/910b4781-bdcc-4cda-b0ba-0d6e98d0d568?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=910b4781-bdcc-4cda-b0ba-0d6e98d0d568]
+- Sat, Jan 23 · Time TBA AMA Supercross 2027 Round 3 - Anaheim 2 Anaheim [link: https://rippin.app/motorcycle-meets/event/ama-supercross-2027-round-3-anaheim-2-angel-stadium-anaheim-ca/] RSVP in the app [link: https://rippin.app/meet/aa0e077f-59fc-4612-b94b-3ef02374a193?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=aa0e077f-59fc-4612-b94b-3ef02374a193]
+- Sat, Jan 23 · Time TBA Luau Open House - Huntington Beach Harley-Davidson Westminster [link: https://rippin.app/motorcycle-meets/event/luau-open-house-huntington-beach-harley-davidson-huntington-beach-harley-davidson-westminster-ca/] RSVP in the app [link: https://rippin.app/meet/e0b9ff36-04e9-4213-b3e4-b31e75bf2526?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=e0b9ff36-04e9-4213-b3e4-b31e75bf2526]
+- Tue, Jan 26 · Time TBA 2027 Triumph Trailblaze Tour: Thousand Oaks Triumph Thousand Oaks [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-thousand-oaks-triumph-thousand-oaks-powersports-thousand-oaks-ca/] RSVP in the app [link: https://rippin.app/meet/4e19f66f-87f1-4146-bf8b-a4a347282c73?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4e19f66f-87f1-4146-bf8b-a4a347282c73]
+- Tue, Jan 26 · 7:00 PM · Monthly Bike Night at VFW Post 1679 Ventura [link: https://rippin.app/motorcycle-meets/event/bike-night-at-vfw-post-1679-vfw-post-1679-3801-market-st-ventura-ca/] RSVP in the app [link: https://rippin.app/meet/ef119ac9-a9f8-4dc6-a93c-0d20e4ef7e91?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=ef119ac9-a9f8-4dc6-a93c-0d20e4ef7e91]
+- Wed, Jan 27 · Time TBA 2027 Triumph Trailblaze Tour: Simi Valley Triumph Simi Valley [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-simi-valley-triumph-simi-valley-cycles-simi-valley-ca/] RSVP in the app [link: https://rippin.app/meet/4c2fc18b-b99f-4bc0-a62b-1684e794b886?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4c2fc18b-b99f-4bc0-a62b-1684e794b886]
+- Thu, Jan 28 · Time TBA 2027 Triumph Trailblaze Tour: Triumph Santa Monica Santa Monica [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-triumph-santa-monica-triumph-santa-monica-santa-monica-ca/] RSVP in the app [link: https://rippin.app/meet/8c6400a6-bc2a-4eaf-b8df-9abd8f9d2430?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=8c6400a6-bc2a-4eaf-b8df-9abd8f9d2430]
+- Sat, Jan 30 · 8:00 AM Slow Cones Training - Perris Perris [link: https://rippin.app/motorcycle-meets/event/slow-cones-training-perris-18700-lake-perris-dr-perris-ca-92571/] RSVP in the app [link: https://rippin.app/meet/4ab07a19-bbea-4ec4-a2b1-ed53e2ae545e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4ab07a19-bbea-4ec4-a2b1-ed53e2ae545e]
+- Sat, Jan 30 · 9:00 AM Clear Horizons Run - Veteran Front Palm Springs to Redlands North Palm Springs [link: https://rippin.app/motorcycle-meets/event/clear-horizons-run-veteran-front-palm-springs-to-redlands-19465-n-indian-canyon-dr-north-palm-springs-ca-92258/] RSVP in the app [link: https://rippin.app/meet/2e08a87d-0fba-4549-b5fd-02cb852b12df?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2e08a87d-0fba-4549-b5fd-02cb852b12df]
+- Sat, Jan 30 · Time TBA January Road Ride (BMW Motorcycle Club of Northern California) Folsom [link: https://rippin.app/motorcycle-meets/event/january-road-ride-bmw-motorcycle-club-of-northern-california-folsom-ca/] RSVP in the app [link: https://rippin.app/meet/6696760b-99ef-4918-a629-b6593a47e944?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6696760b-99ef-4918-a629-b6593a47e944]
+- Sat, Jan 30 · Time TBA Hi Desert 250 Ridgecrest [link: https://rippin.app/motorcycle-meets/event/hi-desert-250-ridgecrest-staging-area-college-on-the-south-end-of-town-ridgecrest-ca/] RSVP in the app [link: https://rippin.app/meet/6bc9fa1d-5fd2-4a78-b555-a796bab4c408?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6bc9fa1d-5fd2-4a78-b555-a796bab4c408]
+- Sat, Jan 30 · Time TBA 100's MC Sprint Enduro Barstow [link: https://rippin.app/motorcycle-meets/event/100-s-mc-sprint-enduro-barstow-ca/] RSVP in the app [link: https://rippin.app/meet/7e52325e-ea25-477e-9f95-4ee78222b168?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=7e52325e-ea25-477e-9f95-4ee78222b168]
+- Sat, Jan 30 · Time TBA AMA Golden State Championship Series Perris [link: https://rippin.app/motorcycle-meets/event/ama-golden-state-championship-series-perris-ca/] RSVP in the app [link: https://rippin.app/meet/aadda1e1-0677-442f-9aaa-45aadc0f679d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=aadda1e1-0677-442f-9aaa-45aadc0f679d]
+- Sun, Jan 31 · Time TBA So-Cal Cycle Swap Meet - January 2027 Long Beach [link: https://rippin.app/motorcycle-meets/event/so-cal-cycle-swap-meet-january-2027-long-beach-veterans-stadium-long-beach-ca/] RSVP in the app [link: https://rippin.app/meet/a0938502-e4ac-472b-9801-a58adc0f8d46?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a0938502-e4ac-472b-9801-a58adc0f8d46]
+- Fri, Feb 5 · Time TBA NGPC Round 2 - Blythe Blythe [link: https://rippin.app/motorcycle-meets/event/ngpc-round-2-blythe-blythe-ca/] RSVP in the app [link: https://rippin.app/meet/5170f1be-54f5-4901-9cfa-6316f3127dd0?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5170f1be-54f5-4901-9cfa-6316f3127dd0]
+- Sat, Feb 6 · 9:00 AM SD Crew Descanso Ride - IMRG 2040 California [link: https://rippin.app/motorcycle-meets/event/sd-crew-descanso-ride-imrg-2040-345-north-magnolia-ave-el-cajon-ca-united-states-92020/] RSVP in the app [link: https://rippin.app/meet/62c1faa9-7bd0-4c9e-b392-ec3c1f51cd7f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=62c1faa9-7bd0-4c9e-b392-ec3c1f51cd7f]
+- Sat, Feb 6 · Time TBA TrackXperience track day at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-trackxperience-chuckwalla-valley-raceway-desert-center-ca-322068/] RSVP in the app [link: https://rippin.app/meet/3220683f-3593-4da0-b5e0-e561f5ff91f4?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=3220683f-3593-4da0-b5e0-e561f5ff91f4]
+- Sat, Feb 6 · Time TBA David Mann Chopper Fest - Ventura (23rd Annual) Ventura [link: https://rippin.app/motorcycle-meets/event/david-mann-chopper-fest-ventura-23rd-annual-ventura-county-fairgrounds-ventura-ca/] RSVP in the app [link: https://rippin.app/meet/d9ee23eb-958d-4010-b3d0-23b6a038b914?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=d9ee23eb-958d-4010-b3d0-23b6a038b914]
+- Sun, Feb 7 · 8:30 AM San Diego Sportriders Monthly Ride to Campo El Cajon [link: https://rippin.app/motorcycle-meets/event/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca-aa89e9/] RSVP in the app [link: https://rippin.app/meet/aa89e94f-a479-4bb4-9b02-9341d21269d1?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=aa89e94f-a479-4bb4-9b02-9341d21269d1]
+- Sun, Feb 7 · Time TBA NorCal Cycle Swap Meet - February 2027 Sacramento [link: https://rippin.app/motorcycle-meets/event/norcal-cycle-swap-meet-february-2027-west-wind-sacramento-6-drive-in-sacramento-ca/] RSVP in the app [link: https://rippin.app/meet/a89d0eb3-a07f-4668-b0e6-1272d70b6379?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a89d0eb3-a07f-4668-b0e6-1272d70b6379]
+- Sun, Feb 7 · Time TBA Stupid Cupid Motorcycle Run San Diego [link: https://rippin.app/motorcycle-meets/event/stupid-cupid-motorcycle-run-san-diego-ca/] RSVP in the app [link: https://rippin.app/meet/e1fb856c-f48e-41e7-a069-1c8b4a2e8623?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=e1fb856c-f48e-41e7-a069-1c8b4a2e8623]
+- Tue, Feb 9 · 9:00 AM Yamaha ChampSchool - Chuckwalla Desert Center [link: https://rippin.app/motorcycle-meets/event/yamaha-champschool-chuckwalla-chuckwalla-valley-raceway-desert-center-ca/] RSVP in the app [link: https://rippin.app/meet/9424af1c-68d8-4f85-ac83-ce71de70de5a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9424af1c-68d8-4f85-ac83-ce71de70de5a]
+- Fri, Feb 12 · 9:00 AM Apex Assassins Track Day - Chuckwalla Desert Center [link: https://rippin.app/motorcycle-meets/event/apex-assassins-track-day-chuckwalla-chuckwalla-valley-raceway-desert-center-ca/] RSVP in the app [link: https://rippin.app/meet/9b850fdf-c7a7-4897-bb4b-43c130959e42?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9b850fdf-c7a7-4897-bb4b-43c130959e42]
+- Sat, Feb 13 · Time TBA TrackDaz track day at Buttonwillow Raceway Park Buttonwillow [link: https://rippin.app/motorcycle-meets/event/track-day-buttonwillow-raceway-park-trackdaz-buttonwillow-raceway-park-buttonwillow-ca-0af1c9/] RSVP in the app [link: https://rippin.app/meet/0af1c9de-27ef-420a-b3f6-16345869e8c8?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=0af1c9de-27ef-420a-b3f6-16345869e8c8]
+- Sat, Feb 13 · Time TBA Picacho Creek Hare Scrambles Paicines [link: https://rippin.app/motorcycle-meets/event/picacho-creek-hare-scrambles-paicines-ca/] RSVP in the app [link: https://rippin.app/meet/43a773b6-0b13-438a-8c52-788bf60b019f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=43a773b6-0b13-438a-8c52-788bf60b019f]
+- Sat, Feb 13 · Time TBA Swap Meet & Pancake Breakfast (Mitchell's Modesto Harley-Davidson) Modesto [link: https://rippin.app/motorcycle-meets/event/swap-meet-pancake-breakfast-mitchell-s-modesto-harley-davidson-mitchell-s-modesto-harley-davidson-modesto-ca/] RSVP in the app [link: https://rippin.app/meet/58e2ca9e-0ae2-4945-87f0-d22afaf8f719?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=58e2ca9e-0ae2-4945-87f0-d22afaf8f719]
+- Sat, Feb 13 · Time TBA Race Pace Track Days at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-race-pace-track-days-chuckwalla-valley-raceway-desert-center-ca-9a60f3/] RSVP in the app [link: https://rippin.app/meet/9a60f3c7-3625-41c5-a238-7ab027bea436?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9a60f3c7-3625-41c5-a238-7ab027bea436]
+- Wed, Feb 17 · Time TBA 2027 Triumph Trailblaze Tour: Munroe Motors San Francisco [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-munroe-motors-munroe-motors-san-francisco-ca/] RSVP in the app [link: https://rippin.app/meet/1e78073b-9c45-45f0-91bd-ed7deffa138b?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=1e78073b-9c45-45f0-91bd-ed7deffa138b]
+- Wed, Feb 17 · Time TBA Racer's Edge Performance track day at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-racer-s-edge-performance-chuckwalla-valley-raceway-desert-center-ca-264510/] RSVP in the app [link: https://rippin.app/meet/2645104b-606d-43f7-9628-e131991a0a6a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2645104b-606d-43f7-9628-e131991a0a6a]
+- Thu, Feb 18 · Time TBA 2027 Triumph Trailblaze Tour: Triumph Concord Concord [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-triumph-concord-soso-cycles-concord-concord-ca/] RSVP in the app [link: https://rippin.app/meet/fc54a173-971a-40f2-a814-c08e2cc5c1c3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=fc54a173-971a-40f2-a814-c08e2cc5c1c3]
+- Fri, Feb 19 · 9:00 AM CVMA Winter Series Round 5 - Chuckwalla Desert Center [link: https://rippin.app/motorcycle-meets/event/cvma-winter-series-round-5-chuckwalla-chuckwalla-valley-raceway-desert-center-ca/] RSVP in the app [link: https://rippin.app/meet/a001513a-180d-45b5-b87c-72ebd6c73421?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a001513a-180d-45b5-b87c-72ebd6c73421]
+- Fri, Feb 19 · Time TBA 2027 Triumph Trailblaze Tour: Triumph San Jose San Jose [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-triumph-san-jose-spirit-motorcycles-triumph-san-jose-san-jose-ca/] RSVP in the app [link: https://rippin.app/meet/43c6ce0b-47f8-48bf-b722-4d95b23956c8?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=43c6ce0b-47f8-48bf-b722-4d95b23956c8]
+- Sat, Feb 20 · Time TBA Moose Run Hare & Hound (AMA D37) Spangler Hills [link: https://rippin.app/motorcycle-meets/event/moose-run-hare-hound-ama-d37-spangler-hills-ohv-spangler-hills-ca/] RSVP in the app [link: https://rippin.app/meet/ee67d7af-933c-4eff-a648-6e034ace195c?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=ee67d7af-933c-4eff-a648-6e034ace195c]
+- Sat, Feb 27 · Time TBA AMA Golden State Championship Series Buttonwillow [link: https://rippin.app/motorcycle-meets/event/ama-golden-state-championship-series-buttonwillow-ca/] RSVP in the app [link: https://rippin.app/meet/9f47717e-1cb2-45f3-ac8a-5d8a77f80e3c?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9f47717e-1cb2-45f3-ac8a-5d8a77f80e3c]
+- Fri, Mar 5 · Time TBA NGPC Round 3 - Prairie Dog GP San Bernardino [link: https://rippin.app/motorcycle-meets/event/ngpc-round-3-prairie-dog-gp-glen-helen-raceway-san-bernardino-ca/] RSVP in the app [link: https://rippin.app/meet/6541e863-fc2f-4147-8082-49611add0e01?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6541e863-fc2f-4147-8082-49611add0e01]
+- Sat, Mar 6 · Time TBA The Californian at Santa Anita Park Arcadia [link: https://rippin.app/motorcycle-meets/event/the-californian-at-santa-anita-park-santa-anita-park-285-w-huntington-dr-arcadia-ca/] RSVP in the app [link: https://rippin.app/meet/d77fd4b0-f0fb-4a1d-a5bb-5831c6cf5193?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=d77fd4b0-f0fb-4a1d-a5bb-5831c6cf5193]
+- Sun, Mar 7 · 8:30 AM San Diego Sportriders Monthly Ride to Campo El Cajon [link: https://rippin.app/motorcycle-meets/event/san-diego-sportriders-monthly-ride-to-campo-starbucks-2986-jamacha-rd-el-cajon-ca-cb33bc/] RSVP in the app [link: https://rippin.app/meet/cb33bcae-23e4-439b-a98d-fb81c92c76f3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=cb33bcae-23e4-439b-a98d-fb81c92c76f3]
+- Tue, Mar 9 · Time TBA Yamaha Champions Riding School at Buttonwillow Raceway Park Buttonwillow [link: https://rippin.app/motorcycle-meets/event/track-day-buttonwillow-raceway-park-yamaha-champions-riding-school-buttonwillow-raceway-park-buttonwillow-ca-e6c2e9/] RSVP in the app [link: https://rippin.app/meet/e6c2e991-28e6-408a-b604-6632cc140442?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=e6c2e991-28e6-408a-b604-6632cc140442]
+- Sat, Mar 13 · Time TBA Call Out Meet in Desert - Rare Breed MC & Undisputed MC Location TBA [link: https://rippin.app/motorcycle-meets/event/call-out-meet-in-desert-rare-breed-mc-undisputed-mc-donald-e-stringham-park-1610-e-rimrock-rd-barstow-ca-92311/] RSVP in the app [link: https://rippin.app/meet/374d7daa-2ec8-4115-918a-a55ae284afa4?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=374d7daa-2ec8-4115-918a-a55ae284afa4]
+- Sat, Mar 13 · Time TBA Race Pace Track Days at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-race-pace-track-days-chuckwalla-valley-raceway-desert-center-ca-6670e0/] RSVP in the app [link: https://rippin.app/meet/6670e0cb-7e87-4a4b-a9c3-86d0148981c8?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6670e0cb-7e87-4a4b-a9c3-86d0148981c8]
+- Sat, Mar 13 · Time TBA TrackDaz track day at Buttonwillow Raceway Park Buttonwillow [link: https://rippin.app/motorcycle-meets/event/track-day-buttonwillow-raceway-park-trackdaz-buttonwillow-raceway-park-buttonwillow-ca-7ec72d/] RSVP in the app [link: https://rippin.app/meet/7ec72d2d-18fe-4b87-b2fd-6483da5c048a?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=7ec72d2d-18fe-4b87-b2fd-6483da5c048a]
+- Wed, Mar 17 · Time TBA Racer's Edge Performance track day at Chuckwalla Valley Raceway Desert Center [link: https://rippin.app/motorcycle-meets/event/track-day-chuckwalla-valley-raceway-racer-s-edge-performance-chuckwalla-valley-raceway-desert-center-ca-cdeb3d/] RSVP in the app [link: https://rippin.app/meet/cdeb3d7d-1337-42ea-a842-616b072814da?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=cdeb3d7d-1337-42ea-a842-616b072814da]
+
+December 2026: 27 · January 2027: 95 · February 2027: 20 · March 2027: 8. Every listing opens on the live map [link: https://live.rippin.app/meets].
+
+Where
+
+Towns with meets in California.
+
+Upcoming meets per town on the map right now.
+- Desert Center 37
+- Buttonwillow 14
+- Willows 14
+- Riverside 9
+- San Diego 9
+- Sacramento 8
+- Monterey 6
+- Anaheim 5
+- El Cajon 5
+- Los Angeles 5
+- Long Beach 4
+- San Bernardino 4
+- Sonoma 4
+- Westminster 4
+- Rancho Cordova 3
+- Trabuco Canyon 3
+- Ventura 3
+- Barstow 2
+- Blythe 2
+- Brea 2
+- Chula Vista 2
+- Dixon 2
+- Huntington Beach 2
+- Imperial 2
+- Oceanside 2
+- Palmdale 2
+- Perris 2
+- Pomona 2
+- Rosamond 2
+- San Jose 2
+
+By city
+
+Motorcycle meets near California's cities.
+- Los Angeles 47 upcoming within 35 mi [link: https://rippin.app/motorcycle-meets/california/los-angeles/]
+- Orange County 41 upcoming within 30 mi [link: https://rippin.app/motorcycle-meets/california/orange-county/]
+- Inland Empire 38 upcoming within 35 mi [link: https://rippin.app/motorcycle-meets/california/inland-empire/]
+- San Diego 26 upcoming within 45 mi [link: https://rippin.app/motorcycle-meets/california/san-diego/]
+- Palm Springs 21 upcoming within 50 mi [link: https://rippin.app/motorcycle-meets/california/palm-springs/]
+- Sacramento 17 upcoming within 55 mi [link: https://rippin.app/motorcycle-meets/california/sacramento/]
+- Stockton 17 upcoming within 45 mi [link: https://rippin.app/motorcycle-meets/california/stockton/]
+- Bay Area 10 upcoming within 55 mi [link: https://rippin.app/motorcycle-meets/california/bay-area/]
+
+By type
+
+What's on in California.
+- Toy runs [link: https://rippin.app/motorcycle-meets/toy-runs/california/] 4
+- New Year's rides [link: https://rippin.app/motorcycle-meets/new-years-rides/california/] 9
+- Rallies [link: https://rippin.app/motorcycle-meets/rallies/california/] 3
+- Bike nights [link: https://rippin.app/motorcycle-meets/bike-nights/california/] 32
+- Charity rides [link: https://rippin.app/motorcycle-meets/charity-rides/california/] 5
+- Swap meets and shows [link: https://rippin.app/motorcycle-meets/swap-meets/california/] 15
+- Track days [link: https://rippin.app/motorcycle-meets/track-days/california/] 66
+- Races [link: https://rippin.app/motorcycle-meets/races/california/] 23
+
+Next door
+
+Motorcycle meets in nearby states.
+- Tomorrow · Sun, Dec 27 · Time TBA Superstition Harley-Davidson December Parts Swap Meet Apache Junction, AZ [link: https://rippin.app/motorcycle-meets/event/superstition-harley-davidson-december-parts-swap-meet-superstition-harley-davidson-2910-w-apache-trail-apache-junction-az/] RSVP in the app [link: https://rippin.app/meet/f41410a8-b6ab-4b73-b755-057136659a95?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=f41410a8-b6ab-4b73-b755-057136659a95]
+- Thu, Dec 31 · Time TBA ALMA MC New Year's Eve Party Phoenix, AZ [link: https://rippin.app/motorcycle-meets/event/alma-mc-new-year-s-eve-party-phoenix-az-phoenix-az/] RSVP in the app [link: https://rippin.app/meet/5f3dadb1-36d4-4571-96fb-d34f54f0bb27?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5f3dadb1-36d4-4571-96fb-d34f54f0bb27]
+- Thu, Dec 31 · Time TBA Cheers to the Ride - Summit Harley-Davidson Lindon, UT [link: https://rippin.app/motorcycle-meets/event/cheers-to-the-ride-summit-harley-davidson-summit-harley-davidson-lindon-ut/] RSVP in the app [link: https://rippin.app/meet/906d094d-fa9c-4edf-abb2-0a31c47319f8?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=906d094d-fa9c-4edf-abb2-0a31c47319f8]
+- Thu, Dec 31 · Time TBA Bike Night at Local Legends Mesa, AZ [link: https://rippin.app/motorcycle-meets/event/bike-night-at-local-legends-local-legends-mesa-az/] RSVP in the app [link: https://rippin.app/meet/c0f11847-b43e-4d9b-ae36-f2258b6894f3?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=c0f11847-b43e-4d9b-ae36-f2258b6894f3]
+- Thu, Dec 31 · Time TBA Cheers to the Ride - Desert Wind Harley-Davidson Mesa, AZ [link: https://rippin.app/motorcycle-meets/event/cheers-to-the-ride-desert-wind-harley-davidson-desert-wind-harley-davidson-mesa-az/] RSVP in the app [link: https://rippin.app/meet/ee873d95-9308-4ad8-bec7-939851127040?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=ee873d95-9308-4ad8-bec7-939851127040]
+- Fri, Jan 1 · Time TBA New Years Lemmon Ride (Sportbike Riders of Tucson) Tucson, AZ [link: https://rippin.app/motorcycle-meets/event/new-years-lemmon-ride-sportbike-riders-of-tucson-speedway-gas-station-bear-canyon-and-tanque-verde-tucson-az/] RSVP in the app [link: https://rippin.app/meet/9a23846a-df8f-4ec9-902c-e32ead670138?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9a23846a-df8f-4ec9-902c-e32ead670138]
+- Fri, Jan 1 · Time TBA New Year's Ride to Tortilla Flat (Phoenix Road Runners) Apache Junction, AZ [link: https://rippin.app/motorcycle-meets/event/new-year-s-ride-to-tortilla-flat-phoenix-road-runners-meet-at-725-w-apache-trail-apache-junction-az/] RSVP in the app [link: https://rippin.app/meet/b3999e4f-66ab-483c-b060-261ed30c7ad0?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b3999e4f-66ab-483c-b060-261ed30c7ad0]
+- Fri, Jan 1 · Time TBA Salem Arenacross (Albany-Salem Arenacross Rd 1) Salem, OR [link: https://rippin.app/motorcycle-meets/event/salem-arenacross-albany-salem-arenacross-rd-1-oregon-state-fairgrounds-salem-or/] RSVP in the app [link: https://rippin.app/meet/5c728031-3fbe-4d4d-aeb1-1dd169895334?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5c728031-3fbe-4d4d-aeb1-1dd169895334]
+- Fri, Jan 1 · Time TBA 43rd Annual Polar Bear Run Portland, OR [link: https://rippin.app/motorcycle-meets/event/43rd-annual-polar-bear-run-cycle-gear-portland-or/] RSVP in the app [link: https://rippin.app/meet/b0d788b1-7379-47b4-8caf-1e399323d54b?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=b0d788b1-7379-47b4-8caf-1e399323d54b]
+- Sat, Jan 2 · Time TBA Hells Angels MC Mesa - First Saturday Ride Night Mesa, AZ [link: https://rippin.app/motorcycle-meets/event/hells-angels-mc-mesa-first-saturday-ride-night-mesa-clubhouse-mesa-az/] RSVP in the app [link: https://rippin.app/meet/07a33b19-6a02-4240-b65a-02544a63f1ec?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=07a33b19-6a02-4240-b65a-02544a63f1ec]
+- Sat, Jan 2 · Time TBA StuntWarz Season Kickoff Cave Creek, AZ [link: https://rippin.app/motorcycle-meets/event/stuntwarz-season-kickoff-cave-creek-roadhouse-cave-creek-az/] RSVP in the app [link: https://rippin.app/meet/5ddf02e4-1c3f-4146-84e5-67e6370f8a9e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5ddf02e4-1c3f-4146-84e5-67e6370f8a9e]
+- Sat, Jan 2 · Time TBA Arizona Soul Brothers MC J1 Run Phoenix, AZ [link: https://rippin.app/motorcycle-meets/event/arizona-soul-brothers-mc-j1-run-phoenix-az-start-point-tba-phoenix-az/] RSVP in the app [link: https://rippin.app/meet/a63aca34-4a21-4ac0-969c-7fd809a83912?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a63aca34-4a21-4ac0-969c-7fd809a83912]
+
+More nearby: motorcycle meets in Nevada [link: https://rippin.app/motorcycle-meets/nevada/], motorcycle meets in Utah [link: https://rippin.app/motorcycle-meets/utah/], motorcycle meets in Arizona [link: https://rippin.app/motorcycle-meets/arizona/], motorcycle meets in Oregon [link: https://rippin.app/motorcycle-meets/oregon/], or every state [link: https://rippin.app/motorcycle-meets/].
+
+Host one
+
+Put your California bike night on the map.
+
+Anyone can post a meet in the free Rippin' app. It shows up for riders nearby and on this page. Hosting every week? Organizer Pro adds repeating meets and official events. Want riders stopping by between meets? Become a poker stop [link: https://rippin.app/partners/]. Planning a ride instead? See the California riding guide [link: https://rippin.app/states/california/].
+
+FAQ
+
+Questions riders ask.
+
+Where can I find motorcycle meets in California?
+This page lists every upcoming meet in California on the Rippin' map, 241 right now, in towns like Desert Center, Buttonwillow, Willows. The free app shows them on a map with RSVPs.
+What motorcycle events are in California this weekend?
+15 on the Rippin' map in California this weekend: Chip's Birthday Breakfast Ride - HD Riders Mission Viejo to Lake Elsinore (Sat, Dec 26, Mission Viejo); British Bike Day - Bike Shed LA (Sat, Dec 26, Los Angeles); Jalama Beach Burger Run - Bikers4Fun Santa Clarita to Lompoc (Sat, Dec 26, Santa Clarita), and 12 more on this page.
+Are there weekly bike nights in California?
+Yes. Breakfast - Temecula Valley Blacksheep Temecula in Temecula (monthly); So-Cal / Long Beach Motorcycle Swap Meet in Long Beach (monthly); Cook's Corner Taco Tuesday in Trabuco Canyon (weekly); Taco Tuesday - Fastlife Racing Crew in Riverside (weekly), and 27 more. Check each listing for the night and time.
+What are the big motorcycle rallies in California?
+The California motorcycle events guide covers the yearly rallies, charity rides and races worth planning around, with when they usually happen.
+How do I add my meet?
+Post it in the free Rippin' app under Meets. It shows up for riders nearby and on this page. Hosts with a weekly night can use Organizer Pro for repeating meets.
+Is Rippin' free?
+Yes. Finding meets, RSVPs, recording rides, turf, poker runs, segments and squads are all free on iPhone and Android.
+
+Find a California meet this week.
+
+Download Rippin' free, open Meets, and see what's near you.
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+Free on iPhone and Android. How Rippin' works [link: https://rippin.app/how-it-works/]
+
+[image: QR code that opens the Rippin' download page | https://rippin.app/assets/home/download-qr.svg]
+On a computer? Scan with your phone.
+
+Rippin' [link: https://rippin.app/]
+Get rewarded for rippin'.
+
+About [link: https://rippin.app/about/]
+Goal [link: https://rippin.app/van/#founder]
+How it works [link: https://rippin.app/how-it-works/]
+Features [link: https://rippin.app/features/]
+Best free motorcycle app [link: https://rippin.app/best-free-motorcycle-app/]
+Rides by state [link: https://rippin.app/states/]
+Motorcycle meets [link: https://rippin.app/motorcycle-meets/]
+Bike nights [link: https://rippin.app/motorcycle-meets/bike-nights/]
+Motorcycle rallies [link: https://rippin.app/motorcycle-meets/rallies/]
+Motorcycle track days [link: https://rippin.app/motorcycle-meets/track-days/]
+Motorcycle stops [link: https://rippin.app/motorcycle-stops/]
+Arizona riders [link: https://rippin.app/arizona/]
+Blog [link: https://rippin.app/blog/]
+Rides [link: https://rippin.app/motorcycle-rides/]
+Built by riders [link: https://rippin.app/community/]
+Merch [link: https://rippin.shop/]
+Partners [link: https://rippin.app/partners/]
+Ambassadors [link: https://rippin.app/ambassadors/]
+Advertise [link: https://rippin.app/advertise/]
+Gear drop rules [link: https://rippin.app/gear-drops/rules/]
+Instagram [link: https://www.instagram.com/rippin.app/]
+Support [link: https://rippin.app/support/]
+Privacy [link: https://rippin.app/privacy/]
+Terms [link: https://rippin.app/terms/]

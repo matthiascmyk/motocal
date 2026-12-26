@@ -1,0 +1,307 @@
+URL: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/
+Fetched: 2026-12-26T15:56:58.033Z
+Why: source capital-city-mc (organizer)
+Title: Capital City Motorcycle Club Rides and Events | Meetup
+
+== Page metadata ==
+description: We are a family-oriented motorcycle club. We love to ride and enjoy each other's company. We like all types of rides. Short. Long. Overnight. Weekend. And 3 days. We don't care what brand of bike you ride. We welcome all riders whether you are new to riding or have been doing it for years. We do req
+og:title: Capital City Motorcycle Club Rides and Events | Meetup
+og:description: We are a family-oriented motorcycle club. We love to ride and enjoy each other's company. We like all types of rides. Short. Long. Overnight. Weekend. And 3 days. We don't care what brand of bike you ride. We welcome all riders whether you are new to riding or have been doing it for years. We do req
+og:url: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/
+og:image: https://secure.meetupstatic.com/photos/event/8/9/a/1/600_493775233.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/8/9/a/1/600_493775233.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "2027 CCMC Annual New Year Meetup",
+  "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/",
+  "description": "**New Year. New Roads. First Ride of 2027!**\n\nJoin the **Capital City Motorcycle Club** for our first ride of the year as we gather at a local historic restaurant for a delicious breakfast and great fellowship.\n\nWhether you're a longtime member or joining us for the first time, we'd love to have you along for the ride to enjoy a local breakfast.\n\n**KU: 10 am**\n\nBring your appetite, your smile, and your motorcycle. See you there! 🏍️☕🥞",
+  "startDate": "2027-01-01T18:00:00.000Z",
+  "endDate": "2027-01-01T20:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "2414 13th Street",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2414 13th St, Sacramento, CA 95818, USA, Sacramento, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Capital City Motorcycle Club Rides and Events",
+   "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/"
+  },
+  "performer": "Capital City Motorcycle Club Rides and Events"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Monthly Business Meeting",
+  "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317806886/",
+  "description": "We usually meet on the first Fridays of the month at 8 p.m. (7:50 p.m. meet and greet), and we schedule an Activity Ride on the second Tuesday of the month, on the third Wednesday we host a Business Meeting (7:50 p.m. meet and greet), and on the fourth Wednesday of the month we host an Activity Ride, and additional rides all throughout the month. Come join us.",
+  "startDate": "2027-01-02T04:00:00.000Z",
+  "endDate": "2027-01-02T05:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Capital City Motorcycle Club",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sacramento",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "2414 13th Street, Sacramento, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Capital City Motorcycle Club Rides and Events",
+   "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/"
+  },
+  "performer": "Capital City Motorcycle Club Rides and Events"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Bike Night Meetup @ Cycle Gear in Rancho Cordova",
+  "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763365/",
+  "description": "\\# 🏍️ **Come Join CCMC at Bike Night!** 🏍️\n\nRev up your Tuesday night and join **CCMC** at the **Bike Night Meetup** hosted by **Cycle Gear in Rancho Cordova**!\n\n📅 **Tuesday, January 12, 2027, from 5 p.m. to 7 p.m.**\n\n📍 **Cycle Gear - Rancho Cordova**\n\n🤝 Connect with fellow riders, check out the latest gear, and enjoy a great evening of motorcycles and camaraderie.\n\nWhether you're a longtime rider or a new rider looking to meet the local motorcycle community, everyone is welcome!\n\nWe look forward to seeing you there. Ride safe and come out for a great night with CCMC! 🏍️🔥\n\n\\| \\#CCMC \\#BikeNight \\#CycleGear \\#RanchoCordova \\#MotorcycleCommunity \\#RideWithCCMC \\#TwoWheelsOneFamily \\|",
+  "startDate": "2027-01-13T01:00:00.000Z",
+  "endDate": "2027-01-13T03:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "10910 Olson Drive",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Rancho Cordova",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "10910 Olson Dr, Rancho Cordova, CA 95670, USA, Rancho Cordova, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "Capital City Motorcycle Club Rides and Events",
+   "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/"
+  },
+  "performer": "Capital City Motorcycle Club Rides and Events"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: Capital City Motorcycle Club Rides and Events cover photo | https://secure.meetupstatic.com/photos/event/8/9/a/1/clean_493775233.webp]
+
+Capital City Motorcycle Club Rides and Events [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/]
+
+4.9 • 201 ratings [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/feedback-overview/]
+
+Sacramento, CA, US [link: https://www.meetup.com/find/us--ca--sacramento/]
+
+256 members [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/discussions/]
+
+About us
+
+We are a family-oriented motorcycle club. We love to ride and enjoy each other's company. We like all types of rides. Short. Long. Overnight. Weekend. And 3 days. We don't care what brand of bike you ride. We welcome all riders whether you are new to riding or have been doing it for years.
+
+We do require that you have a valid motorcycle license and insurance.
+
+We ride safe and obey all traffic laws.
+
+If this sounds good to you.... come check us out.
+
+*Also.... the add photos section of the events are for uploading photos from that particular ride or event. Thanks
+
+Upcoming events
+
+3
+
+See all [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/]
+
+-
+[image: 2027 CCMC Annual New Year Meetup | https://secure.meetupstatic.com/photos/event/2/d/1/c/highres_537491548.jpeg] 2027 CCMC Annual New Year Meetup Fri, Jan 1, 2027 · 10:00 AM PST 2414 13th Street, 2414 13th St, Sacramento, CA 95818, USA, Sacramento, CA, US New Year. New Roads. First Ride of 2027!
+Join the Capital City Motorcycle Club for our first ride of the year as we gather at a local historic restaurant for a delicious breakfast and great fellowship.
+Whether you're a longtime member or joining us for the first time, we'd love to have you along for the ride to enjoy a local breakfast.
+KU: 10 am
+Bring your appetite, your smile, and your motorcycle. See you there! 🏍️☕🥞 [image: Photo of the user | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/4/1/a/thumb_319966106.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/5/6/3/b/thumb_326722075.jpeg?w=48] 3 attendees [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754282/?eventOrigin=group_upcoming_events]
+
+-
+[image: Monthly Business Meeting | https://secure.meetupstatic.com/photos/event/8/9/a/1/highres_493775233.jpeg] Monthly Business Meeting Fri, Jan 1, 2027 · 8:00 PM PST Capital City Motorcycle Club, 2414 13th Street, Sacramento, CA, US We usually meet on the first Fridays of the month at 8 p.m. (7:50 p.m. meet and greet), and we schedule an Activity Ride on the second Tuesday of the month, on the third Wednesday we host a Business Meeting (7:50 p.m. meet and greet), and on the fourth Wednesday of the month we host an Activity Ride, and additional rides all throughout the month. Come join us. [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/e/5/1/thumb_309228721.jpeg?w=48] 2 attendees [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317806886/?eventOrigin=group_upcoming_events]
+
+-
+[image: Bike Night Meetup @ Cycle Gear in Rancho Cordova | https://secure.meetupstatic.com/photos/event/5/2/5/9/highres_537501081.jpeg] Bike Night Meetup @ Cycle Gear in Rancho Cordova Tue, Jan 12, 2027 · 5:00 PM PST 10910 Olson Drive, 10910 Olson Dr, Rancho Cordova, CA 95670, USA, Rancho Cordova, CA, US # 🏍️ Come Join CCMC at Bike Night! 🏍️
+Rev up your Tuesday night and join CCMC at the Bike Night Meetup hosted by Cycle Gear in Rancho Cordova !
+📅 Tuesday, January 12, 2027, from 5 p.m. to 7 p.m.
+📍 Cycle Gear - Rancho Cordova
+🤝 Connect with fellow riders, check out the latest gear, and enjoy a great evening of motorcycles and camaraderie.
+Whether you're a longtime rider or a new rider looking to meet the local motorcycle community, everyone is welcome!
+We look forward to seeing you there. Ride safe and come out for a great night with CCMC! 🏍️🔥
+| #CCMC #BikeNight #CycleGear #RanchoCordova #MotorcycleCommunity #RideWithCCMC #TwoWheelsOneFamily | [image: Photo of the user | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=48] 1 attendee [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763365/?eventOrigin=group_upcoming_events]
+
+Past events
+
+638
+
+See all [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/past/]
+
+-
+[image: Cycle Gear Toy Drive for Shriner's Children's Hospital | https://secure.meetupstatic.com/photos/event/5/2/a/1/highres_537501153.jpeg] Cycle Gear Toy Drive for Shriner's Children's Hospital Sun, Dec 20 · 11:00 AM PST 10910 Olson Drive, 10910 Olson Dr, Rancho Cordova, CA 95670, USA, Rancho Cordova, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/4/1/a/thumb_319966106.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/e/1/0/thumb_286772272.jpeg?w=48] 5 attendees [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763410/?eventOrigin=group_past_events]
+
+-
+[image: CCMC Annual White Elephant Gift Exchange | https://secure.meetupstatic.com/photos/event/2/c/a/5/highres_537491429.jpeg] CCMC Annual White Elephant Gift Exchange Wed, Dec 16 · 7:00 PM PST 2414 13th Street, 2414 13th St, Sacramento, CA 95818, USA, Sacramento, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/9/8/c/8/thumb_323559112.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/b/4/1/a/thumb_319966106.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/4/5/8/thumb_323177496.jpeg?w=48] 4 attendees [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317754205/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+[image: Photo of the user Lance Clothier | https://secure.meetupstatic.com/photos/member/9/8/3/3/highres_320618963.jpeg?w=96] [image: Badge for Lance Clothier | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48] [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/?op=leaders]
+Lance Clothier and 14 others [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/?op=leaders] Message
+
+[image | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48]
+
+Lance C. is a Super Organizer
+
+Members
+256
+See all [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+S [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+R [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+M [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+L [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+R [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+M [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+P [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+S [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+L [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+L [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+D [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+B [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+Related topics
+
+Motorcycle Touring [link: https://www.meetup.com/find/?keywords=Motorcycle+Touring] Motorcycle Riding [link: https://www.meetup.com/find/?keywords=Motorcycle+Riding] Beginner Motorcycle Riders [link: https://www.meetup.com/find/?keywords=Beginner+Motorcycle+Riders] Motorcycle Awareness Ride [link: https://www.meetup.com/find/?keywords=Motorcycle+Awareness+Ride] Motorcycles [link: https://www.meetup.com/find/?keywords=Motorcycles] Bikers [link: https://www.meetup.com/find/?keywords=Bikers] Female Bikers [link: https://www.meetup.com/find/?keywords=Female+Bikers] Yamaha Motorcycles, Honda Motorcycles, Kawasaki [link: https://www.meetup.com/find/?keywords=Yamaha+Motorcycles%2C+Honda+Motorcycles%2C+Kawasaki] Vintage Motorcycles [link: https://www.meetup.com/find/?keywords=Vintage+Motorcycles] Harley-Davidson [link: https://www.meetup.com/find/?keywords=Harley-Davidson] Cruiser Bikes [link: https://www.meetup.com/find/?keywords=Cruiser+Bikes] Yamaha Motorcycles [link: https://www.meetup.com/find/?keywords=Yamaha+Motorcycles] Sport Bikes [link: https://www.meetup.com/find/?keywords=Sport+Bikes] BMW Motorcycles [link: https://www.meetup.com/find/?keywords=BMW+Motorcycles]
+
+Organizers
+
+[image: Photo of the user Lance Clothier | https://secure.meetupstatic.com/photos/member/9/8/3/3/highres_320618963.jpeg?w=96] [image: Badge for Lance Clothier | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48] [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/?op=leaders]
+Lance Clothier and 14 others [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/?op=leaders] Message
+
+[image | https://secure.meetupstatic.com/next/images/avatar/super-organizer.webp?w=48]
+
+Lance C. is a Super Organizer
+
+Members
+256
+See all [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+S [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+R [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+M [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+L [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+R [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+M [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+P [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+S [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+L [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+L [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+D [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+B [link: https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcapital-city-motorcycle-club-rides-and-events%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fcapital-city-motorcycle-club-rides-and-events%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

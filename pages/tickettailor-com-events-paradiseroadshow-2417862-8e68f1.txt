@@ -1,0 +1,329 @@
+URL: https://www.tickettailor.com/events/paradiseroadshow/2417862
+Fetched: 2026-12-26T15:56:58.033Z
+Why: listing in the next 30 days paradise-road-show-2027-01-23
+Title: Buy tickets – Paradise Road Show 2027 – The Palm Springs Surf Club
+
+== Page metadata ==
+og:url: https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862
+og:title: Buy tickets – Paradise Road Show 2027 – The Palm Springs Surf Club
+og:description: Paradise Road Show 2027 – The Palm Springs Surf Club, Sat Jan 23, 2027 - 
+Paradise Road ...
+og:image: https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/mdjwlrqas09jy0ubhrgf.jpg?_a=BAAAEvGY
+twitter:image: https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/mdjwlrqas09jy0ubhrgf.jpg?_a=BAAAEvGY
+description: Paradise Road Show 2027 – The Palm Springs Surf Club, Sat Jan 23, 2027 - 
+Paradise Road ...
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.tickettailor.com/#organization",
+   "name": "Ticket Tailor"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862#webpage",
+   "url": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862",
+   "name": "Paradise Road Show 2027",
+   "isPartOf": {
+    "@id": "https://www.tickettailor.com/#website"
+   },
+   "publisher": {
+    "@id": "https://www.tickettailor.com/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow#organizer",
+   "name": "Paradise Road Show",
+   "url": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow"
+  },
+  {
+   "@type": "Event",
+   "name": "Paradise Road Show 2027",
+   "description": "\nParadise Road Show is moving to a brand new venue, The Palm Springs Surf Club!\nWe’re excited to bring year 11 of our family and dog friendl",
+   "image": [
+    "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/mdjwlrqas09jy0ubhrgf.jpg?_a=BAAAEvGY",
+    "https://uploads.tickettailorassets.com/c_scale,w_720/v1/production/userfiles/cmozvytfmk9p4ezmtmv5.jpg?_a=BAAAEvGY"
+   ],
+   "organizer": {
+    "@id": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow#organizer"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862#webpage"
+   },
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@type": "Place",
+    "name": "The Palm Springs Surf Club",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "The Palm Springs Surf Club",
+     "postalCode": "92264",
+     "addressCountry": "US"
+    }
+   },
+   "@id": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862#event-9101975",
+   "startDate": "2027-01-23T10:00:00-08:00",
+   "endDate": "2027-01-23T18:00:00-08:00",
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "General Admission",
+     "url": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862",
+     "price": 38,
+     "availability": "https://schema.org/InStock",
+     "seller": {
+      "@id": "https://www.tickettailor.com/#organization"
+     },
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Motorcycle Registration Ticket - Show Bikes",
+     "url": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862",
+     "price": 48,
+     "availability": "https://schema.org/InStock",
+     "seller": {
+      "@id": "https://www.tickettailor.com/#organization"
+     },
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Car Registration Ticket - Show Cars",
+     "url": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862",
+     "price": 48,
+     "availability": "https://schema.org/InStock",
+     "seller": {
+      "@id": "https://www.tickettailor.com/#organization"
+     },
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Children's Ticket (3-12)",
+     "url": "https://Tickets.Paradiseroadshow.com/events/paradiseroadshow/2417862",
+     "price": 12,
+     "availability": "https://schema.org/InStock",
+     "seller": {
+      "@id": "https://www.tickettailor.com/#organization"
+     },
+     "priceCurrency": "USD"
+    }
+   ]
+  }
+ ]
+}
+
+== Page text ==
+Skip to main content
+
+[image: Paradise Road Show | https://uploads.tickettailorassets.com/c_fit,h_150,q_85,w_520/v1/production/userfiles/bo_341690/em0lrgj82bhieartgeqp.png?_a=BAAAEvGY]
+[link: https://www.tickettailor.com/events/paradiseroadshow]
+
+-
+
+Contact us [link: https://www.tickettailor.com/promoter/contact-form/link/paradiseroadshow?widget=true&modal_widget=true]
+
+-
+
+-
+
+[link: http://instagram.com/paradiseroadshow/]
+
+-
+
+[link: https://www.tiktok.com/@paradiseroadshow]
+
+-
+Manage tickets [link: https://www.tickettailor.com/self-service/paradiseroadshow?widget=true&modal_widget=true]
+
+-
+
+[image: Paradise Road Show 2027 | https://uploads.tickettailorassets.com/c_crop,dpr_1.0,h_635,q_100,w_2000,x_0,y_3/c_scale,h_373,q_auto,w_1172/v1/production/userfiles/mdjwlrqas09jy0ubhrgf.jpg?_a=BAAAEvGY]
+
+Previous slide
+
+Next slide
+
+1
+of
+3
+
+Paradise Road Show 2027
+
+Sat Jan 23 , 2027 10:00 AM - 6:00 PM
+
+The Palm Springs Surf Club, 92264
+
+Buy tickets [link: https://www.tickettailor.com/checkout/view-event/id/9101975/chk/193c203abb33be95a436dae55278159b/?modal_widget=true&widget=true]
+
+Paradise Road Show 2027
+
+Sat Jan 23 , 2027 10:00 AM - 6:00 PM
+
+The Palm Springs Surf Club, 92264
+
+Buy tickets [link: https://www.tickettailor.com/checkout/view-event/id/9101975/chk/193c203abb33be95a436dae55278159b/?modal_widget=true&widget=true]
+
+Paradise Road Show 2027
+
+Sat Jan 23 , 2027 10:00 AM - 6:00 PM
+
+The Palm Springs Surf Club, 92264
+
+Buy tickets [link: https://www.tickettailor.com/checkout/view-event/id/9101975/chk/193c203abb33be95a436dae55278159b/?modal_widget=true&widget=true]
+
+Share this event
+- [link: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2FTickets.Paradiseroadshow.com%2Fevents%2Fparadiseroadshow%2F2417862%3Fref%3Dsb_facebook]
+- [link: https://twitter.com/intent/tweet?text=Sat%2023%20Jan%2010%3A00%20AM%20-%206%3A00%20PM%3A%20Paradise%20Road%20Show%202027%20https%3A%2F%2FTickets.Paradiseroadshow.com%2Fevents%2Fparadiseroadshow%2F2417862%3Fref%3Dsb_twitter]
+- [link: https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2FTickets.Paradiseroadshow.com%2Fevents%2Fparadiseroadshow%2F2417862%3Fref%3Dsb_linkedin&title=Sat%2023%20Jan%2010%3A00%20AM%20-%206%3A00%20PM%3A%20Paradise%20Road%20Show%202027]
+
+[image: event_description_image_341690_1792382074_9a455.jpg?_a=BAAHWXDQ | https://uploads.tickettailorassets.com/c_limit,w_630/v1/production/userfiles/event_description_image_341690_1792382074_9a455.jpg?_a=BAAHWXDQ]
+
+Paradise Road Show is moving to a brand new venue, The Palm Springs Surf Club!
+
+We’re excited to bring year 11 of our family and dog friendly classic car + motorcycle event to the Palm Springs Surf Club for a whole new era of Paradise Road Show !
+
+The years event will only be 1 day and will take place on Saturday, January 23rd, 2027!
+
+As always, expect badass vintage cars + bikes, Best in Show awards, a pie eating contest, live music, great food + drinks, a heated pool (bring your towel and swimsuit) , some of the best vintage in SoCal, tattooers, chain stitching, a tintype photographer, and plenty more!
+
+HOTEL BOOKING | THE SAGUARO
+
+The event is NOT taking place at The Saguaro.
+
+The Saguaro is our official partner hotel for Paradise Road Show and will host both our Friday night Kickoff Party and Saturday After Party.
+
+Limited rooms are available at our special PRS rate, Book Here [link: https://be.synxis.com/?adult=1&arrive=2027-01-22&chain=29844&child=0&currency=USD&depart=2027-01-24&group=012227VEND&hotel=68624&level=hotel&locale=en-US&productcurrency=USD&rooms=1]
+
+PARTIES
+
+There are no additional tickets needed to attend either party
+- 1/22 Friday : Kickoff Party at The Saguaro ! 8pm-12am El Jefe Cantina downstairs in the lobby
+
+[image: event_description_image_341690_1797638222_bf917.jpg?_a=BAAAEvGY | https://uploads.tickettailorassets.com/c_limit,w_630/v1/production/userfiles/event_description_image_341690_1797638222_bf917.jpg?_a=BAAAEvGY]
+- 1/23 Saturday : Paradise Road Show at The Palm Springs Surf Club, 10am–6pm, followed by the official After Party up stairs at the Agave Ball room at The Saguaro 9PM-1AM.
+
+CAR + BIKE REGISTRATION
+
+There is no additional submission or approval process for vehicles this year, just purchase your ticket for your 1984 and older car or bike and refer to the load in info below.
+
+*BIKES*
+
+BIKE LOAD-IN @ Palm Springs Surf Club - FRIDAY , January 22: 1pm–5pm
+- Bikes must be 1984 or older to be in the show, sorry NO EVOS. If you arrive with a bike that is newer than 1984 you will not be allowed to park it inside and you will not a receive a refund for your motorcycle registration ticket.
+- This year’s show bike load-in will be on FRIDAY, January 22nd, the day before the show, from 1–5 PM at The Palm Springs Surf Club.
+- There will be overnight security at the venue on Friday evening.
+- On FRIDAY a shuttle to The Saguaro Hotel from The Palm Springs Surf Club will be running from 1–5 PM. Just let PRS staff know when you check your bike in at the Surf Club if you need a ride back to the hotel!
+- We ask that all motorcycles remain parked inside the event grounds for the duration of the show.
+- Motorcycles may not be started or operated anywhere inside the event. Violations may result in removal from the show without a refund.
+- Please review the prohibited items section below.
+
+* CARS*
+
+CAR LOAD-IN @ Palm Springs Surf Club - SATURDAY January 23: 9:30AM
+- Parking for the car show will be available starting at 9:30AM on Saturday, January 23rd.
+- Doors open at 10AM.
+- The car show will be located in a designated area of the parking lot near the entrance of the event.
+- If you are bringing a 1984 or older car to the event, please purchase a car show ticket ahead of time. Doing so will waive the mandatory $10 parking fee charged when you arrive at the venue.
+- Please do not bring any pop up canopies. You are welcome to hang out at the car show or near your car during the event, most of the lot is shaded.
+- No Coolers.
+- Please review the prohibited items section below.
+
+*Vehicle load out will begin Saturday at 6pm until 8pm. No cars or bikes may be left overnight.*
+
+Paradise Road Show has a zero-tolerance policy for hate symbols, Nazi iconography, and hate-based imagery. Cars and motorcycles displaying these symbols or imagery are not permitted at the event. This policy applies to all vehicles, participants, vendors, and attendees. Paradise Road Show reserves the right to deny entry or remove any vehicle or individual in violation of this policy, without a refund.
+
+FAQ
+
+Are Tickets Available in person ?
+
+Yes but they will be more expensive at the event. Cash is King
+
+Do Passengers Need a Ticket ?
+
+YES! Everybody must have their own ticket, bike + car passengers and children 3-12 included.
+
+What is the year range for vehicles ?
+
+Our year range includes 1984 and older so that we may include all Shovelheads- Sorry, but no Evos
+
+Can I Surf?
+
+Surf sessions are not included with your PRS ticket, but will be available for purchase directly through the PSSC.
+
+How do I vend at this event ?
+
+Please check out This Link [link: https://paradiseroadshow.squarespace.com/ps-vendor-submissions] to read about what we are looking for and to apply. We have limited amount of space and only reply if you are accepted. WE DO NOT ACCEPT FOOD OR BEVERAGE VENDORS.
+
+Is there Attendee parking?
+
+Yes, there is ample parking on site, the venue will be charging $10 per car or bike.
+
+Can I shoot photos at your event ?
+
+If you want to shoot the event in any way for a magazine/blog, a brand, or other non-personal use, please email info@paradiseroadshow for permission, as no commercial photography or video of any kind is allowed unless approved by PRS. Images for your own use are 100% awesome and appreciated! Tag us !
+
+Military Discount? Senior Citizen Discount ?
+- Active, Retired, & Veterans - $20 single-day Spectator ticket with valid ID ( in-person only ). Offer valid for service members only. Car/moto registration not included.
+- People 65+ will qualify for our discounted Spectator Senior Citizen ticket, only available in person at the door for $20 per day. Car/moto registration not included.
+
+Are kids and dogs allowed ?
+- Yep ! This event is family and dog friendly.
+- Dogs must be well-behaved, social, and kept on a leash at all times. Please be mindful of the crowds, noise, and other guests. There is a designated dog relief area towards the back of the property, keep an eye out for signage. Please also make sure to clean up after your pup, bags will be available if needed.
+- Children ages 2 and under are free. Kids ages 3–12 require a kids ticket. Guests ages 13 and up require a general admission ticket.
+
+What is the event address?
+
+1500 S Gene Autry Trail, Palm Springs, CA 92264
+
+Can I sell my vehicle at the event ?
+
+Cars and motorcycles displayed at Paradise Road Show may be listed for sale. A vehicle registration ticket must be purchased for each individual vehicle displayed at the show.
+
+For cars, traditional “FOR SALE” signs are permitted, but we ask that signage be kept neat, tasteful, and reasonably sized to maintain the overall look and feel of the show. Signs should not obstruct the vehicle, neighboring displays, or walkways.
+
+For motorcycles, large traditional “FOR SALE” signs are not permitted. Please use a small, discreet sign or card displaying the asking price and contact information instead.
+
+PRS reserves the right to ask for any signage to be adjusted or removed if it doesn't meet these guidelines.
+
+The following items are not permitted inside the venue:
+- Coolers
+- Outside food and beverages
+- Glass containers of any kind
+- Personal flotation devices (e.g., water wings, life vests, inflatables)
+- Stereos, radios, or any external music devices
+- Thank you for your cooperation in keeping the surf club a safe and enjoyable place for everyone!
+
+Can I get a refund for my ticket ?
+- We do not offer refunds.
+
+Location
+
+The Palm Springs Surf Club, 92264
+
+-
+Need help?
+
+Contact event organizer
+Contact
+[link: https://www.tickettailor.com/promoter/help/link/paradiseroadshow]
+
+-
+Privacy Policy [link: https://www.tickettailor.com/promoter/privacy-policy/link/paradiseroadshow?widget=true&modal_widget=true]
+
+Event ticketing by
+
+[link: https://www.tickettailor.com/?rf=wdg_341690]
+
+Back to top
+
+We use cookies and similar technologies to improve your experience and measure the effectiveness of our advertising. You can accept or decline non-essential cookies
+
+Decline
+Accept
