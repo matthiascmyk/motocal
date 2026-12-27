@@ -57,6 +57,12 @@
           "url": "https://event.americancollectors.com/events/north-bay-bike-night",
           "seen": "2026-12-13",
           "details": "Weekly, Wednesdays 5:30 to 8:30 pm at Maya Palenque, 349 Enfrente Rd, Novato; listed at no cost. Neither page shows a dated Dec 2026 or Jan 2027 night, so it's not clear it's still running. Weekly meets wait on Matthias's call."
+        },
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/event/north-bay-bike-night-maya-palenque-restaurant-novato-ca/",
+          "seen": "2026-12-27",
+          "details": "Rippin' now shows it for Wed Dec 30, 2026 at Maya Palenque, time TBA; American Collectors still lists it weekly, Wednesdays 5:30 to 8:30 pm. Still a weekly meet, so it waits on the weekly-meets call."
         }
       ]
     },
@@ -1183,6 +1189,69 @@
       ],
       "note": "Date unclear (title says New Year's Eve, listing says Jan 2). Needs a second source.",
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "beach-city-biker-bash-2027-01-22",
+      "title": "Beach City Biker Bash Weekend",
+      "type": "club-party",
+      "start": "2027-01-22",
+      "end": "2027-01-23",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "venue": null,
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/event/beach-city-biker-bash-weekend-los-angeles-ca/",
+          "seen": "2026-12-27",
+          "details": "Fri-Sat Jan 22-23, 2027, Los Angeles; no host, place or times. One search found nothing else."
+        }
+      ],
+      "note": "Unknown host and kind of event (club party or rally?). Add once a host or flyer turns up.",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "record-breakers-imperial-2027-01-23",
+      "title": "Record Breakers @ Imperial Fairgrounds",
+      "type": null,
+      "start": "2027-01-23",
+      "end": null,
+      "city": "Imperial",
+      "region": "inland-desert",
+      "venue": "Imperial Valley Expo (fairgrounds)",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/event/record-breakers-imperial-fairgrounds-imperial-fairgrounds-imperial-ca/",
+          "seen": "2026-12-27",
+          "details": "Sat Jan 23, 2027 at the Imperial fairgrounds; no host or description. Could be a race or a car event."
+        }
+      ],
+      "note": "Find out what it is before listing (racing is in scope only if hooligan, flat track or vintage).",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "sunday-josies-run-2027-01-03",
+      "title": "Sunday Josie's Run",
+      "type": "run",
+      "start": "2027-01-03",
+      "end": null,
+      "city": null,
+      "region": null,
+      "venue": "Vista Bean Coffee (start?)",
+      "organizer": null,
+      "sightings": [
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/event/sunday-josie-s-run-vista-bean-coffee/",
+          "seen": "2026-12-27",
+          "details": "Sun Jan 3, 2027, 10 am; Rippin' gives the place only as 'California' (its address slug says Vista Bean Coffee). Probably a ride to Josie's Hideout."
+        }
+      ],
+      "note": "Needs a town and host before listing.",
+      "firstSeen": "2026-12-27"
     }
   ]
 }

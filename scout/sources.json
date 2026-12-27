@@ -1519,6 +1519,15 @@
       "addedBy": "scout",
       "addedOn": "2026-12-25",
       "active": true
+    },
+    {
+      "id": "imrg-san-diego-meetup",
+      "kind": "organizer",
+      "url": "https://www.meetup.com/san-diego-indian-motorcycle-riders-group/",
+      "label": "San Diego Indian Motorcycle Riders Group (Meetup; all-brand rides from Indian Motorcycle of El Cajon)",
+      "addedBy": "scout",
+      "addedOn": "2026-12-27",
+      "active": true
     }
   ],
   "instagram": [
@@ -1714,7 +1723,9 @@
     "losideclothingcompany",
     "familia_viclera",
     "speedkings_cycle",
-    "gsx_blim"
+    "gsx_blim",
+    "southmotooc",
+    "909_cruise_nights"
   ],
   "hashtags": [
     "motorcycleswapmeet",
