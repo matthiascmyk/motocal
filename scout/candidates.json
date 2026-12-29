@@ -1252,6 +1252,27 @@
       ],
       "note": "Needs a town and host before listing.",
       "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "we-organization-annual-2027-01-02",
+      "title": "WE Organization Annual",
+      "type": "club-party",
+      "start": "2027-01-02",
+      "end": null,
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "venue": "Silver Star Club House",
+      "organizer": "WE Organization",
+      "sightings": [
+        {
+          "source": "Rippin' California meets list",
+          "url": "https://rippin.app/motorcycle-meets/event/we-organization-annual-silver-star-club-house-los-angeles-ca/",
+          "seen": "2026-12-29",
+          "details": "Sat Jan 2, 2027, time TBA, at the Silver Star Club House, Los Angeles. Posted by a Rippin' ambassador with no description."
+        }
+      ],
+      "note": "Unknown what this is (a club's annual party at a clubhouse?). List it only if a public flyer or the host's own post turns up; never with a clubhouse address.",
+      "firstSeen": "2026-12-29"
     }
   ]
 }

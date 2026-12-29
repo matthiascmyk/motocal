@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:54:53.000Z",
+  "updated": "2026-12-29T11:56:38.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -9960,6 +9960,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "scm-citrus-heritage-ride-2027-01-10",
+      "series": "scm-brea-rides",
+      "title": "The Citrus Heritage Ride (from Southern California Motorcycles)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "09:00",
+      "endTime": "14:00",
+      "timeNote": "Meet 9 am at Southern California Motorcycles in Brea; the ride runs to about 2 pm. Free. Kickstands-up time isn't set. Details from a listing (District 76 Riders), which doesn't name the host.",
+      "venue": "Southern California Motorcycles (start)",
+      "address": null,
+      "city": "Brea",
+      "region": "greater-la",
+      "lat": 33.917,
+      "lng": -117.9,
+      "geo": "city",
+      "meetup": "Southern California Motorcycles, Brea",
+      "destination": "Lunch in Redlands",
+      "admission": "Free",
+      "free": true,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A day ride out of Brea through Carbon Canyon, Norco and Riverside, with lunch in Redlands.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://d76riders.com/events/the-citrus-heritage-ride",
+          "label": "District 76 Riders: The Citrus Heritage Ride",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-29",
+      "verifiedVia": "Listing site (District 76 Riders)"
+    },
+    {
       "id": "vintage-bike-oc-2027-01-10",
       "series": "vintage-bike-oc",
       "title": "Vintage Bike OC Meet",
@@ -13236,9 +13281,9 @@
       ],
       "start": "2027-02-13",
       "end": "2027-02-13",
-      "startTime": null,
-      "endTime": null,
-      "timeNote": "Hours aren't posted yet. Details from a listing (Rippin').",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "timeNote": "Swap runs 8 am to noon; sellers set up 6:30 to 7:30. Free pancake breakfast while it lasts. Seller spaces (10 by 15 feet) are $20, booked by phone or at the counter; bring your own table, chairs and shade. Details from listings (StateRide, Rippin').",
       "venue": "Mitchell's Modesto Harley-Davidson",
       "address": "500 N Carpenter Rd, Modesto, CA 95351",
       "city": "Modesto",
@@ -13248,8 +13293,8 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
-      "free": false,
+      "admission": "Free to browse; seller spaces $20",
+      "free": true,
       "organizer": "Mitchell's Modesto Harley-Davidson",
       "organizerInstagram": null,
       "website": "http://mitchellsmodestohd.com/events",
@@ -13268,10 +13313,20 @@
           "url": "https://rippin.app/motorcycle-meets/event/swap-meet-pancake-breakfast-mitchell-s-modesto-harley-davidson-mitchell-s-modesto-harley-davidson-modesto-ca/",
           "label": "Rippin' listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://stateride.info/events/swap-meet-pancake-breakfast-modesto-ca-2027-02-13",
+          "label": "StateRide listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.cyclefish.com/motorcycle_event/102580/swap-meet-pancake-breakfast",
+          "label": "CycleFish listing",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Rippin')"
+      "verifiedVia": "Listing sites (StateRide, Rippin')"
     },
     {
       "id": "halal-harleys-show-2027-02-14",
@@ -14739,6 +14794,51 @@
       "flyerPending": null
     },
     {
+      "id": "scm-san-gabriel-ramble-2027-03-14",
+      "series": "scm-brea-rides",
+      "title": "The San Gabriel Ramble (from Southern California Motorcycles)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 9 am at Southern California Motorcycles in Brea. Free. Kickstands-up time isn't set. Details from a listing (District 76 Riders), which doesn't name the host.",
+      "venue": "Southern California Motorcycles (start)",
+      "address": null,
+      "city": "Brea",
+      "region": "greater-la",
+      "lat": 33.917,
+      "lng": -117.9,
+      "geo": "city",
+      "meetup": "Southern California Motorcycles, Brea",
+      "destination": "Lunch in Claremont Village",
+      "admission": "Free",
+      "free": true,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A day ride out of Brea up San Gabriel Canyon past the reservoirs, with lunch in Claremont Village.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://d76riders.com/events/the-san-gabriel-ramble",
+          "label": "District 76 Riders: The San Gabriel Ramble",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-29",
+      "verifiedVia": "Listing site (District 76 Riders)"
+    },
+    {
       "id": "nitty-gritty-chopper-city-2027-03-18",
       "series": "nitty-gritty-chopper-city",
       "title": "Nitty Gritty Chopper City",
@@ -15659,6 +15759,51 @@
       "lastVerified": "2026-12-10",
       "verifiedVia": "Listing site (CycleFish)",
       "flyerPending": null
+    },
+    {
+      "id": "scm-baldy-village-run-2027-04-11",
+      "series": "scm-brea-rides",
+      "title": "The Baldy Village Run (from Southern California Motorcycles)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-04-11",
+      "end": "2027-04-11",
+      "startTime": "09:00",
+      "endTime": null,
+      "timeNote": "Meet 9 am at Southern California Motorcycles in Brea. Free. Kickstands-up time isn't set. Details from a listing (District 76 Riders), which doesn't name the host.",
+      "venue": "Southern California Motorcycles (start)",
+      "address": null,
+      "city": "Brea",
+      "region": "greater-la",
+      "lat": 33.917,
+      "lng": -117.9,
+      "geo": "city",
+      "meetup": "Southern California Motorcycles, Brea",
+      "destination": "Lunch in Mt. Baldy Village",
+      "admission": "Free",
+      "free": true,
+      "organizer": null,
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A day ride out of Brea through Carbon Canyon and up the mountain to lunch in Mt. Baldy Village.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://d76riders.com/events/the-baldy-village-run",
+          "label": "District 76 Riders: The Baldy Village Run",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-29",
+      "verifiedVia": "Listing site (District 76 Riders)"
     },
     {
       "id": "vintage-bike-oc-2027-04-11",
