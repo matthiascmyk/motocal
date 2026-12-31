@@ -1,1 +1,1 @@
-One file per Instagram post, made by `scripts/make-ig-post.py`. Pushing one to main posts it, if it's inside its time window (`notBefore` to `notAfter`). `posted` fills in once it's up. The steps are in `../SCOUT.md`, section 8.
+One file per Instagram post, made by `scripts/make-ig-post.py`. Since 2026-12-30 nothing here posts itself: Matthias posts the image and caption by hand, so `posted` stays null. The steps are in `../SCOUT.md`, section 8.

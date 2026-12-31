@@ -10,7 +10,7 @@
 
 picks.json is a list of { "id": "...", "short": "name for the flyer" } ("short" is optional; about 30
 characters reads best). Writes public/social/<key>.jpg and scout/ig/<key>.json, where <key> is
-weekend-<friday> or week-<monday>. Pushing the .json to main posts it (.github/workflows/ig-posts.yml).
+weekend-<friday> or week-<monday>. Matthias posts them by hand; pushing the .json posts nothing (since 2026-12-30).
 """
 import argparse, json, re, sys, urllib.request
 from datetime import date, datetime, time, timedelta

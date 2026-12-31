@@ -1,26 +1,8 @@
-# The two regular posts to @motocal69 (Matthias, 2026-12-15): "This weekend" on Friday morning and
-# "This week" on Sunday evening. A scheduled Claude run picks the events, builds the image, looks at it and
-# pushes scout/ig/<key>.json; that push starts this workflow, which posts it (pushes start right away).
-#
-# The schedules below are only the backup, for when that run didn't happen. GitHub has been starting this
-# repo's scheduled jobs anywhere from on time to 21 hours late (the Monday Dec 14 post went out Tuesday at
-# 4 am), so there are several, including some the day before. Each one checks the clock first and does
-# nothing outside the posting window, or if the post is already up.
+# OFF since 2026-12-30: Matthias posts "This weekend" and "This week" himself, so he can add a song in the
+# app. This runs only if someone starts it by hand. Before that date it ran on pushes to scout/ig/ and on a
+# backup schedule (see git history). Claude hands him the image and caption: scout/SCOUT.md, section 8.
 name: Instagram posts
 on:
-  push:
-    branches: [main]
-    paths:
-      - scout/ig/*.json
-      - scripts/ig-queue.mjs
-      - .github/workflows/ig-posts.yml
-  schedule:
-    - cron: "41 20 * * 4" # Thursday 12:41 pm PST, in case it starts 21 hours late
-    - cron: "41 18 * * 5" # Friday 10:41 am PST
-    - cron: "41 22 * * 5" # Friday 2:41 pm PST
-    - cron: "41 6 * * 0" # Saturday 10:41 pm PST, same reason
-    - cron: "41 3 * * 1" # Sunday 7:41 pm PST
-    - cron: "41 6 * * 1" # Sunday 10:41 pm PST
   workflow_dispatch:
 permissions:
   contents: write

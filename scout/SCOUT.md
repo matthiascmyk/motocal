@@ -7,7 +7,7 @@ The schedule (Matthias's rules, 2026-12-15):
 - **Main scouting run, every other day** (about 4 am Pacific, on odd dates): the full routine below, called the "daily run" in this file. A month with 31 days would put two runs back to back (the 31st, then the 1st): if `state.json` `lastRun` is under 30 hours ago and Matthias didn't ask for this run himself, stop there. With two days between runs, look back two days in the Instagram cache and the web cache's `changed` flags. Budget: **120 page reads** (WebFetch) and **40 web searches** (raised by Matthias, 2026-12-06). Reading the Instagram cache costs nothing; go through all of it first, every run.
 - **Weekend morning check** (about 7 am Pacific, Saturday and Sunday): only step 4a for today and tomorrow, plus step 2. Budget: 30 page reads.
 - **Nightly pushes, every night:** the Instagram cache and the web cache (GitHub Actions). They use no Claude usage, so they keep running on the nights between scouting runs.
-- **Friday morning:** the "This weekend" Instagram post. **Sunday evening:** the "This week" Instagram post. Both are section 8.
+- **Friday morning:** the "This weekend" Instagram post. **Sunday evening:** the "This week" Instagram post. Matthias posts both himself; make them and hand them over (section 8).
 
 Stop reading pages when the budget is spent; finish the bookkeeping anyway.
 
@@ -136,7 +136,7 @@ End the run with a short summary (it becomes the phone notification): what chang
 
 ## 8. The two Instagram posts
 
-Matthias's rules (2026-12-15). Both go to @motocal69 on his standing OK; nobody approves each one.
+Matthias posts these himself now (his call, 2026-12-30), because he adds a song in the Instagram app and Instagram doesn't offer those songs to posting tools. **Nothing posts to @motocal69 automatically. Never post, and never run the "Instagram posts" job.** Claude makes the flyer and caption and hands them over.
 
 | | When | Covers | On the flyer | In the caption |
 |---|---|---|---|---|
@@ -149,12 +149,5 @@ Matthias's rules (2026-12-15). Both go to @motocal69 on his standing OK; nobody 
 4. **Pick the hottest tickets:** what a rider would be most bummed to miss. Shows, swap meets, races, rallies and campouts; annual runs with some history; first-evers and last-evers; anything with a real crowd or a great flyer. These beat monthly bike nights, dealer rides and chapter rides. The score is only a starting guess. Cover every day that has something, spread it around the state (NorCal included whenever it has anything), and mix the kinds of bikes. If one listing is just a ride to another, take one of them.
 5. Write the picks to a file outside the repo: `[{ "id": "...", "short": "C&F Parts Swap: The Last One" }]`. `short` is the name on the flyer, about 30 characters, and has to be the event's real name cut down, not a new one. Leave it out when the title already fits.
 6. `python3 scripts/make-ig-post.py weekend --picks <file>`. **Look at the image** (`public/social/<key>.jpg`) and read the caption in `scout/ig/<key>.json`. Names, towns, days and times have to match the calendar, and nothing may be cut off.
-7. Commit the image and the `.json` together (`Instagram: weekend-2026-12-18`) and push to main. That push starts the "Instagram posts" job, which waits for the image to be live and posts it. Delete images past the newest 8 and records past the newest 12 of each kind in the same commit.
-8. Wait for it: `gh api "repos/matthiascmyk/motocal/actions/workflows/ig-posts.yml/runs?per_page=3"`, usually 2 to 4 minutes. Then `git pull`; the record's `posted.link` is the post.
-9. If it failed, read the job's log. Backup runs try again on their own inside the posting window and can't double-post, so don't make a second file or post it another way. Tell Matthias what broke.
-
-Posting windows: Friday 5 am to Saturday 10 am, and Sunday 4 pm to Monday noon, Pacific. Outside them the job won't post. If no scheduled Claude run built the post, the backup builds one from the automatic ranking.
-
-**GitHub minutes.** The private repo gets 2,000 free job minutes a month (3,000 on GitHub Pro), and when they run out the caches and the Instagram posts stop. Flyer readings are saved in `flyer-ocr.json` on the `ig-cache` branch so pushes stay cheap. If scheduled jobs stop running near the end of a month, this is the first thing to check.
-
-Report: say it's up, how many events made the flyer, and the link. Under 200 characters.
+7. **Hand it over:** send Matthias `public/social/<key>.jpg` as a file, and put the whole caption (the `caption` field of `scout/ig/<key>.json`, unchanged) in the message in a code block so he can copy it. Add one real song that fits (Black Angels, Steppenwolf, Electric Wizard, Wu-Tang kind of thing), a different one each time.
+8. Commit the image and the `.json` together (`Instagram: weekend-2026-12-18`) and push to main, as a record and so the image is also at `https://motocal.co/social/<key>.jpg`. Leave `posted` as null. Delete images past the newest 8 and records past the newest 12 of each kind in the same commit.
