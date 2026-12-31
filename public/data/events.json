@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:56:01.000Z",
+  "updated": "2026-12-31T11:57:20.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -10808,6 +10808,11 @@
           "url": "https://www.cyclegear.com/bike-night",
           "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://www.meetup.com/capital-city-motorcycle-club-rides-and-events/events/317763365/",
+          "label": "Capital City MC on Meetup: Bike Night at Cycle Gear Rancho Cordova",
+          "kind": "community"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -16156,13 +16161,22 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.americanflattrack.com/news/view/AMA-Pro-Racing-Announces-2027-Progressive-American-Flat-Track-Schedule",
+          "label": "American Flat Track: 2027 schedule announcement",
+          "kind": "organizer"
+        },
+        {
           "url": "https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/",
           "label": "Cycle News: 2027 American Flat Track schedule (Dec 4, 2026)",
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-17",
-      "verifiedVia": "News (Cycle News)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://www.americanflattrack.com/storage/app/uploads/public/6b1/1e7/813/thumb_82299_1200_800_0_0_auto.jpg?v=1796335658",
+        "flyerSource": "https://www.americanflattrack.com/news/view/AMA-Pro-Racing-Announces-2027-Progressive-American-Flat-Track-Schedule"
+      }
     },
     {
       "id": "norcal-cycle-car-swap-2027-04-04",
@@ -16287,7 +16301,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-31",
       "id": "aft-ventura-short-track-2027-04-10",
       "series": "aft-ventura-short-track",
       "title": "Ventura Short Track (American Flat Track)",
@@ -16302,12 +16316,21 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.americanflattrack.com/news/view/AMA-Pro-Racing-Announces-2027-Progressive-American-Flat-Track-Schedule",
+          "label": "American Flat Track: 2027 schedule announcement",
+          "kind": "organizer"
+        },
+        {
           "url": "https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/",
           "label": "Cycle News: 2027 American Flat Track schedule (Dec 4, 2026)",
           "kind": "news"
         }
       ],
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://www.americanflattrack.com/storage/app/uploads/public/6b1/1e7/813/thumb_82299_1200_800_0_0_auto.jpg?v=1796335658",
+        "flyerSource": "https://www.americanflattrack.com/news/view/AMA-Pro-Racing-Announces-2027-Progressive-American-Flat-Track-Schedule"
+      }
     },
     {
       "id": "halal-harleys-show-2027-04-11",
@@ -16655,7 +16678,7 @@
       "camping": null,
       "status": "confirmed",
       "statusNote": null,
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-31",
       "id": "aft-silver-dollar-short-track-2027-04-17",
       "series": "aft-silver-dollar-short-track",
       "title": "Silver Dollar Short Track (American Flat Track)",
@@ -16670,12 +16693,21 @@
       "grassroots": false,
       "sources": [
         {
+          "url": "https://www.americanflattrack.com/news/view/AMA-Pro-Racing-Announces-2027-Progressive-American-Flat-Track-Schedule",
+          "label": "American Flat Track: 2027 schedule announcement",
+          "kind": "organizer"
+        },
+        {
           "url": "https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/",
           "label": "Cycle News: 2027 American Flat Track schedule (Dec 4, 2026)",
           "kind": "news"
         }
       ],
-      "verifiedVia": "Organizer's website"
+      "verifiedVia": "Organizer's website",
+      "flyerPending": {
+        "flyer": "https://www.americanflattrack.com/storage/app/uploads/public/6b1/1e7/813/thumb_82299_1200_800_0_0_auto.jpg?v=1796335658",
+        "flyerSource": "https://www.americanflattrack.com/news/view/AMA-Pro-Racing-Announces-2027-Progressive-American-Flat-Track-Schedule"
+      }
     },
     {
       "id": "socal-norton-club-big-bear-2027-04-18",
