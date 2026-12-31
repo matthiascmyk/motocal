@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:11:51.000Z",
+  "updated": "2026-12-31T22:40:20.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -7901,9 +7901,14 @@
       "rainPlan": null,
       "camping": null,
       "status": "cancelled",
-      "statusNote": "Cancelled for weather, per the ride's CycleFish listing and Adam's SoCal Moto Calendar (Dec 31).",
+      "statusNote": "Cancelled: Bikers4Fun called it off with 94% chance of rain forecast.",
       "grassroots": true,
       "sources": [
+        {
+          "url": "https://www.bikers4fun.com/event/new-years-day-annual-ride-2025/",
+          "label": "Bikers4Fun: New Year's Day ride (cancelled for rain)",
+          "kind": "organizer"
+        },
         {
           "url": "https://live.rippin.app/meets/new-year-s-day-ride-lomita-jack-in-the-box-1724-pac-co-hwy-lomita-ca-90717",
           "label": "Rippin listing",
@@ -7913,10 +7918,15 @@
           "url": "https://www.cyclefish.com/motorcycle_event/103185/mello-open-pv-coast-run-lunch-weather-permitting",
           "label": "CycleFish listing (Bikers4Fun's annual open ride)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2231014124",
+          "label": "Adam's SoCal Moto Calendar: New Year's Day Ride, Lomita (cancelled)",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
-      "verifiedVia": "Listing sites (CycleFish, Adam's SoCal Moto Calendar)",
+      "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-31"
     },
     {
@@ -8151,7 +8161,7 @@
       "rainPlan": null,
       "camping": null,
       "status": "cancelled",
-      "statusNote": "Cancelled. Adam's SoCal Moto Calendar marked it confirmed cancelled on Dec 31, linking the organizer's notice.",
+      "statusNote": "Cancelled. Adam's SoCal Moto Calendar marks it confirmed cancelled, linking the organizer's new reel.",
       "grassroots": true,
       "sources": [
         {
@@ -8162,6 +8172,16 @@
         {
           "url": "https://www.instagram.com/reel/Dgyx-5phQAX/",
           "label": "Instagram post linked from the calendar",
+          "kind": "instagram"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230948390",
+          "label": "Adam's SoCal Moto Calendar: Viclasos ride (cancelled)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Dhl12oTMzXN/",
+          "label": "Organizer's Instagram reel (linked as the cancellation notice)",
           "kind": "instagram"
         }
       ],
@@ -8236,7 +8256,7 @@
       "rainPlan": null,
       "camping": null,
       "status": "cancelled",
-      "statusNote": "Cancelled for rain. The chapter's own listing (SD Crew January Chapter Ride) is marked \"canceled due to rain\"; a reposted listing of the same ride hadn't been updated yet.",
+      "statusNote": "Cancelled for rain, confirmed on the SD Crew (San Diego IMRG chapter) website.",
       "lastVerified": "2026-12-31",
       "id": "imrg-san-diego-new-year-ride-2027-01-02",
       "series": "imrg-san-diego-group-ride",
@@ -8251,6 +8271,11 @@
       "summary": "The San Diego chapter of the Indian Motorcycle Riders Group rides a 78-mile backroad loop from El Cajon to lunch in Coronado. Any make of bike is welcome.",
       "grassroots": false,
       "sources": [
+        {
+          "url": "https://sd-crew.com/event/sd-crew-january-chapter-ride-all-bikes-welcome/",
+          "label": "SD Crew: January chapter ride (cancelled)",
+          "kind": "organizer"
+        },
         {
           "url": "https://stateride.info/events/indian-motorcycle-riders-group-ride-all-bikes-are-welcome-el-cajon-ca-2027-01-02",
           "label": "StateRide listing",
@@ -8270,6 +8295,11 @@
           "url": "https://www.facebook.com/events/1743288840490971/",
           "label": "SD Crew (San Diego IMRG chapter) Facebook event",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230949253",
+          "label": "Adam's SoCal Moto Calendar: IMRG ride, El Cajon (cancelled)",
+          "kind": "aggregator"
         }
       ],
       "verifiedVia": "Chapter's listing via California Motorcycle Rider"
@@ -8323,6 +8353,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209292911",
+          "label": "Adam's SoCal Moto Calendar: Italian Bikes - Bike Shed Moto Co",
           "kind": "aggregator"
         }
       ],
@@ -8378,6 +8413,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209255824",
+          "label": "Adam's SoCal Moto Calendar: Josie's Hideout Ride - Lifestyle Cycles",
           "kind": "aggregator"
         }
       ],
@@ -8523,6 +8563,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230698810",
+          "label": "Adam's SoCal Moto Calendar: ADV Sundays - Bike Shed Moto Co",
           "kind": "aggregator"
         }
       ],
@@ -9078,6 +9123,11 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209362087",
+          "label": "Adam's SoCal Moto Calendar: San Diego Sportriders Monthly Ride to Campo",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -9299,6 +9349,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2214734058",
+          "label": "Adam's SoCal Moto Calendar: Ducati North County Bike Night - Solana Beach",
           "kind": "aggregator"
         }
       ],
@@ -9623,6 +9678,11 @@
           "url": "https://www.instagram.com/p/DgsRsG3Ec5q/",
           "label": "Parts & Labor on Instagram: bike show schedule (Dec 8)",
           "kind": "instagram"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208662571",
+          "label": "Adam's SoCal Moto Calendar: Biltwell Parts & Labor Expo",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -9978,6 +10038,11 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2182250627",
+          "label": "Adam's SoCal Moto Calendar: Sports Bike Day - Bike Shed Moto Co",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -10178,6 +10243,11 @@
           "url": "https://www.eventbrite.com/e/biker-babes-motorcycle-workshop-for-women-learn-maintenance-ride-prep-tickets-2004136779056",
           "label": "Eventbrite listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227882319",
+          "label": "Adam's SoCal Moto Calendar: Biker Babes Motorcycle Workshop for Women - Signal Hill",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-25",
@@ -10328,6 +10398,11 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209257382",
+          "label": "Adam's SoCal Moto Calendar: Breakfast Ride to Flo's Airport Cafe - Lifestyle Cycles",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -10373,6 +10448,11 @@
           "url": "https://socalnorton.com/calender/",
           "label": "SoCal Norton Club calendar",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230351809",
+          "label": "Adam's SoCal Moto Calendar: The Old Place Ride - SoCal Norton Club",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -10417,6 +10497,11 @@
         {
           "url": "https://d76riders.com/events/the-citrus-heritage-ride",
           "label": "District 76 Riders: The Citrus Heritage Ride",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230724288",
+          "label": "Adam's SoCal Moto Calendar: The Citrus Heritage Ride - Southern California Motorcycles",
           "kind": "aggregator"
         }
       ],
@@ -10468,6 +10553,11 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-25",
@@ -10516,6 +10606,11 @@
           "url": "https://www.cyclegear.com/bike-night",
           "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2214748495",
+          "label": "Adam's SoCal Moto Calendar: Cycle Gear Bike Night",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -10566,6 +10661,11 @@
           "url": "https://www.cyclegear.com/bike-night",
           "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2214748495",
+          "label": "Adam's SoCal Moto Calendar: Cycle Gear Bike Night",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -10871,6 +10971,11 @@
           "url": "https://www.cyclegear.com/bike-night",
           "label": "Cycle Gear: upcoming Bike Night, Jan 12, 5-7 pm (store list)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2214748495",
+          "label": "Adam's SoCal Moto Calendar: Cycle Gear Bike Night",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -10988,6 +11093,11 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2217680265",
+          "label": "Adam's SoCal Moto Calendar: FTW @ Huntington Beach Cycle Gear",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -11043,6 +11153,11 @@
           "url": "https://www.cyclegear.com/bike-night",
           "label": "Cycle Gear / RevZilla bike nights (store list)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2219097135",
+          "label": "Adam's SoCal Moto Calendar: Bike Night - RevZilla Newport Beach",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -11291,6 +11406,11 @@
           "url": "https://www.meetup.com/roadcats-moto-club/events/317917160/",
           "label": "Roadcats Moto Club on Meetup: AM Shift",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227105452",
+          "label": "Adam's SoCal Moto Calendar: AM Shift Morning Meetup - Roadcats Moto Club Long Beach",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -11436,6 +11556,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209256228",
+          "label": "Adam's SoCal Moto Calendar: Rainbow Oaks Restaurant Ride - Lifestyle Cycles",
           "kind": "aggregator"
         }
       ],
@@ -11694,6 +11819,11 @@
           "url": "https://live.rippin.app/meets/motorcycle-parts-swap-meet-american-legion-palmdale-american-legion-post-348-38260-10th-st-palmdale-ca-93550",
           "label": "Rippin listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2217071329",
+          "label": "Adam's SoCal Moto Calendar: Motorcycle Parts Swap Meet - American Legion Palmdale",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -11887,6 +12017,11 @@
           "url": "https://venicevintagemotorcycleclub.com/",
           "label": "Venice Vintage Motorcycle Club: 3rd Sunday ride",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227829558",
+          "label": "Adam's SoCal Moto Calendar: 3rd Sunday Ride - Venice Vintage Moto Club",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -12079,6 +12214,11 @@
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2217079403",
+          "label": "Adam's SoCal Moto Calendar: British Bike Day - Bike Shed LA",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -12189,6 +12329,11 @@
           "url": "https://www.instagram.com/p/DhD9OdME3QA/",
           "label": "Paradise Road Show on Instagram: kick-off party",
           "kind": "instagram"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2201833605",
+          "label": "Adam's SoCal Moto Calendar: Paradise Road Show 2027 - Palm Springs",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-27",
@@ -12236,6 +12381,11 @@
           "url": "https://www.meetup.com/lifestyle-cycles-riding-group/events/317365755/",
           "label": "Lifestyle Cycles Riding Group on Meetup",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2229529823",
+          "label": "Adam's SoCal Moto Calendar: Smugglers Run and San Diego Backroads - Lifestyle Cycles",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -12281,6 +12431,11 @@
           "url": "https://socalnorton.com/calender/",
           "label": "SoCal Norton Club calendar",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230351812",
+          "label": "Adam's SoCal Moto Calendar: Schoenwald Motorcycle Collection Visit - SoCal Norton Club",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-25",
@@ -12722,6 +12877,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209834630",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-31",
@@ -12940,6 +13100,11 @@
           "url": "https://www.instagram.com/p/Df2pWDaPr4B/",
           "label": "Choppers Magazine on Instagram: swap meet moves to the parking lot",
           "kind": "instagram"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2199276703",
+          "label": "Adam's SoCal Moto Calendar: 23rd Annual David Mann Chopperfest",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-10",
@@ -12991,6 +13156,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209351929",
+          "label": "Adam's SoCal Moto Calendar: SD Crew Descanso Ride - IMRG 2040",
           "kind": "aggregator"
         }
       ],
@@ -13182,6 +13352,11 @@
           "url": "https://socalnorton.com/calender/",
           "label": "SoCal Norton Club calendar",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230351815",
+          "label": "Adam's SoCal Moto Calendar: Bike Shed Gathering - SoCal Norton Club",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-15",
@@ -13428,6 +13603,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2209362406",
+          "label": "Adam's SoCal Moto Calendar: San Diego Sportriders Monthly Ride to Campo",
           "kind": "aggregator"
         }
       ],
@@ -14019,6 +14199,11 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -14234,6 +14419,11 @@
           "url": "https://bikeshedmotoclub.com/events/",
           "label": "Bike Shed Moto Co events calendar",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2215318719",
+          "label": "Adam's SoCal Moto Calendar: American V Twins - Bike Shed Moto Co",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -14279,6 +14469,11 @@
           "url": "https://venicevintagemotorcycleclub.com/",
           "label": "Venice Vintage Motorcycle Club: 3rd Sunday ride",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2227829558",
+          "label": "Adam's SoCal Moto Calendar: 3rd Sunday Ride - Venice Vintage Moto Club",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-15",
@@ -14428,6 +14623,11 @@
           "url": "https://bikeshedmotoclub.com/events/",
           "label": "Bike Shed Moto Co events calendar",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2217079403",
+          "label": "Adam's SoCal Moto Calendar: British Bike Day - Bike Shed LA",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -14577,6 +14777,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -15097,6 +15302,11 @@
         {
           "url": "https://rippin.app/motorcycle-meets/california/",
           "label": "Rippin' California meets list",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2215007110",
+          "label": "Adam's SoCal Moto Calendar: San Diego Sportriders Monthly Ride to Campo",
           "kind": "aggregator"
         }
       ],
@@ -15837,6 +16047,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -16480,6 +16695,11 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -17115,6 +17335,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -17816,6 +18041,11 @@
         {
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
           "kind": "aggregator"
         }
       ],
@@ -18596,6 +18826,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -18837,6 +19072,11 @@
         {
           "url": "https://www.lightningcustoms.com/events/west-coast-thunder/",
           "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208664687",
+          "label": "Adam's SoCal Moto Calendar: West Coast Thunder Memorial Day Ride",
           "kind": "aggregator"
         }
       ],
@@ -19605,6 +19845,11 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -20075,6 +20320,11 @@
           "url": "https://www.instagram.com/p/Dgqb6viGCSQ/",
           "label": "Born-Free on Instagram: June 26-27, 2027 (Dec 7)",
           "kind": "instagram"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2210595259",
+          "label": "Adam's SoCal Moto Calendar: Born Free Motorcycle Show",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-10",
@@ -20223,6 +20473,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -20650,6 +20905,11 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -20813,6 +21073,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -21008,6 +21273,11 @@
         {
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
           "kind": "aggregator"
         }
       ],
@@ -21208,6 +21478,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -21742,6 +22017,11 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -22216,6 +22496,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -22562,6 +22847,11 @@
         {
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
           "kind": "aggregator"
         }
       ],
@@ -23391,6 +23681,11 @@
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-07",
@@ -23580,6 +23875,11 @@
           "url": "https://www.socalcycleswapmeet.com/event-dates/",
           "label": "So-Cal Cycle Swap Meet: event dates",
           "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208606970",
+          "label": "Adam's SoCal Moto Calendar: SoCal/Long Beach Cycle Swap Meet",
+          "kind": "aggregator"
         }
       ],
       "lastVerified": "2026-12-29",
@@ -23729,6 +24029,11 @@
         {
           "url": "https://www.lightningcustoms.com/events/vintage-bike-oc-december-meet/",
           "label": "LightningCustoms listing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2208659447",
+          "label": "Adam's SoCal Moto Calendar: Vintage Bike OC Meet",
           "kind": "aggregator"
         }
       ],

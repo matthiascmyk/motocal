@@ -364,14 +364,35 @@ export function weekendFlyer(events, meta, today) {
   return { title, sub, tabs };
 }
 
-// Partners who share their calendars with Moto Cal get a credit on the listings they fed (Matthias, Dec 31, 2026).
+// Credit the calendars a listing came from (Matthias, Dec 31, 2026: "make sure you credit the aggregator").
+// Partners with a logo show it; every other aggregator source gets a named text credit.
 const PARTNERS = [
-  { match: "teamup.com/ksit1tbasszz1rc1t7", name: "Adam's Sport Chief", label: "Adam's SoCal Moto Calendar",
-    url: "https://adamssportchief.com/pages/socal-events", logo: "/img/partner-adams-240.webp", w: 240, h: 95 },
+  { match: "teamup.com/ksit1tbasszz1rc1t7", name: "Adam's SoCal Moto Calendar", url: "https://adamssportchief.com/pages/socal-events", logo: "/img/partner-adams-240.webp", w: 240, h: 95, cls: "adams" },
+  { match: "rippin.app", name: "Rippin'", url: "https://rippin.app/motorcycle-meets/california/", logo: "/img/partner-rippin-320.webp", w: 320, h: 63, cls: "rippin" },
 ];
+const AGG_NAMES = {
+  "lightningcustoms.com": "LightningCustoms", "cyclefish.com": "CycleFish", "stateride.info": "StateRide",
+  "californiamotorcyclerider.com": "California Motorcycle Rider", "d76riders.com": "District 76 Riders", "allevents.in": "allevents",
+  "eventbrite.com": "Eventbrite", "popsnbangs.com": "Pops N Bangs", "americanrider.com": "American Rider", "sf.funcheap.com": "Funcheap SF",
+  "allaircooled.com": "allaircooled", "riderplanet-usa.com": "RiderPlanet", "bikernation.biz": "Biker Nation", "carsandcoffeeevents.com": "Cars and Coffee Events",
+  "advpulse.com": "ADV Pulse", "happeningnext.com": "HappeningNext",
+};
+function hostOf(u) { try { return new URL(u).hostname.replace(/^(www|live|ftp|mail|ns1)\./, ""); } catch { return ""; } }
 function partnerCredit(ev) {
-  const urls = (ev.sources || []).map((s) => s.url || "");
-  const p = PARTNERS.find((x) => urls.some((u) => u.includes(x.match)));
-  if (!p) return "";
-  return `<p class="partner-credit"><a href="${esc(p.url)}" rel="noopener" target="_blank"><img src="${esc(p.logo)}" alt="${esc(p.name)}" width="${p.w}" height="${p.h}" loading="lazy"><span>Listed with help from ${esc(p.label)}</span></a></p>`;
+  const srcs = (ev.sources || []).filter((s) => s.url);
+  let logos = PARTNERS.filter((p) => srcs.some((s) => s.url.includes(p.match)));
+  // Adam's calendar comes first: when he has the listing, he's the source and Rippin' (which copies him) isn't credited (Matthias, Dec 31, 2026).
+  const adams = logos.some((p) => p.cls === "adams");
+  if (adams) logos = logos.filter((p) => p.cls !== "rippin");
+  const seen = new Set(); const others = [];
+  for (const s of srcs) {
+    if (s.kind !== "aggregator" || PARTNERS.some((p) => s.url.includes(p.match))) continue;
+    const h = hostOf(s.url); const name = AGG_NAMES[h] || h;
+    if (!h || seen.has(name)) continue; seen.add(name);
+    const u = safeUrl(s.url); if (u) others.push(`<a href="${esc(u)}" rel="noopener" target="_blank">${esc(name)}</a>`);
+  }
+  if (!logos.length && !others.length) return "";
+  const logoHTML = logos.map((p) => `<a class="pc-logo pc-${p.cls}" href="${esc(p.url)}" rel="noopener" target="_blank"><img src="${esc(p.logo)}" alt="${esc(p.name)}" width="${p.w}" height="${p.h}" loading="lazy"></a>`).join("");
+  const names = [...logos.map((p) => esc(p.name)), ...others];
+  return `<p class="partner-credit"><span class="pc-label">Listed with help from ${names.join(", ")}</span>${logoHTML ? `<span class="pc-logos">${logoHTML}</span>` : ""}</p>`;
 }
