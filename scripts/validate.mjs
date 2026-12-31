@@ -32,6 +32,11 @@ for (const [i, e] of (data.events || []).entries()) {
   if (!STATUSES.has(e.status)) err(`unknown status "${e.status}" (unverified events must not be in this file)`);
   if ((e.lat == null) !== (e.lng == null)) err("lat and lng go together");
   if (e.lat != null && (typeof e.lat !== "number" || e.lat < 22 || e.lat > 46 || e.lng < -125 || e.lng > -109)) err("lat/lng outside the coverage area");
+  if (e.geo != null && !["exact", "city"].includes(e.geo)) err('geo must be "exact", "city" or null');
+  if (e.lat != null && !e.geo) err('a pin needs geo: "exact" (the real spot) or "city" (only the town is known)');
+  if (e.geo === "exact" && e.lat == null) err('geo "exact" needs lat and lng');
+  if (e.geo === "exact" && [e.lat, e.lng].some((n) => (String(n).split(".")[1] || "").length < 4)) err('geo "exact" needs at least 4 decimals');
+  for (const s of e.spots || []) if (!s || !s.name || !s.address || typeof s.lat !== "number" || typeof s.lng !== "number") err("every spot needs name, address, lat and lng");
   for (const k of ["website", "ticketUrl", "flyer", "instagramPost", "flyerSource"]) if (e[k] && !isUrl(e[k])) err(`${k} is not a URL`);
   if (!Array.isArray(e.sources) || !e.sources.length) err("needs at least one source");
   for (const s of e.sources || []) if (s.url && !isUrl(s.url)) err(`source URL is not a URL: ${s.url}`);

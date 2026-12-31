@@ -199,6 +199,10 @@ page({
     <p>Want your event on? <a href="/submit">Send it in</a>. Something wrong, or want it taken down? Use “Report a problem” at the bottom of its page. Takedown requests hide the listing right away while we confirm. For anything else, DM <a href="https://www.instagram.com/motocal69/" rel="noopener" target="_blank">@motocal69</a>.</p>
     <p>Flyers appear with credit and a link back. Instagram flyers show through Instagram's own embed, not copied.</p>
 
+    <h2 id="partners">Partners</h2>
+    <p>Moto Cal gets a big assist from other riders' calendars, especially Adam's SoCal Moto Calendar (run by Adam's Sport Chief) and Rippin'. Every listing that came from one of them says so on its page, with a link back. Check them out for even more rides and meets.</p>
+    <p class="partner-logo"><a href="https://adamssportchief.com/pages/socal-events" rel="noopener" target="_blank"><img class="adams" src="/img/partner-adams-480.webp" alt="Adam's Sport Chief" width="480" height="191" loading="lazy"></a><a href="https://rippin.app/motorcycle-meets/california/" rel="noopener" target="_blank"><img class="rippin" src="/img/partner-rippin-320.webp" alt="Rippin'" width="320" height="63" loading="lazy"></a></p>
+
     <h2>For your shop wall</h2>
     <p>Print the <a href="/poster">monthly poster</a> (it holds up on a black-and-white copier), a black <a href="/poster?style=wall">wall poster</a>, or a sheet of <a href="/qr">counter cards</a> that send people to the submit page.</p>
 

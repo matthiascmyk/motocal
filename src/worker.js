@@ -276,7 +276,7 @@ function submissionToEvent(s) {
     region: s.region || null,
     lat: typeof d.lat === "number" ? d.lat : null,
     lng: typeof d.lng === "number" ? d.lng : null,
-    geo: typeof d.lat === "number" ? "city" : null,
+    geo: typeof d.lat === "number" ? d.geo || "city" : null,
     meetup: d.meetup || null,
     destination: d.destination || null,
     admission,
@@ -401,7 +401,7 @@ async function submit(request, env) {
   const trusted = !!(who && who.trusted);
   const id = crypto.randomUUID().slice(0, 13).replace(/-/g, "");
   const dates = { start: f.start, end: f.end || f.start, startTime: f.startTime || null, endTime: f.endTime || null, meetup: f.meetup || null, destination: f.destination || null, free: f.free };
-  if (trusted) Object.assign(dates, await geocode(f.city, f.region));
+  if (trusted) Object.assign(dates, await geocode(f.city, f.region, f.address));
 
   await env.DB.batch([
     env.DB.prepare(`INSERT INTO submissions (id, created_at, state, title, type, dates, venue, city, region, address, admission, organizer, organizer_instagram, website, ticket_url, flyer_url, description, tags, email, instagram, is_organizer, flyer_permission, credit_opt_in, note, ip_hash, reviewed_at, review_note)
@@ -434,15 +434,30 @@ async function backup(env) {
   for (const k of keys.map((k) => k.name).sort().slice(0, -12)) await env.BACKUPS.delete(k);
 }
 
-async function geocode(city, region) {
-  try {
-    const country = region === "baja" ? "mx" : "us";
-    const q = region === "baja" ? `${city}, Baja California` : region === "out-of-state" || region === "elsewhere" ? city : `${city}, California`;
-    const u = `https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=${country}&q=${encodeURIComponent(q)}`;
+// Finds the pin for an event: the exact spot when the street address is found (geo "exact"), else the town (geo "city").
+async function geocode(city, region, address = null) {
+  const country = region === "baja" ? "mx" : "us";
+  const out = (q) => region === "baja" ? `${q}, Baja California` : region === "out-of-state" || region === "elsewhere" ? q : `${q}, California`;
+  const ask = async (q) => {
+    const u = `https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=3&countrycodes=${country}&q=${encodeURIComponent(q)}`;
     const r = await fetch(u, { headers: { "user-agent": "MotoCal/1.0 (+https://motocal.co)", referer: SITE }, signal: AbortSignal.timeout(4000) });
-    const [hit] = await r.json();
-    if (!hit) return {};
-    return { lat: Math.round(Number(hit.lat) * 1000) / 1000, lng: Math.round(Number(hit.lon) * 1000) / 1000 };
+    return await r.json();
+  };
+  const round = (n, d) => Math.round(Number(n) * 10 ** d) / 10 ** d;
+  const num = (/^\s*(\d+)\s/.exec(address || "") || [])[1];
+  if (num) {
+    try {
+      const plain = address.replace(/,?\s*(suite|ste|unit|#)\.?\s*[\w-]+/i, "");
+      const town = String(city || "").split(",")[0].trim();
+      const q = plain.toLowerCase().includes(town.toLowerCase()) ? plain : `${plain}, ${out(town)}`;
+      // Only a hit on that very house number counts. A street or a town would look exact and be wrong.
+      const hit = (await ask(q)).find((h) => String((h.address || {}).house_number || "").split(/\D+/).includes(num));
+      if (hit) return { lat: round(hit.lat, 5), lng: round(hit.lon, 5), geo: "exact" };
+    } catch { /* fall back to the town */ }
+  }
+  try {
+    const [hit] = await ask(out(city));
+    return hit ? { lat: round(hit.lat, 3), lng: round(hit.lon, 3), geo: "city" } : {};
   } catch { return {}; }
 }
 
@@ -557,9 +572,9 @@ async function admin(request, env, url, action) {
     if (("flyer" in fields && fields.flyer) || ("instagramPost" in fields && fields.instagramPost)) fields.flyerVerified = now.slice(0, 10);
     // Find the spot on the map when the place changed and no coordinates were given.
     if ((fields.city || fields.address) && !("lat" in fields) && merged.region) {
-      const g = await geocode(merged.address || merged.city, merged.region);
+      const g = await geocode(merged.city, merged.region, merged.address);
       if (g.lat) Object.assign(fields, g);
-    }
+    } else if (typeof fields.lat === "number") fields.geo = "exact"; // typed in by hand
     const prev = await env.DB.prepare("SELECT data, created FROM edits WHERE id = ?").bind(id).first();
     const data = { ...(prev ? parse(prev.data, {}) : {}), ...fields, lastVerified: now.slice(0, 10), verifiedVia: "Matthias" };
     await env.DB.prepare("INSERT INTO edits (id, data, created, deleted, updated_at) VALUES (?, ?, ?, 0, ?) ON CONFLICT(id) DO UPDATE SET data = excluded.data, deleted = 0, updated_at = excluded.updated_at")
@@ -618,7 +633,7 @@ async function admin(request, env, url, action) {
     if (typeof e.title === "string" && e.title.trim().length >= 3) s.title = clean(e.title, 120);
     if (typeof e.summary === "string") dates.summary = e.summary.trim().slice(0, 400) || null;
     dates.grassroots = !!e.grassroots;
-    if (typeof dates.lat !== "number") Object.assign(dates, await geocode(s.city, s.region));
+    if (typeof dates.lat !== "number") Object.assign(dates, await geocode(s.city, s.region, s.address));
     await env.DB.batch([
       env.DB.prepare("UPDATE submissions SET state = 'approved', reviewed_at = ?, review_note = ?, type = ?, region = ?, title = ?, dates = ? WHERE id = ?")
         .bind(now, clean(b.note, 300) || null, s.type, s.region, s.title, JSON.stringify(dates), s.id),

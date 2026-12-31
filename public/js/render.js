@@ -87,8 +87,17 @@ export function statusNote(ev, today) {
 
 // ---------- links ----------
 export function igUrl(handle) { return handle ? `https://www.instagram.com/${encodeURIComponent(handle.replace(/^@/, ""))}/` : null; }
+// Where an event goes on the map. `geo: "exact"` is the real spot; "city" means only the town is known.
+// `spots` is for one listing at several places (a bike night at five stores).
+export function eventPins(ev) {
+  if (Array.isArray(ev.spots) && ev.spots.length) return ev.spots.map((s) => ({ lat: s.lat, lng: s.lng, exact: true, place: s.name, address: s.address }));
+  if (typeof ev.lat !== "number" || typeof ev.lng !== "number") return [];
+  return [{ lat: ev.lat, lng: ev.lng, exact: ev.geo === "exact", place: ev.venue, address: ev.address }];
+}
 export function mapsUrl(ev) {
-  const q = [ev.venue, ev.address || ev.city, ev.address ? "" : "CA"].filter(Boolean).join(", ");
+  // No street address, but the exact spot is known (a desert race start): send people to the spot itself.
+  if (ev.geo === "exact" && !ev.address && typeof ev.lat === "number") return `https://www.google.com/maps/search/?api=1&query=${ev.lat},${ev.lng}`;
+  const q = [(ev.venue || "").replace(/\s*\([^)]*\)/g, ""), ev.address || ev.city, ev.address ? "" : "CA"].filter(Boolean).join(", ");
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 }
 export function safeUrl(u) {
@@ -158,10 +167,11 @@ export function eventDetailHTML(ev, meta, opt = {}) {
   <p class="when"><span>${esc(dateRangeText(ev))}</span><span>${esc(timeText(ev))}</span></p>
   ${ev.timeNote ? `<p class="note">${esc(ev.timeNote)}</p>` : ""}
   ${where.length ? `<p class="where">${esc(where.join(", "))}</p>` : ""}
+  ${ev.spots && ev.spots.length ? `<ul class="spots">${ev.spots.map((s) => `<li><a href="${esc(mapsUrl({ venue: s.name, address: s.address }))}" rel="noopener" target="_blank">${esc(s.name)}</a>, ${esc(s.address)}</li>`).join("")}</ul>` : ""}
   ${st ? `<p class="status ${st.cls}"><strong>${esc(st.label)}.</strong> ${esc(st.text)}</p>` : ""}
   ${past ? `<p class="status past-note">This one already happened.</p>` : ""}
   <div class="actions">
-    <a class="btn" href="${esc(mapsUrl(ev))}" rel="noopener" target="_blank">Directions</a>
+    ${ev.spots && ev.spots.length ? "" : `<a class="btn" href="${esc(mapsUrl(ev))}" rel="noopener" target="_blank">Directions</a>`}
     ${ev.status === "expected" || ev.status === "cancelled" ? "" : `<a class="btn" href="${esc(gcalUrl(ev, site))}" rel="noopener" target="_blank">Google Calendar</a>
     <a class="btn" href="/e/${esc(ev.id)}.ics">Apple / Outlook</a>`}
     <button class="btn" type="button" data-act="share" data-url="${esc(`${site}/e/${ev.id}`)}" data-title="${esc(ev.title)}">Share</button>

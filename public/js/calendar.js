@@ -2,7 +2,7 @@
 import { $, $$, getMeta, getEvents, savedSet, bindEventActions, initChrome } from "./ui.js";
 import {
   esc, todayPacific, monthLabel, shortWhen, isPast, readFilters, filtersToParams, matches, sortEvents,
-  eventDetailHTML, toISO, evClasses as classesFor, rowHTML as row, monthBounds, monthGridHTML, dayListHTML, weekendFlyer,
+  eventDetailHTML, eventPins, mapsUrl, toISO, evClasses as classesFor, rowHTML as row, monthBounds, monthGridHTML, dayListHTML, weekendFlyer,
 } from "./render.js";
 
 const S = { meta: null, all: [], byId: new Map(), f: null, month: "", view: "month", day: null, today: todayPacific(), saved: savedSet() };
@@ -274,23 +274,31 @@ async function renderMap() {
   pins.clearLayers();
   const list = visible().filter((e) => e.start <= monthEnd() && (e.end || e.start) >= monthStart());
   const groups = new Map();
-  let noPin = 0;
+  let noPin = 0, rough = 0;
   for (const e of list) {
-    if (typeof e.lat !== "number" || typeof e.lng !== "number") { noPin++; continue; }
-    const k = `${e.lat.toFixed(3)},${e.lng.toFixed(3)}`;
-    if (!groups.has(k)) groups.set(k, []);
-    groups.get(k).push(e);
+    const at = eventPins(e);
+    if (!at.length) noPin++;
+    else if (!at[0].exact) rough++;
+    for (const p of at) {
+      const k = p.exact ? `${p.lat.toFixed(4)},${p.lng.toFixed(4)}` : `~${p.lat.toFixed(2)},${p.lng.toFixed(2)}`; // the same place shares a pin
+      if (!groups.has(k)) groups.set(k, { ...p, evs: [] });
+      groups.get(k).evs.push(e);
+    }
   }
   const bounds = [];
-  for (const [k, evs] of groups) {
-    const [lat, lng] = k.split(",").map(Number);
+  for (const { lat, lng, exact, place, address, evs } of groups.values()) {
     const lead = evs.find((e) => e.grassroots) || evs[0];
-    const icon = L.divIcon({ className: "", html: `<div class="pin ${evClasses(lead).replace(/\bpast\b/, "")}">${evs.length > 1 ? evs.length : ""}</div>`, iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -10] });
-    const m = L.marker([lat, lng], { icon, title: evs.map((e) => e.title).join(", "), keyboard: true });
-    m.bindPopup(`<ul>${evs.map((e) => `<li><a class="pop" href="/e/${esc(e.id)}" data-id="${esc(e.id)}">${esc(e.title)}</a><span class="pm">${esc(shortWhen(e))}, ${esc(e.city)}${e.status === "expected" ? ", expected" : ""}</span></li>`).join("")}</ul>`);
+    const icon = L.divIcon({ className: "", html: `<div class="pin${exact ? "" : " rough"} ${evClasses(lead).replace(/\bpast\b/, "")}">${evs.length > 1 ? evs.length : ""}</div>`, iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -10] });
+    const m = L.marker([lat, lng], { icon, title: evs.map((e) => e.title).join(", "), keyboard: true, zIndexOffset: exact ? 500 : 0 });
+    const name = (place || "").replace(/\s*\([^)]*\)/g, "");
+    const line = [address && address.startsWith(name) ? "" : name, address].filter(Boolean).join(", ");
+    const spot = exact
+      ? `<p class="spot">${esc(line)}${line ? " · " : ""}<a href="${esc(mapsUrl({ venue: place, address, geo: "exact", lat, lng }))}" rel="noopener" target="_blank">Directions</a></p>`
+      : `<p class="spot">Exact spot not posted. This pin is on the town.</p>`;
+    m.bindPopup(`<ul>${evs.map((e) => `<li><a class="pop" href="/e/${esc(e.id)}" data-id="${esc(e.id)}">${esc(e.title)}</a><span class="pm">${esc(shortWhen(e))}, ${esc(e.city)}${e.status === "expected" ? ", expected" : ""}</span></li>`).join("")}</ul>${spot}`);
     pins.addLayer(m);
     bounds.push([lat, lng]);
   }
   if (bounds.length) map.fitBounds(bounds, { padding: [40, 40], maxZoom: 9 });
-  $("#map-note").textContent = `${list.length} event${list.length === 1 ? "" : "s"} in ${monthLabel(S.month)}.${noPin ? ` ${noPin} without a mapped location.` : ""} Pins sit on the town, not the exact spot.`;
+  $("#map-note").textContent = `${list.length} event${list.length === 1 ? "" : "s"} in ${monthLabel(S.month)}.${noPin ? ` ${noPin} without a mapped location.` : ""} Solid pins are the exact spot.${rough ? ` See-through ones are on the town, because the spot isn't posted (${rough}).` : ""}`;
 }

@@ -341,9 +341,13 @@ input[type="checkbox"], input[type="radio"] { min-height: 0; accent-color: var(-
 }
 .pin.gr { box-shadow: 0 0 0 3px var(--accent), 0 2px 6px rgba(0,0,0,.45); }
 .pin.expected { background: #ddd; border-style: dashed; }
+.pin.rough { opacity: 0.62; border-style: dashed; }
+.mapbox .leaflet-popup-content .spot { margin: 8px 0 0; font-size: 0.85rem; color: var(--ink-2); }
+.mapbox .leaflet-popup-content .spot a { color: var(--accent-text); }
+.event .spots { margin: 6px 0 0; padding-left: 1.1em; font-size: 0.95rem; }
 .leaflet-container { font: inherit; background: var(--cell); }
 :root[data-theme="dark"] .mapbox .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.88) saturate(0.55); }
-.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--bg-2); color: var(--ink); border-radius: var(--radius); }
+.mapbox .leaflet-popup-content-wrapper, .mapbox .leaflet-popup-tip { background: var(--bg-2); color: var(--ink); border-radius: var(--radius); }
 .leaflet-popup-content { margin: 10px 12px; min-width: 210px; }
 .leaflet-popup-content ul { list-style: none; margin: 0; padding: 0; }
 .leaflet-popup-content li + li { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }

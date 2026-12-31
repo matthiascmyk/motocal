@@ -115,7 +115,13 @@ Follow the shape of the existing entries in `events.json`. Notes:
 - `id`: the series slug plus the start date, like `born-free-2027-06-26`. Never reuse an id for a different event. An id is the listing's web address (`/e/<id>`), so keep it when the date moves. If you ever do replace a listing with a new id, list the old one in `formerIds: ["old-id"]` and the site forwards the old address. Never do this for a takedown: removed events should stay gone.
 - `series`: a stable slug shared by every instance of a recurring event.
 - Dates are `YYYY-MM-DD`, times `HH:MM` 24-hour, all Pacific. If the organizer uses a label like "doors at 10", normalize the time and keep the label in `timeNote`. Runs: `startTime` is kickstands-up; put the meetup time in `timeNote`.
-- `lat`/`lng`: the town's coordinates to 3 decimals (`geo: "city"`). Never pin a private address.
+- **Pins (Matthias, 2026-12-31: "laser precise").** Every event with a posted spot gets that exact spot: `geo: "exact"`, `lat`/`lng` to 5 decimals, and the street address in `address`. Look for the address on the organizer's or venue's own page when the listing only names the place. Clubhouses are the exception: never their address or an exact pin (ground rules above), so they stay on the town. Then:
+  - `node scripts/find-pin.mjs "Venue name" "street address, town, CA zip"` checks OpenStreetMap and the Census and says which spot to use. A bare house number that both agree on can still be off (they often share one street estimate), so prefer the result that is the venue itself or a mapped building.
+  - Big places (fairgrounds, campgrounds, tracks, parks): pin the venue, not its mailing address.
+  - No street address (desert races, OHV areas): use the coordinates in the organizer's own map link (`curl -sSL -o /dev/null -w '%{url_effective}' <link>`; the spot is after `!3d` and `!4d`).
+  - One listing at several places (a chain's bike night): `spots: [{ name, address, lat, lng }]`, one per place.
+  - Spot not posted, or handed out by DM: the town to 3 decimals with `geo: "city"`. The map shows those see-through. Never guess a spot, and never copy last year's as this year's. When the spot is announced, switch to `exact`.
+  - Never pin a private home, even when a listing prints the address: use the town.
 - `free`: true only if it's free to attend.
 - `sources`: every page the details came from, each `{ url, label, kind }` with kind organizer, instagram, aggregator, news, venue, sponsor or community.
 - `summary`: your own words, 1 to 2 sentences.
