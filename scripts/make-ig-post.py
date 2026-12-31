@@ -1,16 +1,19 @@
-"""Builds Moto Cal's two regular Instagram posts for @motocal69 (Matthias's rules, 2026-12-15):
+"""Builds Moto Cal's two regular Instagram handoffs for @motocal69 (Matthias's rules, 2026-12-15 and 2026-12-31):
 
-  weekend   goes out Friday morning: "This weekend", the 15 hottest events Friday to Sunday on the flyer,
-            the rest listed in the caption
-  week      goes out Sunday evening: "This week", the 10 hottest events Monday to Friday
+  weekend   Friday morning, "This weekend": Friday to Sunday
+  week      Sunday evening, "This week": Monday to Friday
+
+Each makes a story image (9:16: the 15 or 10 hottest events and "+ N more on website") and, for the regular
+swipe post, one image per day with every event, plus its caption. Matthias posts them by hand; pushing posts nothing.
 
   python scripts/make-ig-post.py weekend --list              everything in range, hottest first, with ids
-  python scripts/make-ig-post.py weekend --picks picks.json  build it from chosen events
-  python scripts/make-ig-post.py weekend                     build it from the automatic ranking (the backup)
+  python scripts/make-ig-post.py weekend --picks picks.json --names names.json
+  python scripts/make-ig-post.py weekend                     automatic ranking, no short names
 
-picks.json is a list of { "id": "...", "short": "name for the flyer" } ("short" is optional; about 30
-characters reads best). Writes public/social/<key>.jpg and scout/ig/<key>.json, where <key> is
-weekend-<friday> or week-<monday>. Matthias posts them by hand; pushing the .json posts nothing (since 2026-12-30).
+picks.json (the story) is a list of { "id": "...", "short": "name for the image" }; names.json is
+{ "id": "short name" } for the other events, which only show on the day slides. About 30 characters reads best;
+a title that already fits needs none. Writes public/social/<key>-story.jpg, public/social/<key>-1-fri.jpg and so on,
+and scout/ig/<key>.json, where <key> is weekend-<friday> or week-<monday>.
 """
 import argparse, json, re, sys, urllib.request
 from datetime import date, datetime, time, timedelta
@@ -26,6 +29,7 @@ GOLD, BONE, DIM, RULE, BG = (217, 162, 31), (242, 232, 204), (182, 170, 143), (5
 HASHTAGS = "#choppers #californiamotorcycles #motorcycleevents #bikenight #socalriders #norcalriders #motorcyclelife"
 CAPTION_MAX, MENTIONS_MAX = 2200, 20  # Instagram refuses a post over either one
 COUNT = {"weekend": 15, "week": 10}
+SLIDE_MAX = 18
 HEADLINE = {"weekend": "THIS WEEKEND", "week": "THIS WEEK"}
 
 
@@ -138,7 +142,7 @@ def dates(first, last):
     return f"{first:%b} {first.day}–{last.day}" if first.month == last.month else f"{first:%b} {first.day}–{last:%b} {last.day}"
 
 
-def draw(kind, first, last, picks, more, where, out):
+def draw(kind, first, last, picks, foot, out, story=False, biggest=104):
     W, H = 1080, 1350
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
@@ -171,7 +175,7 @@ def draw(kind, first, last, picks, more, where, out):
     # The list: one gold block per day, its events beside it.
     days = [(day, [e for e in picks if e["day"] == day]) for day in sorted({e["day"] for e in picks})]
     top, bottom, gap = 262, 1172, 14
-    row = min(104, (bottom - top - gap * (len(days) - 1)) / len(picks))
+    row = min(biggest, (bottom - top - gap * (len(days) - 1)) / len(picks))
     two_line = row >= 76
     y = top + max(0, (bottom - top - gap * (len(days) - 1) - row * len(picks)) / 3)
     bw = 128
@@ -213,55 +217,42 @@ def draw(kind, first, last, picks, more, where, out):
         y += h + gap
 
     d.line([L, 1188, Rt, 1188], fill=GOLD, width=3)
-    d.text((L, 1244), (f"+ {more} more {where}" if more else "Every kind of bike").upper(), font=F(36), fill=BONE, anchor="lm")
+    d.text((L, 1244), foot.upper(), font=F(36), fill=BONE, anchor="lm")
     d.text((L, 1285), "FULL CALENDAR + MAP", font=F(24), fill=DIM, anchor="lm")
     d.text((Rt, 1250), "MOTOCAL.CO", font=F(88), fill=GOLD, anchor="rm")
+    if story:  # 9:16. Instagram's own buttons cover the top and bottom, so the flyer sits in the clear middle.
+        tall = Image.new("RGB", (W, 1920), BG)
+        tall.paste(im, (0, (1920 - H) // 2))
+        im = tall
     out.parent.mkdir(parents=True, exist_ok=True)
     im.save(out, quality=92)
 
 
-def caption(kind, first, last, picks, rest):
-    # The poster compares this first line with what's already on the account, so it has to stay unique per post.
+def slides(events):
+    """The full list, one slide per day (a day too long to read on one slide gets split)."""
+    out = []
+    for day in sorted({e["day"] for e in events}):
+        evs = sorted((e for e in events if e["day"] == day), key=by_time)
+        n = -(-len(evs) // SLIDE_MAX)
+        size = -(-len(evs) // n)
+        out += [(day, evs[i:i + size]) for i in range(0, len(evs), size)]
+    return out
+
+
+def caption(kind, first, last, events, pages):
     top = f"This {kind} in California 🏍️ ({dates(first, last)})"
+    days = "Friday to Sunday" if kind == "weekend" else "Monday to Friday"
+    body = ["", f"{len(events)} event{'s' if len(events) != 1 else ''}, {days}." + (" Swipe for each day." if pages > 1 else "")]
+    handle = lambda e: (e.get("organizerInstagram") or "").strip().lstrip("@").lower()
+    hosts = list(dict.fromkeys(h for h in map(handle, sorted(events, key=lambda e: -e["heat"])) if h))[:MENTIONS_MAX]
+    if hosts:
+        more = any(handle(e) not in hosts for e in events)
+        body += ["", "Hosted by: " + " ".join(f"@{h}" for h in hosts) + (" and more" if more else "")]
     tail = ["", "Details change, so check with the organizer before you ride out. Full calendar and map at motocal.co (link in bio). "
             "Know a run we're missing? Submit it at motocal.co/submit", "", HASHTAGS]
-    size = lambda lines: len("\n".join(lines).encode("utf-16-le")) // 2  # Instagram counts an emoji as two
-    handle = lambda e: (e.get("organizerInstagram") or "").strip().lstrip("@").lower()
-
-    def listing(evs, tagged, room):
-        """Events under their days, with the organizer's handle. None if they don't all fit."""
-        lines, day = [], None
-        for e in sorted(evs, key=by_time):
-            if e["day"] != day:
-                day = e["day"]
-                lines.append(f"{day:%a} {day.month}/{day.day}".upper())
-            h = handle(e)
-            at = f" @{h}" if h and (h in tagged or len(tagged) < MENTIONS_MAX) else ""
-            tagged = tagged | {h} if at else tagged
-            lines.append(f"• {plain(e['title'])}, " + ", ".join(x for x in [e.get("city"), clock(e.get("startTime"))] if x) + at)
-        return lines if size(lines) <= room else None
-
-    if kind == "week":
-        body = ["", *listing(picks, set(), CAPTION_MAX)]
-        if rest:
-            body.append(f"+ {len(rest)} more on the calendar.")
-    else:
-        hosts = list(dict.fromkeys(h for h in map(handle, sorted(picks, key=by_time)) if h))
-        body, end = [], ["", "On the flyer: " + " ".join(f"@{h}" for h in hosts)] if hosts else []
-        if rest:
-            intro = ["", "The big ones are on the flyer. Also going on:", ""]
-            room = CAPTION_MAX - size([top, *intro, *end, *tail]) - 40
-            # Over the limit, the smallest events drop off, so it never loses all of Sunday.
-            keep = sorted(rest, key=lambda e: -e["heat"])
-            while keep and not listing(keep, set(hosts), room):
-                keep.pop()
-            body = [*intro, *(listing(keep, set(hosts), room) if keep else [])]
-            if len(rest) > len(keep):
-                body.append(f"+ {len(rest) - len(keep)} more on the calendar.")
-        body += end
-    text = [top, *body, *tail]
-    assert size(text) <= CAPTION_MAX, f"caption is {size(text)} characters"
-    return "\n".join(text)
+    text = "\n".join([top, *body, *tail])
+    assert len(text.encode("utf-16-le")) // 2 <= CAPTION_MAX, "caption is too long"  # Instagram counts an emoji as two
+    return text
 
 
 def main():
@@ -269,6 +260,7 @@ def main():
     ap.add_argument("kind", choices=["weekend", "week"])
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--picks", help="json file: [{id, short?}]")
+    ap.add_argument("--names", help="json file: { id: short name } for events on the day slides that aren't picks")
     ap.add_argument("--today", type=date.fromisoformat, default=datetime.now(PT).date())
     ap.add_argument("--out", type=Path, default=ROOT, help="write under this folder instead of the repo (previews)")
     a = ap.parse_args()
@@ -292,22 +284,29 @@ def main():
         if len(picks) < min(COUNT[a.kind], len(events)):
             sys.exit(f"{len(picks)} picks; this post takes at least {min(COUNT[a.kind], len(events))}")
         if len(picks) > COUNT[a.kind] + 3:
-            sys.exit(f"{len(picks)} picks won't fit on the flyer; {COUNT[a.kind] + 3} at most")
+            sys.exit(f"{len(picks)} picks won't fit on the story; {COUNT[a.kind] + 3} at most")
     else:
         picks = choose(events, COUNT[a.kind])
     picks.sort(key=by_time)
-    rest = [e for e in events if e["id"] not in {p["id"] for p in picks}]
-    key = f"{a.kind}-{first}"
-    text = caption(a.kind, first, last, picks, rest)
-    where = "on the calendar" if "more on the calendar." in text else "in the caption"
-    draw(a.kind, first, last, picks, len(rest), where, a.out / f"public/social/{key}.jpg")
+    key, social = f"{a.kind}-{first}", a.out / "public/social"
+    more = len(events) - len(picks)
+    draw(a.kind, first, last, picks, f"+ {more} more on website" if more else "Every kind of bike", social / f"{key}-story.jpg", story=True)
+    names = {**(json.loads(Path(a.names).read_text()) if a.names else {}), **{p["id"]: p["short"] for p in picks if p.get("short")}}
+    pages, files = slides([{**e, "short": names.get(e["id"])} for e in events]), []
+    for old in social.glob(f"{key}-[0-9]*.jpg"):
+        old.unlink()
+    for i, (day, evs) in enumerate(pages, 1):
+        foot = "Every kind of bike" if i == len(pages) else f"Swipe for {'more' if pages[i][0] == day else f'{pages[i][0]:%A}'}"
+        files.append(f"{key}-{i}-{day:%a}.jpg".lower())
+        draw(a.kind, first, last, evs, foot, social / files[-1], biggest=190)
+    text = caption(a.kind, first, last, events, len(pages))
     opens, closes = window(a.kind, first)
-    post = {"key": key, "image": f"{key}.jpg", "notBefore": opens, "notAfter": closes, "pickedBy": "scout" if a.picks else "automatic",
+    post = {"key": key, "story": f"{key}-story.jpg", "slides": files, "notBefore": opens, "notAfter": closes, "pickedBy": "scout" if a.picks else "automatic",
             "picks": [p["id"] for p in picks], "caption": text, "posted": None}
     f = a.out / f"scout/ig/{key}.json"
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps({"key": key, "count": len(events), "onFlyer": len(picks), "file": str(f), "captionLength": len(post["caption"])}))
+    print(json.dumps({"key": key, "count": len(events), "onStory": len(picks), "slides": files, "file": str(f), "captionLength": len(post["caption"])}))
 
 
 if __name__ == "__main__":
