@@ -66,6 +66,15 @@ export function bindEventActions(root) {
     b.setAttribute("aria-pressed", saved.has(b.dataset.id) ? "true" : "false");
     b.textContent = saved.has(b.dataset.id) ? "Saved" : "Save";
   }
+  const mine = goingSet();
+  for (const b of $$('[data-act="going"]', root)) {
+    const on = mine.has(b.dataset.id);
+    b.setAttribute("aria-pressed", String(on)); b.textContent = on ? "You're going" : "I'm going";
+    goingCounts().then((c) => paintGoingLine(root, b.dataset.id, c[b.dataset.id] || 0));
+  }
+  fillWeather(root);
+  bindForms(root);
+  for (const d of $$("details.addcal", root)) d.addEventListener("click", (e) => { if (e.target.closest(".addcal-menu a")) d.open = false; });
   root.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-act]");
     if (!b || !root.contains(b)) return;
@@ -89,6 +98,32 @@ export function bindEventActions(root) {
         const how = await shareStory(ev, typeLabel(ev, meta), b.dataset.url);
         if (how === "downloaded") toast("Story card saved. Post it from your photos.");
       } catch { toast("Couldn't make the card. Try again."); }
+      finally { b.disabled = false; }
+    }
+    if (b.dataset.act === "going") {
+      const on = b.getAttribute("aria-pressed") !== "true";
+      b.disabled = true;
+      try {
+        const n = await setGoing(b.dataset.id, on);
+        b.setAttribute("aria-pressed", String(on));
+        b.textContent = on ? "You're going" : "I'm going";
+        paintGoingLine(root, b.dataset.id, n);
+        if (on) toast("See you there");
+      } catch { toast("That didn't go through. Try again."); }
+      finally { b.disabled = false; }
+      return;
+    }
+    // On a phone, Share makes the story card (flyer-style image plus the link); elsewhere it shares or copies the link.
+    if (b.dataset.act === "share" && b.dataset.story === "1" && matchMedia("(pointer: coarse)").matches) {
+      b.disabled = true;
+      try {
+        const [{ shareStory }, events, meta, { typeLabel }] = await Promise.all([import("./story.js"), getEvents(), getMeta(), import("./render.js")]);
+        const ev = (events.events || events).find((x) => x.id === b.dataset.id);
+        if (!ev) throw new Error("gone");
+        const how = await shareStory(ev, typeLabel(ev, meta), b.dataset.url);
+        if (how === "downloaded") toast("Story card saved. Post it from your photos.");
+        return;
+      } catch { /* fall through to a plain link share */ }
       finally { b.disabled = false; }
     }
     if (b.dataset.act === "share") {
@@ -117,6 +152,113 @@ export function bindEventActions(root) {
       } catch (err) {
         msg.className = "form-msg err"; msg.textContent = err.message || "That didn't go through. Try again.";
       } finally { btn.disabled = false; }
+    });
+  }
+}
+
+// ---------- going (one tap, no account; one vote per browser) ----------
+const VOTER_KEY = "motocal.voter", GOING_KEY = "motocal.going";
+function voter() {
+  try {
+    let v = localStorage.getItem(VOTER_KEY);
+    if (!v) { v = Array.from(crypto.getRandomValues(new Uint8Array(12)), (x) => x.toString(16).padStart(2, "0")).join(""); localStorage.setItem(VOTER_KEY, v); }
+    return v;
+  } catch { return ""; }
+}
+function goingSet() { try { return new Set(JSON.parse(localStorage.getItem(GOING_KEY) || "[]")); } catch { return new Set(); } }
+let countsPromise;
+export function goingCounts() {
+  countsPromise ||= fetch("/api/going").then((r) => (r.ok ? r.json() : { counts: {} })).then((j) => j.counts || {}).catch(() => ({}));
+  return countsPromise;
+}
+async function setGoing(id, on) {
+  const r = await fetch("/api/going", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id, on, voter: voter() }) });
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || "no");
+  const s = goingSet(); if (on) s.add(id); else s.delete(id);
+  try { localStorage.setItem(GOING_KEY, JSON.stringify([...s])); } catch {}
+  return j.count || 0;
+}
+function paintGoingLine(root, id, n) {
+  const line = $(`[data-going-line="${CSS.escape(id)}"]`, root);
+  if (!line) return;
+  line.hidden = !n;
+  line.textContent = n === 1 ? "1 rider going" : `${n} riders going`;
+}
+
+// ---------- weather (events in the next 7 days) ----------
+async function fillWeather(root) {
+  for (const p of $$("[data-wx]", root)) {
+    try {
+      const r = await fetch(`/api/weather?lat=${p.dataset.lat}&lng=${p.dataset.lng}&date=${p.dataset.date}`);
+      const w = await r.json();
+      if (!w.ok) continue;
+      const rain = w.rain >= 50;
+      p.innerHTML = `<b>Forecast:</b> ${esc(w.summary)}, high ${Math.round(w.hi)}°F, low ${Math.round(w.lo)}°F, ${w.rain}% chance of rain.${rain && p.dataset.ride === "1" ? ` <strong class="wx-warn">Rain likely: check with the organizer before you ride out.</strong>` : ""}`;
+      p.classList.toggle("wet", rain);
+      p.hidden = false;
+    } catch {}
+  }
+}
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// ---------- flyer uploads and listing claims ----------
+async function shrink(file) {
+  const img = await createImageBitmap(file);
+  const k = Math.min(1, 1600 / Math.max(img.width, img.height));
+  const c = document.createElement("canvas"); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+  return c.toDataURL("image/jpeg", 0.85);
+}
+function bindForms(root) {
+  for (const form of $$(".flyer-form", root)) {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const msg = $(".form-msg", form), btn = $('button[type="submit"]', form), file = form.flyer.files[0];
+      if (!file) { msg.textContent = "Pick a photo of the flyer first."; return; }
+      btn.disabled = true; msg.className = "form-msg"; msg.textContent = "Sending...";
+      try {
+        const image = await shrink(file);
+        const r = await fetch("/api/flyer", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ eventId: form.dataset.id, image, contact: form.contact.value }) });
+        const j = await r.json();
+        if (!j.ok) throw new Error(j.error);
+        msg.textContent = "Got it, thanks. It goes up once we've checked it."; form.reset();
+      } catch (err) { msg.className = "form-msg err"; msg.textContent = err.message || "That didn't go through. Try again."; }
+      finally { btn.disabled = false; }
+    });
+  }
+  for (const form of $$(".claim-form", root)) {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const msg = $(".form-msg", form), btn = $('button[type="submit"]', form);
+      const fd = Object.fromEntries(new FormData(form));
+      btn.disabled = true; msg.className = "form-msg"; msg.textContent = "Sending...";
+      try {
+        const r = await fetch("/api/claim", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ eventId: form.dataset.id, ...fd }) });
+        const j = await r.json();
+        if (!j.ok) throw new Error(j.error);
+        msg.textContent = "Thanks. We'll check and get back to you by email."; form.reset();
+      } catch (err) { msg.className = "form-msg err"; msg.textContent = err.message || "That didn't go through. Try again."; }
+      finally { btn.disabled = false; }
+    });
+  }
+}
+function bindSignups() {
+  for (const form of $$(".signup-form")) {
+    if (form.dataset.bound) continue; form.dataset.bound = "1";
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const msg = $(".form-msg", form), btn = $('button[type="submit"]', form);
+      if (!form.email.value || !form.email.checkValidity()) { msg.className = "form-msg err"; msg.textContent = "That email doesn't look right."; return; }
+      btn.disabled = true; msg.className = "form-msg"; msg.textContent = "Signing you up...";
+      try {
+        const r = await fetch("/api/subscribe", { method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ email: form.email.value, region: form.region.value, company: form.company.value, from: form.dataset.where }) });
+        const j = await r.json();
+        if (!j.ok) throw new Error(j.error);
+        msg.textContent = "You're on the list. Look for it Thursday evenings."; form.reset();
+      } catch (err) { msg.className = "form-msg err"; msg.textContent = err.message || "That didn't go through. Try again."; }
+      finally { btn.disabled = false; }
     });
   }
 }
@@ -180,6 +322,7 @@ function initGallery() {
 
 export function initChrome() {
   initGate();
+  bindSignups();
   initGallery();
   const toggle = $(".theme-toggle");
   if (toggle) {

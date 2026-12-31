@@ -1,16 +1,19 @@
-// The home page: this weekend's flyer, the month grid (dots on phones), the map, filters and the event sheet.
-import { $, $$, getMeta, getEvents, savedSet, bindEventActions, initChrome } from "./ui.js";
+// The home page (list first since Dec 31, 2026): what's on this weekend / next 7 / next 30 days, the month grid (dots on
+// phones), the map, the Where / Near me / Filters / search controls and the event sheet.
+import { $, $$, getMeta, getEvents, savedSet, bindEventActions, initChrome, goingCounts } from "./ui.js";
 import {
   esc, todayPacific, monthLabel, shortWhen, isPast, readFilters, filtersToParams, matches, sortEvents,
-  eventDetailHTML, eventPins, mapsUrl, toISO, evClasses as classesFor, rowHTML as row, monthBounds, monthGridHTML, dayListHTML, weekendFlyer,
+  eventDetailHTML, eventPins, mapsUrl, toISO, evClasses as classesFor, rowHTML as row, monthBounds, monthGridHTML, dayListHTML,
+  listHTML, countsLine, rangeLabel, inRange,
 } from "./render.js";
 
-const S = { meta: null, all: [], byId: new Map(), f: null, month: "", view: "month", day: null, today: todayPacific(), saved: savedSet() };
+const LOC_KEY = "motocal.loc", WHERE_KEY = "motocal.where";
+const S = { meta: null, all: [], byId: new Map(), f: null, month: "", view: "list", range: "7", day: null, today: todayPacific(), saved: savedSet(), loc: null, going: {} };
 let map = null, tiles = null, pins = null, leafletReady = null;
 
 init().catch((err) => {
   console.error(err);
-  const w = $("#weeks");
+  const w = $("#list-view");
   if (w) w.innerHTML = `<p class="loading">The calendar didn't load. Refresh to try again.</p>`;
 });
 
@@ -18,7 +21,13 @@ async function init() {
   initChrome();
   const p = new URLSearchParams(location.search);
   S.f = readFilters(p);
-  S.view = p.get("view") === "map" ? "map" : "month";
+  S.view = p.get("view") === "map" ? "map" : p.get("view") === "month" ? "month" : "list";
+  S.range = ["weekend", "7", "30"].includes(p.get("when")) ? p.get("when") : "7";
+  // Where you picked last time, unless the link says otherwise.
+  if (!p.has("area") && !p.has("region")) {
+    try { const w = localStorage.getItem(WHERE_KEY) || ""; if (w.startsWith("a:")) S.f.areas = [w.slice(2)]; else if (w.startsWith("r:")) S.f.regions = [w.slice(2)]; } catch {}
+  }
+  try { const l = JSON.parse(localStorage.getItem(LOC_KEY) || "null"); if (l && typeof l.lat === "number") S.loc = l; } catch {}
   S.month = /^\d{4}-\d{2}$/.test(p.get("m") || "") ? p.get("m") : S.today.slice(0, 7);
   S.day = /^\d{4}-\d{2}-\d{2}$/.test(p.get("d") || "") ? p.get("d") : null;
   const [meta, data] = await Promise.all([getMeta(), getEvents()]);
@@ -27,9 +36,9 @@ async function init() {
   S.byId = new Map(S.all.map((e) => [e.id, e]));
   buildFilters();
   buildLegend();
-  renderWeekend();
   render();
   bindControls();
+  goingCounts().then((g) => { S.going = g; if (S.view === "list") renderList(); }).catch(() => {});
   const open = p.get("e");
   if (open && S.byId.has(open)) openEvent(open);
   document.addEventListener("savedchange", () => { S.saved = savedSet(); if (S.f.saved) render(); });
@@ -56,7 +65,8 @@ function siteUrl() { return /motocal\.co$/.test(location.hostname) ? "https://mo
 function syncURL() {
   const p = new URLSearchParams();
   if (S.month !== S.today.slice(0, 7)) p.set("m", S.month);
-  if (S.view === "map") p.set("view", "map");
+  if (S.view !== "list") p.set("view", S.view);
+  if (S.view !== "month" && S.range !== "7") p.set("when", S.range);
   filtersToParams(S.f, p);
   if (S.day && S.day.slice(0, 7) === S.month && S.day !== defaultDay()) p.set("d", S.day);
   const open = new URLSearchParams(location.search).get("e");
@@ -68,18 +78,24 @@ function syncURL() {
 // ---------------------------------------------------------------- render
 function render() {
   if (!S.day || S.day.slice(0, 7) !== S.month) S.day = defaultDay();
-  $("#month-title").textContent = monthLabel(S.month);
-  $("#v-month").setAttribute("aria-pressed", String(S.view === "month"));
-  $("#v-map").setAttribute("aria-pressed", String(S.view === "map"));
+  $("#wo-title").textContent = S.view === "month" ? "Calendar" : rangeLabel(S.range);
+  $("#wo-counts").textContent = countsLine(visible(), S.today);
+  for (const a of $$(".wo-tabs a")) {
+    const on = S.view === "month" ? a.dataset.when === "month" : a.dataset.when === S.range;
+    if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+  }
   for (const a of $$(".nav a")) {
-    const on = (a.dataset.nav === "map" && S.view === "map") || (a.dataset.nav === "calendar" && S.view === "month");
+    const on = (a.dataset.nav === "map" && S.view === "map") || (a.dataset.nav === "calendar" && S.view !== "map");
     if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   }
+  $("#month-title").textContent = monthLabel(S.month);
+  $("#list-view").hidden = S.view !== "list";
   $("#month-view").hidden = S.view !== "month";
   $("#map-view").hidden = S.view !== "map";
   renderFilterState();
-  if (S.view === "month") renderMonth(); else renderMap();
-  renderList();
+  if (S.view === "month") { renderMonth(); renderDay(); }
+  else if (S.view === "map") renderMap();
+  else renderList();
   syncURL();
 }
 
@@ -89,80 +105,78 @@ function renderMonth() {
 
 const rowHTML = (e) => row(e, S.meta, { today: S.today });
 
+// The main list (or search results); the month view's day list is renderDay.
 function renderList() {
-  const box = $("#daylist");
+  const box = $("#list-view");
   if (S.f.q) {
     const all = visible();
     const up = all.filter((e) => !isPast(e, S.today));
     const past = all.length - up.length;
-    box.innerHTML = `<h2>Matches for “${esc(S.f.q)}”</h2>
+    box.innerHTML = `<h2 class="list-h">Matches for “${esc(S.f.q)}”</h2>
       ${up.length ? `<ul class="rows">${up.slice(0, 60).map((e) => rowHTML(e)).join("")}</ul>` : `<p class="empty">Nothing coming up matches that.</p>`}
       ${past ? `<p class="empty">${past} past event${past > 1 ? "s" : ""} also match. <a href="/archive?q=${encodeURIComponent(S.f.q)}">See them in the archive</a>.</p>` : ""}`;
     return;
   }
-  if (S.view === "map") {
-    const list = visible().filter((e) => e.start <= monthEnd() && (e.end || e.start) >= monthStart());
-    box.innerHTML = `<h2>${esc(monthLabel(S.month))}</h2>${list.length ? `<ul class="rows">${list.map((e) => rowHTML(e)).join("")}</ul>` : `<p class="empty">Nothing this month matches your filters.</p>`}`;
-    return;
-  }
-  box.innerHTML = dayListHTML(visible(), S.day, S.meta, S.today);
+  box.innerHTML = listHTML(visible(), S.meta, { range: S.range, today: S.today, loc: S.loc, going: S.going });
 }
-
-// ---------------------------------------------------------------- this weekend (the flyer up top)
-function renderWeekend() {
-  const { title, sub, tabs } = weekendFlyer(S.all, S.meta, S.today);
-  $("#weekend-h").textContent = title;
-  $("#weekend-sub").textContent = sub;
-  const box = $("#weekend-tabs");
-  if (tabs) box.innerHTML = tabs;
-  else box.outerHTML = `<p class="flyer-empty">Nothing grassroots on the books yet. Know of a run, a swap or a parking-lot show? <a href="/submit">Put it up</a>.</p>`;
-}
+function renderDay() { $("#daylist").innerHTML = dayListHTML(visible(), S.day, S.meta, S.today); }
 
 // ---------------------------------------------------------------- filters
+function whereOptions() {
+  const { meta } = S;
+  const areas = (meta.areas || []).map((a) => `<option value="a:${a.id}">${esc(a.label)}</option>`).join("");
+  const regions = meta.regions.map((r) => `<option value="r:${r.id}">${esc(r.label)}</option>`).join("");
+  return `<option value="">Everywhere</option><optgroup label="Areas">${areas}</optgroup><optgroup label="Regions">${regions}</optgroup>`;
+}
+function whereValue() {
+  const f = S.f;
+  if (f.areas.length === 1 && !f.regions.length) return `a:${f.areas[0]}`;
+  if (f.regions.length === 1 && !f.areas.length) return `r:${f.regions[0]}`;
+  return "";
+}
 function buildFilters() {
   const { meta } = S;
-  const typeGroups = meta.families.map((f) => `<h3>${esc(f.label)}</h3>` + meta.types.filter((t) => t.family === f.id)
+  const typeGroups = meta.families.map((f) => `<h4>${esc(f.label)}</h4>` + meta.types.filter((t) => t.family === f.id)
     .map((t) => `<label><input type="checkbox" name="type" value="${t.id}"> ${esc(t.label)}</label>`).join("")).join("");
-  const regions = meta.regions.map((r) => `<label><input type="checkbox" name="region" value="${r.id}"> ${esc(r.label)}</label>`).join("");
   const tags = meta.tags.filter((t) => t.id !== "free").map((t) => `<label><input type="checkbox" name="tags" value="${t.id}"> ${esc(t.label)}</label>`).join("");
-  const pick = (id, label, body) => `<details class="pick" id="pick-${id}"><summary>${label}</summary><div class="pick-panel" data-key="${id}">${body}
-    <div class="panel-foot"><button type="button" class="linkish" data-clear="${id}">Clear</button><button type="button" class="linkish" data-close>Done</button></div></div></details>`;
-  const areas = (meta.areas || []).map((a) => `<label title="${esc(a.about || "")}"><input type="checkbox" name="area" value="${a.id}"><span>${esc(a.label)}</span></label>`).join("");
   $("#filters").innerHTML = `
-    ${areas ? `<div class="areas" role="group" aria-label="Quick areas">${areas}</div>` : ""}
-    ${pick("type", "Type", typeGroups)}
-    ${pick("region", "Region", regions)}
-    ${pick("tags", "Tags", tags)}
-    <button type="button" class="chip" id="f-free" aria-pressed="false">Free</button>
-    <button type="button" class="chip gr-chip" id="f-gr" aria-pressed="false">Grassroots</button>
-    <button type="button" class="chip" id="f-saved" aria-pressed="false">Saved</button>
-    <label class="search"><span class="visually-hidden">Search events</span><input type="search" id="f-q" placeholder="Search runs, towns, shops" autocomplete="off" enterkeyhint="search"></label>
+    <label class="where"><span class="visually-hidden">Where</span><select id="f-where">${whereOptions()}</select></label>
+    <button type="button" class="chip" id="f-near" aria-pressed="false">Near me</button>
+    <details class="pick" id="pick-more"><summary>Filters</summary><div class="pick-panel wide">
+      <div class="pick-toggles">
+        <label><input type="checkbox" id="f-free"> Free</label>
+        <label><input type="checkbox" id="f-gr"> Grassroots</label>
+        <label><input type="checkbox" id="f-saved"> Saved</label>
+      </div>
+      <div class="pick-cols"><div><h3 class="pick-h">Type</h3>${typeGroups}</div><div><h3 class="pick-h">Tags</h3>${tags}</div></div>
+      <div class="panel-foot"><button type="button" class="linkish" data-clear="more">Clear</button><button type="button" class="linkish" data-close>Done</button></div>
+    </div></details>
+    <label class="search"><span class="visually-hidden">Search events</span><input type="search" id="f-q" placeholder="Search rides, towns, shops" autocomplete="off" enterkeyhint="search"></label>
     <p class="filter-note" id="filter-note"></p>`;
 }
 
 function renderFilterState() {
   const f = S.f;
-  for (const key of ["type", "region", "tags"]) {
-    const vals = key === "type" ? f.types : key === "region" ? f.regions : f.tags;
-    for (const c of $$(`#pick-${key} input`)) c.checked = vals.includes(c.value);
-    const d = $(`#pick-${key}`);
-    d.classList.toggle("on", vals.length > 0);
-    $("summary", d).textContent = vals.length ? `${key === "type" ? "Type" : key === "region" ? "Region" : "Tags"} (${vals.length})` : key === "type" ? "Type" : key === "region" ? "Region" : "Tags";
-  }
-  for (const c of $$('#filters .areas input')) c.checked = f.areas.includes(c.value);
-  $("#f-free").setAttribute("aria-pressed", String(f.free));
-  $("#f-gr").setAttribute("aria-pressed", String(f.gr));
-  $("#f-saved").setAttribute("aria-pressed", String(f.saved));
+  for (const c of $$('#pick-more input[name="type"]')) c.checked = f.types.includes(c.value);
+  for (const c of $$('#pick-more input[name="tags"]')) c.checked = f.tags.includes(c.value);
+  $("#f-free").checked = f.free; $("#f-gr").checked = f.gr; $("#f-saved").checked = f.saved;
+  const n = f.types.length + f.tags.length + (f.free ? 1 : 0) + (f.gr ? 1 : 0) + (f.saved ? 1 : 0);
+  const d = $("#pick-more");
+  d.classList.toggle("on", n > 0);
+  $("summary", d).textContent = n ? `Filters (${n})` : "Filters";
+  const w = $("#f-where"); const wv = whereValue();
+  w.value = [...w.options].some((o) => o.value === wv) ? wv : "";
+  w.classList.toggle("on", !!wv);
+  $("#f-near").setAttribute("aria-pressed", String(!!S.loc));
   const q = $("#f-q");
   if (document.activeElement !== q) q.value = f.q;
-  const active = f.types.length || f.regions.length || f.areas.length || f.tags.length || f.free || f.gr || f.saved || f.q;
-  const n = visible().filter((e) => e.start <= monthEnd() && (e.end || e.start) >= monthStart()).length;
+  const active = n || wv || f.q || f.regions.length > 1 || f.areas.length > 1;
   const feed = new URLSearchParams();
   filtersToParams({ ...f, saved: false }, feed);
   const feedUrl = `webcal://${location.host}/feed.ics${feed.toString() ? `?${feed}` : ""}`;
   $("#filter-note").innerHTML = active
-    ? `${n} event${n === 1 ? "" : "s"} in ${esc(monthLabel(S.month))} match. <button type="button" class="linkish" id="clear-all">Clear filters</button>. <a href="${esc(feedUrl)}">Subscribe to this view</a> in your calendar app.`
-    : `<a href="${esc(feedUrl)}">Subscribe</a> to the whole calendar in Google, Apple or Outlook. Filter it first to subscribe to just your region or the swaps.`;
+    ? `<button type="button" class="linkish" id="clear-all">Clear filters</button> · <a href="${esc(feedUrl)}">Add this view to your calendar</a>`
+    : `<a href="${esc(feedUrl)}">Add the whole calendar</a> to Google, Apple or Outlook.`;
   if (f.saved && !S.saved.size) $("#filter-note").insertAdjacentHTML("beforeend", " You haven't saved anything yet. Open an event and tap Save.");
 }
 
@@ -170,12 +184,17 @@ function bindControls() {
   $("#prev").addEventListener("click", () => { shiftMonth(-1); S.day = null; render(); });
   $("#next").addEventListener("click", () => { shiftMonth(1); S.day = null; render(); });
   $("#today").addEventListener("click", () => { S.month = S.today.slice(0, 7); S.day = S.today; render(); });
-  $("#v-month").addEventListener("click", () => { S.view = "month"; render(); });
-  $("#v-map").addEventListener("click", () => { S.view = "map"; render(); });
+  for (const a of $$(".wo-tabs a")) a.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    if (a.dataset.when === "month") S.view = "month";
+    else { S.range = a.dataset.when; if (S.view === "month") S.view = "list"; }
+    render();
+  });
   const nav = $('.nav a[data-nav="map"]');
   if (nav) nav.addEventListener("click", (e) => { e.preventDefault(); S.view = "map"; render(); $("#map-view").scrollIntoView({ block: "start", behavior: "smooth" }); });
   const navCal = $('.nav a[data-nav="calendar"]');
-  if (navCal) navCal.addEventListener("click", (e) => { e.preventDefault(); S.view = "month"; render(); });
+  if (navCal) navCal.addEventListener("click", (e) => { e.preventDefault(); S.view = "list"; render(); });
 
   $("#weeks").addEventListener("click", (e) => {
     const b = e.target.closest("button.day, button.more");
@@ -189,8 +208,18 @@ function bindControls() {
   const filters = $("#filters");
   filters.addEventListener("change", (e) => {
     const c = e.target;
+    if (c.id === "f-where") {
+      S.f.areas = []; S.f.regions = [];
+      if (c.value.startsWith("a:")) S.f.areas = [c.value.slice(2)];
+      if (c.value.startsWith("r:")) S.f.regions = [c.value.slice(2)];
+      try { localStorage.setItem(WHERE_KEY, c.value); } catch {}
+      render(); return;
+    }
+    if (c.id === "f-free") { S.f.free = c.checked; render(); return; }
+    if (c.id === "f-gr") { S.f.gr = c.checked; render(); return; }
+    if (c.id === "f-saved") { S.f.saved = c.checked; render(); return; }
     if (c.type !== "checkbox") return;
-    const key = c.name === "type" ? "types" : c.name === "region" ? "regions" : c.name === "area" ? "areas" : "tags";
+    const key = c.name === "type" ? "types" : "tags";
     const set = new Set(S.f[key]);
     if (c.checked) set.add(c.value); else set.delete(c.value);
     S.f[key] = [...set];
@@ -198,11 +227,9 @@ function bindControls() {
   });
   filters.addEventListener("click", (e) => {
     const t = e.target;
-    if (t.id === "f-free") { S.f.free = !S.f.free; render(); }
-    if (t.id === "f-gr") { S.f.gr = !S.f.gr; render(); }
-    if (t.id === "f-saved") { S.f.saved = !S.f.saved; render(); }
-    if (t.id === "clear-all") { S.f = readFilters(new URLSearchParams()); render(); }
-    if (t.dataset.clear) { const k = t.dataset.clear === "type" ? "types" : t.dataset.clear === "region" ? "regions" : "tags"; S.f[k] = []; render(); }
+    if (t.id === "f-near") { nearMe(); return; }
+    if (t.id === "clear-all") { S.f = readFilters(new URLSearchParams()); try { localStorage.removeItem(WHERE_KEY); } catch {} render(); }
+    if (t.dataset.clear === "more") { S.f.types = []; S.f.tags = []; S.f.free = S.f.gr = S.f.saved = false; render(); }
     if (t.hasAttribute("data-close")) t.closest("details").open = false;
   });
   let qTimer;
@@ -245,6 +272,19 @@ function buildLegend() {
     + `<li><span class="sw gr"></span>Orange edge: grassroots</li><li><span class="sw ex"></span>Dashed: expected, date not announced</li>`;
 }
 
+// ---------------------------------------------------------------- near me
+// Your location stays in this browser (rounded to about a kilometer) and only sets the miles on each listing.
+function nearMe() {
+  if (S.loc) { S.loc = null; try { localStorage.removeItem(LOC_KEY); } catch {} render(); return; }
+  if (!navigator.geolocation) { alert("This browser can't share your location."); return; }
+  const b = $("#f-near"); b.textContent = "Finding you…";
+  navigator.geolocation.getCurrentPosition((pos) => {
+    S.loc = { lat: Math.round(pos.coords.latitude * 100) / 100, lng: Math.round(pos.coords.longitude * 100) / 100 };
+    try { localStorage.setItem(LOC_KEY, JSON.stringify(S.loc)); } catch {}
+    b.textContent = "Near me"; render();
+  }, () => { b.textContent = "Near me"; alert("Couldn't get your location. Pick your area from the list instead."); }, { maximumAge: 6e5, timeout: 10000 });
+}
+
 // ---------------------------------------------------------------- map
 function loadLeaflet() {
   if (leafletReady) return leafletReady;
@@ -272,7 +312,7 @@ async function renderMap() {
   }
   setTimeout(() => map.invalidateSize(), 0);
   pins.clearLayers();
-  const list = visible().filter((e) => e.start <= monthEnd() && (e.end || e.start) >= monthStart());
+  const list = visible().filter((e) => inRange(e, S.range, S.today));
   const groups = new Map();
   let noPin = 0, rough = 0;
   for (const e of list) {
@@ -300,5 +340,5 @@ async function renderMap() {
     bounds.push([lat, lng]);
   }
   if (bounds.length) map.fitBounds(bounds, { padding: [40, 40], maxZoom: 9 });
-  $("#map-note").textContent = `${list.length} event${list.length === 1 ? "" : "s"} in ${monthLabel(S.month)}.${noPin ? ` ${noPin} without a mapped location.` : ""} Solid pins are the exact spot.${rough ? ` See-through ones are on the town, because the spot isn't posted (${rough}).` : ""}`;
+  $("#map-note").textContent = `${list.length} event${list.length === 1 ? "" : "s"}, ${rangeLabel(S.range).toLowerCase()}.${noPin ? ` ${noPin} without a mapped location.` : ""} Solid pins are the exact spot.${rough ? ` See-through ones are on the town, because the spot isn't posted (${rough}).` : ""}`;
 }

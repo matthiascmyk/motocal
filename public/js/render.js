@@ -162,29 +162,54 @@ export function eventDetailHTML(ev, meta, opt = {}) {
   }).join("");
 
   return `<article class="event fam-${fam}${ev.grassroots ? " gr" : ""} st-${esc(ev.status || "confirmed")}${past ? " past" : ""}" data-id="${esc(ev.id)}">
-  <p class="kind"><span class="swatch" aria-hidden="true"></span>${esc(typeLabel(ev, meta))}${ev.grassroots ? `<span class="gr-mark">Grassroots</span>` : ""}</p>
+  <p class="kind"><span class="swatch" aria-hidden="true"></span>${esc(typeLabel(ev, meta))}${ev.grassroots ? `<span class="gr-mark">Grassroots</span>` : ""}${ev.claimed ? `<span class="claimed-mark">From the organizer</span>` : ""}</p>
   <${H} class="title">${esc(ev.title)}</${H}>
   <p class="when"><span>${esc(dateRangeText(ev))}</span><span>${esc(timeText(ev))}</span></p>
+  ${st ? `<p class="status ${st.cls}"><strong>${esc(st.label)}.</strong> ${esc(st.text)}</p>` : ""}
+  ${past ? `<p class="status past-note">This one already happened.</p>` : ""}
+  ${flyer}
   ${ev.timeNote ? `<p class="note">${esc(ev.timeNote)}</p>` : ""}
   ${where.length ? `<p class="where">${esc(where.join(", "))}</p>` : ""}
   ${ev.spots && ev.spots.length ? `<ul class="spots">${ev.spots.map((s) => `<li><a href="${esc(mapsUrl({ venue: s.name, address: s.address }))}" rel="noopener" target="_blank">${esc(s.name)}</a>, ${esc(s.address)}</li>`).join("")}</ul>` : ""}
-  ${st ? `<p class="status ${st.cls}"><strong>${esc(st.label)}.</strong> ${esc(st.text)}</p>` : ""}
-  ${past ? `<p class="status past-note">This one already happened.</p>` : ""}
   <div class="actions">
+    ${past || ev.status === "cancelled" || ev.status === "expected" ? "" : `<button class="btn going" type="button" data-act="going" data-id="${esc(ev.id)}" aria-pressed="false">I'm going</button>`}
+    ${ev.status === "expected" || ev.status === "cancelled" ? "" : `<details class="addcal"><summary class="btn">Add to calendar</summary><div class="addcal-menu">
+      <a href="${esc(gcalUrl(ev, site))}" rel="noopener" target="_blank">Google Calendar</a>
+      <a href="/e/${esc(ev.id)}.ics">Apple or Outlook</a></div></details>`}
     ${ev.spots && ev.spots.length ? "" : `<a class="btn" href="${esc(mapsUrl(ev))}" rel="noopener" target="_blank">Directions</a>`}
-    ${ev.status === "expected" || ev.status === "cancelled" ? "" : `<a class="btn" href="${esc(gcalUrl(ev, site))}" rel="noopener" target="_blank">Google Calendar</a>
-    <a class="btn" href="/e/${esc(ev.id)}.ics">Apple / Outlook</a>`}
-    <button class="btn" type="button" data-act="share" data-url="${esc(`${site}/e/${ev.id}`)}" data-title="${esc(ev.title)}">Share</button>
-    ${ev.status === "cancelled" ? "" : `<button class="btn" type="button" data-act="story" data-id="${esc(ev.id)}" data-url="${esc(`${site}/e/${ev.id}`)}">Story card</button>`}
+    <button class="btn" type="button" data-act="share" data-id="${esc(ev.id)}" data-story="${ev.status === "cancelled" ? "0" : "1"}" data-url="${esc(`${site}/e/${ev.id}`)}" data-title="${esc(ev.title)}">Share</button>
     <button class="btn save" type="button" data-act="save" data-id="${esc(ev.id)}" aria-pressed="false">Save</button>
     <button class="btn admin-only" type="button" data-act="edit" data-id="${esc(ev.id)}">Edit</button>
   </div>
-  ${flyer}
+  <p class="going-line" data-going-line="${esc(ev.id)}" hidden></p>
+  ${weatherSlot(ev, today)}
   ${ev.summary ? `<p class="summary">${esc(ev.summary)}</p>` : ""}
   ${facts.length ? `<dl class="facts">${facts.join("")}</dl>` : ""}
   <p class="verified">Checked ${esc(shortDate(ev.lastVerified || ev.start))}, ${esc(String(parseISO(ev.lastVerified || ev.start).y))}${ev.verifiedVia ? `, from ${esc(lowerFirst(ev.verifiedVia))}` : ""}.</p>
   ${partnerCredit(ev)}
   ${sources ? `<details class="sources"><summary>Sources</summary><ul>${sources}</ul></details>` : ""}
+  ${!past && !ev.flyer && !ev.instagramPost && ev.status !== "cancelled" ? `<details class="sendflyer">
+    <summary>Got the flyer? Send it in</summary>
+    <form class="flyer-form" data-id="${esc(ev.id)}">
+      <p>A photo or screenshot of the official flyer. It goes up once we've checked it.</p>
+      <input type="file" name="flyer" accept="image/*" required>
+      <label class="field">Email or Instagram, if you want credit <input name="contact" maxlength="200"></label>
+      <button class="btn primary" type="submit">Send the flyer</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </details>` : ""}
+  ${past ? "" : `<details class="claim">
+    <summary>Run this event? Claim the listing</summary>
+    <form class="claim-form" data-id="${esc(ev.id)}">
+      <p>Organizers who claim a listing get a "From the organizer" badge on it, and their fixes go to the front of the line.</p>
+      <label class="field">Your name <input name="name" required maxlength="100"></label>
+      <label class="field">Your role <input name="role" maxlength="100" placeholder="Organizer, club officer, shop owner"></label>
+      <label class="field">Email <input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+      <label class="field">Instagram or website that shows you run it <input name="proof" maxlength="300"></label>
+      <button class="btn primary" type="submit">Claim it</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </details>`}
   <details class="report">
     <summary>Report a problem or ask for removal</summary>
     <form class="report-form" data-id="${esc(ev.id)}">
@@ -354,7 +379,7 @@ export function weekendRange(today) {
 // This weekend, the flyer up top: the grassroots events.
 export function weekendFlyer(events, meta, today) {
   const { fri, sun } = weekendRange(today);
-  const live = (e) => e.grassroots && e.status !== "cancelled" && (e.end || e.start) >= today;
+  const live = (e) => e.grassroots && e.status !== "cancelled" && e.status !== "expected" && (e.end || e.start) >= today;
   let list = events.filter((e) => live(e) && e.start <= sun && (e.end || e.start) >= fri);
   let title = "This weekend", sub = `Grassroots, ${dayName(fri, true)} ${shortDate(fri)} to ${dayName(sun, true)} ${shortDate(sun)}`;
   if (!list.length) {
@@ -405,4 +430,77 @@ function partnerCredit(ev) {
   const logoHTML = logos.map((p) => `<a class="pc-logo pc-${p.cls}" href="${esc(p.url)}" rel="noopener" target="_blank"><img src="${esc(p.logo)}" alt="${esc(p.name)}" width="${p.w}" height="${p.h}" loading="lazy"></a>`).join("");
   const names = [...logos.map((p) => esc(p.name)), ...others];
   return `<p class="partner-credit"><span class="pc-label">Listed with help from ${names.join(", ")}</span>${logoHTML ? `<span class="pc-logos">${logoHTML}</span>` : ""}</p>`;
+}
+
+// ---------- the list-first home page (Matthias, Dec 31, 2026) ----------
+// Ranges: "weekend" (Fri-Sun), "7" (today + 6), "30" (today + 29). Expected (undated) events stay out of these lists.
+export function rangeBounds(range, today) {
+  if (range === "weekend") { const { fri, sun } = weekendRange(today); return { from: fri < today ? today : fri, to: sun }; }
+  return { from: today, to: addDays(today, (range === "30" ? 30 : 7) - 1) };
+}
+export function rangeLabel(range) { return range === "weekend" ? "This weekend" : range === "30" ? "Next 30 days" : "Next 7 days"; }
+export function inRange(e, range, today) {
+  if (e.status === "expected") return false;
+  const { from, to } = rangeBounds(range, today);
+  return e.start <= to && (e.end || e.start) >= from;
+}
+export function relDay(d, today) {
+  const n = daysBetween(today, d);
+  const base = `${dayName(d, true)} ${shortDate(d)}`;
+  return n === 0 ? `Today, ${base}` : n === 1 ? `Tomorrow, ${base}` : base;
+}
+export function miles(a, b) {
+  const R = 3958.8, toR = (x) => (x * Math.PI) / 180;
+  const dLat = toR(b.lat - a.lat), dLng = toR(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toR(a.lat)) * Math.cos(toR(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function thumbUrl(e) {
+  const u = safeUrl(e.flyer);
+  return u && e.flyerVerified ? u : null;
+}
+export function cardHTML(e, meta, { today, loc = null, going = 0, day = null }) {
+  const multi = e.end && e.end !== e.start;
+  const when = e.startTime && (!multi || day === e.start) ? fmtTime(e.startTime) : multi ? `${shortDate(e.start)}–${shortDate(e.end)}` : "All day";
+  const st = e.status === "cancelled" ? `<span class="badge bad">Cancelled</span>` : e.status === "postponed" ? `<span class="badge bad">Postponed</span>`
+    : e.status === "changed" && statusNote(e, today) ? `<span class="badge chg">Changed</span>` : "";
+  let far = "";
+  if (loc && typeof e.lat === "number") { const mi = miles(loc, e); far = ` · ${mi < 10 ? mi.toFixed(1) : Math.round(mi)} mi`; }
+  const img = thumbUrl(e);
+  return `<li><a class="ecard ${evClasses(e, meta, today)}" href="/e/${esc(e.id)}" data-id="${esc(e.id)}">
+    ${img ? `<img class="c-thumb" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="c-thumb none" aria-hidden="true"><span>${esc(typeShort(e, meta))}</span></span>`}
+    <span class="c-body">
+      <span class="c-meta"><b>${esc(when)}</b> · ${esc(typeShort(e, meta))} · ${esc(e.city)}${esc(far)}</span>
+      <span class="c-title">${esc(e.title)}</span>
+      <span class="c-tags">${st}${e.grassroots ? `<span class="badge gr">Grassroots</span>` : ""}${going > 0 ? `<span class="badge go" data-going="${esc(e.id)}">${going} going</span>` : `<span class="badge go" data-going="${esc(e.id)}" hidden></span>`}</span>
+    </span>
+  </a></li>`;
+}
+// The list, grouped by day. A multi-day event shows on its first day in range only.
+export function listHTML(events, meta, { range, today, loc = null, going = {} }) {
+  const { from, to } = rangeBounds(range, today);
+  const list = events.filter((e) => inRange(e, range, today)).sort(sortEvents);
+  if (!list.length) return `<p class="empty">Nothing listed for ${esc(rangeLabel(range).toLowerCase())} yet. Know of something? <a href="/submit">Put it up</a>.</p>`;
+  const byDay = new Map();
+  for (const e of list) { const d = e.start < from ? from : e.start; if (!byDay.has(d)) byDay.set(d, []); byDay.get(d).push(e); }
+  let out = "";
+  for (const d of [...byDay.keys()].sort()) {
+    if (d > to) continue;
+    out += `<section class="lday"><h3>${esc(relDay(d, today))}</h3><ul class="ecards">${byDay.get(d).map((e) => cardHTML(e, meta, { today, loc, going: going[e.id] || 0, day: d })).join("")}</ul></section>`;
+  }
+  return out;
+}
+export function countsLine(events, today) {
+  const n = (r) => events.filter((e) => inRange(e, r, today) && e.status !== "cancelled").length;
+  const towns = new Set(events.filter((e) => inRange(e, "30", today)).map((e) => e.city)).size;
+  return `${n("weekend")} this weekend · ${n("7")} in the next 7 days · ${n("30")} in the next 30 days, in ${towns} towns`;
+}
+
+// Weather on the event page: events in the next 7 days with a place on the map. ui.js fills it from /api/weather.
+export function weatherSlot(ev, today) {
+  if (typeof ev.lat !== "number" || ev.status === "cancelled" || ev.status === "expected") return "";
+  const n = daysBetween(today, ev.start);
+  if (n < 0 || n > 6) return "";
+  const ride = ["run", "charity-run", "campout"].includes(ev.type);
+  return `<p class="wx" data-wx data-lat="${ev.lat}" data-lng="${ev.lng}" data-date="${ev.start}" data-ride="${ride ? 1 : 0}" hidden></p>`;
 }

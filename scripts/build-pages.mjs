@@ -1,7 +1,7 @@
 // Writes the static pages in public/ from the shared chrome in src/chrome.js.
 // Run after editing this file or src/chrome.js:  node scripts/build-pages.mjs
 import { writeFileSync } from "node:fs";
-import { head, masthead, footer, ASSET_V } from "../src/chrome.js";
+import { head, masthead, footer, signupHTML, ASSET_V } from "../src/chrome.js";
 
 const v = ASSET_V;
 const mod = (name) => `<script type="module" src="/js/${name}.js?v=${v}"></script>`;
@@ -34,45 +34,45 @@ page({
   extraHead: `<script type="application/ld+json">${JSON.stringify(SITE_LD)}</script>\n`,
   body: `<main id="main" class="wrap">
   <h1 class="visually-hidden">Moto Cal: California motorcycle events calendar</h1>
-  <section class="weekend" aria-labelledby="weekend-h">
-    <div class="flyer-sheet">
+  <section class="whatson" aria-labelledby="wo-title">
+    <div class="flyer-sheet wo-sheet">
       <div class="flyer-head">
-        <h2 id="weekend-h">${slot("weekend-h", "This weekend")}</h2>
-        <p id="weekend-sub">${slot("weekend-sub", "")}</p>
+        <h2 id="wo-title">${slot("wo-title", "Next 7 days")}</h2>
+        <p id="wo-counts">${slot("wo-counts", "")}</p>
         <a class="flyer-more" href="/submit">Got one? Put it up</a>
       </div>
-      <div class="tabs" id="weekend-tabs">${slot("weekend-tabs", `<p class="loading">Loading the weekend...</p>`)}</div>
-    </div>
-  </section>
-
-  <section aria-labelledby="month-title">
-    <div class="cal-head">
-      <h2 class="month-title" id="month-title" aria-live="polite">${slot("month-title", "&nbsp;")}</h2>
-      <div class="month-nav">
-        <button class="icon-btn" id="prev" type="button" aria-label="Previous month">&#8249;</button>
-        <button class="icon-btn" id="today" type="button">Today</button>
-        <button class="icon-btn" id="next" type="button" aria-label="Next month">&#8250;</button>
-      </div>
-      <div class="views" role="group" aria-label="View">
-        <button id="v-month" type="button" aria-pressed="true">Month</button>
-        <button id="v-map" type="button" aria-pressed="false">Map</button>
-      </div>
+      <nav class="wo-tabs" aria-label="When">
+        <a href="/?when=weekend" data-when="weekend"><span class="lg">This </span>Weekend</a>
+        <a href="/" data-when="7" aria-current="true"><span class="lg">Next </span>7 days</a>
+        <a href="/?when=30" data-when="30"><span class="lg">Next </span>30 days</a>
+        <a href="/?view=month" data-when="month">Month</a>
+      </nav>
     </div>
     <div class="filters" id="filters"></div>
-    <div id="month-view">
+    <div id="list-view">${slot("list", `<p class="loading">Loading what's on...</p>`)}</div>
+    <div id="month-view" hidden>
+      <div class="cal-head">
+        <h2 class="month-title" id="month-title" aria-live="polite">${slot("month-title", "&nbsp;")}</h2>
+        <div class="month-nav">
+          <button class="icon-btn" id="prev" type="button" aria-label="Previous month">&#8249;</button>
+          <button class="icon-btn" id="today" type="button">Today</button>
+          <button class="icon-btn" id="next" type="button" aria-label="Next month">&#8250;</button>
+        </div>
+      </div>
       <div class="cal">
         <div class="dow" aria-hidden="true">${DOW}</div>
-        <div id="weeks">${slot("weeks", `<p class="loading">Loading the calendar...</p>`)}</div>
+        <div id="weeks"><p class="loading">Loading the calendar...</p></div>
       </div>
       <ul class="legend" id="legend" aria-label="Key"></ul>
+      <section class="daylist" id="daylist" aria-live="polite"></section>
     </div>
     <div id="map-view" hidden>
-      <div class="mapbox" id="map" role="region" aria-label="Map of this month's events"></div>
+      <div class="mapbox" id="map" role="region" aria-label="Map of events"></div>
       <p class="map-note" id="map-note"></p>
     </div>
-    <section class="daylist" id="daylist" aria-live="polite">${slot("daylist", "")}</section>
-    <noscript><p>Changing months and filtering need JavaScript. You can still <a href="/events">browse every month</a> or <a href="/feed.ics">subscribe to the calendar feed</a>.</p></noscript>
+    <noscript><p>Changing dates and filtering need JavaScript. You can still <a href="/events">browse every month</a> or <a href="/feed.ics">subscribe to the calendar feed</a>.</p></noscript>
   </section>
+  ${signupHTML("home")}
 </main>
 <dialog class="sheet" id="event-dialog" aria-label="Event details">
   <button class="icon-btn sheet-close" id="dlg-close" type="button" aria-label="Close">&#10005;</button>
@@ -173,9 +173,9 @@ page({
     <p>California, events within about two hours of the state line, and Baja runs. Pick a region in the filters to narrow it down.</p>
 
     <h2>How events get on</h2>
-    <p>A scout runs every morning. It reads organizer websites, the Instagram accounts of shops, clubs, builders and promoters, and the big event calendars, then checks what it finds. An event shows up once it's confirmed: on the organizer's own post or page, or by two independent sources. Anything shakier stays off.</p>
+    <p>A scout runs every other morning, with a quick check of each weekend on Saturday and Sunday. It reads organizer websites, the Instagram accounts of shops, clubs, builders and promoters, and the big event calendars. An event goes up once one source shows it with a date: the organizer's post or page, a ticket page, a news story, a flyer or a listing site. Every event page names its sources, and each listing gets checked again as it gets close. Cancellations and changes show up in red.</p>
     <p>Anyone can <a href="/submit">send an event in</a>. Submissions get checked against the flyer or the organizer's page before they go up.</p>
-    <p>Dashed entries are <b>expected</b>: events that happen every year whose new date isn't announced yet. They turn solid once the organizer posts the date.</p>
+    <p>Dashed entries in the month view are <b>expected</b>: events that happen every year whose new date isn't announced yet. They stay out of the weekend and next-7-days lists, and turn solid once the date is posted.</p>
 
     <h2>What grassroots means here</h2>
     <p>Hosted by a small shop or a club, free or under $20, a ride-in or parking-lot show, no corporate title sponsor. Grassroots events get the orange edge on the calendar. The big sponsored shows stay neutral.</p>
@@ -195,9 +195,16 @@ page({
       <li><b>Just one region or type</b>: set the filters on the calendar, then use “Subscribe to this view”.</li>
     </ul>
 
-    <h2>Organizers</h2>
-    <p>Want your event on? <a href="/submit">Send it in</a>. Something wrong, or want it taken down? Use “Report a problem” at the bottom of its page. Takedown requests hide the listing right away while we confirm. For anything else, DM <a href="https://www.instagram.com/motocal69/" rel="noopener" target="_blank">@motocal69</a>.</p>
-    <p>Flyers appear with credit and a link back. Instagram flyers show through Instagram's own embed, not copied.</p>
+    <h2 id="organizers">Organizers</h2>
+    <p>Want your event on? <a href="/submit">Send it in</a>. Already listed? Open its page and use <b>Claim the listing</b>: claimed listings get a "From the organizer" badge, and your fixes go to the front of the line. Something wrong, or want it taken down? Use “Report a problem” at the bottom of its page. Takedown requests hide the listing right away while we confirm. For anything else, DM <a href="https://www.instagram.com/motocal69/" rel="noopener" target="_blank">@motocal69</a>.</p>
+    <p>Flyers appear with credit and a link back. Instagram flyers show through Instagram's own embed, not copied. Got a flyer we don't have? Send it from the event's page.</p>
+    <h3>Put Moto Cal on your site or counter</h3>
+    <p class="badge-demo"><a href="https://motocal.co/" rel="noopener" target="_blank"><img src="/img/badge-on-motocal.svg" alt="Find us on Moto Cal" width="220" height="64"></a></p>
+    <p>The badge, for your website (copy this):</p>
+    <div class="feed-box"><input readonly aria-label="Badge code" value='&lt;a href="https://motocal.co/"&gt;&lt;img src="https://motocal.co/img/badge-on-motocal.svg" alt="Find us on Moto Cal" width="220" height="64"&gt;&lt;/a&gt;'></div>
+    <p>Your next events, always current, for your website. Swap in your Instagram handle:</p>
+    <div class="feed-box"><input readonly aria-label="Widget code" value='&lt;iframe src="https://motocal.co/embed?ig=yourhandle" width="320" height="360" style="border:0" title="Our next events on Moto Cal"&gt;&lt;/iframe&gt;'></div>
+    <p>And for the counter: print the <a href="/qr">QR cards</a>.</p>
 
     <h2 id="partners">Partners</h2>
     <p>Moto Cal gets a big assist from other riders' calendars, especially Adam's SoCal Moto Calendar (run by Adam's Sport Chief) and Rippin'. Every listing that came from one of them says so on its page, with a link back. Check them out for even more rides and meets.</p>
@@ -327,6 +334,11 @@ page({
     <p><button class="btn" type="button" id="logout">Sign out</button></p>
     <div class="admin-grid">
       <section><h2 class="display">Waiting (<span id="n-waiting">0</span>)</h2><div id="subs"></div></section>
+      <section id="ex-admin"><h2 class="display">Flyers, claims, email list</h2>
+        <h3>Flyers sent in (<span id="n-flyers">0</span>)</h3><p>Approve one and it shows on the event (only if the event has no flyer yet).</p><div id="ex-flyers"></div>
+        <h3>Listing claims (<span id="n-claims">0</span>)</h3><p>Approve and the listing shows "From the organizer". Check the proof first.</p><div id="ex-claims"></div>
+        <h3>Thursday email list</h3><p id="ex-subs">Loading…</p><p><button class="btn" type="button" id="ex-csv">Download the list (CSV)</button></p>
+      </section>
       <section><h2 class="display">Reports and removals (<span id="n-reports">0</span>)</h2><div id="reports"></div></section>
       <section><h2 class="display">Submitters</h2><div id="people"></div></section>
       <section><h2 class="display">Your edits</h2><p><button class="btn primary" type="button" id="add-event">Add an event</button></p><p>Events you added or changed on the site. Your changes win over the scout’s.</p><div id="my-edits"></div></section>

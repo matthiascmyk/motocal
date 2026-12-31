@@ -4,7 +4,7 @@
 import { esc } from "../public/js/render.js";
 import { PLACES, KINDS } from "./pages.js";
 
-export const ASSET_V = "20261231c"; // bump to bust browser caches for css/js
+export const ASSET_V = "20261231d"; // bump to bust browser caches for css/js
 
 export function head({ title, description, path = "/", image = "/img/og.png", noindex = false, extra = "" }) {
   const full = title ? `${title} | Moto Cal` : "California motorcycle events calendar | Moto Cal";
@@ -36,12 +36,11 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ""}<meta name="theme-co
 ${extra}</head>`;
 }
 
+// Four items so the nav fits a phone (Matthias, Dec 31, 2026). Board and Classifieds live in the footer as the Garage.
 const NAV = [
   ["calendar", "/", "Calendar"],
   ["map", "/?view=map", "Map"],
-  ["board", "/board", "Board"],
-  ["classifieds", "/board?view=classifieds", "Classifieds"],
-  ["submit", "/submit", "Submit an event"],
+  ["submit", "/submit", "Submit"],
   ["about", "/about", "About"],
 ];
 
@@ -53,14 +52,11 @@ export function masthead(active) {
       <img class="logo" src="/img/logo-160.png" width="56" height="80" alt="">
       <span class="wordmark">Moto Cal</span>
     </a>
-    <p class="tagline">ALL CALIFORNIA MOTORCYCLE RUNS, SWAPS, MEETS AND SHOWS, AND MAJOR US SHOWS AND RALLYS</p>
+    <p class="tagline">California motorcycle rides, swaps, meets and shows, plus the big rallies</p>
     <nav class="nav" aria-label="Site">
       ${NAV.map(([id, href, label]) => `<a href="${href}" data-nav="${id}"${id === active ? ' aria-current="page"' : ""}>${label}</a>`).join("\n      ")}
     </nav>
     <div class="mast-tools">
-      <button class="theme-toggle" type="button" aria-label="Switch to the light theme" title="Light or dark">
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
-      </button>
       <a class="chopper" href="https://totse.co/#ride" title="Outlaw Chopper: take it for a ride" aria-label="Play Outlaw Chopper on totse.co">
         <span class="sprite" aria-hidden="true"></span>
       </a>
@@ -82,6 +78,7 @@ export function footer() {
       <p><a href="/this-weekend">This weekend</a> ${KINDS.map((k) => `<a href="/${k.slug}">${k.label}</a>`).join(" ")}</p>
       <p>${PLACES.map((p) => `<a href="/${p.slug}">${p.label}</a>`).join(" ")} <a href="/events">Every month</a></p>
     </nav>
+    <p class="foot-garage"><b>Garage:</b> <a href="/board">Board</a> <a href="/board?view=classifieds">Classifieds</a></p>
     <ul class="foot-links">
       <li><a href="/archive">Past events</a></li>
       <li><a href="/poster">Printable poster</a></li>
@@ -89,6 +86,9 @@ export function footer() {
       <li><a href="/about#feeds">Calendar feeds</a></li>
       <li><a href="https://www.instagram.com/motocal69/" rel="noopener" target="_blank">Instagram</a></li>
       <li class="tip" hidden><a href="#" rel="noopener" target="_blank"><img src="/img/tipjar.png" alt="" width="26" height="32"> Tip jar</a></li>
+      <li><button class="theme-toggle" type="button" aria-label="Switch to the light theme" title="Light or dark">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+        <span>Light or dark</span></button></li>
     </ul>
   </div>
 </footer>
@@ -111,4 +111,32 @@ export function footer() {
     <p><button class="btn primary" type="submit">Open the review queue</button> <button class="btn" type="button" value="cancel" data-close>Cancel</button></p>
   </form>
 </dialog>`;
+}
+
+// The Thursday "This weekend" email signup (Matthias, Dec 31, 2026). Addresses are kept in D1; sending starts once an
+// email service is picked. public/js/ui.js wires the form up.
+export function signupHTML(where) {
+  return `<aside class="signup" aria-labelledby="su-h-${where}">
+  <h2 id="su-h-${where}">The weekend, in your inbox</h2>
+  <p>Every Thursday evening: what's on near you this weekend, plus anything cancelled. No spam, unsubscribe anytime.</p>
+  <form class="signup-form" data-where="${where}" novalidate>
+    <label class="visually-hidden" for="su-email-${where}">Email</label>
+    <input id="su-email-${where}" name="email" type="email" required maxlength="200" placeholder="you@email.com" autocomplete="email">
+    <label class="visually-hidden" for="su-region-${where}">Your area</label>
+    <select id="su-region-${where}" name="region">
+      <option value="all">All of California</option>
+      <option value="norcal">Northern California</option>
+      <option value="bay">Bay Area</option>
+      <option value="sac">Sacramento area</option>
+      <option value="central">Central Valley and Coast</option>
+      <option value="socal">Southern California</option>
+      <option value="la">LA, Ventura and OC</option>
+      <option value="ie">Inland Empire and desert</option>
+      <option value="sd">San Diego</option>
+    </select>
+    <div class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn primary" type="submit">Sign me up</button>
+    <p class="form-msg" role="status" aria-live="polite"></p>
+  </form>
+</aside>`;
 }

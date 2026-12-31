@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <rect x="1" y="1" width="218" height="62" rx="5" fill="#0c0b09" stroke="#d9a21f" stroke-width="2"/>
+  <rect x="1" y="1" width="218" height="6" rx="3" fill="#d9a21f"/>
+  <text x="16" y="29" fill="#ede5d3" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">FIND US ON</text>
+  <text x="16" y="52" fill="#d9a21f" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="900">Moto Cal</text>
+  <text x="204" y="52" fill="#8d8267" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end">motocal.co</text>
+</svg>

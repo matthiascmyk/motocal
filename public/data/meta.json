@@ -22,7 +22,7 @@
     },
     {
       "id": "hangouts",
-      "label": "Hangouts"
+      "label": "Meets"
     },
     {
       "id": "parties",
@@ -36,7 +36,7 @@
   "types": [
     {
       "id": "major-show",
-      "label": "Major show",
+      "label": "Show",
       "short": "Show",
       "family": "shows",
       "about": "Large ticketed custom show, invited builders"
@@ -57,15 +57,15 @@
     },
     {
       "id": "run",
-      "label": "Shakedown / run",
-      "short": "Run",
+      "label": "Ride",
+      "short": "Ride",
       "family": "rides",
       "about": "Group ride with a start and a destination"
     },
     {
       "id": "charity-run",
-      "label": "Charity / poker run",
-      "short": "Charity run",
+      "label": "Charity ride",
+      "short": "Charity ride",
       "family": "rides",
       "about": "Fundraiser ride with stops, toy runs"
     },
@@ -78,10 +78,10 @@
     },
     {
       "id": "bike-night",
-      "label": "Hangout / bike night",
-      "short": "Bike night",
+      "label": "Meet",
+      "short": "Meet",
       "family": "hangouts",
-      "about": "Recurring meetup at a bar, shop or spot"
+      "about": "Meetup at a bar, shop, cafe or spot: bike nights, breakfasts, coffee"
     },
     {
       "id": "shop-party",
@@ -99,21 +99,21 @@
     },
     {
       "id": "rally",
-      "label": "Rally / festival",
+      "label": "Rally",
       "short": "Rally",
       "family": "parties",
       "about": "Multi-day, big crowd, vendors, music"
     },
     {
       "id": "race",
-      "label": "Race / spectate",
+      "label": "Race",
       "short": "Race",
       "family": "spectate",
       "about": "Hooligan, flat track and vintage racing"
     },
     {
       "id": "art",
-      "label": "Art / film / zine",
+      "label": "Art & film",
       "short": "Art",
       "family": "spectate",
       "about": "Gallery show, screening, book or zine launch"

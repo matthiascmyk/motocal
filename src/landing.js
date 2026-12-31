@@ -125,6 +125,12 @@ ${footer()}
 const putItUp = `Know one we're missing? <a href="/submit">Put it up</a>.`;
 
 // ---------------------------------------------------------------- a place, a kind, or both
+// SoCal pages credit Adam's SoCal Moto Calendar, where many of their listings come from (Matthias, Dec 31, 2026).
+const SOCAL = new Set(["los-angeles", "orange-county", "inland-empire", "san-diego", "southern-california"]);
+const ADAM_STRIP = `<a class="adam-strip" href="https://adamssportchief.com/pages/socal-events" rel="noopener" target="_blank">
+      <img src="/img/partner-adams-240.webp" alt="" width="240" height="95" loading="lazy">
+      <span><b>SoCal via Adam's Sport Chief.</b> Many of these come from Adam's SoCal Moto Calendar. See his map for even more rides and meets.</span></a>`;
+
 export function browsePage(events, today, slug, sub) {
   const place = bySlug(PLACES, slug), kind = place ? (sub ? bySlug(KINDS, sub) : null) : bySlug(KINDS, slug);
   if ((!place && !kind) || (sub && !(place && kind))) return null;
@@ -158,7 +164,7 @@ export function browsePage(events, today, slug, sub) {
     description: fit([`${h1}${years ? ` for ${years}` : ""}${next ? `: ${count} coming up` : ""}.`, next && `Next: ${next.title}, ${shortWhen(next)}, ${next.city}.`, !place && kind.intro, "Dates, times and flyers."], 165),
     noindex: !!(place && kind) && list.length < MIN_COMBO,
     intro: `<p>${esc(about)}</p>
-    <p class="tally">${esc(tally)}${next ? ` Next: <a href="/e/${esc(next.id)}">${esc(next.title)}</a>, ${esc(shortWhen(next))} in ${esc(next.city)}.` : ` ${putItUp}`}</p>`,
+    <p class="tally">${esc(tally)}${next ? ` Next: <a href="/e/${esc(next.id)}">${esc(next.title)}</a>, ${esc(shortWhen(next))} in ${esc(next.city)}.` : ` ${putItUp}`}</p>${place && SOCAL.has(place.slug) ? ADAM_STRIP : ""}`,
     chipsHTML: chips(place && !kind ? `Kinds of events in ${place.inThe || place.label}` : kind && !place ? `${kind.label} by place` : "Wider", links),
     body: byMonth(list, today) + (far.length ? `\n  <section class="archive-month far"><h2>Outside California</h2>${rows(far, today)}</section>` : ""),
     foot: `<p class="browse-foot">${tools}${putItUp}</p>`,

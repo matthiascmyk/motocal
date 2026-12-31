@@ -248,7 +248,9 @@ def caption(kind, first, last, events, pages):
     if hosts:
         more = any(handle(e) not in hosts for e in events)
         body += ["", "Hosted by: " + " ".join(f"@{h}" for h in hosts) + (" and more" if more else "")]
-    tail = ["", "Details change, so check with the organizer before you ride out. Full calendar and map at motocal.co (link in bio). "
+    where = "motocal.co/this-weekend" if kind == "weekend" else "motocal.co"
+    tail = ["", f"Every listing, with times, meetups and cancellations: {where} (link in bio). "
+            "Details change, so check with the organizer before you ride out. "
             "Know a run we're missing? Submit it at motocal.co/submit", "", HASHTAGS]
     text = "\n".join([top, *body, *tail])
     assert len(text.encode("utf-16-le")) // 2 <= CAPTION_MAX, "caption is too long"  # Instagram counts an emoji as two

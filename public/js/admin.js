@@ -41,6 +41,7 @@ async function load() {
   let q;
   try { q = await api("queue"); } catch (err) { if (err.message !== "auth") showLogin(err.message); return; }
   $("#login").hidden = true; $("#queue").hidden = false;
+  loadExtras();
   $("#n-waiting").textContent = q.waiting.length;
   $("#subs").innerHTML = q.waiting.length ? q.waiting.map((s) => {
     const d = s.dates || {};
@@ -254,4 +255,36 @@ document.addEventListener("click", async (e) => {
     toast("Done.");
     loadBoard();
   } catch (err) { if (err.message !== "auth") toast(err.message); }
+});
+
+// ---------- flyers sent in, listing claims, the email list (Dec 31, 2026) ----------
+async function loadExtras() {
+  let x;
+  try { x = await api("extras"); } catch { return; }
+  $("#n-flyers").textContent = x.flyers.length;
+  $("#ex-flyers").innerHTML = x.flyers.length ? x.flyers.map((f) => `<article class="card" data-kind="flyer" data-id="${esc(f.id)}">
+      <p><a href="/e/${esc(f.event_id)}" target="_blank" rel="noopener">${esc(f.event_id)}</a>${f.contact ? `, from ${esc(f.contact)}` : ""}, ${esc(f.created_at.slice(0, 10))}</p>
+      <img src="${esc(f.data)}" alt="Flyer sent in" style="max-width:100%;max-height:420px;display:block;border:1px solid var(--line)">
+      <p class="row-btns"><button class="btn primary" type="button" data-ex="1">Approve</button><button class="btn" type="button" data-ex="0">Reject</button></p></article>`).join("") : "<p>Nothing waiting.</p>";
+  $("#n-claims").textContent = x.claims.length;
+  $("#ex-claims").innerHTML = x.claims.length ? x.claims.map((c) => `<article class="card" data-kind="claim" data-id="${esc(c.id)}">
+      <p><a href="/e/${esc(c.event_id)}" target="_blank" rel="noopener">${esc(c.event_id)}</a></p>
+      <dl class="kv"><dt>Name</dt><dd>${esc(c.name)}</dd><dt>Role</dt><dd>${esc(c.role || "")}</dd><dt>Email</dt><dd>${esc(c.email)}</dd><dt>Proof</dt><dd>${esc(c.proof || "")}</dd></dl>
+      <p class="row-btns"><button class="btn primary" type="button" data-ex="1">Approve</button><button class="btn" type="button" data-ex="0">Reject</button></p></article>`).join("") : "<p>Nothing waiting.</p>";
+  $("#ex-subs").textContent = `${x.subscribers} signed up` + (x.byRegion.length ? `: ${x.byRegion.map((r) => `${r.region} ${r.n}`).join(", ")}.` : ".") + " Sending starts once you pick an email service.";
+}
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-ex]");
+  if (b) {
+    const card = b.closest("[data-kind]");
+    b.disabled = true;
+    try { await api("extras", { kind: card.dataset.kind, id: card.dataset.id, approve: b.dataset.ex === "1" }); card.remove(); toast(b.dataset.ex === "1" ? "Approved" : "Rejected"); }
+    catch (err) { toast(err.message); b.disabled = false; }
+  }
+  if (e.target.id === "ex-csv") {
+    const r = await fetch("/api/admin/subscribers.csv", { headers: { authorization: `Bearer ${sessionStorage.getItem(KEY) || ""}` } });
+    if (!r.ok) { toast("Couldn't download the list."); return; }
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(await r.blob()), download: "motocal-subscribers.csv" });
+    document.body.append(a); a.click(); a.remove();
+  }
 });

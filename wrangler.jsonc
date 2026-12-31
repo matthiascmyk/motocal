@@ -17,7 +17,7 @@
     // Pages the Worker draws (src/pages.js lists the browse pages), plus the plain pages, so http:// and www. can be sent
     // to https://motocal.co. CSS, scripts, images and data skip the Worker. scripts/validate.mjs checks this list.
     "run_worker_first": [
-      "/api/*", "/e/*", "/feed.ics", "/sitemap.xml", "/board", "/board/", "/bp/*",
+      "/api/*", "/e/*", "/feed.ics", "/sitemap.xml", "/board", "/board/", "/bp/*", "/fu/*", "/embed", "/embed/",
       "/", "/about", "/submit", "/archive", "/poster", "/qr",
       "/this-weekend", "/this-weekend/", "/events", "/events/*",
       "/bay-area", "/bay-area/*", "/sacramento", "/sacramento/*", "/los-angeles", "/los-angeles/*", "/orange-county", "/orange-county/*",

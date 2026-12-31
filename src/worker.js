@@ -15,9 +15,10 @@
 import META from "../public/data/meta.json";
 import {
   esc, todayPacific, addDays, daysBetween, readFilters, matches, filterSummary, sortEvents,
-  eventDetailHTML, monthLabel, shortWhen, safeUrl, TZ, monthGridHTML, dayListHTML, weekendFlyer,
+  eventDetailHTML, monthLabel, shortWhen, safeUrl, TZ, monthGridHTML, dayListHTML, weekendFlyer, listHTML, countsLine,
 } from "../public/js/render.js";
-import { masthead, footer, ASSET_V } from "./chrome.js";
+import { masthead, footer, signupHTML, ASSET_V } from "./chrome.js";
+import { extrasApi, serveFlyer, extrasAdmin, embedPage, overlays, applyOverlays } from "./extras.js";
 import { browsePage, weekendPage, monthPage, hubPage, eventHead, eventCrumb, eventMore, browseURLs } from "./landing.js";
 export { PeanutGallery } from "./gallery.js";
 export { Passwords } from "./auth.js";
@@ -79,6 +80,8 @@ export default {
           events: async () => (await loadEvents(env, url)).events,
         });
       }
+      const ex = /^\/api\/(going|weather|flyer|claim|subscribe)$/.exec(p);
+      if (ex) return await extrasApi(request, env, url, ex[1], { json, bad, ipHash, sameOrigin, loadEvents: () => loadEvents(env, url) });
       if (p.startsWith("/api/admin/")) return await admin(request, env, url, p.slice("/api/admin/".length));
       if (p.startsWith("/api/")) return bad("Not found.", 404);
       if (p === "/feed.ics") return await feed(env, url);
@@ -86,10 +89,17 @@ export default {
       const bp = /^\/bp\/([a-z2-9]{16})$/.exec(p);
       if (bp) return await servePhoto(request, env, ctx, bp[1]);
       if (p === "/sitemap.xml") return await sitemap(env, url);
+      const fu = /^\/fu\/([a-f0-9]{16})$/.exec(p);
+      if (fu) return await serveFlyer(env, fu[1]);
+      if (p === "/embed" || p === "/embed/") {
+        const { events } = await loadEvents(env, url);
+        return new Response(embedPage(events, url, SITE), { headers: { "content-type": "text/html; charset=utf-8", ...BASE_HEADERS,
+          "content-security-policy": CSP.replace("frame-ancestors 'none'", "frame-ancestors *"), "cache-control": "public, max-age=300" } });
+      }
       const m = /^\/e\/([a-z0-9][a-z0-9-]{1,140})(\.ics)?\/?$/.exec(p);
       if (m) return await eventPage(env, url, m[1], !!m[2]);
       if (request.method === "GET" || request.method === "HEAD") {
-        if (p === "/" && !url.search) return await homePage(request, env, ctx, url);
+        if (p === "/") return await homePage(request, env, ctx, url);
         const b = /^\/([a-z-]+)(?:\/([a-z0-9-]+))?\/?$/.exec(p);
         if (b && !PLAIN_PAGES.has(b[1])) return await browse(env, ctx, url, b[1], b[2] || null);
       }
@@ -149,14 +159,14 @@ async function homePage(request, env, ctx, url) {
       const [res, { events }] = await Promise.all([env.ASSETS.fetch(new Request(new URL("/", url.origin))), loadEvents(env, url)]);
       if (!res.ok) throw new Error(`shell ${res.status}`);
       const today = todayPacific(), month = today.slice(0, 7);
-      const flyer = weekendFlyer(events, META, today);
       const slots = {
-        "weekend-h": esc(flyer.title), "weekend-sub": esc(flyer.sub), "weekend-tabs": flyer.tabs, "month-title": esc(monthLabel(month)),
-        weeks: monthGridHTML(events, month, META, { today, day: today }), daylist: dayListHTML(events, today, META, today),
+        "wo-title": "Next 7 days", "wo-counts": esc(countsLine(events, today)), list: listHTML(events, META, { range: "7", today }),
+        "month-title": esc(monthLabel(month)),
       };
       return (await res.text()).replace(/<!--slot:([a-z-]+)-->[\s\S]*?<!--\/slot-->/g, (whole, name) => slots[name] || whole);
     });
-    return html(body, 200, { "cache-control": "public, max-age=60" });
+    // "Near me" on the home page asks for location; every other page keeps it off.
+    return html(body, 200, { "cache-control": "public, max-age=60", "permissions-policy": "geolocation=(self), camera=(), microphone=()" });
   } catch (err) {
     console.error("home page", err && err.stack || err);
     return env.ASSETS.fetch(request);
@@ -202,6 +212,7 @@ async function loadEvents(env, url) {
     const replaced = new Set(events.flatMap((e) => e.replaces || []));
     events = events.concat(subs.results.map(submissionToEvent).filter((e) => e && !replaced.has(e.id)));
     events = applyEdits(events, edits.results);
+    events = applyOverlays(events, await overlays(env), SITE);
   }
   events = events.filter((e) => !hidden.has(e.id)).sort(sortEvents);
   const data = { updated: base.updated, timezone: TZ, count: events.length, events };
@@ -516,6 +527,8 @@ async function admin(request, env, url, action) {
   const want = new TextEncoder().encode(env.ADMIN_PASSWORD);
   const ok = given.byteLength === want.byteLength && crypto.subtle.timingSafeEqual(given, want);
   if (!ok) { await new Promise((r) => setTimeout(r, 600)); return bad("Wrong password.", 401); }
+  const extra = await extrasAdmin(request, env, action, { json, bad, dropCache: () => { cache.at = 0; } });
+  if (extra) return extra;
 
   if (action === "queue" && request.method === "GET") {
     const [waiting, recent, reports, trusted] = await env.DB.batch([
@@ -727,6 +740,7 @@ ${masthead("calendar")}
   ${eventCrumb(ev)}
   ${eventDetailHTML(ev, META, { siteUrl: SITE, today, page: true })}
   ${eventMore(ev, events, today)}
+  ${signupHTML("event")}
 </main>
 ${footer()}
 <script type="module" src="/js/event.js?v=${ASSET_V}"></script>
