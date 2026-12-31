@@ -173,6 +173,7 @@ export function eventDetailHTML(ev, meta, opt = {}) {
   ${ev.summary ? `<p class="summary">${esc(ev.summary)}</p>` : ""}
   ${facts.length ? `<dl class="facts">${facts.join("")}</dl>` : ""}
   <p class="verified">Checked ${esc(shortDate(ev.lastVerified || ev.start))}, ${esc(String(parseISO(ev.lastVerified || ev.start).y))}${ev.verifiedVia ? `, from ${esc(lowerFirst(ev.verifiedVia))}` : ""}.</p>
+  ${partnerCredit(ev)}
   ${sources ? `<details class="sources"><summary>Sources</summary><ul>${sources}</ul></details>` : ""}
   <details class="report">
     <summary>Report a problem or ask for removal</summary>
@@ -361,4 +362,16 @@ export function weekendFlyer(events, meta, today) {
     </a>`;
   }).join("");
   return { title, sub, tabs };
+}
+
+// Partners who share their calendars with Moto Cal get a credit on the listings they fed (Matthias, Dec 31, 2026).
+const PARTNERS = [
+  { match: "teamup.com/ksit1tbasszz1rc1t7", name: "Adam's Sport Chief", label: "Adam's SoCal Moto Calendar",
+    url: "https://adamssportchief.com/pages/socal-events", logo: "/img/partner-adams-240.webp", w: 240, h: 95 },
+];
+function partnerCredit(ev) {
+  const urls = (ev.sources || []).map((s) => s.url || "");
+  const p = PARTNERS.find((x) => urls.some((u) => u.includes(x.match)));
+  if (!p) return "";
+  return `<p class="partner-credit"><a href="${esc(p.url)}" rel="noopener" target="_blank"><img src="${esc(p.logo)}" alt="${esc(p.name)}" width="${p.w}" height="${p.h}" loading="lazy"><span>Listed with help from ${esc(p.label)}</span></a></p>`;
 }
