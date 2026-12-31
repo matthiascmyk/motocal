@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:55:17.000Z",
+  "updated": "2026-12-31T11:56:01.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -7414,8 +7414,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Rippin', California Motorcycle Rider)"
     },
     {
       "id": "sd-riders-nye-ride-out-2026-12-31",
@@ -7459,8 +7459,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "biggs-hog-new-years-day-ride-2027-01-01",
@@ -7486,7 +7486,7 @@
       "free": true,
       "organizer": "Biggs H.O.G. Chapter #0270",
       "organizerInstagram": null,
-      "website": "https://www.biggshog.com/events/new-years-day-ride-richies-murrieta",
+      "website": "https://www.biggshog.com/events/rain-update-new-years-day-drive-richies-murrieta",
       "ticketUrl": null,
       "flyer": null,
       "instagramPost": null,
@@ -7494,18 +7494,24 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "changed",
+      "statusNote": "Rain update: because of heavy rain, the chapter is driving (by car) to Richie's instead of riding. Same 7 am start at the San Marcos Starbucks.",
       "grassroots": false,
       "sources": [
         {
-          "url": "https://www.biggshog.com/events/new-years-day-ride-richies-murrieta",
-          "label": "Biggs H.O.G. chapter calendar",
+          "url": "https://www.biggshog.com/events/rain-update-new-years-day-drive-richies-murrieta",
+          "label": "Biggs H.O.G.: rain update, New Year's Day drive to Richie's",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://www.biggshog.com/calendar?month=2027-01",
+          "label": "Biggs H.O.G. chapter calendar (January)",
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "changedAt": "2026-12-31"
     },
     {
       "id": "ccma-new-years-hangover-ride-2027-01-01",
@@ -7559,7 +7565,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-27",
       "flyerSource": "https://www.pozoriders.com/events-1-1-1/event-one-rg2bh-mx2wm-3ea3j-khawa",
@@ -7610,7 +7616,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's Meetup page",
       "changedAt": "2026-12-17"
     },
@@ -7656,7 +7662,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -7704,7 +7710,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Searched for 2027 dates (not posted)"
     },
     {
@@ -7754,8 +7760,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "new-year-good-vibes-ride-2027-01-01",
@@ -7807,8 +7813,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Rippin', D76, StateRide, CycleFish)"
     },
     {
       "id": "redding-dirt-riders-new-years-poker-run-2027-01-01",
@@ -7857,7 +7863,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -7909,8 +7915,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin', CycleFish)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin', D76)"
     },
     {
       "id": "omc-new-years-day-run-2027-01-01",
@@ -7956,58 +7962,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's calendar"
-    },
-    {
-      "id": "palmdale-elks-riders-bike-night-2027-01-01",
-      "series": "palmdale-elks-riders-bike-night",
-      "title": "Palmdale Elks Riders Bike Night",
-      "type": "bike-night",
-      "tags": [],
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "startTime": "18:00",
-      "endTime": null,
-      "timeNote": "From 6 pm. Rippin' lists it as monthly; this one falls on New Year's Day, so check before you go. Details from a listing site (Rippin').",
-      "venue": "Palmdale Elks Lodge",
-      "address": null,
-      "city": "Palmdale",
-      "region": "inland-desert",
-      "lat": 34.579,
-      "lng": -118.116,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Palmdale Elks Riders",
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "A monthly bike night hosted by the Elks riders at the Palmdale Elks Lodge.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://live.rippin.app/meets/palmdale-elks-riders-bike-night-palmdale-elks-lodge-palmdale-ca",
-          "label": "Rippin' listing",
-          "kind": "aggregator"
-        },
-        {
-          "url": "https://rippin.app/motorcycle-meets/california/",
-          "label": "Rippin' California meets list",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "ridn-free-polar-bear-ride-2027-01-01",
@@ -8058,8 +8014,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Rippin')"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Rippin', D76, StateRide, CycleFish)"
     },
     {
       "id": "ridge-runners-new-years-dual-sport-2027-01-01",
@@ -8108,8 +8064,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Oakland MC club calendar, Rippin'"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Rippin', California Motorcycle Rider)"
     },
     {
       "id": "el-cajon-hog-new-years-day-ride-2027-01-01",
@@ -8158,8 +8114,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website, Rippin'"
     },
     {
       "id": "viclasos-new-years-day-ride-2027-01-01",
@@ -8208,7 +8164,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -8253,8 +8209,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "tags": [],
@@ -8277,9 +8233,9 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "lastVerified": "2026-12-29",
+      "status": "cancelled",
+      "statusNote": "Cancelled for rain. The chapter's own listing (SD Crew January Chapter Ride) is marked \"canceled due to rain\"; a reposted listing of the same ride hadn't been updated yet.",
+      "lastVerified": "2026-12-31",
       "id": "imrg-san-diego-new-year-ride-2027-01-02",
       "series": "imrg-san-diego-group-ride",
       "title": "Indian Motorcycle Riders Group Ride (All Bikes Welcome)",
@@ -8302,9 +8258,19 @@
           "url": "https://www.cyclefish.com/motorcycle_event/102324/indian-motorcycle-riders-group-ride-all-bikes-are-welcome",
           "label": "CycleFish listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://californiamotorcyclerider.com/events/sd-crew-january-chapter-ride-all-bikes-welcome-2027-01-02-95fc",
+          "label": "California Motorcycle Rider: SD Crew January Chapter Ride (canceled due to rain)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.facebook.com/events/1743288840490971/",
+          "label": "SD Crew (San Diego IMRG chapter) Facebook event",
+          "kind": "organizer"
         }
       ],
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "verifiedVia": "Chapter's listing via California Motorcycle Rider"
     },
     {
       "id": "bike-shed-la-italian-bikes-2027-01-02",
@@ -8358,8 +8324,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "lifestyle-cycles-josies-hideout-ride-2027-01-02",
@@ -8413,8 +8379,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Organizer's Meetup page"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "river-city-beemers-ride-2027-01-02",
@@ -8448,8 +8414,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "cancelled",
+      "statusNote": "The club's monthly-ride schedule no longer includes a January ride: it skips from Nov 7 to Feb 6. Check with River City Beemers before you go.",
       "grassroots": true,
       "sources": [
         {
@@ -8458,7 +8424,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8558,7 +8524,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website",
       "changedAt": "2026-12-15"
     },
@@ -8604,8 +8570,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "805-og-riders-blessing-of-the-bikes-2027-01-03",
@@ -8701,7 +8667,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8746,8 +8712,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "first-ride-of-the-year-van-nuys-redondo-2027-01-03",
@@ -8791,8 +8757,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "ie-litas-first-ride-2027-01-03",
@@ -8843,7 +8809,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "flyerVerified": "2026-12-17"
     },
@@ -8889,7 +8855,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -8934,7 +8900,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -8947,7 +8913,7 @@
       "end": "2027-01-03",
       "startTime": "12:00",
       "endTime": null,
-      "timeNote": "Pre-meet 10 am at 1166 S Soto St in Boyle Heights (with LA Bikers Family), then meet at 11 am in the Tepeyac Tequila Sports Bar & Grill lot in City of Industry, kickstands up at noon. Inland Empire pre-rides: Fastlife Racing Crew meets 10 am at 3390 La Sierra Ave, Riverside; Balance Point Certified leaves Upland at 10:30 (DM them for the spot). Ride hosted by Ali; all clubs, makes and models welcome. Details from the flyer reposted by California Motorcycle Community and Adam's SoCal Moto Calendar.",
+      "timeNote": "Pre-meet 10 am at 1166 S Soto St in Boyle Heights (with LA Bikers Family), then meet at 11 am in the Tepeyac Tequila Sports Bar & Grill lot in City of Industry, kickstands up at noon. Inland Empire pre-rides: Fastlife Racing Crew meets 10 am at 3390 La Sierra Ave, Riverside; Balance Point Certified leaves Upland at 10:30 (DM them for the spot); Streetkingz meet 10:30 at 309 S Main St, Corona, and leave at 10:45. Ride hosted by Ali; all clubs, makes and models welcome. Details from the flyer reposted by California Motorcycle Community and Adam's SoCal Moto Calendar.",
       "venue": "Tepeyac Tequila Sports Bar & Grill (parking lot)",
       "address": "13131 Crossroads Pkwy S, City of Industry, CA",
       "city": "City of Industry",
@@ -9002,9 +8968,14 @@
           "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2229429466",
           "label": "Adam's SoCal Moto Calendar: Balance Point Certified IE pre-ride (Upland)",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230456163",
+          "label": "Adam's SoCal Moto Calendar: Streetkingz pre-meet ride (Corona)",
+          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -9101,7 +9072,7 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
     },
     {
@@ -9151,8 +9122,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar, California Motorcycle Rider)"
     },
     {
       "id": "socal-amca-bikes-breakfast-2027-01-03",
@@ -9254,8 +9225,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Organizer's website",
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "flyerSource": "https://www.californiastreetvans.com/so-cal-slow-ride",
       "flyerVerified": "2026-12-25"
     },
@@ -9322,7 +9293,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')",
       "flyerVerified": "2026-12-19"
     },
@@ -9373,7 +9344,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Rippin')"
     },
     {
@@ -9420,7 +9391,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -9619,8 +9590,8 @@
           "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's Instagram",
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')",
       "flyerPending": null,
       "flyerVerified": "2026-12-23"
     },
@@ -10203,8 +10174,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's Meetup page (via Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin', California Motorcycle Rider)"
     },
     {
       "id": "biker-babes-workshop-2027-01-10",
@@ -10446,8 +10417,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "scm-citrus-heritage-ride-2027-01-10",
@@ -10573,7 +10544,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Fontana, Murrieta, Palm Desert, Palmdale and Victorville stores.",
       "ageLimit": null,
@@ -10589,8 +10560,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-bike-night-greater-la-2027-01-12",
@@ -10621,7 +10594,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Azusa, Fullerton, Oxnard, Pasadena and Santa Fe Springs stores.",
       "ageLimit": null,
@@ -10637,8 +10610,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-bike-night-bay-area-2027-01-12",
@@ -10669,7 +10644,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Fairfield, Gilroy, Hayward, Pacheco, Pleasanton, Redwood City and Santa Rosa stores.",
       "ageLimit": null,
@@ -10685,8 +10660,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-bike-night-far-north-2027-01-12",
@@ -10717,7 +10694,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Chico and Redding stores.",
       "ageLimit": null,
@@ -10733,8 +10710,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-bike-night-central-valley-2027-01-12",
@@ -10765,7 +10744,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Fresno and Modesto stores.",
       "ageLimit": null,
@@ -10781,8 +10760,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-bike-night-sacramento-2027-01-12",
@@ -10813,7 +10794,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at the Sacramento and Rancho Cordova stores.",
       "ageLimit": null,
@@ -10829,8 +10810,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-bike-night-san-luis-obispo-2027-01-12",
@@ -10861,7 +10844,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at its San Luis Obispo store.",
       "ageLimit": null,
@@ -10877,8 +10860,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-bike-night-san-marcos-2027-01-12",
@@ -10909,7 +10894,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Cycle Gear's monthly bike night, with food, games and giveaways in the parking lot, at its San Marcos store.",
       "ageLimit": null,
@@ -10925,8 +10910,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "cycle-gear-seaside-bike-night-2027-01-12",
@@ -10957,7 +10944,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/97802/97802_1790704483.jpg",
       "instagramPost": null,
       "summary": "Monthly bike night in the Cycle Gear lot in Seaside: hot dogs, snacks, giveaways and a mixed crowd of riders.",
       "ageLimit": null,
@@ -10983,8 +10970,10 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's website"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "ftw-cycle-gear-huntington-beach-2027-01-12",
@@ -11038,8 +11027,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "revzilla-newport-bike-night-2027-01-13",
@@ -11093,8 +11082,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "buses-by-the-bridge-2027-01-14",
@@ -11147,7 +11136,7 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website",
       "flyerSource": "https://www.busesbythebridge.com/",
       "flyerVerified": "2026-12-23"
@@ -11341,8 +11330,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's Meetup page"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "cerberus-kickstands-coffee-2027-01-16",
@@ -11891,8 +11880,8 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')",
       "flyerSource": "https://venicevintagemotorcycleclub.com/",
       "flyerVerified": "2026-12-25"
     },
@@ -11938,8 +11927,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "wongs-bike-night-la-mesa-2027-01-21",
@@ -11983,8 +11972,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "vacaville-polar-bear-run-2027-01-23",
@@ -12472,8 +12461,8 @@
           "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-23",
-      "verifiedVia": "Organizer's flyer (on Adam's SoCal Moto Calendar)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
       "id": "hi-desert-250-2027-01-30",
@@ -12539,8 +12528,8 @@
           "kind": "news"
         }
       ],
-      "lastVerified": "2026-12-14",
-      "verifiedVia": "Organizer's flyer (Dual Sport West)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "lifestyle-cycles-palms-to-pines-ride-2027-01-30",
@@ -12584,7 +12573,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's Meetup page"
     },
     {
@@ -12726,7 +12715,7 @@
           "kind": "organizer"
         }
       ],
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Organizer's website"
     },
     {
@@ -12825,56 +12814,6 @@
       ],
       "lastVerified": "2026-12-17",
       "verifiedVia": "Organizer's website"
-    },
-    {
-      "id": "palmdale-elks-riders-bike-night-2027-02-05",
-      "series": "palmdale-elks-riders-bike-night",
-      "title": "Palmdale Elks Riders Bike Night",
-      "type": "bike-night",
-      "tags": [],
-      "start": "2027-02-05",
-      "end": "2027-02-05",
-      "startTime": "18:00",
-      "endTime": null,
-      "timeNote": "From 6 pm, first Friday of the month. Adam's SoCal Moto Calendar lists it as a standing monthly meet.",
-      "venue": "Palmdale Elks Lodge",
-      "address": null,
-      "city": "Palmdale",
-      "region": "inland-desert",
-      "lat": 34.579,
-      "lng": -118.116,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": null,
-      "free": false,
-      "organizer": "Palmdale Elks Riders",
-      "organizerInstagram": null,
-      "website": null,
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "A monthly bike night hosted by the Elks riders at the Palmdale Elks Lodge.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://teamup.com/ksit1tbasszz1rc1t7",
-          "label": "Adam's SoCal Moto Calendar (Teamup)",
-          "kind": "aggregator"
-        },
-        {
-          "url": "https://live.rippin.app/meets/palmdale-elks-riders-bike-night-palmdale-elks-lodge-palmdale-ca",
-          "label": "Rippin' listing",
-          "kind": "aggregator"
-        }
-      ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "colorado-motorcycle-expo-2027-02-06",
@@ -13610,7 +13549,7 @@
       "organizerInstagram": null,
       "website": "https://www.cyclegear.com/bike-night",
       "ticketUrl": null,
-      "flyer": null,
+      "flyer": "https://www.cyclegear.com/asset_instance_attachments/92848/92848_1771025187.jpg",
       "instagramPost": null,
       "summary": "Monthly bike night in the Cycle Gear lot in Seaside: hot dogs, snacks, giveaways and a mixed crowd of riders.",
       "ageLimit": null,
@@ -13632,7 +13571,9 @@
         }
       ],
       "lastVerified": "2026-12-07",
-      "verifiedVia": "News article"
+      "verifiedVia": "News article",
+      "flyerSource": "https://www.cyclegear.com/bike-night",
+      "flyerVerified": "2026-12-31"
     },
     {
       "id": "ftw-cycle-gear-huntington-beach-2027-02-09",
@@ -13916,9 +13857,9 @@
       "end": "2027-02-13",
       "startTime": "08:00",
       "endTime": "12:00",
-      "timeNote": null,
+      "timeNote": "Swap runs 8 am to noon; sellers set up 6:30 to 7:30. Free pancake breakfast while it lasts. Seller spaces (10 by 15 feet) are $20, booked by phone or at the counter; bring your own table, chairs and shade. Details from listings (StateRide, Rippin').",
       "venue": "Mitchell's Modesto Harley-Davidson",
-      "address": "500 N Carpenter Rd, Modesto, CA",
+      "address": "500 N Carpenter Rd, Modesto, CA 95351",
       "city": "Modesto",
       "region": "central-valley",
       "lat": 37.639,
@@ -13926,7 +13867,7 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": "Free; seller spaces $20",
+      "admission": "Free to browse; seller spaces $20",
       "free": true,
       "organizer": "Mitchell's Modesto Harley-Davidson",
       "organizerInstagram": null,
@@ -13956,52 +13897,7 @@
           "url": "https://mitchellsmodestohd.com/event/53331/swap-meet-pancake-breakfast",
           "label": "Event page",
           "kind": "organizer"
-        }
-      ],
-      "lastVerified": "2026-12-10",
-      "verifiedVia": "Listing sites (LightningCustoms, CycleFish)",
-      "flyerSource": "https://mitchellsmodestohd.com/event/53331/swap-meet-pancake-breakfast",
-      "flyerVerified": "2026-12-10"
-    },
-    {
-      "id": "mitchells-modesto-swap-meet-2027-02-13",
-      "series": "mitchells-modesto-swap-meet",
-      "title": "Swap Meet and Pancake Breakfast at Mitchell's Modesto Harley-Davidson",
-      "type": "swap-meet",
-      "tags": [
-        "swap-area",
-        "food"
-      ],
-      "start": "2027-02-13",
-      "end": "2027-02-13",
-      "startTime": "08:00",
-      "endTime": "12:00",
-      "timeNote": "Swap runs 8 am to noon; sellers set up 6:30 to 7:30. Free pancake breakfast while it lasts. Seller spaces (10 by 15 feet) are $20, booked by phone or at the counter; bring your own table, chairs and shade. Details from listings (StateRide, Rippin').",
-      "venue": "Mitchell's Modesto Harley-Davidson",
-      "address": "500 N Carpenter Rd, Modesto, CA 95351",
-      "city": "Modesto",
-      "region": "central-valley",
-      "lat": 37.639,
-      "lng": -120.997,
-      "geo": "city",
-      "meetup": null,
-      "destination": null,
-      "admission": "Free to browse; seller spaces $20",
-      "free": true,
-      "organizer": "Mitchell's Modesto Harley-Davidson",
-      "organizerInstagram": null,
-      "website": "http://mitchellsmodestohd.com/events",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "A parts swap meet with a pancake breakfast in the lot at Mitchell's Modesto Harley-Davidson.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": false,
-      "sources": [
+        },
         {
           "url": "https://rippin.app/motorcycle-meets/event/swap-meet-pancake-breakfast-mitchell-s-modesto-harley-davidson-mitchell-s-modesto-harley-davidson-modesto-ca/",
           "label": "Rippin' listing",
@@ -14011,15 +13907,15 @@
           "url": "https://stateride.info/events/swap-meet-pancake-breakfast-modesto-ca-2027-02-13",
           "label": "StateRide listing",
           "kind": "aggregator"
-        },
-        {
-          "url": "https://www.cyclefish.com/motorcycle_event/102580/swap-meet-pancake-breakfast",
-          "label": "CycleFish listing",
-          "kind": "aggregator"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Listing sites (StateRide, Rippin')"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing sites (StateRide, Rippin')",
+      "flyerSource": "https://mitchellsmodestohd.com/event/53331/swap-meet-pancake-breakfast",
+      "flyerVerified": "2026-12-10",
+      "formerIds": [
+        "mitchells-modesto-swap-meet-2027-02-13"
+      ]
     },
     {
       "id": "halal-harleys-show-2027-02-14",
@@ -14943,9 +14839,9 @@
       ],
       "start": "2027-03-06",
       "end": "2027-03-06",
-      "startTime": null,
+      "startTime": "10:00",
       "endTime": null,
-      "timeNote": "Hours, classes and entry fees for 2027 aren't posted; the show's own site still shows the May 2026 edition. Date from the SoCal Norton Club's calendar and Rippin'.",
+      "timeNote": "Bikes on display from 10 am, awards at 2 pm. It runs on Big 'Cap Day with live horse racing; dress up if you like. Details from the show's Instagram post as copied on Adam's SoCal Moto Calendar; the show's own site still shows 2026.",
       "venue": "Santa Anita Park",
       "address": "285 W Huntington Dr, Arcadia, CA",
       "city": "Arcadia",
@@ -14955,10 +14851,10 @@
       "geo": "city",
       "meetup": null,
       "destination": null,
-      "admission": null,
+      "admission": "$5 entry; $50 to show a bike, $25 for each extra entry",
       "free": false,
       "organizer": "Brady Walker",
-      "organizerInstagram": null,
+      "organizerInstagram": "californianmotoshow",
       "website": "https://www.thecalifornian.us/",
       "ticketUrl": null,
       "flyer": null,
@@ -14985,10 +14881,24 @@
           "url": "https://live.rippin.app/meets/the-californian-at-santa-anita-park-santa-anita-park-285-w-huntington-dr-arcadia-ca",
           "label": "Rippin listing",
           "kind": "aggregator"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2185043233",
+          "label": "Adam's SoCal Moto Calendar: The Californian at Santa Anita Park",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgEAY6Fvn8Z/",
+          "label": "The Californian on Instagram: returns March 6, 2027",
+          "kind": "instagram"
         }
       ],
-      "lastVerified": "2026-12-15",
-      "verifiedVia": "Club calendar (SoCal Norton Club)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
+      "flyerPending": {
+        "instagramPost": "https://www.instagram.com/p/DgEAY6Fvn8Z/",
+        "flyerSource": "https://teamup.com/ksit1tbasszz1rc1t7/events/2185043233"
+      }
     },
     {
       "id": "guzzi-rock-store-meet-2027-03-07",
@@ -21427,7 +21337,7 @@
       "end": "2027-09-06",
       "startTime": null,
       "endTime": null,
-      "timeNote": null,
+      "timeNote": "Dates from River City Beemers' club calendar (Sept 3-6, Labor Day weekend). BMW NorCal hasn't opened 2027 registration or named the base camp yet; the 2026 tour was based near Paxton, with dinners, camping and a poker run in the fee.",
       "venue": null,
       "address": null,
       "city": "Sierra Nevada (base TBA)",
@@ -21449,18 +21359,23 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "expected",
-      "statusNote": "2027 dates aren't posted. It runs over Labor Day weekend, which is September 3-6.",
+      "status": "confirmed",
+      "statusNote": null,
       "grassroots": false,
       "sources": [
         {
           "url": "https://bmwnorcal.wildapricot.org/Events",
           "label": "BMW Club of NorCal: events (2026 Range of Light)",
           "kind": "organizer"
+        },
+        {
+          "url": "https://rivercitybeemers.wildapricot.org/event-6955805",
+          "label": "River City Beemers calendar: Range of Light Gypsy Tour 2027",
+          "kind": "community"
         }
       ],
-      "lastVerified": "2026-12-29",
-      "verifiedVia": "Searched for 2027 dates (not posted)"
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Club calendar (River City Beemers)"
     },
     {
       "id": "omc-captains-run-2027-09-04",
