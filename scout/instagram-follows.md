@@ -196,3 +196,4 @@ Columns: watchlist = in `sources.json` `instagram` (the daily cache tries to rea
 | the101run | The 101 Run | yes | yes |
 | greasykulture | Greasy Kulture | yes |  |
 | motor_rock | MOTOR ROCK | yes | yes |
+| adamssportchief | Adam's SportChief (runs Adam's SoCal Moto Calendar; added by Matthias 2026-12-31) | yes |  |

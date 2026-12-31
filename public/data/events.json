@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:57:20.000Z",
+  "updated": "2026-12-31T21:11:51.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -7900,8 +7900,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "cancelled",
+      "statusNote": "Cancelled for weather, per the ride's CycleFish listing and Adam's SoCal Moto Calendar (Dec 31).",
       "grassroots": true,
       "sources": [
         {
@@ -7916,7 +7916,8 @@
         }
       ],
       "lastVerified": "2026-12-31",
-      "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin', D76)"
+      "verifiedVia": "Listing sites (CycleFish, Adam's SoCal Moto Calendar)",
+      "changedAt": "2026-12-31"
     },
     {
       "id": "omc-new-years-day-run-2027-01-01",
@@ -8149,8 +8150,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "cancelled",
+      "statusNote": "Cancelled. Adam's SoCal Moto Calendar marked it confirmed cancelled on Dec 31, linking the organizer's notice.",
       "grassroots": true,
       "sources": [
         {
@@ -8165,7 +8166,8 @@
         }
       ],
       "lastVerified": "2026-12-31",
-      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
+      "changedAt": "2026-12-31"
     },
     {
       "id": "daygo-moto-dainese-bike-meet-2027-01-02",
@@ -8814,51 +8816,6 @@
       "flyerVerified": "2026-12-17"
     },
     {
-      "id": "la-scooter-group-mulholland-2027-01-03",
-      "series": "la-scooter-group-ride",
-      "title": "LA Scooter Group New Year's Ride: Mulholland to Malibu",
-      "type": "run",
-      "tags": [],
-      "start": "2027-01-03",
-      "end": "2027-01-03",
-      "startTime": "09:30",
-      "endTime": null,
-      "timeNote": "Meet 8:30 to 9 am, kickstands up about 9:30. More than 60 miles of twisties for experienced riders; scooters over 110cc recommended.",
-      "venue": "Trails Cafe, Griffith Park (start)",
-      "address": "2333 Fern Dell Dr, Los Angeles, CA",
-      "city": "Los Angeles",
-      "region": "greater-la",
-      "lat": 34.052,
-      "lng": -118.244,
-      "geo": "city",
-      "meetup": "Trails Cafe, Griffith Park",
-      "destination": "Spruzzo's, Malibu (lunch)",
-      "admission": null,
-      "free": false,
-      "organizer": "Los Angeles Scooter Group",
-      "organizerInstagram": null,
-      "website": "https://www.meetup.com/lascootergroup/",
-      "ticketUrl": null,
-      "flyer": null,
-      "instagramPost": null,
-      "summary": "LA's scooter riders open 2027 with a half-day cruise along most of Mulholland to the Rock Store, then down to lunch on PCH.",
-      "ageLimit": null,
-      "rainPlan": null,
-      "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
-      "grassroots": true,
-      "sources": [
-        {
-          "url": "https://www.meetup.com/lascootergroup/events/317675900/",
-          "label": "LA Scooter Group on Meetup",
-          "kind": "organizer"
-        }
-      ],
-      "lastVerified": "2026-12-31",
-      "verifiedVia": "Organizer's Meetup page"
-    },
-    {
       "id": "guzzi-rock-store-meet-2027-01-03",
       "series": "guzzi-rock-store-meet",
       "title": "Moto Guzzi Meet at the Rock Store",
@@ -9012,8 +8969,8 @@
       "ageLimit": null,
       "rainPlan": null,
       "camping": null,
-      "status": "confirmed",
-      "statusNote": null,
+      "status": "changed",
+      "statusNote": "Rain may move it: on Dec 31 the organizer said the date and place will change if rain is still predicted for Sunday. Check before you go.",
       "grassroots": true,
       "sources": [
         {
@@ -9023,7 +8980,8 @@
         }
       ],
       "lastVerified": "2026-12-31",
-      "verifiedVia": "Listing site (California Motorcycle Rider)"
+      "verifiedVia": "Listing site (California Motorcycle Rider)",
+      "changedAt": "2026-12-31"
     },
     {
       "id": "oceanside-westside-hq-ride-2027-01-03",
@@ -11387,6 +11345,52 @@
       ],
       "lastVerified": "2026-12-29",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "la-scooter-group-mulholland-2027-01-03",
+      "series": "la-scooter-group-ride",
+      "title": "LA Scooter Group New Year's Ride: Mulholland to Malibu",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "startTime": "09:30",
+      "endTime": null,
+      "timeNote": "Meet 8:30 to 9 am, kickstands up about 9:30. More than 60 miles of twisties for experienced riders; scooters over 110cc recommended.",
+      "venue": "Trails Cafe, Griffith Park (start)",
+      "address": "2333 Fern Dell Dr, Los Angeles, CA",
+      "city": "Los Angeles",
+      "region": "greater-la",
+      "lat": 34.052,
+      "lng": -118.244,
+      "geo": "city",
+      "meetup": "Trails Cafe, Griffith Park",
+      "destination": "Spruzzo's, Malibu (lunch)",
+      "admission": null,
+      "free": false,
+      "organizer": "Los Angeles Scooter Group",
+      "organizerInstagram": null,
+      "website": "https://www.meetup.com/lascootergroup/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "LA's scooter riders open 2027 with a half-day cruise along most of Mulholland to the Rock Store, then down to lunch on PCH.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "changed",
+      "statusNote": "Moved from Jan 3 to Jan 16 because of rain.",
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.meetup.com/lascootergroup/events/317675900/",
+          "label": "LA Scooter Group on Meetup",
+          "kind": "organizer"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's Meetup page",
+      "changedAt": "2026-12-31"
     },
     {
       "id": "lifestyle-cycles-rainbow-oaks-ride-2027-01-16",
