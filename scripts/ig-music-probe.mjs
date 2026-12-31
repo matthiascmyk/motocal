@@ -1,12 +1,7 @@
-// Read-only: which songs will Instagram's Audio API let @motocal69 put on a Reel? Posts nothing.
 const { IG_ACCESS_TOKEN: T, IG_USER_ID: U } = process.env;
-const qs = ["", "The Black Angels", "Young Men Dead", "Steppenwolf", "Born to Be Wild", "Magic Carpet Ride", "Electric Wizard", "Funeralopolis", "Wu-Tang Clan", "C.R.E.A.M.", "Black Sabbath", "Motorhead", "Fu Manchu", "Kyuss", "Sleep Dragonaut", "Link Wray", "Davie Allan", "stoner rock", "doom", "psychedelic", "fuzz", "biker", "outlaw", "highway", "garage rock", "heavy", "boom bap", "desert", "rock", "blues"];
-for (const q of qs) {
-  const p = { audio_type: "music", user_id: U, access_token: T }; if (q) p.search_query = q;
-  const r = await fetch(`https://graph.facebook.com/v22.0/ig_audio?${new URLSearchParams(p)}`);
-  const j = await r.json();
-  if (j.error) { console.log(`## ${q}: ERROR ${j.error.code}/${j.error.error_subcode || ""} ${j.error.message}`); continue; }
-  const a = j.data || j.audio || [];
-  console.log(`## ${q || "(trending)"}: ${a.length}${a.length ? "" : " keys=" + Object.keys(j)}`);
-  for (const x of a.slice(0, 12)) console.log(`${x.audio_id} | ${x.title} | ${x.display_artist} | ${Math.round(x.duration_in_ms / 1000)}s | ads=${x.is_ads_eligible} dl=${!!x.download_url}`);
+const want = { "888166387285417":"Thunder Train","886553954844427":"Fuzzy Garage","529190960794722":"Full Throttle","2192594597682876":"DOOM","214630253787771":"Game On!","386916323729486":"Psychedelic Party","1035303666061396":"Boom Bap","1002301281035074":"Dipped In Grease" };
+for (const [id, q] of Object.entries(want)) {
+  const r = await fetch(`https://graph.facebook.com/v22.0/${id}?${new URLSearchParams({ user_id: U, access_token: T })}`);
+  const x = await r.json();
+  console.log(x.error ? `${q} | ERROR ${x.error.message}` : `${id} | ${x.title} | ${x.display_artist} | ${x.duration_in_ms} | ${x.on_platform_audio_preview_link}`);
 }
