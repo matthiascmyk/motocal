@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:56:38.000Z",
+  "updated": "2026-12-31T11:55:17.000Z",
   "timezone": "America/Los_Angeles",
   "events": [
     {
@@ -8462,6 +8462,51 @@
       "verifiedVia": "Organizer's website"
     },
     {
+      "id": "hd-riders-salton-sea-ride-2027-01-02",
+      "series": "hd-riders-salton-sea-ride",
+      "title": "Salton Sea Ride (HD Riders)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "startTime": "07:00",
+      "endTime": null,
+      "timeNote": "Meets at 7 am at the Shell on Irvine Blvd in Tustin. All bikes welcome. Two San Diego-area rides that weekend were called off for rain, so check the group's Facebook page before you go. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Shell station (start)",
+      "address": "17241 Irvine Blvd, Tustin, CA 92780",
+      "city": "Tustin",
+      "region": "greater-la",
+      "lat": 33.746,
+      "lng": -117.826,
+      "geo": "city",
+      "meetup": "Shell, 17241 Irvine Blvd, Tustin",
+      "destination": "Salton Sea",
+      "admission": null,
+      "free": false,
+      "organizer": "HD Riders (Facebook group)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "An all-bikes-welcome day ride from Tustin out to the Salton Sea, organized through the HD Riders Facebook group.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230050014",
+          "label": "Adam's SoCal Moto Calendar: Salton Sea Ride (HD Riders)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "bike-shed-la-adv-sundays-2027-01-03",
       "series": "bike-shed-la-adv-sundays",
       "title": "Adventure Bike Ride from Bike Shed LA",
@@ -8560,6 +8605,56 @@
         }
       ],
       "lastVerified": "2026-12-29",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "805-og-riders-blessing-of-the-bikes-2027-01-03",
+      "series": "805-og-riders-blessing-of-the-bikes",
+      "title": "Blessing of the Bikes (805 O.G. Riders)",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "14:30",
+      "endTime": null,
+      "timeNote": "Meet 2 pm at 1330 3rd St, kickstands up 2:30; the ride ends at 130 E 21st St. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "1330 3rd St (start)",
+      "address": "1330 3rd St, Bakersfield, CA",
+      "city": "Bakersfield",
+      "region": "central-valley",
+      "lat": 35.373,
+      "lng": -119.019,
+      "geo": "city",
+      "meetup": "1330 3rd St, Bakersfield",
+      "destination": "130 E 21st St, Bakersfield",
+      "admission": null,
+      "free": false,
+      "organizer": "805 O.G. Riders",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 805 O.G. Riders start the year with a blessing of the bikes and a short ride across Bakersfield.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2229764891",
+          "label": "Adam's SoCal Moto Calendar: Blessing of the Bikes (805 O.G. Riders)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/youngsta805",
+          "label": "Instagram account linked from the calendar",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -8913,6 +9008,53 @@
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
+      "id": "ride-for-owen-2027-01-03",
+      "series": "ride-for-owen",
+      "title": "Ride for Owen",
+      "type": "run",
+      "tags": [
+        "free"
+      ],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "12:00",
+      "endTime": "12:30",
+      "timeNote": "Meet 11 am in the Golfland Sunsplash parking lot; kickstands up at noon sharp. A 1.3-mile escorted ride past the hospital to cheer on a young local boy who loves the sound of revving bikes. Details from a listing (California Motorcycle Rider).",
+      "venue": "Roseville Golfland Sunsplash parking lot (start)",
+      "address": "1893 Taylor Rd, Roseville, CA",
+      "city": "Roseville",
+      "region": "sacramento",
+      "lat": 38.752,
+      "lng": -121.288,
+      "geo": "city",
+      "meetup": "Golfland Sunsplash parking lot, 1893 Taylor Rd, Roseville",
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "SeAdee (community organizer)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A short community ride in Roseville to rev engines in support of a young local boy in treatment, who loves the sound of motorcycles.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://californiamotorcyclerider.com/events/ride-for-owen-2027-01-03-732d",
+          "label": "California Motorcycle Rider: Ride For Owen",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (California Motorcycle Rider)"
+    },
+    {
       "id": "oceanside-westside-hq-ride-2027-01-03",
       "series": "westside-motorcycle-collective-ride",
       "title": "San Diego Ride to the Westside HQ Grand Opening",
@@ -9011,6 +9153,56 @@
       ],
       "lastVerified": "2026-12-29",
       "verifiedVia": "Listing sites (Rippin', Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "socal-amca-bikes-breakfast-2027-01-03",
+      "series": "socal-amca-bikes-breakfast",
+      "title": "SoCal AMCA Bikes and Breakfast Meet-Up",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "startTime": "09:30",
+      "endTime": null,
+      "timeNote": "Monthly chapter breakfast, first Sunday of the month, 9:30 am. Ride in if you can; an unplanned ride often follows the meeting. Everyone pays for their own breakfast.",
+      "venue": "Mimi's Cafe",
+      "address": "17231 17th St, Tustin, CA 92780",
+      "city": "Tustin",
+      "region": "greater-la",
+      "lat": 33.746,
+      "lng": -117.826,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Chapter, Antique Motorcycle Club of America",
+      "organizerInstagram": null,
+      "website": "https://www.socalamca.com/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The SoCal chapter of the Antique Motorcycle Club of America meets for its monthly Sunday breakfast in Tustin; old bikes welcome, and a casual ride often follows.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.socalamca.com/events/2027/jan/bikesbreakfast",
+          "label": "SoCal AMCA: Bikes and Breakfast Meet-Up",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230552351",
+          "label": "Adam's SoCal Moto Calendar: SoCal AMCA Bikes and Breakfast",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website"
     },
     {
       "id": "socal-slow-ride-2027-01-03",
@@ -9282,6 +9474,58 @@
       "verifiedVia": "Listing site (Rippin')"
     },
     {
+      "id": "oak-monthly-night-ride-2027-01-08",
+      "series": "oak-monthly-night-ride",
+      "title": "OAK Monthly Night Ride",
+      "type": "run",
+      "tags": [
+        "rain-or-shine",
+        "raffle"
+      ],
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "startTime": "19:30",
+      "endTime": null,
+      "timeNote": "Meet at 7 pm, kickstands up at 7:30 pm. The route is picked on the night and loops through Oakland and other East Bay cities. Fill up before you leave; rain or shine. The post doesn't mention a cost; a free raffle follows the ride.",
+      "venue": "Gas station next to T-Mobile, 8400 Edgewater Dr",
+      "address": "8400 Edgewater Dr, Oakland, CA",
+      "city": "Oakland",
+      "region": "bay-area",
+      "lat": 37.804,
+      "lng": -122.271,
+      "geo": "city",
+      "meetup": "8400 Edgewater Dr, Oakland (next to T-Mobile)",
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "oaklandish (BARF member)",
+      "organizerInstagram": null,
+      "website": "https://www.bayarearidersforum.com/forums/threads/%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87oak-monthly-night-ride-1-8-27%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87.568391/",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A monthly evening group ride open to all bikes and skill levels, leaving from East Oakland and winding through the East Bay, with a free raffle at the end.",
+      "ageLimit": null,
+      "rainPlan": "Rain or shine",
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.bayarearidersforum.com/forums/threads/%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87oak-monthly-night-ride-1-8-27%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87.568391/",
+          "label": "BARF: OAK Monthly Night Ride 1/8/27",
+          "kind": "community"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Forum thread (BARF)",
+      "flyerPending": {
+        "flyer": "https://www.bayarearidersforum.com/forums/data/attachments/332/332897-9f688f11b9f820501ee123c2b5f150d1.jpg",
+        "flyerSource": "https://www.bayarearidersforum.com/forums/threads/%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87oak-monthly-night-ride-1-8-27%F0%9F%8E%87%F0%9F%8E%87%F0%9F%8E%87.568391/"
+      }
+    },
+    {
       "id": "parts-labor-industry-shindig-2027-01-08",
       "series": "parts-labor-industry-shindig",
       "title": "Parts & Labor Industry Shindig",
@@ -9458,6 +9702,60 @@
       "flyerVerified": "2026-12-06"
     },
     {
+      "id": "dannys-custom-cycles-grand-opening-2027-01-09",
+      "series": "dannys-custom-cycles-grand-opening",
+      "title": "Danny's Custom Cycles Grand Opening",
+      "type": "shop-party",
+      "tags": [
+        "free",
+        "food",
+        "raffle"
+      ],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "10:00",
+      "endTime": "14:00",
+      "timeNote": "Weather permitting. Free food and drinks, music and raffles, with slow races run by Throttled Roots. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Danny's Custom Cycles (new location)",
+      "address": "15500 W Telegraph Rd, Unit C28, Santa Paula, CA 93060",
+      "city": "Santa Paula",
+      "region": "greater-la",
+      "lat": 34.354,
+      "lng": -119.059,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Danny's Custom Cycles",
+      "organizerInstagram": "dannys_custom_cycles",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Danny's Custom Cycles opens its new Santa Paula shop with free food and drinks, music, raffles and slow races.",
+      "ageLimit": null,
+      "rainPlan": "Weather permitting",
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230250561",
+          "label": "Adam's SoCal Moto Calendar: Grand Opening (Danny's Custom Cycles)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/dannys_custom_cycles/",
+          "label": "Danny's Custom Cycles on Instagram (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "imrg-el-cajon-la-quinta-brewing-ride-2027-01-09",
       "series": "imrg-san-diego-group-ride",
       "title": "IMRG San Diego Ride to La Quinta Brewing (Palm Desert)",
@@ -9513,6 +9811,98 @@
       "verifiedVia": "Listing sites (Adam's SoCal Moto Calendar, Rippin')"
     },
     {
+      "id": "lama-la-first-ride-of-the-year-2027-01-09",
+      "series": "lama-la-first-ride-of-the-year",
+      "title": "L.A.M.A. Los Angeles First Ride of the Year",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "08:00",
+      "endTime": null,
+      "timeNote": "Meet 8 am at the Starbucks at 1224 N Harbor Blvd, Anaheim, then ride to Riverside Harley-Davidson for breakfast and on to the Mission Inn Museum. All riders welcome. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Starbucks (start)",
+      "address": "1224 N Harbor Blvd, Anaheim, CA",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": "Starbucks, 1224 N Harbor Blvd, Anaheim",
+      "destination": "Riverside Harley-Davidson (breakfast), then the Mission Inn Museum, Riverside",
+      "admission": null,
+      "free": false,
+      "organizer": "Latin American Motorcycle Association, Los Angeles chapter",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Los Angeles chapter of the Latin American Motorcycle Association rides from Anaheim to breakfast in Riverside and a stop at the historic Mission Inn. All riders welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230351802",
+          "label": "Adam's SoCal Moto Calendar: First Ride of the Year (L.A.M.A. Los Angeles)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "moto-girly-pops-girls-only-ride-2027-01-09",
+      "series": "moto-girly-pops-ride",
+      "title": "Moto Girly Pops Girls Only Ride",
+      "type": "run",
+      "tags": [
+        "women-femme"
+      ],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "11:00",
+      "endTime": null,
+      "timeNote": "Women only. Several meetup spots, listed on the crew's flyer; the 7-Eleven meet has a QR code for the group chat. Called off if it rains. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": null,
+      "address": null,
+      "city": "San Diego",
+      "region": "san-diego",
+      "lat": 32.716,
+      "lng": -117.161,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Moto Girly Pops",
+      "organizerInstagram": "sdmotogirlypops",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A women-only group ride around San Diego from the Moto Girly Pops crew, with several meetup spots.",
+      "ageLimit": null,
+      "rainPlan": "Cancelled if it rains",
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230511976",
+          "label": "Adam's SoCal Moto Calendar: Girls Only Ride (Moto Girly Pops)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
       "id": "mitchells-modesto-polar-bear-run-2027-01-09",
       "series": "mitchells-modesto-polar-bear-run",
       "title": "Polar Bear Run (Mitchell's Modesto Harley-Davidson)",
@@ -9556,6 +9946,56 @@
       ],
       "lastVerified": "2026-12-27",
       "verifiedVia": "Listing sites (StateRide, CycleFish)"
+    },
+    {
+      "id": "loside-ride-to-parts-labor-2027-01-09",
+      "series": "loside-group-ride",
+      "title": "Ride with Loside to the Parts & Labor Expo",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "startTime": "08:30",
+      "endTime": null,
+      "timeNote": "Meet at SoCal Harley-Davidson in San Marcos, kickstands up 8:30 am; coffee and donuts, and giveaways along the way. Gas up first. Expo tickets are separate (buy them from Biltwell). Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "SoCal Harley-Davidson (start)",
+      "address": "1040 Los Vallecitos Blvd #113, San Marcos, CA 92069",
+      "city": "San Marcos",
+      "region": "san-diego",
+      "lat": 33.143,
+      "lng": -117.166,
+      "geo": "city",
+      "meetup": "SoCal Harley-Davidson, 1040 Los Vallecitos Blvd, San Marcos",
+      "destination": "Biltwell Parts & Labor Expo, Del Mar Fairgrounds",
+      "admission": null,
+      "free": false,
+      "organizer": "Loside Clothing Company",
+      "organizerInstagram": "losideclothingcompany",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Loside's crew rides from San Marcos down to Biltwell's Parts & Labor Expo at the Del Mar Fairgrounds, with coffee, donuts and giveaways.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230486209",
+          "label": "Adam's SoCal Moto Calendar: Ride to Parts & Labor Expo (Loside)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/losideclothingcompany/",
+          "label": "Loside on Instagram (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "bike-shed-la-sports-bike-day-2027-01-09",
@@ -9665,6 +10105,56 @@
       "lastVerified": "2026-12-27",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)",
       "flyerVerified": "2026-12-19"
+    },
+    {
+      "id": "biker-blessing-covina-2027-01-10",
+      "series": "biker-blessing-covina",
+      "title": "14th Annual Biker Blessing",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "startTime": "11:30",
+      "endTime": "12:00",
+      "timeNote": "Meet and greet in the Tepeyac Restaurant parking lot (come early), kickstands up 11:30 am; the blessing with Lorider and Pastor Mike is at noon at Covina Park, 301 N Fourth Ave. Everyone welcome. Details from a listing (Adam's SoCal Moto Calendar), shared by Ambitious Riders.",
+      "venue": "Tepeyac Restaurant parking lot (start)",
+      "address": "13135 Crossroads Pkwy, City of Industry, CA 91746",
+      "city": "City of Industry",
+      "region": "greater-la",
+      "lat": 34.02,
+      "lng": -117.959,
+      "geo": "city",
+      "meetup": "Tepeyac Restaurant, 13135 Crossroads Pkwy, City of Industry",
+      "destination": "Covina Park, 301 N Fourth Ave, Covina",
+      "admission": null,
+      "free": false,
+      "organizer": "Lorider and Pastor Mike",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The 14th annual blessing of the bikes: riders meet in City of Industry and ride together to Covina Park for the blessing at noon.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2229729270",
+          "label": "Adam's SoCal Moto Calendar: 14th Annual Biker Blessing",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/ambitious_riders/",
+          "label": "Ambitious Riders on Instagram (shared the flyer)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "ocimrg-joshua-tree-ride-2027-01-10",
@@ -10663,6 +11153,61 @@
       "flyerVerified": "2026-12-23"
     },
     {
+      "id": "droc-bike-night-mulleadys-2027-01-14",
+      "series": "droc-bike-night",
+      "title": "DROC Bike Night at Mulleady's",
+      "type": "bike-night",
+      "tags": [
+        "free",
+        "food"
+      ],
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "startTime": "18:30",
+      "endTime": "20:30",
+      "timeNote": "Dinner and a first look at DROC's 2027 season. Come by bike or car and use the marked parking; food and drinks are on you.",
+      "venue": "Mulleady's Sports Pub & Grill",
+      "address": "27695 Santa Margarita Pkwy #B, Mission Viejo, CA 92691",
+      "city": "Mission Viejo",
+      "region": "greater-la",
+      "lat": 33.6,
+      "lng": -117.672,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "Free",
+      "free": true,
+      "organizer": "Ducati Riders of Orange County (DROC)",
+      "organizerInstagram": null,
+      "website": "https://drocdesmo.com/events/droc-bike-night-at-mulleadys-january-2027/",
+      "ticketUrl": null,
+      "flyer": "https://drocdesmo.com/wp-content/uploads/2026/12/droc-mulleadys-january-2027-horizontal.webp",
+      "instagramPost": null,
+      "summary": "The Ducati Riders of Orange County hold their first bike night of 2027 over dinner in Mission Viejo. Members, friends and first-timers welcome.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://drocdesmo.com/events/droc-bike-night-at-mulleadys-january-2027/",
+          "label": "DROC: Bike Night at Mulleady's, January 2027",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230050025",
+          "label": "Adam's SoCal Moto Calendar: Bike Night at Mulleady's (DROC)",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Organizer's website",
+      "flyerSource": "https://drocdesmo.com/events/droc-bike-night-at-mulleadys-january-2027/",
+      "flyerVerified": "2026-12-31"
+    },
+    {
       "id": "litas-oc-meet-and-greet-2027-01-14",
       "series": "litas-oc-meet-and-greet",
       "title": "The Litas OC Meet and Greet",
@@ -11154,6 +11699,59 @@
         }
       ],
       "lastVerified": "2026-12-29",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
+    },
+    {
+      "id": "lilies-of-the-valley-oil-change-workshop-2027-01-17",
+      "series": "lilies-of-the-valley-workshop",
+      "title": "Oil Change Workshop (Lilies of the Valley Moto Collective, Women Only)",
+      "type": "shop-party",
+      "tags": [
+        "women-femme",
+        "beginner-friendly"
+      ],
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "startTime": "08:00",
+      "endTime": "15:30",
+      "timeNote": "Two hands-on sessions, 8 to 11:30 am and noon to 3:30 pm, at the collective's hub (@lamotoco); taco truck 11 am to 1 pm. Bring the right oil filter for your bike; oil is provided. Space is limited: DM @liliesofthevalleymoto for the RSVP link. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": null,
+      "address": null,
+      "city": "Moorpark",
+      "region": "greater-la",
+      "lat": 34.286,
+      "lng": -118.882,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": "$35",
+      "free": false,
+      "organizer": "Lilies of the Valley Moto Collective",
+      "organizerInstagram": "liliesofthevalleymoto",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "A women-only, hands-on workshop where riders learn to change the oil on their own motorcycles with a mechanic guiding them. No experience needed.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230351804",
+          "label": "Adam's SoCal Moto Calendar: Oil Change Workshop (Lilies of the Valley)",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/liliesofthevalleymoto/",
+          "label": "Lilies of the Valley on Instagram (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-31",
       "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
@@ -11689,6 +12287,51 @@
       ],
       "lastVerified": "2026-12-25",
       "verifiedVia": "Organizer's website"
+    },
+    {
+      "id": "steel-horses-mc-apple-pie-run-2027-01-24",
+      "series": "steel-horses-mc-apple-pie-run",
+      "title": "Steel Horses MC LA Apple Pie Run",
+      "type": "run",
+      "tags": [],
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "startTime": null,
+      "endTime": null,
+      "timeNote": "Meet at the Chevron at 17453 S Central Ave, Carson, then ride to Julian for apple pie. Start time isn't posted yet. Details from a listing (Rippin').",
+      "venue": "Chevron (start)",
+      "address": "17453 S Central Ave, Carson, CA",
+      "city": "Carson",
+      "region": "greater-la",
+      "lat": 33.832,
+      "lng": -118.282,
+      "geo": "city",
+      "meetup": "Chevron, 17453 S Central Ave, Carson",
+      "destination": "Julian",
+      "admission": null,
+      "free": false,
+      "organizer": "Steel Horses MC (Los Angeles)",
+      "organizerInstagram": null,
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The Steel Horses MC's Los Angeles chapter rides from Carson to the mountain town of Julian for apple pie.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://rippin.app/motorcycle-meets/event/steel-horses-mc-la-apple-pie-run-chevron-17453-s-central-ave-meet-ride-to-julian-carson-ca/",
+          "label": "Rippin' listing",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Rippin')"
     },
     {
       "id": "vfw-1679-bike-night-2027-01-26",
@@ -12842,6 +13485,56 @@
       ],
       "lastVerified": "2026-12-12",
       "verifiedVia": "Listing site (Rippin')"
+    },
+    {
+      "id": "socal-amca-bikes-breakfast-2027-02-07",
+      "series": "socal-amca-bikes-breakfast",
+      "title": "SoCal AMCA Bikes and Breakfast Meet-Up",
+      "type": "bike-night",
+      "tags": [],
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "startTime": "09:30",
+      "endTime": null,
+      "timeNote": "Monthly chapter breakfast, first Sunday of the month, 9:30 am. Ride in if you can; an unplanned ride often follows the meeting. Everyone pays for their own breakfast.",
+      "venue": "Mimi's Cafe",
+      "address": "17231 17th St, Tustin, CA 92780",
+      "city": "Tustin",
+      "region": "greater-la",
+      "lat": 33.746,
+      "lng": -117.826,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "SoCal Chapter, Antique Motorcycle Club of America",
+      "organizerInstagram": null,
+      "website": "https://www.socalamca.com/events",
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "The SoCal chapter of the Antique Motorcycle Club of America meets for its monthly Sunday breakfast in Tustin; old bikes welcome, and a casual ride often follows.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": true,
+      "sources": [
+        {
+          "url": "https://www.socalamca.com/events",
+          "label": "SoCal AMCA events page",
+          "kind": "organizer"
+        },
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230552355",
+          "label": "Adam's SoCal Moto Calendar: SoCal AMCA Bikes and Breakfast",
+          "kind": "aggregator"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "id": "stupid-cupid-motorcycle-run-2027-02-07",
@@ -15973,6 +16666,61 @@
       "flyerSource": "https://www.biltwellinc.com/pages/biltwell-100",
       "flyerVerified": "2026-12-14",
       "changedAt": "2026-12-14"
+    },
+    {
+      "id": "lifestyle-cycles-bike-night-2027-04-17",
+      "series": "lifestyle-cycles-bike-night",
+      "title": "Lifestyle Cycles Bike Night",
+      "type": "bike-night",
+      "tags": [
+        "vendors",
+        "food",
+        "raffle",
+        "live-music"
+      ],
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "timeNote": "5 to 9 pm. More than 30 American V-twin vendors, a raffle, games and contests, beer, barbecue and music; all bikes welcome. Details from a listing (Adam's SoCal Moto Calendar).",
+      "venue": "Lifestyle Cycles",
+      "address": "1510 N State College Blvd, Anaheim, CA 92806",
+      "city": "Anaheim",
+      "region": "greater-la",
+      "lat": 33.836,
+      "lng": -117.914,
+      "geo": "city",
+      "meetup": null,
+      "destination": null,
+      "admission": null,
+      "free": false,
+      "organizer": "Lifestyle Cycles",
+      "organizerInstagram": "lifestyle.cycles",
+      "website": null,
+      "ticketUrl": null,
+      "flyer": null,
+      "instagramPost": null,
+      "summary": "Lifestyle Cycles' spring bike night in Anaheim, billed as its biggest yet: dozens of V-twin vendors, barbecue, beer, music and games.",
+      "ageLimit": null,
+      "rainPlan": null,
+      "camping": null,
+      "status": "confirmed",
+      "statusNote": null,
+      "grassroots": false,
+      "sources": [
+        {
+          "url": "https://teamup.com/ksit1tbasszz1rc1t7/events/2230013698",
+          "label": "Adam's SoCal Moto Calendar: Lifestyle Cycles Bike Night",
+          "kind": "aggregator"
+        },
+        {
+          "url": "https://www.instagram.com/lifestyle.cycles/",
+          "label": "Lifestyle Cycles on Instagram (linked from the calendar)",
+          "kind": "instagram"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "verifiedVia": "Listing site (Adam's SoCal Moto Calendar)"
     },
     {
       "tags": [],
