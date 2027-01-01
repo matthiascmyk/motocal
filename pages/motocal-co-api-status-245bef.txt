@@ -1,0 +1,11 @@
+URL: https://motocal.co/api/status
+Fetched: 2027-01-01T18:22:29.446Z
+Why: site status (takedowns, waiting submissions)
+
+{
+  "ok": true,
+  "waiting": 0,
+  "openReports": 0,
+  "pendingRemovals": [],
+  "removed": []
+}

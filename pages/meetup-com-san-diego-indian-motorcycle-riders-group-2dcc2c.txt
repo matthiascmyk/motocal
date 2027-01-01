@@ -1,0 +1,308 @@
+URL: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/
+Fetched: 2027-01-01T18:22:29.446Z
+Why: source imrg-san-diego-meetup (organizer); listing in the next 30 days imrg-el-cajon-la-quinta-brewing-ride-2027-01-09
+Title: El Cajon IMRG | Meetup
+
+== Page metadata ==
+description: We are still Chapter 1934.Formally Spirit of San Diego, which we retired.We are still a diverse group of individuals brought together by our love of motorcycle riding, touring and camaraderie. We welcome all levels of experience and all makes and models of motorcycles. Riding an Indian motorcycle is
+og:title: El Cajon IMRG | Meetup
+og:description: We are still Chapter 1934.Formally Spirit of San Diego, which we retired.We are still a diverse group of individuals brought together by our love of motorcycle riding, touring and camaraderie. We welcome all levels of experience and all makes and models of motorcycles. Riding an Indian motorcycle is
+og:url: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/
+og:image: https://secure.meetupstatic.com/photos/event/5/c/b/e/600_510383742.jpeg
+twitter:image: https://secure.meetupstatic.com/photos/event/5/c/b/e/600_510383742.jpeg
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Palm Springs - La Quinta Brewing Company",
+  "url": "https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/317873221/",
+  "description": "**Join Us for an Epic Ride to Palm Desert!**\n**As our desert riding season finally gets started, let's make it memorable with an exhilarating journey to Palm Springs. This ride promises breathtaking views, thrilling twists, and the camaraderie of fellow riders.**\n\n**🏍️ Event Details:**\n\n* **Date: Saturday, January 9th**\n* **Meeting Time: 9:30 AM**\n* **Departure Time: 10:00 AM**\n* **Meeting Point: Indian Motorcycle of El Cajon**\n* **Address: 345 N. Magnolia Ave. EL Cajon, CA 92020**\n\n**Route Highlights:**\n\n* **Departure: We'll kick off from Indian Motorcycle of El Cajon at 10:00 AM sharp. Ensure your bikes are fueled up and ready for the adventure ahead!**\n* **Scenic Route: Prepare for an unforgettable ride through the backcountry highways, immersing in the beauty of Hwy-67, Wildcat Canyon Rd.,Hwy-78, Hwy-79, Hwy 371, and Hwy 74.**\n* **Fuel Stop: We'll make a pit stop in Anza to refuel and recharge for the remainder of the journey.**\n* **Destination: Get ready for the excitement of Hwy-74 as we descend into Palm Springs, where lunch awaits at La Quinta Brewing Company**\n* **Restaurant: La Quinta Brewing Company**\n* **Address: 74-714 Technology Dr. Palm Springs, CA 92211**\n**760-200-2597**\n* **Distance: 123 miles**\n\n**All bikes are welcome, including Harley's! Let's make this ride one for the books and start to enjoy the desert riding season in style.**\n**See you on January 9th for an epic adventure,**",
+  "startDate": "2027-01-09T17:30:00.000Z",
+  "endDate": "2027-01-10T00:30:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Indian Motorcycle of El Cajon",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "El Cajon",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "345 Magnolia Ave, El Cajon, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "El Cajon IMRG",
+   "url": "https://www.meetup.com/san-diego-indian-motorcycle-riders-group/"
+  },
+  "performer": "El Cajon IMRG"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "El Cajon Indian Riders Group Elections – Join Us in Leading the Ride! ",
+  "url": "https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/317873251/",
+  "description": "**📢 El Cajon Indian Riders Group Elections – Join Us in Leading the Ride! 🏍️**\nThe El Cajon Indian Riders Group is gearing up for its annual elections this January, and we need YOU to help us grow and thrive! Volunteering for a leadership role is an incredible opportunity to give back, shape the group’s future, and share your passion for the ride.\n\n**How to Get Involved:**\nWant to see your name on the ballot? Contact LaMesaPilot619@gmail.com by the end of the holidays!\n\n**Voting Details:**\nBallots will go out at the end of the year to all 2026 paid members and will be tallied at our January meeting/ride.\nLeadership Roles Available:\nThese roles may sound like a lot of responsibility, but they’re designed to fit your busy life while keeping our group moving forward.\n\n### **PRESIDENT (Indian/Victory Motorcycle required)**\n\n* Partner with the sponsoring dealer to uphold the Chapter Charter and Operating Policies.\n* Oversee chapter operations, meetings, and financial accounts.\n* Manage charitable contributions and submit reports to the national office.\n* Be the face and leader of our amazing group!\n\n### **VICE PRESIDENT (Indian/Victory Motorcycle required)**\n\n* Assist the President and act on their behalf when needed.\n* Promote membership and help plan chapter activities.\n* Handle administrative planning and event logistics.\n\n### **ROAD OFFICER (Open to any motorcycle brand)**\n\n* Plan and guide ride routes for Chapter events.\n* Organize chapter photos and ensure safety compliance during rides.\n*\n\nStep Up, Make a Difference, and Keep the Spirit of the Ride Alive!\nWhether you’ve been with us for years or are new to the group, your unique talents can help us continue to build a vibrant and inclusive community of riders.\n\n***Ride together. Lead together. Grow together.***",
+  "startDate": "2027-01-09T17:30:00.000Z",
+  "endDate": "2027-01-09T18:00:00.000Z",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": "",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Indian Motorcycle of El Cajon",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "El Cajon",
+    "addressRegion": "CA",
+    "addressCountry": "us",
+    "streetAddress": "345 Magnolia Ave, El Cajon, CA"
+   }
+  },
+  "organizer": {
+   "@type": "Organization",
+   "name": "El Cajon IMRG",
+   "url": "https://www.meetup.com/san-diego-indian-motorcycle-riders-group/"
+  },
+  "performer": "El Cajon IMRG"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.meetup.com/]
+
+Homepage
+
+[image: El Cajon IMRG cover photo | https://secure.meetupstatic.com/photos/event/5/c/b/e/clean_510383742.webp]
+
+El Cajon IMRG [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/]
+
+4.9 • 758 ratings [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/feedback-overview/]
+
+El Cajon, CA, US [link: https://www.meetup.com/find/us--ca--el-cajon/]
+
+204 members [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+Share
+
+[image: sparkle icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/sparkle.webp?w=64] About [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/]
+
+[image: calendar icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/calendar.webp?w=64] Events [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/]
+
+[image: people2 icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/people-2.webp?w=64] Members [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+[image: photo icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/photo.webp?w=64] Photos [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/photos/]
+
+[image: chat icon | https://secure.meetupstatic.com/next/images/complex-icons/branded/chat.webp?w=64] Discussions [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/discussions/]
+
+About us
+
+We are still Chapter 1934.
+
+Formally Spirit of San Diego, which we retired.
+
+We are still a diverse group of individuals brought together by our love of motorcycle riding, touring and camaraderie. We welcome all levels of experience and all makes and models of motorcycles.
+
+Riding an Indian motorcycle is not required to join our Meetup group or attend our rides. The Indian motorcycle riders (IMRG) meet the second Saturday of each month at 9:30am at Indian Motorcycle of El Cajon [link: http://indianmotorcycleelcajon.com/]. This meeting is for owners of Indian Motorcycles.
+
+Upcoming events
+
+2
+
+See all [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/]
+
+-
+[image: Palm Springs - La Quinta Brewing Company | https://secure.meetupstatic.com/photos/event/7/1/2/6/highres_519688966.jpeg] Palm Springs - La Quinta Brewing Company Sat, Jan 9 · 9:30 AM PST Indian Motorcycle of El Cajon, 345 Magnolia Ave, El Cajon, CA, US Join Us for an Epic Ride to Palm Desert!
+As our desert riding season finally gets started, let's make it memorable with an exhilarating journey to Palm Springs. This ride promises breathtaking views, thrilling twists, and the camaraderie of fellow riders.
+🏍️ Event Details:
+
+Date: Saturday, January 9th
+Meeting Time: 9:30 AM
+Departure Time: 10:00 AM
+Meeting Point: Indian Motorcycle of El Cajon
+Address: 345 N. Magnolia Ave. EL Cajon, CA 92020
+
+Route Highlights:
+
+Departure: We'll kick off from Indian Motorcycle of El Cajon at 10:00 AM sharp. Ensure your bikes are fueled up and ready for the adventure ahead!
+Scenic Route: Prepare for an unforgettable ride through the backcountry highways, immersing in the beauty of Hwy-67, Wildcat Canyon Rd.,Hwy-78, Hwy-79, Hwy 371, and Hwy 74.
+Fuel Stop: We'll make a pit stop in Anza to refuel and recharge for the remainder of the journey.
+Destination: Get ready for the excitement of Hwy-74 as we descend into Palm Springs, where lunch awaits at La Quinta Brewing Company
+Restaurant: La Quinta Brewing Company
+Address: 74-714 Technology Dr. Palm Springs, CA 92211
+760-200-2597
+Distance: 123 miles
+
+All bikes are welcome, including Harley's! Let's make this ride one for the books and start to enjoy the desert riding season in style.
+See you on January 9th for an epic adventure, [image: Photo of the user | https://secure.meetupstatic.com/photos/member/8/e/1/0/thumb_288816368.jpeg?w=48] 1 attendee [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/317873221/?eventOrigin=group_upcoming_events]
+
+-
+[image: El Cajon Indian Riders Group Elections – Join Us in Leading the Ride! | https://secure.meetupstatic.com/photos/event/6/f/d/6/highres_537628630.jpeg] El Cajon Indian Riders Group Elections – Join Us in Leading the Ride! Sat, Jan 9 · 9:30 AM PST Indian Motorcycle of El Cajon, 345 Magnolia Ave, El Cajon, CA, US 📢 El Cajon Indian Riders Group Elections – Join Us in Leading the Ride! 🏍️
+The El Cajon Indian Riders Group is gearing up for its annual elections this January, and we need YOU to help us grow and thrive! Volunteering for a leadership role is an incredible opportunity to give back, shape the group’s future, and share your passion for the ride.
+How to Get Involved:
+Want to see your name on the ballot? Contact LaMesaPilot619@gmail.com by the end of the holidays!
+Voting Details:
+Ballots will go out at the end of the year to all 2026 paid members and will be tallied at our January meeting/ride.
+Leadership Roles Available:
+These roles may sound like a lot of responsibility, but they’re designed to fit your busy life while keeping our group moving forward.
+### PRESIDENT (Indian/Victory Motorcycle required)
+
+Partner with the sponsoring dealer to uphold the Chapter Charter and Operating Policies.
+Oversee chapter operations, meetings, and financial accounts.
+Manage charitable contributions and submit reports to the national office.
+Be the face and leader of our amazing group!
+
+### VICE PRESIDENT (Indian/Victory Motorcycle required)
+
+Assist the President and act on their behalf when needed.
+Promote membership and help plan chapter activities.
+Handle administrative planning and event logistics.
+
+### ROAD OFFICER (Open to any motorcycle brand)
+
+Plan and guide ride routes for Chapter events.
+Organize chapter photos and ensure safety compliance during rides.
+
+Step Up, Make a Difference, and Keep the Spirit of the Ride Alive!
+Whether you’ve been with us for years or are new to the group, your unique talents can help us continue to build a vibrant and inclusive community of riders.
+Ride together. Lead together. Grow together. [image: Photo of the user | https://secure.meetupstatic.com/photos/member/4/c/9/d/thumb_246079613.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/8/e/1/0/thumb_288816368.jpeg?w=48] [image: Photo of the user | https://secure.meetupstatic.com/photos/member/7/7/7/f/thumb_325950591.jpeg?w=48] 3 attendees [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/317873251/?eventOrigin=group_upcoming_events]
+
+Past events
+
+407
+
+See all [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/past/]
+
+-
+[image: Pine House Cafe - Hwy 94. December 14th Ride | https://secure.meetupstatic.com/photos/event/8/3/7/6/highres_524673654.jpeg] Pine House Cafe - Hwy 94. December 14th Ride Sat, Dec 12, 2026 · 9:00 AM PST Indian Motorcycle of El Cajon, 345 Magnolia Ave, El Cajon, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/8/e/1/0/thumb_288816368.jpeg?w=48] 1 attendee [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/317594401/?eventOrigin=group_past_events]
+
+-
+[image: Toys For Tots 2026 | https://secure.meetupstatic.com/photos/event/5/f/a/0/highres_536544480.jpeg] Toys For Tots 2026 Sun, Nov 22, 2026 · 8:00 AM PST El Cajon Harley-Davidson (ECHD), 621 El Cajon Blvd, El Cajon, CA 92020, USA, El Cajon, CA, US [image: Photo of the user | https://secure.meetupstatic.com/photos/member/8/e/1/0/thumb_288816368.jpeg?w=48] 1 attendee [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/events/316930590/?eventOrigin=group_past_events]
+
+Group links
+
+Organizers
+
+G [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/?op=leaders]
+Glenn Bagge and 2 others [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/?op=leaders] Message
+
+Members
+204
+See all [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+L [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+T [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+A [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+R [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+[image: Photo of the user Art Suazo | https://secure.meetupstatic.com/photos/member/4/c/9/d/highres_246079613.jpeg?w=96] [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+T [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+D [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+M [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+Find us also at
+
+Facebook [link: https://www.facebook.com/search/top/?q=spirit%20of%20san%20diego%20i.m.r.g&ref=eyJzaWQiOiIwLjYwMjYzNjM2MjM1MTk3OTkiLCJxcyI6IkpUVkNKVEl5YzNCcGNtbDBKVEl3YjJZbE1qQnpZVzRsTWpCa2FXVm5ieVV5TUdrdWJTNXlMbWNsTWpJbE5VUSIsImd2IjoiYmVlMDlmOTNmYTczMmNmYTU5YTFjYjZkOWY0]
+
+Related topics
+
+Motorcycle Touring [link: https://www.meetup.com/find/?keywords=Motorcycle+Touring] Bikers [link: https://www.meetup.com/find/?keywords=Bikers] Cruiser Bikes [link: https://www.meetup.com/find/?keywords=Cruiser+Bikes] Motorcycle Riding [link: https://www.meetup.com/find/?keywords=Motorcycle+Riding] Beginner Motorcycle Riders [link: https://www.meetup.com/find/?keywords=Beginner+Motorcycle+Riders] Riding Motorcycles [link: https://www.meetup.com/find/?keywords=Riding+Motorcycles]
+
+Organizers
+
+G [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/?op=leaders]
+Glenn Bagge and 2 others [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/?op=leaders] Message
+
+Members
+204
+See all [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+L [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+T [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+A [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+R [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+[image: Photo of the user Art Suazo | https://secure.meetupstatic.com/photos/member/4/c/9/d/highres_246079613.jpeg?w=96] [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+T [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+J [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+D [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+M [link: https://www.meetup.com/san-diego-indian-motorcycle-riders-group/members/]
+
+.
+
+The people platform
+
+Create your own Meetup group .
+Start a new group [link: https://www.meetup.com/start?origin=groups&eventOrigin=page-footer]
+
+Your account
+- Sign up [link: https://www.meetup.com/register/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fsan-diego-indian-motorcycle-riders-group%2F]
+- Log in [link: https://www.meetup.com/login/?returnUri=https%3A%2F%2Fwww.meetup.com%2Fsan-diego-indian-motorcycle-riders-group%2F]
+- Help [link: https://help.meetup.com/hc]
+
+Discover
+- Groups [link: https://www.meetup.com/find/?source=GROUPS]
+- Events [link: https://www.meetup.com/find/?source=EVENTS]
+- Topics [link: https://www.meetup.com/topics/]
+- Cities [link: https://www.meetup.com/cities/]
+- Online events [link: https://www.meetup.com/find/online-events/]
+- Local guides [link: https://www.meetup.com/blog/category/local-guides/]
+- Make friends [link: https://www.meetup.com/lp/friendship-and-socializing/]
+- Sitemap [link: https://www.meetup.com/sitemap]
+
+Meetup
+- About [link: https://www.meetup.com/about/]
+- Blog [link: https://www.meetup.com/blog/]
+- Meetup Pro [link: https://www.meetup.com/meetup-pro/]
+- Careers [link: https://bndspn.com/join-meetup]
+- Apps [link: https://www.meetup.com/apps/]
+- Podcast [link: https://www.meetup.com/blog/category/keep-connected-podcast/]
+
+Follow us
+
+[link: https://www.facebook.com/meetup/] [link: https://x.com/Meetup/] [link: https://www.youtube.com/meetup] [link: https://www.instagram.com/meetup/] [link: https://www.tiktok.com/@meetup]
+
+Get the app
+
+Download on Google Play [link: https://play.google.com/store/apps/details?id=com.meetup&hl=en-US] Download on App Store [link: https://apps.apple.com/us/app/meetup/id375990038]
+
+Terms of service [link: https://help.meetup.com/hc/articles/360027447252]Privacy policy [link: https://help.meetup.com/hc/articles/360044422391]Cookie policy [link: https://help.meetup.com/hc/articles/360046339551]License attribution [link: https://www.meetup.com/license-attribution/index.html]Help [link: https://help.meetup.com/hc]
+
+© Bending Spoons Operations S.p.A. | Sole shareholder company subject to the management and coordination of Bending Spoons S.p.A. | Via Nino Bonnet 10, 20154, Milan, Italy | VAT, tax code, and number of registration with the Milan Monza Brianza Lodi Company Register 13368510965 | REA number MI 2718456 | Contributed capital €150.000,00 fully paid-in
+
+Made with by
+[link: https://www.bendingspoons.com/]

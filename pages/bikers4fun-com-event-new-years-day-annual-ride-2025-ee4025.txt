@@ -1,0 +1,152 @@
+URL: https://www.bikers4fun.com/event/new-years-day-annual-ride-2025/
+Fetched: 2027-01-01T18:22:29.446Z
+Why: listing in the next 30 days lomita-new-years-day-ride-2027-01-01
+Title: Events for January 2027
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "NEW YEARS DAY ANNUAL RIDE RAIN 94% RAIN PREDICTED . ..CANCELLED",
+  "description": "&lt;p&gt;THERE IS A POSSIBILITY THAT THIS RIDE WILL BE CANCELED .. ..IT\\'S A TRADITION THAT WE RIDE ALL HOLIDAYZ!  IT\\'S OPEN &amp; IT\\'S FREE FOR ALL RIDERS OF ALL MOTORCYCLE...&lt;/p&gt;\\n",
+  "image": "https://www.bikers4fun.com/wp-content/uploads/2024/05/Ride-Cancelled-sign-2027.png",
+  "url": "https://www.bikers4fun.com/event/new-years-day-annual-ride-2025/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2027-01-01T10:00:00+00:00",
+  "endDate": "2027-01-01T13:30:00+00:00",
+  "performer": "Organization"
+ }
+]
+
+== Page text ==
+Skip to content
+
+[link: https://www.bikers4fun.com/]
+- HOME [link: https://www.bikers4fun.com/]
+- CALENDAR OF EVENTS [link: https://www.bikers4fun.com/events/]
+- Menu Item [link: https://www.bikers4fun.com/events/]
+- SHOP APPAREL PRINTING [link: https://www.bikers4fun.com/directions-to-boatyard-pub-ventura/]
+- BIKER BLOG & DEALERSHIP REVIEW PAGE [link: https://www.bikers4fun.com/blog-2/]
+- PICTURES OF OUR RIDES [link: https://www.bikers4fun.com/pictures-on-our-rides/]
+- NEWS [link: https://www.bikers4fun.com/posts-page/]
+- MEET UP LOCATIONS INFO. [link: https://www.bikers4fun.com/meet-up-locations-info/]
+- ABOUT B4F [link: https://www.bikers4fun.com/about-2/]
+- RIDE ALONG [link: https://www.bikers4fun.com/contact-4/]
+- SPONSORS [link: https://www.bikers4fun.com/sponsors/]
+- CONTACT A FRIEND & LET’S RIDE SATURDAY – https://www.tickcounter.com/countdown/10367144/next-ride-countdown [link: https://www.bikers4fun.com/contact-2/]
+- VENDORS & RESTAURANTS SPONSORSHIP [link: https://www.bikers4fun.com/vendor-info/]
+- THINK SAFE – RIDE SAFE – RETURN HOME SAFE [link: https://www.bikers4fun.com/about-2/]
+- BLOG POST A RIDER [link: https://www.bikers4fun.com/blog/]
+- ABOUT JOHNNY B GOOD – FUN IS BIKERS4FUN [link: https://www.bikers4fun.com/about/]
+- VENDORS & RESTAURANTS SPONSORSHIP [link: https://www.bikers4fun.com/vendor-info/]
+- SUNDAY PRE-PARTY BEFORE BRUNCH [link: https://www.bikers4fun.com/]
+- IF THE PIC BELOW ISN’T AN INVITE . . WHAT IS [link: https://www.bikers4fun.com/front_page/]
+- BIKER SAFETY ALWAYS * RESPECT OTHERS [link: https://www.bikers4fun.com/all-attitudes-appreciated/]
+- OUR GOAL IS TO RIDE SAFE, HAVE FUN & NO FREAKIN RULEZ [link: https://www.bikers4fun.com/my-place-sports-bar-grill-1st-3rd-wed-nites/]
+- DESTINATIONS & IDEAS ARE ALWAYS WELCOME FROM ALL RIDERS – WE DO NOT DISCRIMINATE [link: https://www.bikers4fun.com/suggest-a-destination-for-our-next-ride/]
+- B4F YOUTUBE – CHRISTMAS COUNTDOWN [link: https://www.bikers4fun.com/bartels-harley-davidson-dealership/]
+- COUNTDOWN DIGITAL CLOCK [link: https://www.bikers4fun.com/thanksgiving-day-nov-28th-countdown/]
+- THANKSGIVING DAY PALOS VERDES PENINSUAL RUN – BARNACLES BAR & GRILL FOR LUNCH [link: https://www.bikers4fun.com/thanksgiving-day-barnacles-bar-and-grill-in-hermosa-beach/]
+
+[link: https://www.bikers4fun.com/]
+
+[sales_countdown_timer id=”salescountdowntimer”]
+
+Ride Events Calendar
+
+Welcome All Riders & All Types Of Bikes, Your Attitude Is Appreciated!
+
+[image: Loading Events | https://www.bikers4fun.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif]
+- This event has passed.
+
+&laquo; All Events [link: https://www.bikers4fun.com/events/]
+
+NEW YEARS DAY ANNUAL RIDE RAIN 94% RAIN PREDICTED . ..CANCELLED
+
+January 1 @ 10:00 am - 1:30 pm
+- &laquo; THURSDAY 100% RAIN LOS ANGELES [link: https://www.bikers4fun.com/event/sat-may-11-2024-the-rene-lippman-services-ride-rock-store/]
+- A SATURDAY RIDE IS A SLIGHT POSSIBILITY . .. CHECK CALENDAR &raquo; [link: https://www.bikers4fun.com/event/mc-clubs-independents-sports-invited-day-run/]
+
+[image | https://www.bikers4fun.com/wp-content/uploads/2024/05/Ride-Cancelled-sign-2027.png]
+
+THERE IS A POSSIBILITY THAT THIS RIDE WILL BE CANCELED .. .. IT’S A TRADITION THAT WE RIDE ALL HOLIDAYZ! IT’S OPEN & IT’S FREE FOR ALL RIDERS OF ALL MOTORCYCLE BRANDS, WE ARE INDEPENDENT & NOT A CLUB
+
+10 – 10:30 am WE MEET AT JACK IN THE BOX, 1724 PAC. CO. HWY, LOMITA, CA 90717
+
+DIRECTIONS TO JACK IN THE BOX ON PCH, LOMITA [link: https://www.google.com/maps/dir/33.7892155,-118.3082858/Jack+in+the+Box,+1724+Pacific+Coast+Hwy,+Lomita,+CA+90717/@33.8088358,-118.3576705,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x80dd4a72339feac7:0xcb7398ed660df0b1!2m2!1d-118.3082978!2d33.7892405!3e0?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D]
+
+WE WILL MOST LIKELY RIDE ALONG PALOS VERDES COAST LINE BEFORE HAVING LUNCH
+
+Lunch will be either standard station El Segundo or it’ll be barnacles bar and Grill Hermosa Beach, Whichever is open
+
+Tags: New Years Day, 2027, open to all brands, motorcycles, lunch El Segundo, we are not all HD, Cruiser, Sports, Cafe, Off Road, Custom, Johnny B Good, Bikers4Fun.com, b4f, motorcycles, events, rallys, independent, open, free, let’s ride,
+
+Add to calendar
+
+-
+
+Google Calendar [link: https://www.google.com/calendar/event?action=TEMPLATE&dates=20270101T100000/20270101T133000&text=NEW%20YEARS%20DAY%20ANNUAL%20RIDE%20RAIN%2094%25%20RAIN%20PREDICTED%20.%20..CANCELLED&details=%3Cstrong%3ETHERE+IS+A+POSSIBILITY+THAT+THIS+RIDE+WILL+BE+CANCELED+..+..%3C%2Fstrong%3EIT%27S+A+TRADITION+THAT+WE+RIDE+ALL+HOLIDAYZ%21%C2%A0+IT%27S+OPEN+%26amp%3B+IT%27S+FREE+FOR+ALL+RIDERS+OF+ALL+MOTORCYCLE+BRANDS%2C+WE+ARE+INDEPENDENT+%26amp%3B+NOT+A+CLUB10+-+10%3A30+am+WE+MEET+AT+JACK+IN+THE+BOX%2C+1724+PAC.+CO.+HWY%2C+LOMITA%2C+CA+90717%3Ca+href%3D%22https%3A%2F%2Fwww.google.com%2Fmaps%2Fdir%2F33.7892155%2C-118.3082858%2FJack%2Bin%2Bthe%2BBox%2C%2B1724%2BPacific%2BCoast%2BHwy%2C%2BLomita%2C%2BCA%2B90717%2F%4033.8088358%2C-118.3576705%2C13z%2Fdata%3D%214m9%214m8%211m0%211m5%211m1%211s0x80dd4a72339feac7%3A0xcb7398ed660df0b1%212m2%211d-118.3082978%212d33.7892405%213e0%3Fentry%3Dttu%26amp%3Bg_ep%3DEgoyMDI0MTIxMS4wIKXMDSoASAFQAw%253D%253D%22+target%3D%22_blank%22+rel%3D%22noopener%22%3EDIRECTIONS+TO+JACK+IN+THE+BOX+ON+PCH%2C+LOMITA%3C%2Fa%3EWE+WILL+MOST+LIKELY+RIDE+ALONG+PALOS+VERDES+COAST+LINE+BEFORE+HAVING+LUNCHLunch+will+be+either+standard+station+El+Segundo+or+it%E2%80%99ll+be+barnacles+bar+and+Grill+Hermosa+Beach%2C+Whichever+is+openTags%3A%C2%A0+New+Years+Day%2C+2027%2C+open+to+all+brands%2C+motorcycles%2C+lunch+El+Segundo%2C+we+are+not++%28View+Full+event+Description+Here%3A+https%3A%2F%2Fwww.bikers4fun.com%2Fevent%2Fnew-years-day-annual-ride-2025%2F%29&trp=false&ctz=UTC+0&sprop=website:https://www.bikers4fun.com]
+
+-
+
+iCalendar [link: webcal://www.bikers4fun.com/event/new-years-day-annual-ride-2025/?ical=1]
+
+-
+
+Outlook 365 [link: https://outlook.office.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2027-01-01T10%3A00%3A00%2B00%3A00&enddt=2027-01-01T13%3A30%3A00%2B00%3A00&location&subject=NEW%20YEARS%20DAY%20ANNUAL%20RIDE%20RAIN%2094%25%20RAIN%20PREDICTED%20.%20..CANCELLED&body=THERE%20IS%20A%20POSSIBILITY%20THAT%20THIS%20RIDE%20WILL%20BE%20CANCELED%20..%20..IT%27S%20A%20TRADITION%20THAT%20WE%20RIDE%20ALL%20HOLIDAYZ%21%C2%A0%20IT%27S%20OPEN%20%26amp%3B%20IT%27S%20FREE%20FOR%20ALL%20RIDERS%20OF%20ALL%20MOTORCYCLE%20BRANDS%2C%20WE%20ARE%20INDEPENDENT%20%26amp%3B%20NOT%20A%20CLUB10%20-%2010%3A30%20am%20WE%20MEET%20AT%20JACK%20IN%20THE%20BOX%2C%201724%20PAC.%20CO.%20HWY%2C%20LOMITA%2C%20CA%2090717DIRECTIONS%20TO%20JACK%20IN%20THE%20BOX%20ON%20PCH%2C%20LOMITAWE%20WILL%20MOST%20LIKELY%20RIDE%20ALONG%20PALOS%20VERDES%20COAST%20LINE%20BEFORE%20HAVING%20LUNCHLunch%20will%20be%20either%20standard%20station%20El%20Segundo%20or%20it%E2%80%99ll%20be%20barnacles%20bar%20and%20Grill%20Hermosa%20Beach%2C%20Whichever%20is%20openTags%3A%C2%A0%20New%20Years%20Day%2C%202027%2C%20open%20to%20all%20brands%2C%20motorcycles%2C%20lunch%20El%20Segundo%2C%20we%20are%20not%20all%20HD%2C%20Cruiser%2C%20Sports%2C%20Cafe%2C%20Off%20Road%2C%20Custom%2C%20Johnny%20B%20Good%2C%20Bikers4Fun.com%2C%20b4f%2C%20motorcycles%2C%20events%2C%20rallys%2C%20independent%2C%20open%2C%20free%2C%20let%27s%20ride%2C]
+
+-
+
+Outlook Live [link: https://outlook.live.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2027-01-01T10%3A00%3A00%2B00%3A00&enddt=2027-01-01T13%3A30%3A00%2B00%3A00&location&subject=NEW%20YEARS%20DAY%20ANNUAL%20RIDE%20RAIN%2094%25%20RAIN%20PREDICTED%20.%20..CANCELLED&body=THERE%20IS%20A%20POSSIBILITY%20THAT%20THIS%20RIDE%20WILL%20BE%20CANCELED%20..%20..IT%27S%20A%20TRADITION%20THAT%20WE%20RIDE%20ALL%20HOLIDAYZ%21%C2%A0%20IT%27S%20OPEN%20%26amp%3B%20IT%27S%20FREE%20FOR%20ALL%20RIDERS%20OF%20ALL%20MOTORCYCLE%20BRANDS%2C%20WE%20ARE%20INDEPENDENT%20%26amp%3B%20NOT%20A%20CLUB10%20-%2010%3A30%20am%20WE%20MEET%20AT%20JACK%20IN%20THE%20BOX%2C%201724%20PAC.%20CO.%20HWY%2C%20LOMITA%2C%20CA%2090717DIRECTIONS%20TO%20JACK%20IN%20THE%20BOX%20ON%20PCH%2C%20LOMITAWE%20WILL%20MOST%20LIKELY%20RIDE%20ALONG%20PALOS%20VERDES%20COAST%20LINE%20BEFORE%20HAVING%20LUNCHLunch%20will%20be%20either%20standard%20station%20El%20Segundo%20or%20it%E2%80%99ll%20be%20barnacles%20bar%20and%20Grill%20Hermosa%20Beach%2C%20Whichever%20is%20openTags%3A%C2%A0%20New%20Years%20Day%2C%202027%2C%20open%20to%20all%20brands%2C%20motorcycles%2C%20lunch%20El%20Segundo%2C%20we%20are%20not%20all%20HD%2C%20Cruiser%2C%20Sports%2C%20Cafe%2C%20Off%20Road%2C%20Custom%2C%20Johnny%20B%20Good%2C%20Bikers4Fun.com%2C%20b4f%2C%20motorcycles%2C%20events%2C%20rallys%2C%20independent%2C%20open%2C%20free%2C%20let%27s%20ride%2C]
+
+Details
+
+-
+Date:
+
+January 1
+
+-
+Time:
+
+10:00 am - 1:30 pm
+- Event Tags: 1724 PAC. CO. HWY. [link: https://www.bikers4fun.com/events/tag/1724-pac-co-hwy/], 2027 [link: https://www.bikers4fun.com/events/tag/2027/], b4f [link: https://www.bikers4fun.com/events/tag/b4f/], BIKERS4FUN.COM [link: https://www.bikers4fun.com/events/tag/bikers4fun-com/], CA 90717 DIRECTIONS TO JACK IN THE BOX ON PCH [link: https://www.bikers4fun.com/events/tag/ca-90717-directions-to-jack-in-the-box-on-pch/], Cafe [link: https://www.bikers4fun.com/events/tag/cafe/], Cruiser [link: https://www.bikers4fun.com/events/tag/cruiser/], Custom [link: https://www.bikers4fun.com/events/tag/custom/], events [link: https://www.bikers4fun.com/events/tag/events/], Free [link: https://www.bikers4fun.com/events/tag/free/], independent [link: https://www.bikers4fun.com/events/tag/independent/], IT'S A TRADITION THAT WE RIDE ALL HOLIDAYZ! IT'S OPEN & IT'S FREE FOR ALL RIDERS OF ALL BRANDS 10 - 10:30 am WE MEET AT JACK IN THE BOX [link: https://www.bikers4fun.com/events/tag/its-a-tradition-that-we-ride-all-holidayz-its-open-its-free-for-all-riders-of-all-brands-10-1030-am-we-meet-at-jack-in-the-box/], let's ride [link: https://www.bikers4fun.com/events/tag/lets-ride/], LOMITA [link: https://www.bikers4fun.com/events/tag/lomita/], LOMITA Johnny B Good [link: https://www.bikers4fun.com/events/tag/lomita-johnny-b-good/], lunch El Segundo [link: https://www.bikers4fun.com/events/tag/lunch-el-segundo/], motorcycles [link: https://www.bikers4fun.com/events/tag/motorcycles/], New Years Day [link: https://www.bikers4fun.com/events/tag/new-years-day/], Off Road [link: https://www.bikers4fun.com/events/tag/off-road/], open [link: https://www.bikers4fun.com/events/tag/open/], open to all brands [link: https://www.bikers4fun.com/events/tag/open-to-all-brands/], rallys [link: https://www.bikers4fun.com/events/tag/rallys/], Sports [link: https://www.bikers4fun.com/events/tag/sports/], we are not all HD [link: https://www.bikers4fun.com/events/tag/we-are-not-all-hd/]
+- &laquo; THURSDAY 100% RAIN LOS ANGELES [link: https://www.bikers4fun.com/event/sat-may-11-2024-the-rene-lippman-services-ride-rock-store/]
+- A SATURDAY RIDE IS A SLIGHT POSSIBILITY . .. CHECK CALENDAR &raquo; [link: https://www.bikers4fun.com/event/mc-clubs-independents-sports-invited-day-run/]
+
+[image | https://www.bikers4fun.com/wp-content/uploads/2024/05/cropped-Respect-Pic-300x180.png] [image | https://www.bikers4fun.com/wp-content/uploads/2024/05/Moto-Psycho-Brands-Welcome-300x137.png] [image | https://www.bikers4fun.com/wp-content/uploads/2024/04/No-Rulez-Skull-300x300.png]
+
+© 2027 - WordPress Theme by Kadence WP [link: https://www.kadencewp.com/]
+- HOME [link: https://www.bikers4fun.com/]
+
+-
+CALENDAR OF EVENTS [link: https://www.bikers4fun.com/events/] Toggle child menu
+- Menu Item [link: https://www.bikers4fun.com/events/]
+- SHOP APPAREL PRINTING [link: https://www.bikers4fun.com/directions-to-boatyard-pub-ventura/]
+- BIKER BLOG & DEALERSHIP REVIEW PAGE [link: https://www.bikers4fun.com/blog-2/]
+- PICTURES OF OUR RIDES [link: https://www.bikers4fun.com/pictures-on-our-rides/]
+
+-
+NEWS [link: https://www.bikers4fun.com/posts-page/] Toggle child menu
+- MEET UP LOCATIONS INFO. [link: https://www.bikers4fun.com/meet-up-locations-info/]
+- ABOUT B4F [link: https://www.bikers4fun.com/about-2/]
+- RIDE ALONG [link: https://www.bikers4fun.com/contact-4/]
+- SPONSORS [link: https://www.bikers4fun.com/sponsors/]
+- CONTACT A FRIEND & LET’S RIDE SATURDAY – https://www.tickcounter.com/countdown/10367144/next-ride-countdown [link: https://www.bikers4fun.com/contact-2/]
+- VENDORS & RESTAURANTS SPONSORSHIP [link: https://www.bikers4fun.com/vendor-info/]
+- THINK SAFE – RIDE SAFE – RETURN HOME SAFE [link: https://www.bikers4fun.com/about-2/]
+- BLOG POST A RIDER [link: https://www.bikers4fun.com/blog/]
+- ABOUT JOHNNY B GOOD – FUN IS BIKERS4FUN [link: https://www.bikers4fun.com/about/]
+- VENDORS & RESTAURANTS SPONSORSHIP [link: https://www.bikers4fun.com/vendor-info/]
+
+-
+SUNDAY PRE-PARTY BEFORE BRUNCH [link: https://www.bikers4fun.com/] Toggle child menu
+- IF THE PIC BELOW ISN’T AN INVITE . . WHAT IS [link: https://www.bikers4fun.com/front_page/]
+- BIKER SAFETY ALWAYS * RESPECT OTHERS [link: https://www.bikers4fun.com/all-attitudes-appreciated/]
+- OUR GOAL IS TO RIDE SAFE, HAVE FUN & NO FREAKIN RULEZ [link: https://www.bikers4fun.com/my-place-sports-bar-grill-1st-3rd-wed-nites/]
+- DESTINATIONS & IDEAS ARE ALWAYS WELCOME FROM ALL RIDERS – WE DO NOT DISCRIMINATE [link: https://www.bikers4fun.com/suggest-a-destination-for-our-next-ride/]
+- B4F YOUTUBE – CHRISTMAS COUNTDOWN [link: https://www.bikers4fun.com/bartels-harley-davidson-dealership/]
+- COUNTDOWN DIGITAL CLOCK [link: https://www.bikers4fun.com/thanksgiving-day-nov-28th-countdown/]
+- THANKSGIVING DAY PALOS VERDES PENINSUAL RUN – BARNACLES BAR & GRILL FOR LUNCH [link: https://www.bikers4fun.com/thanksgiving-day-barnacles-bar-and-grill-in-hermosa-beach/]

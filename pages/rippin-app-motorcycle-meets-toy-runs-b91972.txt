@@ -1,0 +1,454 @@
+URL: https://rippin.app/motorcycle-meets/toy-runs/
+Fetched: 2027-01-01T18:22:29.446Z
+Why: source rippin-toy-runs (aggregator)
+Title: Motorcycle Toy Runs 2027: Toys for Tots Rides Near You | Rippin'
+
+== Page metadata ==
+description: 8 motorcycle toy runs, Toys for Tots rides and holiday rides for 2027, updated live from the free Rippin' app. Find one near you and RSVP.
+og:title: Motorcycle Toy Runs 2027: Toys for Tots Rides Near You | Rippin'
+og:description: 8 motorcycle toy runs, Toys for Tots rides and holiday rides for 2027, updated live from the free Rippin' app. Find one near you and RSVP.
+og:url: https://rippin.app/motorcycle-meets/toy-runs/
+og:image: https://rippin.app/assets/og-site.png?v=20260917b
+twitter:image: https://rippin.app/assets/og-site.png?v=20260917b
+
+== Structured event data (JSON-LD) ==
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://rippin.app/motorcycle-meets/toy-runs/#webpage",
+   "url": "https://rippin.app/motorcycle-meets/toy-runs/",
+   "name": "Motorcycle Toy Runs 2027: Toys for Tots Rides Near You | Rippin'",
+   "description": "8 motorcycle toy runs, Toys for Tots rides and holiday rides for 2027, updated live from the free Rippin' app. Find one near you and RSVP.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Rippin' App",
+    "url": "https://rippin.app/"
+   },
+   "breadcrumb": {
+    "@id": "https://rippin.app/motorcycle-meets/toy-runs/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://rippin.app/motorcycle-meets/toy-runs/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://rippin.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Motorcycle meets",
+     "item": "https://rippin.app/motorcycle-meets/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Toy runs",
+     "item": "https://rippin.app/motorcycle-meets/toy-runs/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://rippin.app/motorcycle-meets/toy-runs/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a motorcycle toy run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A group ride where every rider brings a new, unwrapped toy. The toys are collected at the start or the finish and go to Toys for Tots or a local charity. Most toy runs happen between Thanksgiving and the middle of December."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to pay to ride in a toy run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually the toy is your entry. Some runs also ask for a small donation or sell patches and raffle tickets for the charity. Check each listing for the details."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What kind of toy should I bring?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A new, unwrapped toy. Organizers often ask for gifts for older kids and teens too, since those run short. If your bike has no room, a gift card works at many runs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I ride a toy run on a small bike or as a passenger?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Toy runs are slow parade rides open to every bike and to passengers. Most have a police escort or a set route, so you don't need to know the way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I add my toy run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Post it in the free Rippin' app under Meets. It shows up on the map for riders nearby and on this page."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://rippin.app/motorcycle-meets/toy-runs/#meets",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Event",
+      "name": "Biggs H.O.G. Ride to Lake Henshaw Cafe - Santa Ysabel",
+      "startDate": "2027-01-09T18:15:00+00:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/biggs-h-o-g-ride-to-lake-henshaw-cafe-santa-ysabel-1040-los-vallecitos-blvd-113-san-marcos-ca-92069/",
+      "location": {
+       "@type": "Place",
+       "name": "San Marcos, CA",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Marcos",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Event",
+      "name": "The Nightmare After Christmas Bike Night",
+      "startDate": "2027-01-16",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/the-nightmare-after-christmas-bike-night-minneapolis-mn/",
+      "location": {
+       "@type": "Place",
+       "name": "Minneapolis, MN",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Minneapolis",
+        "addressRegion": "MN",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Event",
+      "name": "OSBMWR 2026-27 Winter Holiday Party",
+      "startDate": "2027-01-23",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/osbmwr-2026-27-winter-holiday-party-the-neighborhood-table-north-kingstown-ri/",
+      "location": {
+       "@type": "Place",
+       "name": "The Neighborhood Table",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "North Kingstown",
+        "addressRegion": "RI",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Event",
+      "name": "2027 Triumph Trailblaze Tour: Triumph Santa Monica",
+      "startDate": "2027-01-28",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-triumph-santa-monica-triumph-santa-monica-santa-monica-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Triumph Santa Monica",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Santa Monica",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Event",
+      "name": "Santa Fe Trail Club Motorcycle Show and Swap 2027",
+      "startDate": "2027-02-07",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/santa-fe-trail-club-motorcycle-show-and-swap-2027-douglas-county-fairgrounds-building-21-lawrence-ks/",
+      "location": {
+       "@type": "Place",
+       "name": "Douglas County Fairgrounds Building 21",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lawrence",
+        "addressRegion": "KS",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Event",
+      "name": "The Californian at Santa Anita Park",
+      "startDate": "2027-03-06",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/the-californian-at-santa-anita-park-santa-anita-park-285-w-huntington-dr-arcadia-ca/",
+      "location": {
+       "@type": "Place",
+       "name": "Santa Anita Park",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Arcadia",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Event",
+      "name": "Cruise In Car, Truck and Bike Show / Swap Meet - Holiday Raceway",
+      "startDate": "2027-04-03",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/cruise-in-car-truck-and-bike-show-swap-meet-holiday-raceway-holiday-raceway-woodstock-al/",
+      "location": {
+       "@type": "Place",
+       "name": "Holiday Raceway",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Woodstock",
+        "addressRegion": "AL",
+        "addressCountry": "US"
+       }
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Event",
+      "name": "38th Annual Western PA Pittsburgh Toy Run",
+      "startDate": "2027-09-12",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://rippin.app/motorcycle-meets/event/38th-annual-western-pa-pittsburgh-toy-run-vfw-post-92-new-kensington-pa/",
+      "location": {
+       "@type": "Place",
+       "name": "VFW Post 92",
+       "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Kensington",
+        "addressRegion": "PA",
+        "addressCountry": "US"
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
+
+== Page text ==
+Skip to main content
+
+[image | https://rippin.app/assets/app-icon.png]
+[link: https://rippin.app/]
+Why Rippin' [link: https://rippin.app/#why]How it works [link: https://rippin.app/how-it-works/]
+Explore ▾
+Features [link: https://rippin.app/features/]Best free app [link: https://rippin.app/best-free-motorcycle-app/]Blog [link: https://rippin.app/blog/]Rides [link: https://rippin.app/motorcycle-rides/]Meets near you [link: https://rippin.app/motorcycle-meets/]Motorcycle stops [link: https://rippin.app/motorcycle-stops/]States [link: https://rippin.app/states/]Arizona [link: https://rippin.app/arizona/]Built by riders [link: https://rippin.app/community/]
+
+Merch [link: https://rippin.shop/]
+Work with us ▾
+Partners [link: https://rippin.app/partners/]Ambassadors [link: https://rippin.app/ambassadors/]Advertise [link: https://rippin.app/advertise/]Host a poker run [link: https://rippin.app/host-a-poker-run/]Poker Stops [link: https://rippin.app/poker-stops/]
+
+Goal [link: https://rippin.app/van/#founder] [link: https://www.instagram.com/rippin.app/] [link: https://www.youtube.com/@rippinapp] [link: https://www.tiktok.com/@rippin.app]
+
+Poker Stops [link: https://rippin.app/poker-stops/]
+App [link: https://live.rippin.app/]
+Download [link: https://rippin.app/download/]
+
+Home [link: https://rippin.app/] / Motorcycle meets [link: https://rippin.app/motorcycle-meets/] / Toy runs
+
+Toy runs
+
+Motorcycle toy runs and holiday rides, 2027.
+
+Toys for Tots runs, toy drives, Santa rides and holiday parades on the Rippin' map, by state. Bring a new, unwrapped toy, ride with the local crews, and drop it off for a kid who needs it. Right now that's 8 on the map across 6 states, 4 in the next 30 days.
+
+Upcoming
+
+8
+
+Next 30 days
+
+4
+
+States
+
+6
+
+To find them
+
+Free
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+In short
+- Every toy runs listing on the Rippin' map
+- Updated live from the app
+- Sort by distance from you
+- RSVP and see who's going in the app
+- Post your own for free
+
+Free on iPhone and Android [link: https://rippin.app/download/]. No credit card.
+
+New Year's rides [link: https://rippin.app/motorcycle-meets/new-years-rides/]Rallies [link: https://rippin.app/motorcycle-meets/rallies/]Bike nights [link: https://rippin.app/motorcycle-meets/bike-nights/]Poker runs [link: https://rippin.app/motorcycle-meets/poker-runs/]Charity rides [link: https://rippin.app/motorcycle-meets/charity-rides/]Swap meets and shows [link: https://rippin.app/motorcycle-meets/swap-meets/]Track days [link: https://rippin.app/motorcycle-meets/track-days/]Races [link: https://rippin.app/motorcycle-meets/races/]Every meet [link: https://rippin.app/motorcycle-meets/]
+
+Up next
+
+New Year's Day rides and polar bear runs.
+
+The toys are delivered. The next big group rides are on January 1.
+- Today · Fri, Jan 1 · 7:00 AM Biggs H.O.G. New Year's Day Ride San Marcos, CA [link: https://rippin.app/motorcycle-meets/event/biggs-h-o-g-new-year-s-day-ride-starbucks-126-knoll-rd-san-marcos-ca-92069/] RSVP in the app [link: https://rippin.app/meet/6b758467-8ae6-45c7-8d1b-b1feeac479dd?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6b758467-8ae6-45c7-8d1b-b1feeac479dd]
+- Today · Fri, Jan 1 · Time TBA CMA Polar Bear Ride to Western Sizzlin Jasper, TN [link: https://rippin.app/motorcycle-meets/event/cma-polar-bear-ride-to-western-sizzlin-western-sizzlin-jasper-departs-sportsman-s-warehouse-chattanooga-10-30-am-jasper-tn/] RSVP in the app [link: https://rippin.app/meet/2140ddea-1e18-4ce9-9b1a-2c3ddef40a5e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=2140ddea-1e18-4ce9-9b1a-2c3ddef40a5e]
+- Today · Fri, Jan 1 · Time TBA Wrecking Crew H.O.G. 3rd Annual Polar Bear Ride Johnson City, TN [link: https://rippin.app/motorcycle-meets/event/wrecking-crew-h-o-g-3rd-annual-polar-bear-ride-wrecking-crew-harley-davidson-johnson-city-tn/] RSVP in the app [link: https://rippin.app/meet/270cb4b4-b6fd-4bcc-8a4f-b674d0bb4509?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=270cb4b4-b6fd-4bcc-8a4f-b674d0bb4509]
+- Today · Fri, Jan 1 · Time TBA Annual New Year's Day Ride (Indian Valley H.O.G.) Souderton, PA [link: https://rippin.app/motorcycle-meets/event/annual-new-year-s-day-ride-indian-valley-h-o-g-wawa-souderton-pa/] RSVP in the app [link: https://rippin.app/meet/354d6b61-fa50-4300-819c-cf2c45894637?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=354d6b61-fa50-4300-819c-cf2c45894637]
+- Today · Fri, Jan 1 · Time TBA Ground Hogs New Year's Day Ride Roanoke, VA [link: https://rippin.app/motorcycle-meets/event/ground-hogs-new-year-s-day-ride-sheetz-on-orange-ave-ksu-10-30-am-to-golden-corral-lynchburg-roanoke-va/] RSVP in the app [link: https://rippin.app/meet/3bc1d6e7-58bf-4604-96f7-422184124b8d?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=3bc1d6e7-58bf-4604-96f7-422184124b8d]
+- Today · Fri, Jan 1 · Time TBA NC Biker Boys/Girls New Years Ride Out 2027 Haw River, NC [link: https://rippin.app/motorcycle-meets/event/nc-biker-boys-girls-new-years-ride-out-2027-flying-j-1043-jimmie-kerr-rd-12pm-ksu-1pm-pre-rides-charlotte-concord-greensboro-high-point-raleigh-morrisville-haw-river-nc/] RSVP in the app [link: https://rippin.app/meet/431fc52e-0af3-4fdd-b323-e1b2497da389?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=431fc52e-0af3-4fdd-b323-e1b2497da389]
+- Today · Fri, Jan 1 · Time TBA 19th Annual New Years Day Hangover Ride (Central Jersey) Woodbridge, NJ [link: https://rippin.app/motorcycle-meets/event/19th-annual-new-years-day-hangover-ride-central-jersey-woodbridge-nj/] RSVP in the app [link: https://rippin.app/meet/4b44c54d-d9b8-4bca-b783-64cd6fbdc818?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4b44c54d-d9b8-4bca-b783-64cd6fbdc818]
+- Today · Fri, Jan 1 · Time TBA Low Country HOG New Years Day Ride North Charleston, SC [link: https://rippin.app/motorcycle-meets/event/low-country-hog-new-years-day-ride-low-country-harley-davidson-north-charleston-sc/] RSVP in the app [link: https://rippin.app/meet/4d0bcd68-9c74-4a4e-88e4-f8b1e506a270?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=4d0bcd68-9c74-4a4e-88e4-f8b1e506a270]
+- Today · Fri, Jan 1 · Time TBA Raging Knights 4th Annual New Year's Day Ride Myrtle Beach, SC [link: https://rippin.app/motorcycle-meets/event/raging-knights-4th-annual-new-year-s-day-ride-myrtle-beach-sc/] RSVP in the app [link: https://rippin.app/meet/5fc5636d-cc12-4b84-9061-28c2f86d9cc8?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=5fc5636d-cc12-4b84-9061-28c2f86d9cc8]
+- Today · Fri, Jan 1 · Time TBA 2027 Annual Polar Bear Ride Harrisonburg, VA [link: https://rippin.app/motorcycle-meets/event/2027-annual-polar-bear-ride-7-11-on-route-33-beside-burn-boot-camp-ksu-1-pm-harrisonburg-va/] RSVP in the app [link: https://rippin.app/meet/6d4d146d-899d-40f6-b312-202af4635dc5?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=6d4d146d-899d-40f6-b312-202af4635dc5]
+- Today · Fri, Jan 1 · Time TBA ABATE of Indiana Region 1 37th Annual New Year's Day Ride Warsaw, IN [link: https://rippin.app/motorcycle-meets/event/abate-of-indiana-region-1-37th-annual-new-year-s-day-ride-rex-s-rendezvous-warsaw-in/] RSVP in the app [link: https://rippin.app/meet/7be8b22f-4e65-4aa7-9222-dc7a3a54b5e9?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=7be8b22f-4e65-4aa7-9222-dc7a3a54b5e9]
+- Today · Fri, Jan 1 · Time TBA 2027 East TN Polar Bear Ride Ocoee, TN [link: https://rippin.app/motorcycle-meets/event/2027-east-tn-polar-bear-ride-hardee-s-ocoee-9-am-ocoee-tn/] RSVP in the app [link: https://rippin.app/meet/a044c139-a9d2-4756-8c74-43199c800cf4?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a044c139-a9d2-4756-8c74-43199c800cf4]
+
+All 58 New Year's rides by state [link: https://rippin.app/motorcycle-meets/new-years-rides/]
+
+Coming up
+
+Upcoming toy runs and holiday rides.
+
+Sort by distance from me
+- Sat, Jan 9 · 10:15 AM Biggs H.O.G. Ride to Lake Henshaw Cafe - Santa Ysabel San Marcos, CA [link: https://rippin.app/motorcycle-meets/event/biggs-h-o-g-ride-to-lake-henshaw-cafe-santa-ysabel-1040-los-vallecitos-blvd-113-san-marcos-ca-92069/] RSVP in the app [link: https://rippin.app/meet/fc022934-f2a4-4050-a9ba-e0167fbc4ca5?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=fc022934-f2a4-4050-a9ba-e0167fbc4ca5]
+- Sat, Jan 16 · Time TBA The Nightmare After Christmas Bike Night Minneapolis, MN [link: https://rippin.app/motorcycle-meets/event/the-nightmare-after-christmas-bike-night-minneapolis-mn/] RSVP in the app [link: https://rippin.app/meet/9ea02124-9ec4-4b52-93f4-ee1b74725a3e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9ea02124-9ec4-4b52-93f4-ee1b74725a3e]
+- Sat, Jan 23 · Time TBA OSBMWR 2026-27 Winter Holiday Party North Kingstown, RI [link: https://rippin.app/motorcycle-meets/event/osbmwr-2026-27-winter-holiday-party-the-neighborhood-table-north-kingstown-ri/] RSVP in the app [link: https://rippin.app/meet/a3ffcb6f-b612-46d4-90d5-7c685ecbaa09?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=a3ffcb6f-b612-46d4-90d5-7c685ecbaa09]
+- Thu, Jan 28 · Time TBA 2027 Triumph Trailblaze Tour: Triumph Santa Monica Santa Monica, CA [link: https://rippin.app/motorcycle-meets/event/2027-triumph-trailblaze-tour-triumph-santa-monica-triumph-santa-monica-santa-monica-ca/] RSVP in the app [link: https://rippin.app/meet/8c6400a6-bc2a-4eaf-b8df-9abd8f9d2430?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=8c6400a6-bc2a-4eaf-b8df-9abd8f9d2430]
+- Sun, Feb 7 · Time TBA Santa Fe Trail Club Motorcycle Show and Swap 2027 Lawrence, KS [link: https://rippin.app/motorcycle-meets/event/santa-fe-trail-club-motorcycle-show-and-swap-2027-douglas-county-fairgrounds-building-21-lawrence-ks/] RSVP in the app [link: https://rippin.app/meet/9fd59ed8-224b-40dc-915b-78cb8adbe61e?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=9fd59ed8-224b-40dc-915b-78cb8adbe61e]
+- Sat, Mar 6 · Time TBA The Californian at Santa Anita Park Arcadia, CA [link: https://rippin.app/motorcycle-meets/event/the-californian-at-santa-anita-park-santa-anita-park-285-w-huntington-dr-arcadia-ca/] RSVP in the app [link: https://rippin.app/meet/d77fd4b0-f0fb-4a1d-a5bb-5831c6cf5193?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=d77fd4b0-f0fb-4a1d-a5bb-5831c6cf5193]
+- Sat, Apr 3 · Time TBA Cruise In Car, Truck and Bike Show / Swap Meet - Holiday Raceway Woodstock, AL [link: https://rippin.app/motorcycle-meets/event/cruise-in-car-truck-and-bike-show-swap-meet-holiday-raceway-holiday-raceway-woodstock-al/] RSVP in the app [link: https://rippin.app/meet/43da137d-750d-484b-bd0a-67474e6a896f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=43da137d-750d-484b-bd0a-67474e6a896f]
+- Sun, Sep 12 · Time TBA 38th Annual Western PA Pittsburgh Toy Run New Kensington, PA [link: https://rippin.app/motorcycle-meets/event/38th-annual-western-pa-pittsburgh-toy-run-vfw-post-92-new-kensington-pa/] RSVP in the app [link: https://rippin.app/meet/49e0f4f0-482c-47e6-b1b0-c86c6482805f?utm_source=meets_page&utm_medium=rsvp]Add to calendar [link: https://rippin.app/api/meet-ics?id=49e0f4f0-482c-47e6-b1b0-c86c6482805f]
+
+January 2027: 4 · February 2027: 1 · March 2027: 1 · April 2027: 1 · September 2027: 1. Every listing opens on the live map [link: https://live.rippin.app/meets].
+
+By state
+
+Toy runs and holiday rides by state.
+
+States with 3 or more open their own toy runs page; the rest open every meet in the state.
+- California [link: https://rippin.app/motorcycle-meets/toy-runs/california/] 3
+- Alabama [link: https://rippin.app/motorcycle-meets/toy-runs/alabama/] 1
+- Kansas [link: https://rippin.app/motorcycle-meets/kansas/] 1
+- Minnesota [link: https://rippin.app/motorcycle-meets/minnesota/] 1
+- Pennsylvania [link: https://rippin.app/motorcycle-meets/pennsylvania/] 1
+- Rhode Island [link: https://rippin.app/motorcycle-meets/rhode-island/] 1
+
+Good to know
+
+Before you go.
+
+Toy runs fill the calendar from Thanksgiving to mid December, so check back: new ones land on the map every week. Riding to one? Record it in the app. It pays points like any ride and can claim turf on the way.
+
+FAQ
+
+Questions riders ask.
+
+What is a motorcycle toy run?
+A group ride where every rider brings a new, unwrapped toy. The toys are collected at the start or the finish and go to Toys for Tots or a local charity. Most toy runs happen between Thanksgiving and the middle of December.
+Do I have to pay to ride in a toy run?
+Usually the toy is your entry. Some runs also ask for a small donation or sell patches and raffle tickets for the charity. Check each listing for the details.
+What kind of toy should I bring?
+A new, unwrapped toy. Organizers often ask for gifts for older kids and teens too, since those run short. If your bike has no room, a gift card works at many runs.
+Can I ride a toy run on a small bike or as a passenger?
+Yes. Toy runs are slow parade rides open to every bike and to passengers. Most have a police escort or a set route, so you don't need to know the way.
+How do I add my toy run?
+Post it in the free Rippin' app under Meets. It shows up on the map for riders nearby and on this page.
+
+Find toy runs near you.
+
+Download Rippin' free, open Meets, and see what's near you with who's going.
+
+[image: Download on the App Store | https://rippin.app/assets/home/app-store-badge.svg] [link: https://apps.apple.com/us/app/rippin-app/id6762495890]
+[image: Get it on Google Play | https://rippin.app/assets/home/google-play-badge.png] [link: https://play.google.com/store/apps/details?id=app.rippin.android]
+
+Free on iPhone and Android. How Rippin' works [link: https://rippin.app/how-it-works/]
+
+[image: QR code that opens the Rippin' download page | https://rippin.app/assets/home/download-qr.svg]
+On a computer? Scan with your phone.
+
+Rippin' [link: https://rippin.app/]
+Get rewarded for rippin'.
+
+About [link: https://rippin.app/about/]
+Goal [link: https://rippin.app/van/#founder]
+How it works [link: https://rippin.app/how-it-works/]
+Features [link: https://rippin.app/features/]
+Best free motorcycle app [link: https://rippin.app/best-free-motorcycle-app/]
+Rides by state [link: https://rippin.app/states/]
+Motorcycle meets [link: https://rippin.app/motorcycle-meets/]
+Bike nights [link: https://rippin.app/motorcycle-meets/bike-nights/]
+Motorcycle rallies [link: https://rippin.app/motorcycle-meets/rallies/]
+Motorcycle track days [link: https://rippin.app/motorcycle-meets/track-days/]
+Motorcycle poker runs [link: https://rippin.app/motorcycle-meets/poker-runs/]
+Motorcycle stops [link: https://rippin.app/motorcycle-stops/]
+Arizona riders [link: https://rippin.app/arizona/]
+Blog [link: https://rippin.app/blog/]
+Rides [link: https://rippin.app/motorcycle-rides/]
+Built by riders [link: https://rippin.app/community/]
+Merch [link: https://rippin.shop/]
+Partners [link: https://rippin.app/partners/]
+Ambassadors [link: https://rippin.app/ambassadors/]
+Advertise [link: https://rippin.app/advertise/]
+Gear drop rules [link: https://rippin.app/gear-drops/rules/]
+Instagram [link: https://www.instagram.com/rippin.app/]
+Support [link: https://rippin.app/support/]
+Privacy [link: https://rippin.app/privacy/]
+Terms [link: https://rippin.app/terms/]

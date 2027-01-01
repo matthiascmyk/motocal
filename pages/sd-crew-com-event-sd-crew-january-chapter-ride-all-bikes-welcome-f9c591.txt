@@ -1,0 +1,174 @@
+URL: https://sd-crew.com/event/sd-crew-january-chapter-ride-all-bikes-welcome/
+Fetched: 2027-01-01T18:22:29.446Z
+Why: listing in the next 30 days imrg-san-diego-new-year-ride-2027-01-02
+Title: CANCELLED DUE TO RAIN. SD Crew January Chapter Ride. All Bikes Welcome – IMRG 2040 SD Crew
+
+== Page metadata ==
+description: Since this ride is cancelled due to rain some of us are meeting at the Broken Yoke in Santee at 9am for breakfast. This is a 78 mile ride that will include Harbison Cyn Rd, Lyons Valley Rd, Honey Springs Rd, Otay Lakes Rd and the Silver Strand. The ride ends at the Coronado Ferry…
+og:title: CANCELLED DUE TO RAIN. SD Crew January Chapter Ride. All Bikes Welcome
+og:url: https://sd-crew.com/event/sd-crew-january-chapter-ride-all-bikes-welcome/
+og:description: Since this ride is cancelled due to rain some of us are meeting at the Broken Yoke in Santee at 9am for breakfast. This is a 78 mile ride that will include Harbison Cyn Rd, Lyons Valley Rd, Honey S…
+og:image: https://i0.wp.com/sd-crew.com/wp-content/uploads/2026/11/IMG_E18381.jpg?fit=440%2C382&ssl=1
+twitter:image: https://i0.wp.com/sd-crew.com/wp-content/uploads/2026/11/IMG_E18381.jpg?fit=440%2C382&ssl=1&w=1200
+
+== Structured event data (JSON-LD) ==
+[
+ {
+  "@context": "http://schema.org",
+  "@type": "Event",
+  "name": "CANCELLED DUE TO RAIN. SD Crew January Chapter Ride. All Bikes Welcome",
+  "description": "&lt;p&gt;Since this ride is cancelled due to rain some of us are meeting at the Broken Yoke in Santee at 9am for breakfast. This is a 78 mile ride that &hellip; &lt;a href=&quot;https://sd-crew.com/event/sd-crew-january-chapter-ride-all-bikes-welcome/&quot; class=&quot;more-link&quot;&gt;Continue reading &lt;span class=&quot;screen-reader-text&quot;&gt;CANCELLED DUE TO RAIN. SD Crew January Chapter Ride. All Bikes Welcome&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;\\n",
+  "image": "https://sd-crew.com/wp-content/uploads/2026/11/IMG_E18381.jpg",
+  "url": "https://sd-crew.com/event/sd-crew-january-chapter-ride-all-bikes-welcome/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "startDate": "2027-01-02T09:00:00-08:00",
+  "endDate": "2027-01-02T14:00:00-08:00",
+  "location": {
+   "@type": "Place",
+   "name": "Indian Motorcycle of El Cajon",
+   "description": "",
+   "url": "",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "345 Magnolia Ave.",
+    "addressLocality": "El Cajon",
+    "addressRegion": "CA",
+    "postalCode": "92020",
+    "addressCountry": "United States"
+   },
+   "telephone": "",
+   "sameAs": "https://indianmotorcycleelcajon.com"
+  },
+  "performer": "Organization"
+ }
+]
+
+== Page text ==
+Skip to content
+
+The SD CREW – All Riders & Bikes Welcome
+- Facebook [link: https://www.facebook.com/groups/459677361167471]
+- Instagram [link: https://www.instagram.com/imrg.sdcrew/]
+
+[image: IMRG 2040 SD Crew | https://i0.wp.com/sd-crew.com/wp-content/uploads/2023/06/cropped-sd-crew-logo-patch-final-copy.png?fit=2539%2C2539&ssl=1] [link: https://sd-crew.com/]
+IMRG 2040 SD Crew [link: https://sd-crew.com/]
+
+Menu
+- Home [link: https://sd-crew.com/]
+- About [link: https://sd-crew.com/about/]
+- Contact Us [link: https://sd-crew.com/contact/]
+- SD Crew Officers [link: https://sd-crew.com/sd-crew-officers-2023-24/]
+- Giving Back [link: https://sd-crew.com/about/giving-back/]
+- Newsletter [link: https://sd-crew.com/the-crews-news/]
+- Media [link: https://sd-crew.com/media/]
+- Testimonials [link: https://sd-crew.com/testimonials/]
+- Membership [link: https://sd-crew.com/membership/]
+- Membership Application [link: https://sd-crew.com/membership/membership-application/]
+- Waiver [link: https://sd-crew.com/application-waiver/]
+- SD Crew Safety Rules [link: https://sd-crew.com/application-waiver/imrg-2040-sd-crew/]
+- Rider Waiver [link: https://sd-crew.com/application-waiver/rider-waiver/]
+- Passenger Waiver [link: https://sd-crew.com/application-waiver/waiver/]
+- Minor Waiver [link: https://sd-crew.com/application-waiver/minor-waiver/]
+- All Events [link: https://sd-crew.com/events/]
+- SD Crew Events [link: https://sd-crew.com/events/category/sd-crew-events/]
+- SD Area Motorcycle Events [link: https://sd-crew.com/events/category/san-diego-motorcycle-events/]
+- IMRG Events [link: https://sd-crew.com/events/category/imrg-events/]
+
+[image | https://i0.wp.com/sd-crew.com/wp-content/uploads/2026/11/IMG_E18381.jpg?fit=440%2C382&ssl=1]
+
+[image: Loading Events | https://sd-crew.com/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif]
+
+&laquo; All Events [link: https://sd-crew.com/events/]
+
+CANCELLED DUE TO RAIN. SD Crew January Chapter Ride. All Bikes Welcome
+
+January 2, 2027 @ 9:00 am - 2:00 pm
+- &laquo; SD Crew Holiday Costume Chapter Ride. All Bikes Welcome [link: https://sd-crew.com/event/sd-crew-holiday-costume-chapter-ride-all-bikes-welcome/]
+- Biltwell Motorcycle Expo &raquo; [link: https://sd-crew.com/event/biltwell-motorcycle-expo/]
+
+[image | https://i0.wp.com/sd-crew.com/wp-content/uploads/2026/11/IMG_E18381.jpg?fit=440%2C382&ssl=1]
+
+Since this ride is cancelled due to rain some of us are meeting at the Broken Yoke in Santee at 9am for breakfast.
+
+This is a 78 mile ride that will include Harbison Cyn Rd, Lyons Valley Rd, Honey Springs Rd, Otay Lakes Rd and the Silver Strand. The ride ends at the Coronado Ferry Landing for lunch. Please Arrive With A Full Tank. Please complete our online waiver prior to riding with us. Waivers are valid for a calendar year. https://sd-crew.com/application-waiver/ [link: https://sd-crew.com/application-waiver/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgVicmlkETBqdk5jcm5weG52Y2lwVjVoc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH4QSskpi5e6xUEH6kbEnpPdSMM2DzypB8eeoyINxJyjFcBeMmbJ_c6el0eoS_aem_OfrAepHeh1uHZlwAS2vcDA]
+
+Add to calendar
+
+-
+
+Google Calendar [link: https://www.google.com/calendar/event?action=TEMPLATE&dates=20270102T090000/20270102T140000&text=CANCELLED%20DUE%20TO%20RAIN.%20SD%20Crew%20January%20Chapter%20Ride.%20All%20Bikes%20Welcome&details=Since+this+ride+is+cancelled+due+to+rain+some+of+us+are+meeting+at+the+Broken+Yoke+in+Santee+at+9am+for+breakfast.This+is+a+78+mile+ride+that+will+include+Harbison+Cyn+Rd%2C+Lyons+Valley+Rd%2C+Honey+Springs+Rd%2C+Otay+Lakes+Rd+and+the+Silver+Strand.+The+ride+ends+at+the+Coronado+Ferry+Landing+for+lunch.%3Cbr+class%3D%22html-br%22+%2F%3EPlease+Arrive+With+A+Full+Tank.%3Cbr+class%3D%22html-br%22+%2F%3EPlease+complete+our+online+waiver+prior+to+riding+with+us.+Waivers+are+valid+for+a+calendar+year.%3Cbr+class%3D%22html-br%22+%2F%3E%3Ca+class%3D%22x1i10hfl+xjbqb8w+x1ejq31n+x18oe1m7+x1sy0etr+xstzfhl+x972fbf+x10w94by+x1qhh985+x14e42zd+x9f619+x1ypdohk+xt0psk2+x3ct3a4+xdj266r+x14z9mp+xat24cr+x1lziwak+xexx8yu+xyri2b+x18d9i69+x1c1uobl+x16tdsg8+x1hl2dhg+xggy1nq+x1a2a7pz+xkrqix3+x1sur9pj+x1fey0fg+x1s688f%22+tabindex%3D%220%22+role%3D%22link%22+href%3D%22https%3A%2F%2Fsd-crew.com%2Fapplication-waiver%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETBqdk5jcm5weG52Y2lwVjVoc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH4QSskpi5e6xUEH6kbEnpPdSMM2DzypB8eeoyINxJyjFcBeMmbJ_c6el0eoS_ae+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fsd-crew.com%2Fevent%2Fsd-crew-january-chapter-ride-all-bikes-welcome%2F%29&location=Indian%20Motorcycle%20of%20El%20Cajon,%20345%20Magnolia%20Ave.,%20El%20Cajon,%20CA,%2092020,%20United%20States&trp=false&ctz=America/Los_Angeles&sprop=website:https://sd-crew.com]
+
+-
+
+iCalendar [link: webcal://sd-crew.com/event/sd-crew-january-chapter-ride-all-bikes-welcome/?ical=1]
+
+-
+
+Outlook 365 [link: https://outlook.office.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2027-01-02T09%3A00%3A00-08%3A00&enddt=2027-01-02T14%3A00%3A00-08%3A00&location=Indian%20Motorcycle%20of%20El%20Cajon,%20345%20Magnolia%20Ave.,%20El%20Cajon,%20CA,%2092020,%20United%20States&subject=CANCELLED%20DUE%20TO%20RAIN.%20SD%20Crew%20January%20Chapter%20Ride.%20All%20Bikes%20Welcome&body=Since%20this%20ride%20is%20cancelled%20due%20to%20rain%20some%20of%20us%20are%20meeting%20at%20the%20Broken%20Yoke%20in%20Santee%20at%209am%20for%20breakfast.This%20is%20a%2078%20mile%20ride%20that%20will%20include%20Harbison%20Cyn%20Rd%2C%20Lyons%20Valley%20Rd%2C%20Honey%20Springs%20Rd%2C%20Otay%20Lakes%20Rd%20and%20the%20Silver%20Strand.%20The%20ride%20ends%20at%20the%20Coronado%20Ferry%20Landing%20for%20lunch.Please%20Arrive%20With%20A%20Full%20Tank.Please%20complete%20our%20online%20waiver%20prior%20to%20riding%20with%20us.%20Waivers%20are%20valid%20for%20a%20calendar%20year.https%3A%2F%2Fsd-crew.com%2Fapplication-waiver%2F]
+
+-
+
+Outlook Live [link: https://outlook.live.com/owa/?path=/calendar/action/compose&rrv=addevent&startdt=2027-01-02T09%3A00%3A00-08%3A00&enddt=2027-01-02T14%3A00%3A00-08%3A00&location=Indian%20Motorcycle%20of%20El%20Cajon,%20345%20Magnolia%20Ave.,%20El%20Cajon,%20CA,%2092020,%20United%20States&subject=CANCELLED%20DUE%20TO%20RAIN.%20SD%20Crew%20January%20Chapter%20Ride.%20All%20Bikes%20Welcome&body=Since%20this%20ride%20is%20cancelled%20due%20to%20rain%20some%20of%20us%20are%20meeting%20at%20the%20Broken%20Yoke%20in%20Santee%20at%209am%20for%20breakfast.This%20is%20a%2078%20mile%20ride%20that%20will%20include%20Harbison%20Cyn%20Rd%2C%20Lyons%20Valley%20Rd%2C%20Honey%20Springs%20Rd%2C%20Otay%20Lakes%20Rd%20and%20the%20Silver%20Strand.%20The%20ride%20ends%20at%20the%20Coronado%20Ferry%20Landing%20for%20lunch.Please%20Arrive%20With%20A%20Full%20Tank.Please%20complete%20our%20online%20waiver%20prior%20to%20riding%20with%20us.%20Waivers%20are%20valid%20for%20a%20calendar%20year.https%3A%2F%2Fsd-crew.com%2Fapplication-waiver%2F]
+
+Details
+
+-
+Date:
+
+January 2, 2027
+
+-
+Time:
+
+9:00 am - 2:00 pm
+- Event Categories: IMRG Events [link: https://sd-crew.com/events/category/imrg-events/], San Diego Motorcycle Events [link: https://sd-crew.com/events/category/san-diego-motorcycle-events/], SD Crew Events [link: https://sd-crew.com/events/category/sd-crew-events/]
+
+-
+Website:
+https://www.facebook.com/groups/459677361167471 [link: https://www.facebook.com/groups/459677361167471]
+
+Venue
+- Indian Motorcycle of El Cajon
+
+-
+
+345 Magnolia Ave.
+
+El Cajon ,
+
+CA
+
+92020
+
+United States
+
++ Google Map [link: https://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=345+Magnolia+Ave.+El+Cajon+CA+92020+United+States]
+
+-
+View Venue Website [link: https://indianmotorcycleelcajon.com/]
+- &laquo; SD Crew Holiday Costume Chapter Ride. All Bikes Welcome [link: https://sd-crew.com/event/sd-crew-holiday-costume-chapter-ride-all-bikes-welcome/]
+- Biltwell Motorcycle Expo &raquo; [link: https://sd-crew.com/event/biltwell-motorcycle-expo/]
+
+[link: https://wordpress.com/?ref=footer_custom_svg]
+
+Menu [link: https://sd-crew.com/]
+- Home [link: https://sd-crew.com/]
+- About [link: https://sd-crew.com/about/]
+- Contact Us [link: https://sd-crew.com/contact/]
+- SD Crew Officers [link: https://sd-crew.com/sd-crew-officers-2023-24/]
+- Giving Back [link: https://sd-crew.com/about/giving-back/]
+- Newsletter [link: https://sd-crew.com/the-crews-news/]
+- Media [link: https://sd-crew.com/media/]
+- Testimonials [link: https://sd-crew.com/testimonials/]
+- Membership [link: https://sd-crew.com/membership/]
+- Membership Application [link: https://sd-crew.com/membership/membership-application/]
+- Waiver [link: https://sd-crew.com/application-waiver/]
+- SD Crew Safety Rules [link: https://sd-crew.com/application-waiver/imrg-2040-sd-crew/]
+- Rider Waiver [link: https://sd-crew.com/application-waiver/rider-waiver/]
+- Passenger Waiver [link: https://sd-crew.com/application-waiver/waiver/]
+- Minor Waiver [link: https://sd-crew.com/application-waiver/minor-waiver/]
+- All Events [link: https://sd-crew.com/events/]
+- SD Crew Events [link: https://sd-crew.com/events/category/sd-crew-events/]
+- SD Area Motorcycle Events [link: https://sd-crew.com/events/category/san-diego-motorcycle-events/]
+- IMRG Events [link: https://sd-crew.com/events/category/imrg-events/]
