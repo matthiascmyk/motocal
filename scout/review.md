@@ -371,3 +371,8 @@ The OCR can't read these, so the scout can't check them (2026-12-07):
 - **Odd:** Rippin' repeats the So-Cal Cycle Swap on Jan 24 by rule; the organizer's 2027 list says Jan 31 (the listing stays on Jan 31). The SoCal Norton Club's website now shows a casino-promo banner from a plugin, which looks like spam injected into the site; the club calendar itself reads normally.
 - **Expected entries, all 19 looked up (18 searches plus organizer pages):** only Range of Light confirmed (above). Still nothing for 2027 from Gilroy's burrito run (tomorrow; stays expected), Airheads DVR (site still 502), DGR, Bus City, the DB Fun Run, Vampires MC, Big Bear Run (a Big Bear lodging site has a 31st-annual page with registration closed and no date), Lost Coast Rally, Dykes on Bikes, Hollister, Bikes by the Bay, Nor Cal Bus Fest, Jacumba, Moto Beach Classic, Ramona, West Marin or LA-Barstow-Vegas.
 
+
+## From the Jan 1 weekend post (Friday morning)
+
+- **Please check: Ride for Owen moved to Jan 31.** On Jan 1 the California Motorcycle Rider listing (our only source) switched the ride to Sunday, Jan 31, and dropped it from its this-weekend page, after the organizer had said on Dec 31 that rain would move the date and place. Its record still shows the old Jan 3 end time and the Dec 31 note, so it's a half-finished edit. The listing now sits on Jan 31 as changed; glance at the Facebook event and fix the date or place if they differ.
+- **Cancelled: Lifestyle Cycles' Jan 2 ride to Josie's Hideout.** The group's Meetup page marks it canceled and Adam's calendar marks it cancelled.
